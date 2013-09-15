@@ -8,7 +8,7 @@ For assistance using the ACCESS systems please email access_help@nf.nci.org.au. 
 
 # Progress towards public release:
 
-[[TicketQuery(milestone=v1.0,format=progress)]]
+[[TicketQuery(milestone=accessdev v1.0,format=progress)]]
 
 <!--
 These lists are generated automatically, to add to them create a new wikipage with prefix 'UserGuides/', e.g. trac/wiki/UserGuides/ExampleGuide
