@@ -1,40 +1,38 @@
-# Welcome to Trac 1.0.1
+# Access Development
 
-Trac is a **minimalistic** approach to **web-based** management of
-**software projects**. Its goal is to simplify effective tracking and handling of software issues, enhancements and overall progress.
+This is the development system for the Australian Community Climate and Earth-System Simulator, currently in the process of being configured.
 
-All aspects of Trac have been designed with the single goal to 
-**help developers write great software** while **staying out of the way**
-and imposing as little as possible on a team's established process and
-culture.
+Once it has been released it will provide a shared development environment for all members of the Australian Climate community, as well as interfaces for running the ACCESS climate model.
 
-As all Wiki pages, this page is editable, this means that you can
-modify the contents of this page simply by using your
-web-browser. Simply click on the "Edit this page" link at the bottom
-of the page. [WikiFormatting](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/WikiFormatting) will give you a detailed description of
-available Wiki formatting commands.
+For assistance using the ACCESS systems please email access_help@nf.nci.org.au. Editing the wiki requires an [account from NCI](http://nci.org.au/access/getting-access-to-the-national-facility/register-as-new-user/).
 
-"[trac-admin](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TracAdmin#) *yourenvdir* initenv" created
-a new Trac environment, containing a default set of wiki pages and some sample
-data. This newly created environment also contains 
-[documentation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TracGuide#) to help you get started with your project.
+# Progress towards public release:
 
-You can use [trac-admin](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TracAdmin#) to configure
-[Trac](http://trac.edgewall.org/) to better fit your project, especially in
-regard to *components*, *versions* and *milestones*. 
+[[TicketQuery(milestone=v1.0,format=progress)]]
 
+<!--
+These lists are generated automatically, to add to them create a new wikipage with prefix 'UserGuides/', e.g. trac/wiki/UserGuides/ExampleGuide
 
-[TracGuide](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TracGuide) is a good place to start.
+-->
 
-Enjoy! 
+# User Guides
+[[TitleIndex(UserGuides/,hideprefix,format=hierarchy)]]
 
-*The Trac Team*
+# Model Development
+[[TitleIndex(ModelDevelopment/,hideprefix,format=hierarchy)]]
 
-## Starting Points
+# Admin Guides
+[[TitleIndex(AdminGuides/,hideprefix,format=hierarchy)]]
 
- * [TracGuide](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TracGuide) --  Built-in Documentation
- * [The Trac project](http://trac.edgewall.org/) -- Trac Open Source Project
- * [Trac FAQ](http://trac.edgewall.org/wiki/TracFaq) -- Frequently Asked Questions
- * [TracSupport](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TracSupport) --  Trac Support
+# Useful Links
 
-For a complete list of local wiki pages, see [TitleIndex](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TitleIndex).
+* [Climate CoE Modelling Systems Wiki](http://climate-cms.unsw.wikispaces.net) (Public)
+* [UK Met Office Collaboration Wiki](http://collab.metoffice.gov.uk) (Email UM_collaboration@metoffice.gov.uk to register)
+* [NeCTAR Climate & Weather Lab Wiki](http://trac.nci.org.au/trac/access) (Requires a NCI account)
+
+* [NCI Homepage](http://nci.org.au)
+* [Climate CoE Homepage](http://climatescience.org.au)
+* [CAWCR Homepage](http://cawcr.gov.au)
+
+# Recent Wiki Changes
+[[RecentChanges(,10)]]
