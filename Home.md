@@ -28,7 +28,7 @@ These lists are generated automatically, to add to them create a new wikipage wi
 
 * [Climate CoE Modelling Systems Wiki](http://climate-cms.unsw.wikispaces.net) (Public)
 * [UK Met Office Collaboration Wiki](http://collab.metoffice.gov.uk) (Email UM_collaboration@metoffice.gov.uk to register)
-* [NeCTAR Climate & Weather Lab Wiki](http://trac.nci.org.au/trac/access) (Requires a NCI account)
+* [NCI ACCESS Wiki](http://trac.nci.org.au/trac/access) (Requires a NCI account)
 
 * [NCI Homepage](http://nci.org.au)
 * [Climate CoE Homepage](http://climatescience.org.au)
