@@ -25,6 +25,10 @@ Nothing here is critical as far as I know
 ### ???
 ```
 os-home.nci.org.au:/data/exports/accessdev.nci.org.au/cron on /var/spool/cron type nfs (rw)
+```
+Why is this a NFS mount?
+
+```
 none on /proc/sys/fs/binfmt_misc type binfmt_misc (rw)
 sunrpc on /var/lib/nfs/rpc_pipefs type rpc_pipefs (rw)
 ```# Attachments
