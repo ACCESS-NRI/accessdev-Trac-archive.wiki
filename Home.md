@@ -19,6 +19,8 @@ These lists are generated automatically, to add to them create a new wikipage wi
 
 For guides on how to use the Accessdev system as a researcher please go to the [ACCESS Wiki](http://trac.nci.org.au/trac/access) (Requires a NCI account)
 
+**[/newticket Report an Issue]**
+
 # Puppet Info
 [[TitleIndex(Puppet/,hideprefix,format=hierarchy)]]
 
