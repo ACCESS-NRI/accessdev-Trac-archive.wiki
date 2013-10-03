@@ -16,23 +16,15 @@ These lists are generated automatically, to add to them create a new wikipage wi
 -->
 
 # User Guides
-[[TitleIndex(UserGuides/,hideprefix,format=hierarchy)]]
 
-# Model Development
-[[TitleIndex(ModelDevelopment/,hideprefix,format=hierarchy)]]
+For guides on how to use the Accessdev system as a researcher please go to the [ACCESS Wiki](http://trac.nci.org.au/trac/access) (Requires a NCI account)
+
+# Puppet Info
+[[TitleIndex(Puppet/,hideprefix,format=hierarchy)]]
 
 # Admin Guides
 [[TitleIndex(AdminGuides/,hideprefix,format=hierarchy)]]
 
-# Useful Links
-
-* [Climate CoE Modelling Systems Wiki](http://climate-cms.unsw.wikispaces.net) (Public)
-* [UK Met Office Collaboration Wiki](http://collab.metoffice.gov.uk) (Email UM_collaboration@metoffice.gov.uk to register)
-* [NCI ACCESS Wiki](http://trac.nci.org.au/trac/access) (Requires a NCI account)
-
-* [NCI Homepage](http://nci.org.au)
-* [Climate CoE Homepage](http://climatescience.org.au)
-* [CAWCR Homepage](http://cawcr.gov.au)
 
 # Recent Wiki Changes
 [[RecentChanges(,10)]]
