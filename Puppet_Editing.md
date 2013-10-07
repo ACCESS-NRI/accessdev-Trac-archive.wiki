@@ -14,3 +14,6 @@ Plenty of Git tutorials exist for how to edit repositories, the basics are
  * Commit any changes with `git commit -a`
  * Revert any uncommitted changes with `git checkout -- .`
 
+# Testing
+
+You can check the syntax of a Puppet module by running `puppet-lint` on your files. The [Puppet Blog](http://puppetlabs.com/blog/verifying-puppet-checking-syntax-and-writing-automated-tests) has some information on how to set this up.
