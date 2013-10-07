@@ -43,6 +43,6 @@ cd accessdev-puppet
 
 This creates a virtual machine named like "$USER-accessdev-test" & runs puppet on it. Check on the machine's status by running
 ```
-nova console-log $USER-accessdev-test"
+nova console-log $USER-accessdev-test
 ```
 when it's ready there will be a login message.
