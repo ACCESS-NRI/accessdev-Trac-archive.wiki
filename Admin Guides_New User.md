@@ -2,7 +2,9 @@
 
 ```
 #!sh
-# Clone the repository
+# On cloudlogin.nci.org.au or other system with access to git repos
+
+# Clone the repository - use git@repos or your_userid@repos
 git clone git@repos.nci.org.au:p/access.dev/puppet
 cd puppet
 
