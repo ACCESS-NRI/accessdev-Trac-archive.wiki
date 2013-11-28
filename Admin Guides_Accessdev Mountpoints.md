@@ -1,3 +1,5 @@
+![storage.png](/Admin Guides/Accessdev Mountpoints/storage.png)
+
 
 ## Local Drives
 ### Root:
