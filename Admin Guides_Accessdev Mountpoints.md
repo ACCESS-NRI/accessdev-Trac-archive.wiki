@@ -1,5 +1,12 @@
+# Accessdev Storage
+
 ![storage.png](/Admin Guides/Accessdev Mountpoints/storage.png)
 
+There are three storage types used on Accessdev
+
+ - On-instance storage (root and /scratch), this is reset each time the VM is booted
+ - Cloud storage (/projects) managed by the Accessdev admins
+ - Lustre storage mounted via NFS for file systems shared between multiple machines, managed by NCI
 
 ## Local Drives
 ### Root:
