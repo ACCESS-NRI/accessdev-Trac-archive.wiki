@@ -27,7 +27,7 @@ For guides on how to use the Accessdev system as a researcher please go to the [
 [[TitleIndex(Puppet/,hideprefix,format=hierarchy)]]
 
 # Admin Guides
-[[TitleIndex(AdminGuides/,hideprefix,format=hierarchy)]]
+[[TitleIndex(Admin Guides/,hideprefix,format=hierarchy)]]
 
 
 # Recent Wiki Changes
