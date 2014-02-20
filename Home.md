@@ -34,4 +34,4 @@ For guides on how to use the Accessdev system as a researcher please go to the [
 
 
 # Recent Wiki Changes
-[[RecentChanges(,10)]]
+[[RecentChanges(,5)]]
