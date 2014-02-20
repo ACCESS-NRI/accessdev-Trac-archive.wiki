@@ -22,5 +22,3 @@ To manually submit a review of your code go to the [//review/r/new 'New Review R
 ## Who reviews your code
 
 The intention of the review process is to have your peers review your code. Anyone in the ACCESS NCI group can register to be in the default 'Rose' review group by going to their [_review/account/preferences preferences page] and selecting the 'Rose' group. There are also a number of more specific review groups that you can find on the [_review/groups Groups] page, or you can send a review to specific users by entering their NCI ID in the 'People' section of the review. If you'd like a new review group to be created submit a [/newticket Trac ticket].
-
-# Performing a Review
