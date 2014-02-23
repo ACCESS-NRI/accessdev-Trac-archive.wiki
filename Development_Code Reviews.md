@@ -27,4 +27,4 @@ The intention of the review process is to have your peers review your code. Anyo
 
 To link a code review with a Trac ticket on Reviewboard add the Trac ticket number to the 'Bugs' field of the code review
 
-To link a code review from a Trac ticket use the syntax review:4, specifying the Reviewboard request number
+To link a code review from a Trac ticket use the syntax 'review:4', specifying the Reviewboard request number
