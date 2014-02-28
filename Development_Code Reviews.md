@@ -13,7 +13,7 @@ From within your repository run
 rbt post
 ```
 
-This will create a diff against the repository's trunk and request a code review. By default this will be a draft, meaning that other people haven't been notified of the review. To ask other people to review it you'll need to go to the URL that `rbt post` gave you and fill in some extra details, for instance explaining what you've changed and what you'd like checked, then press the 'Publish' button to notify reviewers.
+This will create a diff against the repository's trunk and request a code review. By default this will be a draft, meaning that other people haven't been notified of the review. To ask other people to review it you'll need to go to the URL that `rbt post` gave you and fill in some extra details, for instance explaining what you've changed and what you'd like checked, then press the 'Publish' button to notify reviewers. If you need to make changes you can update the review using `rbt post --update` rather than creating a new review.
 
 ## Manual Submission
 
