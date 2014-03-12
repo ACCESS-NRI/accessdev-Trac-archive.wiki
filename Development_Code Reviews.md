@@ -6,7 +6,7 @@ A software package called [Reviewboard](http://www.reviewboard.org) is available
 
 ## Using 'rose review'
 
-To request a review of a Rose suite just run 'rose review' from within a checked-out suite directory. By default this requests a review of all files in the suite, you can request a review of specific changes like 'rose review -r 101:102' (syntax is the same as 'svn diff').
+To request a review of a Rose suite just run `rose review` from within a checked-out suite directory. By default this requests a review of all files in the suite, you can request a review of specific changes like `rose review -r 101:102` (syntax is the same as 'svn diff').
 
 Once Rose has submitted the review it will give the address of the review on Reviewboard, you need to go to this address and fill in the review title and description before other people can see it.
 
