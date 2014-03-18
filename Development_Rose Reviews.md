@@ -2,11 +2,37 @@
 
 ## Requesting a Review
 
+```
+$ rosie checkout au-aa123
+$ cd ~/roses/au-aa123
+
+# Make your changes ...
+
+$ rose review
+Review request #234 posted
+https://accessdev.nci.org.au/review/r/234/
+```
+
 ## Your Suite is Reviewed
 
 ## Updating the Review
 
+```
+# Make any requested fixes
+
+$ rose review --update 234
+Review request #234 posted
+https://accessdev.nci.org.au/review/r/234/
+```
+
 ## Ship it!
+
+## Full Reviews vs. Incremental Reviews
+
+```
+$ rose review --revisions 456:HEAD
+Review posted to https://accessdev.nci.org.au/review/r/345
+```
 
 ------
 
