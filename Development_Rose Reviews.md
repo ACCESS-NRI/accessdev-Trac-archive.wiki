@@ -41,13 +41,23 @@ Your suite's files are available to view using the 'View Diffs' button in the to
 
 ## Updating the Review
 
+Once reviewers have had a look at your suite you'll see a list of all the changes they've recommended. 
+
+![review-list.png](/Development/Rose Reviews/review-list.png)
+
+With this list in hand you can go back to your suite and make any necessary changes. 'rose review' can then be used to update the review request with these new changes:
 ```
-# Make any requested fixes
+# Make any requested fixes & commit your changes
 
 $ rose review --update 234
 Review request #234 posted
 https://accessdev.nci.org.au/review/r/234/
 ```
+
+The changes will then show up in the Diff viewer, you can use the slider on that page to view code differences between different versions
+
+![review-changes.png](/Development/Rose Reviews/review-changes.png)
+
 
 ## Ship it!
 
