@@ -2,6 +2,8 @@
 
 ## Requesting a Review
 
+### rose review
+
 ```
 $ rosie checkout au-aa123
 $ cd ~/roses/au-aa123
@@ -12,6 +14,16 @@ $ rose review
 Review request #234 posted
 https://accessdev.nci.org.au/review/r/234/
 ```
+
+### Review details
+
+Once the review has been uploaded you should go to the review URL and give potential reviewers an idea of what they should review.
+
+![new-review.png](/Development/Rose Reviews/new-review.png)
+
+The page has quite a few fields, however only two are mandatory: the request summary and description. By default the request summary will be set to your Rose suite's ID and title, but you can change this if there's a specific part you'd like reviewed.
+
+Once you've got a good summary fill in the full description
 
 ## Your Suite is Reviewed
 
