@@ -29,6 +29,9 @@ Once you've got a good summary fill in the full description to give reviewers a 
 
 ## Your Suite is Reviewed
 
+![review-progress.png](/Development/Rose Reviews/review-progress.png)
+
+
 ## Updating the Review
 
 ```
