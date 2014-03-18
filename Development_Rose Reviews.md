@@ -23,7 +23,9 @@ Once the review has been uploaded you should go to the review URL and give poten
 
 The page has quite a few fields, however only two are mandatory: the request summary and description. By default the request summary will be set to your Rose suite's ID and title, but you can change this if there's a specific part you'd like reviewed.
 
-Once you've got a good summary fill in the full description
+Once you've got a good summary fill in the full description to give reviewers a good idea of what they're looking at. You can also use the 'Testing Done' field to show what happens when you try running the suite if it's currently giving errors.
+
+![filled-review.png](/Development/Rose Reviews/filled-review.png)
 
 ## Your Suite is Reviewed
 
