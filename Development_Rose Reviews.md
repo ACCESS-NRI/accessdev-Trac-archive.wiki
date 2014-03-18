@@ -1,9 +1,12 @@
 # Reviewing Rose Suites
 
+Since Rose & Cylc are such new tools for the ACCESS community we're still in the process of developing good standards for how suites should look and work. One of the ways we can do this is through peer-reviews of each other's suites, which allows knowledge of how to best use these tools to be shared.
+
 ## Requesting a Review
 
 ### rose review
 
+We've created a plugin tool for Rose that will submit a suite to our code review site at [https://accessdev.nci.org.au/review](https://accessdev.nci.org.au/review). Using the tool is easy -- just run `rose review` from within a checked-out Rose suite:
 ```
 $ rosie checkout au-aa123
 $ cd ~/roses/au-aa123
@@ -14,6 +17,8 @@ $ rose review
 Review request #234 posted
 https://accessdev.nci.org.au/review/r/234/
 ```
+
+`rose review` will tell you the ID number for the review you've just created, as well as give you a direct URL to the review website.
 
 ### Review details
 
