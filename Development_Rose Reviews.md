@@ -34,6 +34,8 @@ Once you've got a good summary fill in the full description to give reviewers a 
 
 ## Your Suite is Reviewed
 
+Your suite's files are available to view using the 'View Diffs' button in the top right (the button swaps between viewing the diff and the list of reviews)
+
 ![review-progress.png](/Development/Rose Reviews/review-progress.png)
 
 
@@ -48,6 +50,8 @@ https://accessdev.nci.org.au/review/r/234/
 ```
 
 ## Ship it!
+
+Once the reviewers are happy with your suite they can use the 'Ship it!' button to approve it
 
 ## Full Reviews vs. Incremental Reviews
 
