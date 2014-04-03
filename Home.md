@@ -40,7 +40,8 @@ Information on the Puppet system, which is used to configure the Accessdev serve
 
 Documentation specific to the NCI cloud team's bundle system
 
-[[TitleIndex(NCI Bundles/,hideprefix,format=hierarchy,exclude='Basic Structure')]]
+ * [[NCI Bundles/Getting Started|Getting Started]]
+[[TitleIndex(NCI Bundles/,hideprefix,format=hierarchy,exclude=NCI Bundles/Getting Started)]]
 
 ## Admin Guides
 
