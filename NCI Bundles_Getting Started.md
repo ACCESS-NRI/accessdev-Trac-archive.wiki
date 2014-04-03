@@ -62,7 +62,7 @@ By default the NCI Puppet repository will apply the Puppet class **bundle::role:
 You can see the Puppet commands that each class executes by going to:
 
  * Classes starting with **bundle::** are under `modules/bundle/manifests`
- * Other classes are under **corefw/$MODULE/manifests**, with $MODULE replaced by the first section of the class name
+ * Other classes are under `corefw/$MODULE/manifests`, with $MODULE replaced by the first section of the class name
 
 ## Customizing the Configuration
 
