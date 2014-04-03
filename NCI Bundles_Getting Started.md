@@ -59,6 +59,11 @@ By default the NCI Puppet repository will apply the Puppet class **bundle::role:
    * Load the class **nci::sudo**
      * Grants sudo access to OpenStack tenant members
 
+You can see the Puppet commands that each class executes by going to:
+
+ * Classes starting with **bundle::** are under `modules/bundle/manifests`
+ * Other classes are under **corefw/$MODULE/manifests**, with $MODULE replaced by the first section of the class name
+
 ## Customizing the Configuration
 
 Puppet gets its default configuration settings through a system called [Hiera](http://docs.puppetlabs.com/hiera/1/). Hiera allows you to create a hierarchy of configuration files based on different facts about the server that it will combine intelligently.
