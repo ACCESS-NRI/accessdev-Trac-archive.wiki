@@ -150,3 +150,20 @@ nci::sudo::user_specs_hash:
       run_as: 'root'
       cmd_list: 'ALL'
 ```
+
+### Adding new modules
+
+A large number of modules for different projects are available at the [Puppet Forge](https://forge.puppetlabs.com/), including a number of important modules supported by the puppet developers for programs like [Apache](https://forge.puppetlabs.com/puppetlabs/apache) and [Postgresql](https://forge.puppetlabs.com/puppetlabs/postgresql).
+
+To install a module from the Puppet Forge:
+```
+puppet module install --target-dir modules puppetlabs/apache
+```
+
+Refer to the documentation of individual modules for how to configure them, generally you'll want to include the module in `manifests/nodes.pp`, e.g.
+```
+node default {
+  include bundle::role::default
+  include apache
+}
+```
