@@ -5,6 +5,8 @@
 
 ## Requesting a Cloud Account
 
+Cloud accounts must be requested by emailing help@nf.nci.org.au
+
 ## Bundle Structure
 
 The NCI Bundle system can be downloaded from `git@repos.nci.org.au:/nci/puppet`
