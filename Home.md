@@ -36,6 +36,12 @@ Information on the Puppet system, which is used to configure the Accessdev serve
 
 [[TitleIndex(Puppet/,hideprefix,format=hierarchy)]]
 
+## NCI Bundles
+
+Documentation specific to the NCI cloud team's bundle system
+
+[[TitleIndex(NCI Bundles/,hideprefix,format=hierarchy)]]
+
 ## Admin Guides
 
 Guides for administration tasks
