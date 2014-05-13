@@ -14,7 +14,7 @@ To enable authentication using NCI's LDAP directory for an Apache server add a c
 </Location>
 ```
 
-You will also need to add in `/etc/httpd/conf/httpd.conf`
+You will also need to turn off LDAP certificate verification, add in `/etc/httpd/conf/httpd.conf`
 ```
 LDAPVerifyServerCert Off
 ```
