@@ -22,6 +22,11 @@ LDAPVerifyServerCert Off
 Sample setup with all of the modules required using the [puppetlabs/apache](https://forge.puppetlabs.com/puppetlabs/apache) class is
 
 ```
+class roles::webserver {
+  include apache
+
+  # ...
+
   # Required for LDAP authentication
   include apache::mod::auth_basic
   include apache::mod::authnz_ldap
@@ -31,4 +36,5 @@ Sample setup with all of the modules required using the [puppetlabs/apache](http
   file {'/etc/httpd/conf.d/ldapverify.conf':
     content => "LDAPVerifyServerCert Off\n"
   }
+}
 ```
