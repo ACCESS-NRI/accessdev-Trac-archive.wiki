@@ -1,5 +1,7 @@
 # Web Authentication
 
+**Note:** LDAP uses basic auth, so passwords are NOT ENCRYPTED by default. Make sure you set up [[Puppet/HTTPS|SSL]]
+
 To enable authentication using NCI's LDAP directory for an Apache server add a config section like:
 ```
 <Location />
