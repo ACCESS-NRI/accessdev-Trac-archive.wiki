@@ -7,7 +7,7 @@ It's good practice to always use SSL encryption when serving websites. How to do
 Set up two vhosts. One will listen on port 80 for unencrypted connections, then redirect them to a HTTPS version, the other will serve the actual content on port 443.
 
 ```
-  apache::vhost {"${hostname}-redirect":
+  apache::vhost {"${::hostname}-redirect":
     servername      => $::fqdn,
     port            => '80',
     redirect_status => 'permanent',
