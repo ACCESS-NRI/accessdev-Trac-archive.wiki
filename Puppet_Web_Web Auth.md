@@ -14,7 +14,7 @@ To enable authentication using NCI's LDAP directory for an Apache server add a c
 </Location>
 ```
 
-You will also need to turn off LDAP certificate verification, add in `/etc/httpd/conf/httpd.conf`
+You will also need to turn off LDAP certificate verification by adding to `httpd.conf`:
 ```
 LDAPVerifyServerCert Off
 ```
@@ -29,12 +29,11 @@ class roles::webserver {
 
   # Required for LDAP authentication
   include apache::mod::auth_basic
-  include apache::mod::authnz_ldap
   apache::mod{'authz_user':}
   apache::mod{'authz_default':}
-
-  file {'/etc/httpd/conf.d/ldapverify.conf':
-    content => "LDAPVerifyServerCert Off\n"
+  class {'apache::mod::authnz_ldap':
+    verifyServerCert => false,
   }
+
 }
 ```
