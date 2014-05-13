@@ -2,7 +2,7 @@
 
 It's good practice to always use SSL encryption when serving websites. How to do so will depend on the webserver class you're using.
 
-## puppetlabs/apache
+## [puppetlabs/apache](https://forge.puppetlabs.com/puppetlabs/apache)
 
 Set up two vhosts. One will listen on port 80 for unencrypted connections, then redirect them to a HTTPS version, the other will serve the actual content on port 443.
 
