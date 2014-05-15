@@ -52,6 +52,8 @@ There is a decent guide for using Kibana and setting up dashboards available at 
 
 ## Server Structure
 
+Apache acts as a gateway to Elasticsearch, since Elasticsearch itself doesn't have any access control mechanisms. Authentication for the Kibana webservice is done using the NCI LDAP account system, so can access it from anywhere. Submitting data to Elasticsearch in an automated fashion means we can't use LDAP auth, instead this is restricted by IP, so for instance only accessdev can write to the 'umui' index.
+
 ![elasticdev.png](/Puppet/Elasticsearch/elasticdev.png)# Attachments
 
 - [elasticdev.png](https://accessdev.nci.org.au/trac/attachment/Puppet/Elasticsearch/elasticdev.png)
