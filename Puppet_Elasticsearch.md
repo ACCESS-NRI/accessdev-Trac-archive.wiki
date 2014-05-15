@@ -46,6 +46,10 @@ $ curl elasticdev/megacorp/_search?q=first_name:John
 
 There is a json interface for more complex queries
 
+## Using Kibana
+
+There is a decent guide for using Kibana and setting up dashboards available at [http://www.elasticsearch.org/guide/en/kibana/current/index.html on its website](http://www.elasticsearch.org/guide/en/kibana/current/index.html on its website). For the front page I've mostly used the 'Terms' type - this gathers a single variable from all documents and creates a plot showing their distribution - e.g. the UM version number in a basis file.
+
 ## Server Structure
 
 ![elasticdev.png](/Puppet/Elasticsearch/elasticdev.png)# Attachments
