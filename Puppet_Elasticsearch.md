@@ -44,6 +44,10 @@ Narrow it down by specifying fields, e.g. documents with `'first_name': 'John'`
 $ curl elasticdev/megacorp/_search?q=first_name:John
 ```
 
-There is a json interface for more complex queries# Attachments
+There is a json interface for more complex queries
+
+## Server Structure
+
+![elasticdev.png](/Puppet/Elasticsearch/elasticdev.png)# Attachments
 
 - [elasticdev.png](https://accessdev.nci.org.au/trac/attachment/Puppet/Elasticsearch/elasticdev.png)
