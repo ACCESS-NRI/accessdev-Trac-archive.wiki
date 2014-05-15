@@ -2,7 +2,7 @@
 
 [Elasticsearch](http://www.elasticsearch.org/) is an open-source program for performing text queries on large datasets, it powers the search engines of many major websites.
 
-ARCCSS has set up an [https://130.56.244.78 Elasticsearch instance](https://130.56.244.78 Elasticsearch instance) on the NCI cloud to provide analytics services to administrators and support staff, showing what types of jobs researchers are running at NCI through the Kibana tool.
+ARCCSS has set up an [Elasticsearch instance](https://130.56.244.78) on the NCI cloud to provide analytics services to administrators and support staff, showing what types of jobs researchers are running at NCI through the Kibana tool.
 
 # Using Elasticsearch
 
