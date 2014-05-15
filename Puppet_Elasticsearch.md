@@ -19,7 +19,7 @@ http://www.elasticsearch.org/guide/en/elasticsearch/guide/current/_indexing_empl
 To store a JSON document in Elasticsearch run
 
 ```
-$ curl -XPUT elasticdev/megacorp/employee -d '{
+$ curl -XPOST elasticdev/megacorp/employee -d '{
     "first_name" : "John",
     "last_name" :  "Smith",
     "age" :        25,
