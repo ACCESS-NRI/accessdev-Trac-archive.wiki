@@ -48,11 +48,13 @@ There is a json interface for more complex queries
 
 ## Using Kibana
 
-There is a decent guide for using Kibana and setting up dashboards available at [http://www.elasticsearch.org/guide/en/kibana/current/index.html on its website](http://www.elasticsearch.org/guide/en/kibana/current/index.html on its website). For the front page I've mostly used the 'Terms' type - this gathers a single variable from all documents and creates a plot showing their distribution - e.g. the UM version number in a basis file.
+There is a decent guide for using Kibana and setting up dashboards available [on its website](http://www.elasticsearch.org/guide/en/kibana/current/index.html). For the front page I've mostly used the 'Terms' type - this gathers a single variable from all documents and creates a plot showing their distribution - e.g. the UM version number in a basis file.
 
 ## Server Structure
 
 Apache acts as a gateway to Elasticsearch, since Elasticsearch itself doesn't have any access control mechanisms. Authentication for the Kibana webservice is done using the NCI LDAP account system, so can access it from anywhere. Submitting data to Elasticsearch in an automated fashion means we can't use LDAP auth, instead this is restricted by IP, so for instance only accessdev can write to the 'umui' index.
+
+The Puppet repository used for the server is available at https://github.com/coecms/analytics-server
 
 ![elasticdev.png](/Puppet/Elasticsearch/elasticdev.png)# Attachments
 
