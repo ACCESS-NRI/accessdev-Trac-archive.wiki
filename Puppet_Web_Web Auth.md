@@ -5,8 +5,9 @@
 To enable authentication using NCI's LDAP directory for an Apache server add a config section like:
 ```
 <Location />
-    Deny from all
-    Satisfy any
+    Order allow,deny
+    Allow from all
+    Satisfy all
 
     AuthType            Basic
     AuthBasicProvider   ldap
@@ -15,6 +16,25 @@ To enable authentication using NCI's LDAP directory for an Apache server add a c
     require             valid-user
 </Location>
 ```
+
+To restrict access to a specific group use 'require ldap-group' with the full LDAP group ID:
+```
+<Location />
+    Order allow,deny
+    Allow from all
+    Satisfy all
+
+    AuthType                   Basic
+    AuthBasicProvider          ldap
+    AuthLDAPURL                "ldaps://sfldap0.anu.edu.au/ou=People,dc=apac,dc=edu,dc=au?uid"
+    AuthName                   "Please enter your NCI credentials"
+    Require                    ldap-group cn=access,ou=Group,dc=apac,dc=edu,dc=au
+    AuthLDAPGroupAttribute     memberUid
+    AuthLDAPGroupAttributeIsDN off
+
+</Location>
+```
+
 
 You will also need to turn off LDAP certificate verification by adding to `httpd.conf`:
 ```
