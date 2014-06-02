@@ -1,7 +1,6 @@
+
 ```
-#!html
-<div style="max-width: 800px; margin: 0 auto;">
-```
+#!div style="max-width: 800px; margin: 0 auto;"
 [[PageOutline]]
 # *accessdev:* The ACCESS model control server 
 ***accessdev*** is the NCI server that provides configuration and run control for the Australian Community Climate and Earth-System Simulator (the ACCESS model)
@@ -59,7 +58,7 @@ There is also a Met Office collaboration mailing list for external users of the 
 
 *accessdev* was developed as part of the NeCTAR [CWSlab](http://www.nectar.org.au/climate-and-weather-science-laboratory) project by BoM, CSIRO, ARCCSS CMS and NCI
 
-```
+[{
 #!html
 <center>
 <a href="http://cawcr.gov.au"><img src="http://www.cawcr.gov.au/image/banner2.jpg" alt="CAWCR Logo" height=50></a><br/>
@@ -75,3 +74,4 @@ Information for sysadmins and developers are available on the [[Development]] ho
 
 # Recent Wiki Changes
 [[RecentChanges(,5)]]
+]}
