@@ -57,7 +57,7 @@ There is also a Met Office collaboration mailing list for external users of the 
 
 # Acknowledgements
 
-*accessdev* was developed as part of the NeCTAR CWSlab project by BoM, CSIRO, ARCCSS CMS and NCI
+*accessdev* was developed as part of the NeCTAR [CWSlab](http://www.nectar.org.au/climate-and-weather-science-laboratory) project by BoM, CSIRO, ARCCSS CMS and NCI
 
 ```
 #!html
