@@ -12,7 +12,7 @@ It allows researchers to:
 
 ## First Steps
 
-Since you can see this page you've already got an account at NCI. To log onto the *accessdev* server (accessdev.nci.org.au) you'll also need to register as an ACCESS user, which you can do by emailing [mailto:access_help@nf.nci.org.au access_help@nf.nci.org.au]. Registering allows you to log on to *accessdev* as well as access the model code repository at [https://access-svn.nci.org.au/trac](https://access-svn.nci.org.au/trac).
+Since you can see this page you've already got an account at NCI. To log onto the *accessdev* server (accessdev.nci.org.au) you'll also need to register as an ACCESS user, which you can do by emailing [mailto:access_help@nf.nci.org.au access_help@nf.nci.org.au]. Registering allows you to log on to *accessdev* as well as access the model code repositories at [https://access-svn.nci.org.au/trac/](https://access-svn.nci.org.au/trac/).
 
 Once you've registered you'll want to log on to *accessdev* and set up [nciwiki:sshUserGuide SSH agent access] so that you don't have to enter your password each time you log on. There are two ways to run the model - the [nciwiki:umuiUserGuide UMUI system] and the new [nciwiki:RunningRoseAcessdev Rose interface]. The one to use depends on the model version you're using - running ACCESS 1.x uses the UMUI while Rose is used for new development.
 
