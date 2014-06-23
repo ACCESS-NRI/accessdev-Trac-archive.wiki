@@ -2,6 +2,11 @@
 
 Connections to NCI machines must always be secured so that an unauthorised person is not able to gain access to everything by compromising a single system. We recommend that SSH connections be secured with passphrase secured ssh-agents run from your local machine. A ssh-agent is a mechanism to securely store authentication information so that you don't have to enter a password everytime you connect to another machine, which is neccessary for some of the UIs to submit jobs to the supercomputer.
 
+# Windows 
+
+The below instructions are for Linux and Mac desktops. If you are using Windows on your desktop [???]
+http://www.ualberta.ca/CNS/RESEARCH/LinuxClusters/pka-putty.html
+
 # Creating a SSH Key
 
 The first thing you will need is a `ssh-key`, which is what secures the authentication. There are two parts to the key - a private key, which remains on your own computer, and a public key which is sent to all the computers you wish to gain access to. Create a key by running:
