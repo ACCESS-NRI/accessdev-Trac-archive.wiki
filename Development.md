@@ -1,9 +1,9 @@
 [[PageOutline]]
 # Access Development
 
-This is the development system for the Australian Community Climate and Earth-System Simulator, currently in the process of being configured.
+This is the development system for the Australian Community Climate and Earth-System Simulator.
 
-Once it has been released it will provide a shared development environment for all members of the Australian Climate community, as well as interfaces for running the ACCESS climate model.
+It provides a shared development environment for all members of the Australian Climate community, as well as interfaces for running the ACCESS climate model.
 
 For assistance using the ACCESS systems please email access_help@nf.nci.org.au. Editing the wiki requires an [account from NCI](http://nci.org.au/access/getting-access-to-the-national-facility/register-as-new-user/).
 
