@@ -57,3 +57,9 @@ Documentation specific to the NCI cloud team's bundle system
 Guides for administration tasks
 
 [[TitleIndex(Admin Guides/,hideprefix,format=hierarchy)]]
+
+## Miscellaneous Admin
+
+New sysadmin is added by NCI sysadmins as member of the OpenStack tenant and given sudo rights.
+
+Then the "master" branch maintainer can add new sysadmin to root mail alias by updating the list under "bundle::nci::mail_forwarder::aliases_hash" in the "hieradata/project.yaml" file.
