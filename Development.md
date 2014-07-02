@@ -63,3 +63,4 @@ Guides for administration tasks
 New sysadmin is added by NCI sysadmins as member of the OpenStack tenant and given sudo rights.
 
 Then the "master" branch maintainer can add new sysadmin to root mail alias by updating the list under "bundle::nci::mail_forwarder::aliases_hash" in the "hieradata/project.yaml" file.
+Also give new sysadmin TRAC_ADMIN privileges on permissions page of trac wiki.
