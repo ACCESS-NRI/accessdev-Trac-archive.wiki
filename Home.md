@@ -32,6 +32,8 @@ The following links go into more detail about the various components of *accessd
   - [nciwiki:rose Additional Rose and Cylc documentation]
  - UMUI
   - [nciwiki:umuiUserGuide Getting Started with UMUI]
+ - UM
+  - [UM Documentation pages](https://accessdev.nci.org.au/umdocs)
  - SMS
   - [nciwiki:sms ACCESS SMS documentation (BoM)]
 
