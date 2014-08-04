@@ -13,7 +13,6 @@ Scott Wales ( ARC CoE CSS )
 Robin Bowen ( BoM )
 Peter Uhe ( CSIRO )
 Ashley Sulaiman ( BoM )
-Ian Campbell ( CSIRO )
 Chris Allen ( NCI )
 
 **[Experiment Database](https://accessdev.nci.org.au/rosie/au/search?s=*)**
@@ -60,7 +59,9 @@ Guides for administration tasks
 
 ## Miscellaneous Admin
 
-New sysadmin is added by NCI sysadmins as member of the OpenStack tenant and given sudo rights.
+New accessdev sysadmins are added by NCI sysadmins as member of the OpenStack tenant. 
+
+Sudo rights are automatically given by adding a user to the ju7_1 group.
 
 Then the "master" branch maintainer can add new sysadmin to root mail alias by updating the list under "bundle::nci::mail_forwarder::aliases_hash" in the "hieradata/project.yaml" file.
 
