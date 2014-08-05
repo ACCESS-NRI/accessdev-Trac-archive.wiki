@@ -1,5 +1,12 @@
-# Adding a new user
+# Accessdev users
 
+All NCI users in the "access" group are now automatically allowed to log in to accessdev. 
+
+This is set in puppet/hieradata/project.yaml: pam::access::allowed_array
+
+The following groups also have access: access.dev (tenant_group), ju7, access.admin
+
+= Old method of adding users=
 ```
 #!sh
 # On cloudlogin.nci.org.au or other system with access to git repos
