@@ -1,4 +1,4 @@
-The Accessdev sysadmins are identified by belonging to the group ju7_1. 
+The Accessdev sysadmins are identified by belonging to the group ju7_1: 
  - Changes to ju7_1 or other sysadmin privileges are made by request of any current sysadmin to help@nci.org.au.
  - When doing so an Accessdev ticket should be created to record this.
  - Sysadmins privileges are equal for all sysadmins, there is no hierarchy.
