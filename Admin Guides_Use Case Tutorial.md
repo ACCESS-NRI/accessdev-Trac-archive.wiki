@@ -14,6 +14,9 @@ nova keypair-list
   You may need to run a script called .nci-os-creds.sh or similar to get Openstack credentials set up correctly
  - 1.8: Boot a new accessdev-test instance
 ```
+# Delete old instance (shutting down VM cleanly first is recommended). 
+nova delete accessdev-test.nci.org.au
+# Boot up new instance
 ./tools/nova-boot \
   --name accessdev-test.nci.org.au \
   --ip 130.56.244.73 \
