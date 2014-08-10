@@ -23,8 +23,23 @@ nova keypair-list
 ```
 
  ## Use cases
- - Update revision of umui
-  - https://trac.nci.org.au/trac/access/wiki/UMUIInstallation
- - Test and update to new version of rose/cylc
+Update revision of umui
+ - https://trac.nci.org.au/trac/access/wiki/UMUIInstallation
+Test and update to new version of rose/cylc
+ - First optionally could try a manual install on accessdev-test
   - https://trac.nci.org.au/trac/access/wiki/UpgradingRoseCylc
-  - https://trac.nci.org.au/trac/access/wiki/RosePuppetConfiguration
+
+ - Create a new branch and test changes on accessdev-test. 
+```
+#in cloudlogin
+cd puppet #(or wherever your puppet source is checked out to)
+git status #check your working directory is clean
+git checkout master
+git pull
+git checkout -b <user>/rose-update  # create new branch called <user>/rose-update
+### Modify revisions in hieradata/project.yaml 
+### modify any configuration files affected by the update
+git commit -a # commit git changes to a particular revision
+git push      # push changes back to central repository
+```
+ - For details about changes to puppet required when upgrading rose, see: https://trac.nci.org.au/trac/access/wiki/RosePuppetConfiguration#roseupdate
