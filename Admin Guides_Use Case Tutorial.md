@@ -4,13 +4,14 @@ Tutorial is at https://docs.google.com/document/d/1ndDa505VPr4dXLRoojUh9nRBp7gzD
  - 1.2: Set up ssh keys
  - 1.4: Check out puppet source on cloudlogin
   - Repository is git@repos.nci.org.au:p/access.dev/puppet
- - 1.6: Reginster ssh key with Openstack 
+ - 1.6: Register ssh key with Openstack 
  - Nova (Openstack) command examples:
 ```
 nova list
 nova flavor-list
 nova keypair-list
 ```
+  You may need to run a script called .nci-os-creds.sh or similar to get Openstack credentials set up correctly
  - 1.8: Boot a new accessdev-test instance
 ```
 ./tools/nova-boot \
