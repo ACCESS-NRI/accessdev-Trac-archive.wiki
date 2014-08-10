@@ -27,9 +27,9 @@ nova delete accessdev-test.nci.org.au
 ```
 
  ## Use cases
-Update revision of umui
+### Update revision of umui
  - https://trac.nci.org.au/trac/access/wiki/UMUIInstallation
-Test and update to new version of rose/cylc
+### Test and update to new version of rose/cylc
  - First optionally could try a manual install on accessdev-test
   - https://trac.nci.org.au/trac/access/wiki/UpgradingRoseCylc
 
