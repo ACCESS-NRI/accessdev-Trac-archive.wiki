@@ -14,7 +14,8 @@ Robin Bowen ( BoM )
 Peter Uhe ( CSIRO )
 Ashley Sulaiman ( BoM )
 Chris Allen ( NCI )
-Say Ng (CSIRO)
+Say Ng ( CSIRO )
+Martin Dix ( CSIRO )
 
 **[Experiment Database](https://accessdev.nci.org.au/rosie/au/search?s=*)**
 
