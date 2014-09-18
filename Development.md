@@ -9,13 +9,13 @@ For assistance using the ACCESS systems please email access_help@nf.nci.org.au. 
 
 ## Accessdev sysadmins
 
-Scott Wales ( ARC CoE CSS )
-Robin Bowen ( BoM )
-Peter Uhe ( CSIRO )
-Ashley Sulaiman ( BoM )
-Chris Allen ( NCI )
-Say Ng ( CSIRO )
-Martin Dix ( CSIRO )
+Scott Wales (ARC,CoE,CSS),
+Robin Bowen (BoM),
+Peter Uhe (CSIRO),
+Ashley Sulaiman (BoM),
+Chris Allen (NCI),
+Say Ng (CSIRO),
+Martin Dix (CSIRO)
 
 **[Experiment Database](https://accessdev.nci.org.au/rosie/au/search?s=*)**
 
