@@ -26,7 +26,9 @@ $ ssh-copy-id USER@accessdev.nci.org.au
 $ ssh-copy-id USER@raijin.nci.org.au
 ```
 
-You will be prompted for your NCI password on each copy. Behind the scences the command adds the public key to the file `~/.ssh/authorized_keys` on the remote machine. If for any reason you want to revoke access using the key go to this file and delete the corresponding line (each has a comment saying what machine the key originated on).
+You will be prompted for your NCI password on each copy. Behind the scenes the command adds the public key to the file `~/.ssh/authorized_keys` on the remote machine. If for any reason you want to revoke access using the key go to this file and delete the corresponding line (each has a comment saying what machine the key originated on).
+
+Note that ssh-copy-id will fail if your login shell on raijin is csh or tcsh. In that case you need to manually add the line from ~/.ssh/id_rsa.pub on accessdev to ~/.ssh/authorized_keys on raijin, being careful not to add any extra line breaks.
 
 You should now try connecting to *accessdev* using ssh:
 
