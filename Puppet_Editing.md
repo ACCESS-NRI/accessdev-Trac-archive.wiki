@@ -38,7 +38,7 @@ nova keypair-add --pub-key $(ssh-add -L) agent-key
 
 git clone repos.nci.org.au:/p/access.dev/puppet accessdev-puppet
 cd accessdev-puppet
-./boot --key 'agent-key'
+./boot.sh --key 'agent-key'
 ```
 
 This creates a virtual machine named like "$USER-accessdev-test" & runs puppet on it. Check on the machine's status by running
