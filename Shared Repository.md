@@ -1,8 +1,6 @@
 # UM Shared Repository
 
- * Shared Repository Brief
-
-https://code-test.metoffice.gov.uk/trac/um_ext
+The [UM Shared Repository](https://code-test.metoffice.gov.uk/trac/um_ext) is a common Subversion repository for the UM source code that is accessible by all members of the UM partnership. Having a shared system makes it easier for researchers to share code changes between different institutions as well as letting us get updates from the Met Office more easily.
 
 ## Accessing the repository
 
@@ -31,3 +29,5 @@ svn switch ^/UM/branches/dev/$USER/mybranch
 ## Admin notes
 
  * Puppet repository & admin
+
+https://github.com/ScottWales/svnmirror
