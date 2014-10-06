@@ -2,6 +2,8 @@
 
  * Shared Repository Brief
 
+https://code-test.metoffice.gov.uk/trac/um_ext
+
 ## Accessing the repository
 
  * Read vs write restrictions
