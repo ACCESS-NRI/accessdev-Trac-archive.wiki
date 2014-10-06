@@ -11,3 +11,7 @@
 
  * Password restrictions
  * Access from Raijin
+
+## Admin notes
+
+ * Puppet repository & admin
