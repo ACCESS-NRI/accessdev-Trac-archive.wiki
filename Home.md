@@ -25,6 +25,8 @@ You may also want to look at setting up [nciwiki:vncUserGuide VNC access] if you
 The following links go into more detail about the various components of *accessdev*:
 
  - Rose & Cylc
+[[TitleIndex(Rose/,hideprefix,format=hierarchy)]]
+
   - [nciwiki:RunningRoseAcessdev Getting Started with Rose]
   - [nciwiki:cylcUserGuide Cylc]
   - [nciwiki:RoseCylcFAQ Rose/Cylc FAQ]
