@@ -24,7 +24,7 @@ You may also want to look at setting up [nciwiki:vncUserGuide VNC access] if you
 
 The following links go into more detail about the various components of *accessdev*:
 
- - Rose & Cylc
+### Rose & Cylc
 [[TitleIndex(Rose/,hideprefix,format=hierarchy)]]
 
   - [nciwiki:RunningRoseAcessdev Getting Started with Rose]
@@ -32,11 +32,11 @@ The following links go into more detail about the various components of *accessd
   - [nciwiki:RoseCylcFAQ Rose/Cylc FAQ]
   - [roses svn repository trac browser (au)](https://accessdev.nci.org.au/trac/browser/roses)
   - [nciwiki:rose Additional Rose and Cylc documentation]
- - UMUI
+### UMUI
   - [nciwiki:umuiUserGuide Getting Started with UMUI]
- - UM
+### UM
   - [UM Documentation pages](https://accessdev.nci.org.au/umdocs)
- - SMS
+### SMS
   - [nciwiki:sms ACCESS SMS documentation (BoM)]
 
 ## ACCESS Experiment Library
