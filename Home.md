@@ -27,11 +27,7 @@ The following links go into more detail about the various components of *accessd
 ### Rose & Cylc
 [[TitleIndex(Rose/,hideprefix,format=hierarchy)]]
 
-  - [nciwiki:RunningRoseAcessdev Getting Started with Rose]
-  - [nciwiki:cylcUserGuide Cylc]
-  - [nciwiki:RoseCylcFAQ Rose/Cylc FAQ]
-  - [roses svn repository trac browser (au)](https://accessdev.nci.org.au/trac/browser/roses)
-  - [nciwiki:rose Additional Rose and Cylc documentation]
+[Rose repository browser](https://accessdev.nci.org.au/rosie/au/search?s=*)
 ### UMUI
   - [nciwiki:umuiUserGuide Getting Started with UMUI]
 ### UM
