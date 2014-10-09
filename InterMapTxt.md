@@ -96,7 +96,7 @@ c2Wiki           http://c2.com/cgi/wiki?
 WikiPedia        http://en.wikipedia.org/wiki/
 review           https://accessdev.nci.org.au/review/r/
 NCI              https://sf.anu.edu.au:8443/Ticket/Display.html?id=
-nciwiki          wiki/access/
+nciwiki          access/
 ```
 
 
