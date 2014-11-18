@@ -10,3 +10,4 @@ The mirror is available on both Accessdev and Raijin, using the FCM keyword **fc
 
 ## Implementation Details
 
+The mirror is a read-only copy of the repositories at https://code.metoffice.gov.uk/svn, it is synchronised with the main repository every 10 minutes. Authentication is based on being a member of NCI's **access** LDAP group for filesystem mirrors, and IP-restricted for https mirrors.
