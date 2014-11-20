@@ -6,8 +6,14 @@ To support usage of the UM shared repository system at NCI we provide a local re
 
 ## Using the Mirror
 
-The mirror is available on both Accessdev and Raijin, using the FCM keyword **fcm:um.xm**
+The mirror is available on Accessdev, using the FCM keyword **fcm:um.xm**
 
 ## Implementation Details
 
-The mirror is a read-only copy of the repositories at https://code.metoffice.gov.uk/svn, it is synchronised with the main repository every 10 minutes. Authentication is based on being a member of NCI's **access** LDAP group for filesystem mirrors, and IP-restricted for https mirrors.
+The mirror is a read-only copy of the repositories at https://code.metoffice.gov.uk/svn, it is synchronised with the main repository every 10 minutes. No password is required to read the code, but the repository can only be accessed from Accessdev.
+
+The mirror was configured using the Puppet repository at https://github.com/ScottWales/svnmirror
+
+The mirror uses the account 'coecssro' to synchronise with the Met Office server
+
+A self-signed SSL certificate was used for the service according to the instructions at http://wiki.centos.org/HowTos/Https, this is installed on Accessdev by the accessdevnode::devtools Puppet class.
