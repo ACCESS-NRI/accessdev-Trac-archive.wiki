@@ -12,6 +12,8 @@ The mirror is available on Accessdev, using the FCM keywords:
  * **fcm:jules.xm**: JULES
  * **fcm:gcom.xm**: GCOM
 
+The mirror repositories are synchronised with the main server every 10 minutes
+
 ## Implementation Details
 
 The mirror is a read-only copy of the repositories at https://code.metoffice.gov.uk/svn, it is synchronised with the main repository every 10 minutes. No password is required to read the code, but the repository can only be accessed from Accessdev.
