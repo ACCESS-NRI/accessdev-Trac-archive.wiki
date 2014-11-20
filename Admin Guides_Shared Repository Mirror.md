@@ -12,6 +12,8 @@ The mirror is available on Accessdev, using the FCM keyword **fcm:um.xm**
 
 The mirror is a read-only copy of the repositories at https://code.metoffice.gov.uk/svn, it is synchronised with the main repository every 10 minutes. No password is required to read the code, but the repository can only be accessed from Accessdev.
 
+The mirror runs on the NCI openstack cloud under the access.dev account, as the server svn.accessdev.nci.org.au at IP address 130.56.244.76
+
 The mirror was configured using the Puppet repository at https://github.com/ScottWales/svnmirror
 
 The mirror uses the account 'coecssro' to synchronise with the Met Office server
