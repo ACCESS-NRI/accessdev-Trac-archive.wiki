@@ -25,3 +25,5 @@ The mirror was configured using the Puppet repository at https://github.com/Scot
 The mirror uses the account 'coecssro' to synchronise with the Met Office server
 
 A self-signed SSL certificate was used for the service according to the instructions at http://wiki.centos.org/HowTos/Https, this is installed on Accessdev by the accessdevnode::devtools Puppet class.
+
+To create a new admin account send a Github pull request changing the file https://github.com/ScottWales/svnmirror/blob/master/hieradata/admins.yaml to add your username and public ssh key
