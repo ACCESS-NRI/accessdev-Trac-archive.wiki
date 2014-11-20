@@ -6,7 +6,11 @@ To support usage of the UM shared repository system at NCI we provide a local re
 
 ## Using the Mirror
 
-The mirror is available on Accessdev, using the FCM keyword **fcm:um.xm**
+The mirror is available on Accessdev, using the FCM keywords:
+
+ * **fcm:um.xm**: Unified Model
+ * **fcm:jules.xm**: JULES
+ * **fcm:gcom.xm**: GCOM
 
 ## Implementation Details
 
