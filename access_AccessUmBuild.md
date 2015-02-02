@@ -24,19 +24,20 @@ This page aims to provide a top-level list of use cases and links to documentati
  * vn6.x - vn8.6
  * Location, documentation
  * A10/13
- * [APS1 ACCESS NWP Build Procedures](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/Access_NWP_Build_Procedures#) (AsriSulaiman et al)
- * APS2
+ * [ACCESS NWP Build Documentation Page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Access_NWP_Build_Procedures#) (AsriSulaiman et al)
+  * [APS1 Build Documentation Page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/APS1_Build_Documentation#)
+  * [APS2 Build Documentation Page (under construction) ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/APS2_Build_Documentation#)
 
 ## Building UM small executables
 
- * [Building UM small executables](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UMSmallExecs#) (MartinDix)
+ * [Building UM small executables](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMSmallExecs#) (MartinDix)
   
 ## Rose build jobs
  
  * vn8.x / GA6 onwards 
  * developing for APS2
- * [aa054](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UMRoseExecs#) standard Rose build job for vn8.5 + GA6 branch (IanCampbell)
- * [aa059 and aa063](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UMStandAloneExecs#) Stand alone Build Suites (MichaelNaughton & IanCampbell)
+ * [aa054](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMRoseExecs#) standard Rose build job for vn8.5 + GA6 branch (IanCampbell)
+ * [aa059 and aa063](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMStandAloneExecs#) Stand alone Build Suites (MichaelNaughton & IanCampbell)
 
 ## Building with code modifications
 
@@ -57,7 +58,7 @@ This page aims to provide a top-level list of use cases and links to documentati
 
 ## Interactive debugging
 
- * [access/TotalviewCylc](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/TotalviewCylc#)
+ * [Totalview debugging in Rose-Cylc suites](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TotalviewCylc#) (MartinDix) 
 
 ## Notes
 
@@ -68,6 +69,4 @@ This page aims to provide a top-level list of use cases and links to documentati
   
 ## Links
 
- * [ACCESS wiki home page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/WikiStart#)
- * [UMVersion_Status wiki page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UMVersion_Status#) Status of local implementation of UM versions
- * [ACCESS Model Experiment Library wiki page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessModelExperimentLibrary#)
+ * [UMVersion_Status wiki page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMVersion_Status#) Status of local implementation of UM versions (MartinDix)
