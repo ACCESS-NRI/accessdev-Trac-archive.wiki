@@ -18,9 +18,9 @@
  * Review meeting notes
  * Project management
  * Main items in task list 
-   * [Item 26:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_005#) APS1 NWP suites
-   * [Item 6:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_005#) v11 software stack
-   * [Item 17:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_005#) Building executables
+   * [Item 26:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#) APS1 NWP suites
+   * [Item 6:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#) v11 software stack
+   * [Item 17:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#) Building executables
  * Other items from Task List
  * Other business
   
@@ -36,7 +36,7 @@
  * **ACTION:** Re: *relative priorities of Solar switch-off, Project Planning, Configuration Management -- solar switch-off is !#1 priority, others items are also required within project, but not to delay solar switch-off timing, project will continue after solar switch-off until all steps completed.* **Still working on drafts of steps.**
 
 
-## [Item 17:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_005#) Building executables
+## [Item 17:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#) Building executables
 
  * Documented executable builds
    * **ACTION:** Asri to organise discussion with Ilia, Xiao and Martin to agree and finalise detail based on Ilia's email subj: UMUI7.5 Building procedure 8/8/2013 . *Initially targeted for Thu 22/8 - delayed, to be rescheduled.*
@@ -45,7 +45,7 @@
 
 
 
-## [Item 26:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_005#) APS1 NWP suites
+## [Item 26:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#) APS1 NWP suites
 
 ### AG1
    * Xiao's ngamai AG1 test NWP suite have caught up to current date. Now running daily.
@@ -77,14 +77,14 @@
    * * **ACTION:** Wenming to produce "ACCESS-CN" charts when chart plotting on ngamai is available.* **Work in Progress**
    * **ACTION:** Wenming to look at run elapse times for studying runtime variation.
 
-## [Item 18:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_005#) MARS
+## [Item 18:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#) MARS
 
    * Updates regarding MARS on ngamai was sent out via emails.
    * MARS is meant for running on dm nodes, not computing nodes.
    * * **ACTION:** Robin to document MARS aspects and status in email and on wiki.* ** Work in Progress.**
    * Dates regarding MARS7_dev and status on tape drives for SDC need to wait until R.Oxboro get back from leave(Sept)
 
-## [Item 6:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_005#) v11 software
+## [Item 6:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#) v11 software
 
    * No action due on this. However keep this item in the list for now.
 
