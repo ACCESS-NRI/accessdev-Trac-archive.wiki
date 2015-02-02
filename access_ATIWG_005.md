@@ -34,7 +34,7 @@ Action: Robin to work with admins for granting Wenming sudo appsadmin on webnm-d
 
 ### 3. Rose-Cylc suite design
 
- * **Done**: Martin has produced a suite for running UM under totalview; documented in [access/TotalviewCylc](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/TotalviewCylc#); this should satisfy request from Susan Rennie totalview debugging for OPS.
+ * **Done**: Martin has produced a suite for running UM under totalview; documented in [TotalviewCylc](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TotalviewCylc#); this should satisfy request from Susan Rennie totalview debugging for OPS.
  * **Working**: Asri/Ilia working on rose-stem.  Ilia working on including GCOM build as part of UM build, to tighten control over GCOM versions in UM; has some problems: FCM does not look for the specified GCOM lib.
  * **Working**: Pre-build libraries; ~access/prebuilds/um/vnx.x will be default place for um prebuilds, as per Asri's recommendation.
  * **Working**: Mike/Ian simplify the build config files in UM source, fcm-make directories; discussion in progress with UM Systems Team.
