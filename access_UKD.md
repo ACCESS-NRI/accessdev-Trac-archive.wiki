@@ -25,7 +25,7 @@
   * raijin:~axs599/sms/suites/ukd_rj1
  * Selected model output fields archived through MARS opendap /g/data/dp9/axs599/opendap/uk01
  * Comparison with Xiao's APS2 job (xbjin - made identical copy to baapq)
-   *  [Differences between baajb and xbjin](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/diff_baajb_xbjin#)
+   *  [Differences between baajb and xbjin](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/diff_baajb_xbjin#)
 
 
 ----
@@ -80,9 +80,9 @@
 
 ----
 ## QUICK LINKS
- * Prevous page: [BoM ACCESS documentation page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation#)
+ * Prevous page: [BoM ACCESS documentation page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/BomAccessDocumentation#)
  * BoM ACCESS NWP Working Group http://ngamai:8011/APS1 ( Hosted at BoM ngamai )
- * ACCESS NWP Build Procedures Page [Access NWP Build Procedures](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/Access_NWP_Build_Procedures#)
+ * ACCESS NWP Build Procedures Page [Access NWP Build Procedures](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Access_NWP_Build_Procedures#)
  * APS Executable portal on ngamai: http://ngamai:8011/APS1/wiki/APS2_Executables
 
 
