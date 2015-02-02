@@ -13,7 +13,7 @@ The initial dump here uses fields packed to 32 bits and a perturbation of 1e-4 K
 
 ![APS0_C_rms.png](/access/Reproducibility/APS0_C_rms.png)
 
-See also [access/APS1G_rmsdifferences](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/APS1G_rmsdifferences#) for experiments with APS1 G reproducibility and [ACCESS1.0_reproducibility](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESS1.0_reproducibility#) for experiments with the ACCESS 1.0 coupled model.
+See also [APS1G_rmsdifferences](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/APS1G_rmsdifferences#) for experiments with APS1 G reproducibility and [ACCESS1.0_reproducibility](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESS1.0_reproducibility#) for experiments with the ACCESS 1.0 coupled model.
 
 
 # Attachments
