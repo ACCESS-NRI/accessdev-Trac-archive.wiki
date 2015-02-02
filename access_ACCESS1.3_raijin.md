@@ -20,7 +20,7 @@ cd ACCESSHOME
 svn co https://access-svn.nci.org.au/svn/cmip5/trunk/bin@[80]
 ```
 
-Create “submodels” directory under ACCESSHOME
+This directory includes a set of executables that you can use. If you want to build any of the executables yourself, create a “submodels” directory under ACCESSHOME
 ```
 mkdir ACCESSHOME/submodels
 ```
@@ -43,6 +43,7 @@ cd mom4p1_cmip5_raijin/compile
 ./comp_auscom_mom4p1.RAIJIN
 ```
 
+### UM
 ```
 cd ACCESSHOME/submodels
 mkdir UM
@@ -57,3 +58,47 @@ cd compile
 qsub compile_hg3_CABLE
 
 ```
+
+Alternatively, the UM executable can be built with the UMUI with job vagzb (see ACCESS_AMIP_testcases). In this case the executable must be manually copied to the ACCESSHOME/bin directory.
+
+## Running the model
+
+All necessary input files for the historical simulation are in directories ~access/data/ACCESS_CMIP5 (model control files), ~access/data/ancil/CMIP5 (CMIP5 emissions) and ~access/data/ancil/access_v2 (land sea mask, vegetation properties etc).
+
+The coupled model control scripts for the original ACCESS 1.3 CMIP5 run are saved at https://access-svn.nci.org.au/trac/cmip5/browser/trunk/exp/hg2-r11Mhd?rev=75. These have been modified to use the files under ~access. The init script has also been modified to allow starting a new run from any year of an existing run (provided the appropriate restart files are in ~access/data/ACCESS_CMIP5/restart/ (this restriction can likely be removed when the /g/data filesystem is available on raijin). At the moment the files for starting the historical run at 1951 are there.
+
+To set up the model run,
+``` 
+mkdir -p $HOME/ACCESS/exp
+cd $HOME/ACCESS/exp
+svn co https://access-svn.nci.org.au/svn/cmip5/trunk/exp/a13_hist
+cd a13_hist
+```
+
+In script a13_hist, change ACCESS_BINDIR to ACCESSHOME/bin where ACCESSHOME is the directory you used for the build. In a13_hist.init, set the run period (iniyear and finalyear). Also, change the executable specification 
+```
+  cp -f $ACCESS_BINDIR/mom4_MPI1.exe.20131017.RAIJIN 	$ocn_exe
+  cp -f $ACCESS_BINDIR/cice_MPI1.RAIJIN_6p_201310128   $ice_exe
+  cp -f $ACCESS_BINDIR/um_hg2-[1].1.exe-20131017        $atm_exe
+```
+to match the filenames of your versions. There are two instances of these copy commands in a13_hist.init.
+
+Then to start the run 
+```
+qsub a13_hist
+```
+
+The model runs in 3 month chunks, each taking about 70 minutes.
+
+Run log files will appear in this directory. The model run directory is 
+```
+/short/$PROJECT/$USER/work/um_coupled/a13_hist
+```
+and results are archived to
+```
+/short/$PROJECT/$USER/archive/a13_hist
+```
+
+Note that to change the experiment name, the directory and the 3 files must have names changed consistently.
+
+The experiment setup will have to be modified further to go past 2005.
