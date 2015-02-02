@@ -86,7 +86,7 @@ Cheers
 
 
 PS: I propose a name for this project,which just came to me.
-We can call it  Project [access/NewSun](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun#) ( or Operation [NewSun](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun#))  ;-)
+We can call it  Project [NewSun](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun#) ( or Operation [NewSun](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun#))  ;-)
 
 
 
