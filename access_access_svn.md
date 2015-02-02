@@ -22,35 +22,36 @@ Each repository has:
  * For details of administration see below.
 
 Note um repo mirror at Bureau of Meteorology, BoM users should use this internal mirror for better performance
-   * [access/BoM_ngamai_mirror](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BoM_ngamai_mirror#) Repositories with mirror on ngamai.
+   * [BoM_ngamai_mirror](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/BoM_ngamai_mirror#) Repositories with mirror on ngamai.
 
 Current repos and administration information are listed in the table below.  Note for brevity NCI sysadmins who are in the groups are excluded. "xx" denotes none or not known.
 
 |**Repository** | **TRAC_ADMIN** group ( repo admin ) | **TRUNK** group ( source code admin ) |
 | --- | --- | --- |
-| access | Marshall Ward, Mike Rezny, Scott Wales | xx |
-| auscom | Marshall Ward, Scott Wales | xx |
-| cable | Claire Carouge, Jhan Srbinovsky, Kai Lu, Marshall Ward, Martin Dix, Mike Rezny, Rachel Law, Scott Wales | xx |
-| cap | Martin Dix, Mike Rezny | xx |
-| cice | Marshall Ward, Scott Wales | xx |
-| cmip5 | Marshall Ward, Scott Wales | xx |
-| GCOM | Marshall Ward, Scott Wales | xx |
-| ghiu | Marshall Ward, Mike Rezny, Scott Wales | xx |
-| jules | Jhan Srbinovsky, Kai Lu | xx |
-| matm | Hailin Yan, Marshall Ward | xx |
-| mom4 | Marshall Ward, Mike Rezny, Tim Leslie | xx |
-| mom4_Dec_2007 | Marshall Ward | xx |
+| access-svn:access | Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen  | xx |
+| access-svn:auscom | Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
+| [/trac/cable] | Jhan Srbinovsky, Martin Dix, Rachel Law, | xx |
+| cap | Martin Dix | xx |
+| access-svn:cice | Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
+| access-svn:cmip5 | Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
+| access-svn:GCOM | Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
+| access-svn:ghui | Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
+| access-svn:jules | Jhan Srbinovsky, Claire Carouge | xx |
+| matm | Hailin Yan| xx |
+| access-svn:mom4 | Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
+| mom4_Dec_2007 | | xx |
+| nemo | Guo Liu, Robin Bowen | Guo Liu, Robin Bowen |
 | nwp | Ashley Sulaiman, Robin Bowen, Zhihong Li | Ashley Sulaiman, Ilia Bermous, Jin Lee, Robin Bowen, Yi Xiao, Zhihong Li |
 | nwpdata | Ashley Sulaiman, Robin Bowen, Zhihong Li | Ashley Sulaiman, Ilia Bermous, Jin Lee, Robin Bowen, Yi Xiao, Zhihong Li |
-| oasis | Marshall Ward | xx |
+| oasis | | xx |
 | odb | Ashley Sulaiman, Robin Bowen, Tan Le | Ashley Sulaiman, Robin Bowen, Tan Le, Yi Xiao, Zhihong Li |
 | ops | Ashley Sulaiman, Robin Bowen, Zhihong Li | Ashley Sulaiman, Ilia Bermous, Jin Lee, Robin Bowen, Yi Xiao, Zhihong Li |
 | poama | Griffith Young, Robin Wedd | xx |
 | rcm | Marcus Thatcher, Peter Dobrohotoff | xx |
 | surf | Ashley Sulaiman, Robin Bowen, Zhihong Li | Ashley Sulaiman, Imtiaz, Dharssi, Robin Bowen, Zhihong Li |
-| um | Holger Wolff, Kai Lu, Marshall Ward, Martin Dix, Mike Rezny, Robin Bowen, Scott Wales | Ashley Sulaiman, Jhan Srbinovsky, Kai Lu, Martin Dix, Mike Rezny, Rachel Law, Scott Wales |
-| UM_admin | Marshall Ward, Martin Dix, Mike Rezny, Scott Wales | xx |
-| umui | Joerg Henrichs, Kai Lu, Marshall Ward, Mike Rezny, Scott Wales | xx |
+| access-svn:um | Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen, Ashley Sulaiman | Ashley Sulaiman, Jhan Srbinovsky, Kai Lu, Martin Dix, Mike Rezny, Rachel Law, Scott Wales |
+| access-svn:UM_Admin | Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
+| access-svn:umui | Joerg Henrichs, Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
 | utils | Ashley Sulaiman, Peter Steinle, Robin Bowen, Zhihong Li | xx |
 | var | Ashley Sulaiman, Robin Bowen, Zhihong Li | Ashley Sulaiman, Ilia Bermous, Jin Lee, Robin Bowen, Yi Xiao, Zhihong Li |
 
