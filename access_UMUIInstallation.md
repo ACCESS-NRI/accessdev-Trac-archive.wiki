@@ -37,7 +37,7 @@ git pull
 git checkout master
 ```
 
-4. Modify/Add the revision numbers with the following lines in `puppet/hieradata/projects.yaml`
+4. Modify/Add the revision numbers with the following lines in `puppet/hieradata/project.yaml`
 
 ```
 # Umui SVN revision
