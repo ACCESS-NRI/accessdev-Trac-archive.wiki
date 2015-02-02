@@ -16,6 +16,6 @@ This wiki includes three parts, which covers the background of the ACCESS-C 1.5k
 model on NCI HPC platform and the details of the structure of the system for advanced research works.
 
 
- * [Background](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/access_c_vn7.8_1.5km_background#) 
- * [Run the Model](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/access_c_vn7.8_1.5km_run#)
- * [Model in Details](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/access_c_vn7.8_1.5km_detail#)
+ * [Background](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access_c_vn7.8_1.5km_background#) 
+ * [Run the Model](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access_c_vn7.8_1.5km_run#)
+ * [Model in Details](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access_c_vn7.8_1.5km_detail#)
