@@ -65,7 +65,7 @@
 -----
 #  QUICK LINKS
 
- * Parent Page (This page is linked from) [access/UMVersion_Status](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UMVersion_Status#)
+ * Parent Page (This page is linked from) [UMVersion_Status](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMVersion_Status#)
 
 
 
@@ -86,7 +86,7 @@
 
 
   * Test "NMOC Operational vn7.5 Global Executable on ngamai"
-      * [access/azsUMworknotes](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/azsUMworknotes#) 
+      * [azsUMworknotes](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/azsUMworknotes#) 
 
  * [ACCESS Main Documentation Page ](https://trac.nci.org.au/trac/access)  ( trac.nci.org.au/access )
 
