@@ -21,7 +21,7 @@ ACCESS Users (NCI) Bulletin !#2, June 2014. Welcome to the second ACCESS Users (
 
  - Convsh and xconv defaults under ~access are now ( June 12 ) at version 1.92 ( previous 1.91 is available as convsh1.91 and xconvR81.91 ). Note the new version uses about 25% more memory. v1.92 supports UM variable resolution files.
 
- - UM vn9.0 has been installed (see [access/UMVersion_Status](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UMVersion_Status#)). This is an interim version on the way to 9.1 which will have full rose support and is not recommended for general use.
+ - UM vn9.0 has been installed (see [UMVersion_Status](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMVersion_Status#)). This is an interim version on the way to 9.1 which will have full rose support and is not recommended for general use.
 
  - Last week we had issues with certificates for trac.nci.org.au and for access-svn.nci.org.au, particularly affecting FCM use. Apologies and we will endeavour to catch these things in advance in future.
 
