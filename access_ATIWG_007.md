@@ -13,7 +13,7 @@
 
                   Ben: tools on raijin can be made available on accessdev upon request->Robin to circulate the list 
  * **Ongoing**: No Rose/Cylc updates; Cylc to be updated before Hilary's visit to Bureau             
- * **Working**: Scott/Ben to discuss the decommission of accesscollab; Scott produced a wiki:access/ https://trac.nci.org.au/trac/access/wiki/Moving%20from%20Accesscollab 
+ * **Working**: Scott/Ben to discuss the decommission of accesscollab; Scott produced a wiki: https://trac.nci.org.au/trac/access/wiki/Moving%20from%20Accesscollab 
 
                   Scott and Ben to set a time frame for the decommission; we may encourage people to migrate.
  * **Working**: BoM/CSIRO/COE have variant IT security policy on making data/docs/content visible to external users. 
