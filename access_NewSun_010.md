@@ -205,7 +205,7 @@
 
 ## TASK LIST
   * Discussed status of relevant items in Task List
-  * Refer to latest [Task List, updated after Meeting 10](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_010#)
+  * Refer to latest [Task List, updated after Meeting 10](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_010#)
 
 
 
@@ -218,7 +218,7 @@
 
 
 
-[ -> Back to Ngamai Porting Page index page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun#)
+[ -> Back to Ngamai Porting Page index page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun#)
 -----
 [ 23-24/9/2013 ] azs, first cut.
 [ 24/9/2013 ] mjn, minor wording change.
