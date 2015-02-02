@@ -1,7 +1,7 @@
 # This is the main page for Model Evaluation projects 
 
- * [ACCESS in CMIP5 Publications](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/accessincmip5#) As part of the ongoing Model Evaluation Workshops we have set up reference page to list CMIP5 journal papers which include either (or both) ACCESS 1.0 & 1.3 climate models in their assessment. The plan is for interested people to review papers and summarize the models performance to generate a comprehensive overall evaluation of the ACCESS models. 
+ * [ACCESS in CMIP5 Publications](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/accessincmip5#) As part of the ongoing Model Evaluation Workshops we have set up reference page to list CMIP5 journal papers which include either (or both) ACCESS 1.0 & 1.3 climate models in their assessment. The plan is for interested people to review papers and summarize the models performance to generate a comprehensive overall evaluation of the ACCESS models. 
 
- * [ua4 climate data project](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/ModelEvaluationSuite#) Information about the monthly climate observational data collection at the NCI# Attachments
+ * [ua4 climate data project](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ModelEvaluationSuite#) Information about the monthly climate observational data collection at the NCI# Attachments
 
 - [PROGRAMME.html](https://accessdev.nci.org.au/trac/attachment/access/ModelEvaluation/PROGRAMME.html)
