@@ -47,13 +47,13 @@ The aim is to provide NWP suites that
    4. Allows for easy excahnge of updates between users
    5. Provides **full provenance of code, scripts, data, etc.**
 
-* [Source and Data Management Issues](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/SourceAndDataManagementIssues#) Some of the issues associated with source and input data management for ACCESS NWP systems
+* [Source and Data Management Issues](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/SourceAndDataManagementIssues#) Some of the issues associated with source and input data management for ACCESS NWP systems
   * Complexities associated with SVN and the way we receive code
   * Dealing with entire NWP suites - not just the component source code
   
-* [Software Guidelines](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/SoftwareGuidelines#) Software and Style Guidelines 
+* [Software Guidelines](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/SoftwareGuidelines#) Software and Style Guidelines 
   * Updating Suites
   * Updating Scripts
   * General good practices (commit early & commit often!)
  
-* [Data Guidelines](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/DataGuidelines#) Guidelines for managing NWP input data files
+* [Data Guidelines](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/DataGuidelines#) Guidelines for managing NWP input data files
