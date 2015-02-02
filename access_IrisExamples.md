@@ -2,7 +2,7 @@
 
 ### Graph from SCM netCDF file
 
-![scm_temp.png, 70%](https://accessdev.nci.org.au/trac/attachment/access/SCM_testcases/scm_temp.png, 70%)
+![scm_temp.png, 70%](https://accessdev.nci.org.au/trac/attachment/SCM_testcases/scm_temp.png, 70%)
 
 ```
 #!python
@@ -36,7 +36,7 @@ plt.show()
 
 ### A 2D Plot from SCM netCDF file
 
-![scm_cloud.png, 70%](https://accessdev.nci.org.au/trac/attachment/access/SCM_testcases/scm_cloud.png, 70%)
+![scm_cloud.png, 70%](https://accessdev.nci.org.au/trac/attachment/SCM_testcases/scm_cloud.png, 70%)
 
 ```
 #!python
