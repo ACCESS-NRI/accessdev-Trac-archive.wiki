@@ -11,6 +11,7 @@ http://cawcr.gov.au/publications/BMRC_archive/researchletter/reslett_06.pdf
 Charmaine Franklin et al used the UM vn7.1 SCM to investigate the effect of the PC2 cloud scheme in simulations of the TWP-ICE case, http://doi.wiley.com/10.1002/qj.954
 
 ## ACCESS 1.3
+For access 1.3, SCM, the build job on accessdev.nci.org.au is vagzs. This is identical to the version on accesscollab.nci.org.au (saads). This job can be located by searching/filtering jxs599. The SCM model is run via an executable script (discussed below).
 
 This SCM uses the ACCESS 1.3 configuration, including PC2 and CABLE. The UMUI build job is saads. This uses the branch https://access-svn.nci.org.au/trac/um/browser/branches/test/mrd599/ACCESS1.3_SCM. This contains a few changes to make the SCM work with the standard 1.3 code branch https://access-svn.nci.org.au/trac/um/browser/branches/pkg/Rel/ACCESS1.3 (e.g. removing need for the OASIS library).
 
@@ -40,9 +41,27 @@ runscm is a batch job that will run the model. However it can equally well be ru
 scm2nc cable_test.dat out.nc
 ```
 
-As an example, this graph shows the 1.5m, surface and top soil temperatures from the test simulation ([iris code for plot](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/IrisExamples#graphfrom-scmnet-cdffile))
+As an example, this graph shows the 1.5m, surface and top soil temperatures from the test simulation ([iris code for plot](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/IrisExamples#graphfrom-scmnet-cdffile))
 
 ![scm_temp.png](/access/SCM_testcases/scm_temp.png)
+
+## Validation
+
+To validate your run, the output from your run can be compared to the output from a standard run using the *cdo* utility. In the following we assume you have converted your output to out.nc (as described above), and are in that directory.
+```
+module load cdo
+cdo diff out.nc ~access/data/AccessModelExperimentLibrary/scm_access13/out_std.nc
+```
+If the outputs are the same, you will see similar output to the following:
+```
+cdo diff: Processed 4649280 values from 560 variables over 960 timesteps ( 11.37s )
+```
+Note however that small differences in the output files can arise due to differences in library versions. A simple check of their significance can be made by inspecting your data in ncview (and this is recommended anyway).
+```
+module load ncview
+ncview filename.nc
+```
+Look in particular at the ranges and patterns.
 
 ## GA4.0 (vn8.2)
 
@@ -79,7 +98,7 @@ From model
 
 A 10 day run takes about 20 s CPU time with direct netCDF output and 40 s with text output.
 
-Area cloud fraction from the example simulation, ([example code](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/IrisExamples#a2-dplotfrom-scmnet-cdffile))
+Area cloud fraction from the example simulation, ([example code](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/IrisExamples#a2-dplotfrom-scmnet-cdffile))
 
 ![scm_cloud.png](/access/SCM_testcases/scm_cloud.png)
 
@@ -122,26 +141,26 @@ Prerequisite:
  	 	
 (Part B) compile ACCESS1.3-SCM:
  	
- 	(1) svn co https://access-svn.nci.org.au/svn/um/branches/dev/kxl561/ACCESS1.3-SCM-CABLE2-STANDALONE ACCESS1.3-SCM-CABLE2-STANDALONE 	
+ 	(1) svn co https://access-svn.nci.org.au/svn/um/branches/dev/ccc561/ACCESS1.3-SCM-CABLE2-STANDALONE ACCESS1.3-SCM-CABLE2-STANDALONE 	
 
         (2) cd ACCESS1.3-SCM-CABLE2-STANDALONE/lib
 
-        (3) ln -s ~/CABLE-AUX/UM/libcable.a . 	
+        (3) ln -s ~/CABLE-AUX/UM/libcable.a . 
+        
+        (4) cd ..
 
-        (4) make -f Makefile.scm 	 	    
+        (5) make -f Makefile.scm 	 	    
 
-        (5) if step (4) progresses successfully, it should be able to generate scm.exe. Then cd test_run 	
+        (6) if step (5) progresses successfully, it should be able to generate scm.exe. Then cd test_run 	
 
-        (6) ln -s ../scm.exe . 	
+        (7) ln -s ../scm.exe . 	
 
-        (7) ./runscm
+        (8) ./runscm
 
         Note that the veg parameter file will be picked up from cable.nml. 
  
 ```	
 If you have any corrections or comments for ACCESS1.3-SCM-CABLE2.0+, please contact climate_help@nf.nci.org.au
-
-
 # Attachments
 
 - [make_rcde_nml.py](https://accessdev.nci.org.au/trac/attachment/access/SCM_testcases/make_rcde_nml.py)
