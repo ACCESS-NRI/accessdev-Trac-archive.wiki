@@ -18,9 +18,9 @@
  * Welcome Robert Jukic, Ngamai Porting Project Manager
  * Timeline spreadsheet of major ACCESS-NWP suite porting steps Aug-Nov
  * Main items in task list 
-   * [Item 6:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_005#) v11 software stack
-   * [Item 17:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_005#) Building executables
-   * [Item 26:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_005#) APS1 NWP suites
+   * [Item 6:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#) v11 software stack
+   * [Item 17:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#) Building executables
+   * [Item 26:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#) APS1 NWP suites
  * Other items from Task List
  * Other business
    * NMOC 31-Jul Tech Talk on Ngamai Porting 
@@ -36,14 +36,14 @@
  * More detail on these steps and resource reporting will be developed further.  
    * **ACTION:** Robin will draw up draft, discuss with individuals responsible for each of the work items. 
 
-## [Item 6:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_005#) v11 software
+## [Item 6:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#) v11 software
 
  * Robin reported info from Tim Pugh. 
  * No further steps done on this. 
  * Justin Freeman tasked to work on this, but he's currently on leave for 2 weeks. 
  * Importance of this as a fall-back if there are problems with v12 execs was again emphasised. 
 
-## [Item 26:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_005#) APS1 NWP suites
+## [Item 26:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#) APS1 NWP suites
 
  * Xiao has created ngamai AG1 test NWP suite, based on NMOC operational AG1 suite components, using newly-created v12 executables.  
  * Suite has run successfully through 2 cycles, starting from 21-Jul.
@@ -55,9 +55,9 @@
     * Need to look at developing ways to estimate OPS differences.  
       * **ACTION:** Chris, Xiao, Zhihong to look at OPS component assessment.
 
-## [Item 17:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_005#) Building executables
+## [Item 17:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#) Building executables
 
- * Building executables is broken down into 3 steps (see [details](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_005_UMUI7.5_BuildingProcedure#))
+ * Building executables is broken down into 3 steps (see [details](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_005_UMUI7.5_BuildingProcedure#))
    * source
    * software stack
    * documented build
@@ -80,7 +80,7 @@
 
 ## Other items from Task List
 
- * [Item 3:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_005#) Robin reported that /apps work has progressed further this week.
+ * [Item 3:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#) Robin reported that /apps work has progressed further this week.
 
 ## Other business
 
@@ -90,6 +90,6 @@
 
 ## Update: Ilia's email comments on meeting notes
 
-[Ilia's email comments](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_005_Ilia_comments#)# Attachments
+[Ilia's email comments](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_005_Ilia_comments#)# Attachments
 
 - [Overview_ACCESS_porting_timelines_Ngamai.pptx](https://accessdev.nci.org.au/trac/attachment/access/NewSun_005/Overview_ACCESS_porting_timelines_Ngamai.pptx)
