@@ -17,4 +17,8 @@ Unless you're sure that the file is readable by the access group, please create 
 
 
 
-If you are reporting a Rose/Cylc related problem/issue, please go to the page [access/RoseCylcFAQ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/RoseCylcFAQ#) to check whether the problem has been reported previously. Go ahead with reporting if not.
+If you are reporting a Rose/Cylc related problem/issue, please go to the page [RoseCylcFAQ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/RoseCylcFAQ#) to check whether the problem has been reported previously. Go ahead with reporting if not.
+
+## Links
+
+ * [Fixing ACCESS UM jobs affected by bash shell update ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/FixToUMParexeWithUpdatedBash#)
