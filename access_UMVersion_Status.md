@@ -4,8 +4,25 @@
 
 
 
+## vn10.0
+[MartinDix 3/2/15]
+
+From vn10 the source code is on the Met Office shared repository rather than our own copy on access-svn, see [science_repository_server](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/science_repository_server#). For build jobs we have a local mirror.
+
+GCOM 4.8 built from the local repository https://access-svn.nci.org.au/trac/GCOM/browser/branches/dev/Share/gcom4.8_access_config
+Module added to ~access/modules/gcom. Note that 4.8 is also available on the shared repository, though there's no local mirror. NCI build configuration is now in the GCOM trunk (thanks to Scott).
+
+### rose stem tests
+
+Note that vn10.0 rose stem requires cylc6 and a recent rose.
+
+Branch scottwales/r1279_rose-stem-rebase adds some changes to the configuration to make tests more easily runnable at other sites. See https://code.metoffice.gov.uk/trac/um/ticket/194 for discussion. This just contains the N48 tests
+
+Branch martindix/vn10.0_rose_stem_nci adds the nci_n96_amip_eg test.
+
 ## vn9.1
 [MartinDix 11/7/14]
+
 Met Office internal release. UM, JULES and GCOM repositories patched. 
 
 GCOM 4.7 built from https://access-svn.nci.org.au/trac/GCOM/browser/branches/dev/Share/gcom4.7_access_config
@@ -49,7 +66,7 @@ vn9.0 external release comes with a sample N48 EG suite. au-aa120 (revision 397)
 
 
 Test run of UM vn9.0 N512 EndGame completed successfully using sample initial condition and increment files from UKMO. 
-More details [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/RoseStem_VN9.0_N512_EndGame#).
+More details [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/RoseStem_VN9.0_N512_EndGame#).
 
 ### vn9.0 advance
 
@@ -93,7 +110,7 @@ Added install and model tasks and build configurations for NCI to the UM branch.
 
 
 ## vn8.4 PS33 for APS2
- * [azs, Wed 4/6/2014] [ACCESS BoM UM VN8.4 Work Notes](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessBom_UM_VN8.4_PS33_WorkNotes#) 
+ * [azs, Wed 4/6/2014] [ACCESS BoM UM VN8.4 Work Notes](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessBom_UM_VN8.4_PS33_WorkNotes#) 
 
  
 
@@ -105,4 +122,4 @@ Added install and model tasks and build configurations for NCI to the UM branch.
 [MichaelNaughton and IanCampbell, March 2014]
 
 
-[access/AccessUmBuild](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUmBuild#) Page documenting use cases for UM Building and testing; created in preparation for March ACCESS-CWSL Training Workshop
+[AccessUmBuild](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUmBuild#) Page documenting use cases for UM Building and testing; created in preparation for March ACCESS-CWSL Training Workshop
