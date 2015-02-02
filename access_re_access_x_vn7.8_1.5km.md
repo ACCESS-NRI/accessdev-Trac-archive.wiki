@@ -25,6 +25,6 @@ This wiki includes three parts, which covers the background of the ACCESS-X syst
 model on NCI HPC platform and the details of the structure of the system for advanced research works.
 
 
- * [Background](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/re_access_x_vn7.8_1.5km_background#) 
- * [Run the Model](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/re_access_x_vn7.8_1.5km_run#)
- * [Model in Details](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/re_access_x_vn7.8_1.5km_detail#)
+ * [Background](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/re_access_x_vn7.8_1.5km_background#) 
+ * [Run the Model](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/re_access_x_vn7.8_1.5km_run#)
+ * [Model in Details](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/re_access_x_vn7.8_1.5km_detail#)
