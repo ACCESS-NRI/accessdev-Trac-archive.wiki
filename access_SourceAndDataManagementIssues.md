@@ -4,7 +4,7 @@
 <h1 style="text-align: center; color: blue"> ACCESS Source Code and Input Data Management: Issues </h1>
 ```
 ----
-[Source Data Management for NWP](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/SourceDataManagementNWP#) the top page for NWP Source Code and Input Data Management
+[Source Data Management for NWP](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/SourceDataManagementNWP#) the top page for NWP Source Code and Input Data Management
 
 # ACCESS Source Code and Input Data Management (Issues)
 
@@ -44,7 +44,7 @@ A key part of using the power of svn is to be able to exchange updates.  *>>> Th
 
 
 
-## **[Details on Managing SVN Repositories](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/SvnReposDetails#)**
+## **[Details on Managing SVN Repositories](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/SvnReposDetails#)**
 
 
 
