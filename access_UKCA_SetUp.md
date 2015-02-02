@@ -13,7 +13,7 @@ This requires different steps for each subsequent version of the UM, so this pag
  * We also need ancillaries for emissions and initial conditions for the chemistry. 
  * A standard UKCA job should be obtained from the Met Office (to allow setting up a consistent configuration). 
 
-An example of this proceedure for vn8.2 is at [vn8.2 setup](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UKCA/SetUp#vn82-setup)
+An example of this proceedure for vn8.2 is at [vn8.2 setup](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UKCA/SetUp#vn82-setup)
 
 ## UKCA setup at vn8.4 #vn84Setup
 
@@ -83,7 +83,7 @@ CSIRO emissions: ~access/data/ukca/vn8.2/N96L85/ems_CSIRO_noxfix/
 To turn on time varying emissions, add the hand edit: ~access/umui_jobs/hand_edits/ukca/vn8.2/ukca_ancilchg_scr.ed
 Note. ???? is set to the start year for time varying emissions. 
 
-The process of generating the emissions datasets is described at [Generating Emissions](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UKCA/GeneratingEmissions#). 
+The process of generating the emissions datasets is described at [Generating Emissions](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UKCA/GeneratingEmissions#). 
 
 Met Office emissions: ~access/data/ukca/vn8.2/N96L85/ems_metoffice
  * User single level ancillary file & fields: 
