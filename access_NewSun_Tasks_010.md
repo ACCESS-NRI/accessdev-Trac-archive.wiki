@@ -32,7 +32,7 @@
 **ACTION:** Prepare for migration. Monitor reliability of access-svn server.  |azs|
 | --- | --- | --- | --- |
 
-| **11** | ~access directory | Goal of having interoperability with raijin is not straightforward, particularly with executable and libraries. Need to handle case by case. $HOST or $MACH subdirectory required in some instances. Also see Scott's [access/tildeAccess](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/tildeAccess#) notes.
+| **11** | ~access directory | Goal of having interoperability with raijin is not straightforward, particularly with executable and libraries. Need to handle case by case. $HOST or $MACH subdirectory required in some instances. Also see Scott's [tildeAccess](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/tildeAccess#) notes.
  **ACTION:** Address case by case as ~access is being setup. |access.admin |
 | --- | --- | --- | --- |
 
