@@ -40,7 +40,7 @@
 
 ## AG1
 
- * NMOC updates on ACCESS-G porting is available on NMOC BoM wiki:access/ http://wiki.bom.gov.au/foswiki/NMOC/OperationsDevelopment/NgamaiAccessGPort (BoM Internal)
+ * NMOC updates on ACCESS-G porting is available on NMOC BoM wiki: http://wiki.bom.gov.au/foswiki/NMOC/OperationsDevelopment/NgamaiAccessGPort (BoM Internal)
   * ACCESS-G takes about 57 minutes to run on ngamai, which is about 40 minutes improvement over solar.NMOC run timings: http://webnm-dev.bom.gov.au/nmoc/jrf/G_scs_run.timing.gif
   * Verification skill score looks ok, with skill scores of ngamai ACCESS-G rerun slightly better that previous, probably due to addition of NOAAA-19 data. NMOC Verification plots: http://intweb.bom.gov.au/nob/nmoc/verify/verify_charts/daily_plots/verf_plot_trial_ngamai_access_r.html
   * Plots from Kevin Keay is available, though not yet uploaded; these will be discussed further by NWP-WG 
@@ -261,7 +261,7 @@
 
 ----
 
-[ -> Back to Ngamai Porting index page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun#)
+[ -> Back to Ngamai Porting index page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun#)
 
 
 [--> Back to Main access page ](https://trac.nci.org.au/trac/access/wiki/) 
