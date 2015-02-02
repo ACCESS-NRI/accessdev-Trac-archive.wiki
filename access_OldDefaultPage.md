@@ -25,12 +25,12 @@ web-browser. Simply click on the "Edit this page" link at the bottom
 of the page. [WikiFormatting](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/WikiFormatting) will give you a detailed description of
 available Wiki formatting commands.
 
-"[trac-admin](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/TracAdmin#) *yourenvdir* initenv" created
+"[trac-admin](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TracAdmin#) *yourenvdir* initenv" created
 a new Trac environment, containing a default set of wiki pages and some sample
 data. This newly created environment also contains 
-[documentation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/TracGuide#) to help you get started with your project.
+[documentation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TracGuide#) to help you get started with your project.
 
-You can use [trac-admin](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/TracAdmin#) to configure
+You can use [trac-admin](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TracAdmin#) to configure
 [Trac](http://trac.edgewall.org/) to better fit your project, especially in
 regard to *components*, *versions* and *milestones*. 
 
