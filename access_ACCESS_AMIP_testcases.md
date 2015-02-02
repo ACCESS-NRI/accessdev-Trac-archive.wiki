@@ -9,6 +9,17 @@ Note that the ACCESS land-sea mask and orography is different to both HadGEM2 an
 
 The jobs described here were originally developed and run on vayu but have been modified to run on raijin. Compiler differences mean that the original results will not be reproduced exactly with a new executable, but the original vayu executables can still be run on raijin.
 
+The UMUI jobs described here are available on accescollab. Whilst accesscollab is still in operation, accessdev is preferred for ACCESS development and as the UMUI host machine in the longer term. We have provided equivalent 
+UMUI jobs for accessdev. These jobs are intended to be run in place as the run jobs are hard-wired to point to the executable compiled by the build job. If the user makes a copy of the UMUI job to submit then this requires editing.   
+
+For access 1.0, the build and run jobs are *vabva* and *vabvm* respectively. These are identical to the versions on accesscollab (*saaca* and *saacm* described below). These jobs are owned by Martin Dix and can be located by searching/filtering the owner ID *mrd599* or the experiment ID *vabv*.
+
+For access 1.3, the build and run jobs are *vagza* and *vagzb* respectively. These are identical to the versions on accesscollab (*saada* and *saadb* described below). These jobs are owned by Jhan Srbinovsky and can be located by searching/filtering the owner ID *jxs599* or the experiment ID *vagz*. 
+
+For the access 1.3 single column model (SCM), the build job is *vagzs*. This is identical to the version on accesscollab (*saads*). This job can be located by searching/filtering the owner ID *jxs599* or the experiment ID *vagz*. The SCM model is run via an executable script. Further details about the SCM are 
+[here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/SCM_testcases#)
+
+
 ### ACCESS 1.0
 Build job **saaca** uses the UM vn 7.3 trunk + branch https://access-svn.nci.org.au/trac/um/browser/branches/dev/han32j/VN7.3-HadGEM2-1.1. Note that the job builds a coupled model executable that can also be run in AMIP mode. The hand edit 
 ```
@@ -36,7 +47,7 @@ and the access modules (from ~access/modules)
  module load oasis3
 ```
 
-The executable will be `/short/$PROJECT/$USER/UM_ROUTDIR/$USER/saaca/ummodel/hg2r11_access.exe`.
+The executable will be `/short/$PROJECT/$USER/UM_ROUTDIR/$USER/saaca/ummodel/bin/hg2r11_access.exe`.
 
 Run job is **saacm**. Note that these jobs are owned by mrd599. To run this job you will need to change the path to the executables to use the name of your build job (presently set to saaca).
 
@@ -45,14 +56,14 @@ Build job **saadb** uses the 7.3 trunk + branch https://access-svn.nci.org.au/tr
 
 The run job is **saada**.
 
-Job **saads** builds a single column version of the ACCESS 1.3 model. See [access/SCM_testcases](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/SCM_testcases#)
+Job **saads** builds a single column version of the ACCESS 1.3 model. See [SCM_testcases](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/SCM_testcases#)
 
 ### ACCESS 1.1
 This configuration is HadGEM2 + CABLE. It was not submitted to CMIP5, but used for isolating the effect of CABLE from the other changes in the 1.3 configuration.
 
 ## Original CMIP5 executables used by CAWCR
 
-The original CMIP5 executables used on vayu were built with intel-fc/11.1.046 and OpenMPI/1.4.3. Although that compiler version is not available on raijin, the compiler libraries were statically linked so the executables still run and produce results ***identical*** to the original vayu simulations (note that in general this reproducibility depends on the compiler options used - see  wiki:access/ACCESS1.0_reproducibility).
+The original CMIP5 executables used on vayu were built with intel-fc/11.1.046 and OpenMPI/1.4.3. Although that compiler version is not available on raijin, the compiler libraries were statically linked so the executables still run and produce results ***identical*** to the original vayu simulations (note that in general this reproducibility depends on the compiler options used - see  wiki:ACCESS1.0_reproducibility).
 
 The original ACCESS 1.0 executable was `/short/p73/har599/UM_ROUTDIR/har599/xajbf/ummodel/bin/xajbf_new.exe_07Nov11`. Copied to directory `~/access/data/AccessModelExperimentLibrary/access1.0/bin`.
 
@@ -74,6 +85,44 @@ Post-processed data from the AMIP runs is available via the Earth System Grid. R
 
 For convenience the monthly mean surface air temperature (tas), sea level pressure (psl) and precipitation (pr) post-processed CMIP5 output files are in `~access/data/AccessModelExperimentLibrary/access1.0/std_output` (and similarly for 1.3).
 
+* The original experiments were done on VAYU and will not produce identical results on RAIJIN.
+
+### Validating results
+
+Use the cumf command as below to compare your result /short/$PROJECT/$USER/$RUNID/$RUNIDa.pah9jan to the existing one ~access/data/AccessModelExperimentLibrary/access1.0/std_output/vabvm/vabvma.pah9jan (1.0 AMIP run): ~access/data/AccessModelExperimentLibrary/access1.3/std_output/vagza/vagzaa.pah8jan (1.3 AMIP run):
+```
+export UMDIR=~access/umdir
+~access/umdir/vn8.5/normal/utils/cumf ~access/data/AccessModelExperimentLibrary/access1.0/std_output/vabvm/vabvma.pah9jan /short/$PROJECT/$USER/$RUNID/$RUNIDa.pah9jan
+```
+
+The following outputs will show after cumf command finishes:
+
+```
+Summary in:                        /short/p66/hxy599/tmp/cumf_summ.hxy599.d14302.t161217.7979
+Full output in:                    /short/p66/hxy599/tmp/cumf_full.hxy599.d14302.t161217.7979
+Difference maps (if available) in: /short/p66/hxy599/tmp/cumf_diff.hxy599.d14302.t161217.7979
+```
+
+Check the summary file, you will see the similar content as below. The 0 difference on DATA FIELDS indicates the results are identical.
+
+```
+  COMPARE - SUMMARY MODE
+ -----------------------
+  
+Number of fields in file 1 =  2024
+Number of fields in file 2 =  2024
+Number of fields compared  =  2024
+  
+FIXED LENGTH HEADER:        Number of differences =       0
+INTEGER HEADER:             Number of differences =       0
+REAL HEADER:                Number of differences =       0
+LEVEL DEPENDENT CONSTANTS:  Number of differences =       0
+LOOKUP:                     Number of differences =       0
+DATA FIELDS:                Number of fields with differences =       0
+ files compare, ignoring Fixed Length Header
+```
+
+
 ### Note on STASH output
 
 Met Office configurations typically use a 360 day calendar. Using the regular calendar makes the calculation of climate means within the model run considerably more expensive. To work around this we have a locally developed modification to calculate the monthly means. This was used in all the CMIP5 runs (AMIP and coupled) and the code branch is included in both jobs here. See GregorianClimateMeans for details
@@ -84,11 +133,4 @@ The runs job are all set to run in 3 month chunks. After the first 3 month chunk
 
 A 3 month run requires about 3500 s walltime on 64 processors on raijin.
 
-### accessdev
-accessdev is intended to replace accesscollab as the front end machine sometime in 2014.
 
-Following experiments all owned by mrd599.
-
-access 1.0 build and run jobs are vabva and vabvm respectively. These are identical to the versions on accesscollab (saaca and saacm described above).
-
-For access 1.3, vacta, vactb and vacts are the equivalents of the accesscollab saada, saadb and saads.
