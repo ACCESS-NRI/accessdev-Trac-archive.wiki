@@ -24,7 +24,7 @@
  **ACTION:** Monitor Status. | /apps, rab|
 | --- | --- | --- | --- |
 
-| **6** | Intel compiler 11.0.83 | * Details moved to [access/NewSun_IntelCompiler_11.0.83](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_IntelCompiler_11.0.83#)
+| **6** | Intel compiler 11.0.83 | * Details moved to [NewSun_IntelCompiler_11.0.83](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_IntelCompiler_11.0.83#)
  * Re-download & rebuild of v11 will be attempted by Tim Pugh and Justin Freeman. If successful, will be compatible with openMPI, will not need MPI/Sun.
  * ''Questions: Will single executable built with identical compiler options, using non-machine specific setting, identical compiler version, openMPI library instead of MPI/Sun, give bit identical result on raijin-ngamai-solar.
  * OpenMPI1.6.3/5 at NCI is built using GNU compiler. At BoM, Intel Compiler was used - what is the impact?''
@@ -41,7 +41,7 @@
 | --- | --- | --- | --- |
 
 
-| **11** | ~access directory | Goal of having interoperability with raijin is not straightforward, particularly with executable and libraries. Need to handle case by case. $HOST or $MACH subdirectory required in some instances. Also see Scott's [access/tildeAccess](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/tildeAccess#) notes.
+| **11** | ~access directory | Goal of having interoperability with raijin is not straightforward, particularly with executable and libraries. Need to handle case by case. $HOST or $MACH subdirectory required in some instances. Also see Scott's [tildeAccess](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/tildeAccess#) notes.
  **ACTION:** Address case by case as ~access is being setup. Investigate transfer speed solar-ngamai. |access.admin |
 | --- | --- | --- | --- |
 
@@ -76,7 +76,7 @@
  * v12 execs built and tested to give similar results on solar & ngamai, in use in Xiao's ngamai AG1 test NWP suite.
  * Zhian's mods also included.
  * Working on producing documented build procedure.'''
- * See [access/AccessGBuild](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessGBuild#) for more details.  | ilia,xiao,azs |
+ * See [AccessGBuild](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessGBuild#) for more details.  | ilia,xiao,azs |
 | --- | --- | --- | --- |
 
 | **--17b** | ACCESS-R/R12  | * VN7.6 (PS25)
@@ -88,7 +88,7 @@
  * '''Custom-built v11 execs reproduce AC1 on solar.
  * v12 execs built and tested to give similar results.
  * Working on producing documented build procedure.'''
- * See [access/AccessCBuild](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessCBuild#) for more details.  | wenming,azs |
+ * See [AccessCBuild](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessCBuild#) for more details.  | wenming,azs |
 | --- | --- | --- | --- |
 
 | **--17d** | ACCESS-TC  | * VN7.6 (PS25) **ATC1 will use same execs as AR1.** | ilia,xiao,azs |
@@ -109,7 +109,7 @@
 | --- | --- | --- | --- |
 
 | **--17i** | Martin's Worms | Diff plots, ensemble plots, etc. will be useful for verification.
- **ACTION:** Get update from Martin at next meeting. See [access/APS1G_rmsdifferences](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/APS1G_rmsdifferences#) for an example | martin |
+ **ACTION:** Get update from Martin at next meeting. See [APS1G_rmsdifferences](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/APS1G_rmsdifferences#) for an example | martin |
 | --- | --- | --- | --- |
 
 | **18** | MARS scripts and exes | Archiving scripts, converters etc.
@@ -163,7 +163,7 @@
 | **37** | Python-matplotlib plotting Systems | **Wenming to port to ngamai, raijin.  Requires python-matplotlib.** | wenming, /apps |
 | --- | --- | --- | --- |
 
-| **38** | Configuration Management of systems/suites that go into operation | **Discussion on this subject moved to [access/APS_ConfigurationManagement](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/APS_ConfigurationManagement#).** | Porting Group |
+| **38** | Configuration Management of systems/suites that go into operation | **Discussion on this subject moved to [APS_ConfigurationManagement](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/APS_ConfigurationManagement#).** | Porting Group |
 | --- | --- | --- | --- |
 
 | **39** | Turboboost | '''* Turboboost is set on raijin.
