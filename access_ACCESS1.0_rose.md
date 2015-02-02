@@ -7,7 +7,7 @@ The Australian Community Climate and Earth-System Simulator (ACCESS) models have
 
 ## Example Suite
 
-The rose suite au-aa025 is an example suite of the ACCESS coupled Model 1.0
+The rose suite au-aa025 is an example suite of the ACCESS coupled Model 1.0. The standard script environment for building and running the model is documented in [ACCESS1.0_raijin](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESS1.0_raijin#).
 
 This suite has the following characteristics
  * Historical Run
@@ -19,6 +19,21 @@ This suite has the following characteristics
  * Fixed vegetation
 
 
+## Prerequisites
+
+To run the suite, you will need read permissions for a number of repositories.  New users will probably need to request at least some of these.  To check your access, run the following commands:
+
+```
+svn ls https://access-svn.nci.org.au/svn/um
+svn ls https://access-svn.nci.org.au/svn/cmip5
+svn ls https://access-svn.nci.org.au/svn/cice
+svn ls https://access-svn.nci.org.au/svn/mom4
+```
+
+If any generate errors, email access_help@nf.nci.org.au
+
+The code versions of the various models are the same as described in [ACCESS1.0_raijin](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESS1.0_raijin#).
+
 ## Editing the Model
 
 Before editing or running the suite, it needs to be checked out into your local directory on accessdev.nci.org.au. To do this, run the following command.
@@ -28,12 +43,13 @@ rosie checkout au-aa025
 
 This will check out the the suite from the repository into your local directory $HOME/roses/au-aa025 with the following directory structure.
 ```
-total 24
-drwxr-xr-x 5 ibc599 p66 4096 Feb  6 16:49 app
-drwxr-xr-x 3 ibc599 p66 4096 Mar  3 15:17 bin
--rw-r--r-- 1 ibc599 p66  140 Feb 21 15:12 rose-suite.conf
--rw-r--r-- 1 ibc599 p66   67 Jan 22 14:04 rose-suite.info
--rw-r--r-- 1 ibc599 p66 4163 Mar  3 12:35 suite.rc
+total 28
+drwxr-xr-x 4 pbd562 p66 4096 Oct 23 10:53 app/
+drwxr-xr-x 2 pbd562 p66 4096 Oct 23 10:53 bin/
+drwxr-xr-x 2 pbd562 p66 4096 Oct 23 10:53 meta/
+-rw-r--r-- 1 pbd562 p66  195 Oct 23 10:53 rose-suite.conf
+-rw-r--r-- 1 pbd562 p66   67 Oct 23 10:53 rose-suite.info
+-rw-r--r-- 1 pbd562 p66 7338 Oct 23 10:53 suite.rc
 ```
 
 If you plan to edit the suite, it's best practice to copy the suite into a new suite. This can be done with the following command.
@@ -41,7 +57,7 @@ If you plan to edit the suite, it's best practice to copy the suite into a new s
 rosie copy au-aa025
 ```
 
-This will create a new suite in the repository with a new id.
+This will create a new suite in the repository with a new id. Default settings for the suite are created and opened in your default text editor. Save any changes and close the file.
 
 To edit the model run the command. (Replace "au-aa025" with the new ID if you ran "rosie copy").
 ```
@@ -50,11 +66,11 @@ rose edit -C ~/roses/au-aa025
 
 This will open the Rose GUI for editing the suite. Options include environmental variables, namelists and files that should be created at run time.
 
-### Editing the Start and End time
+### Editing the Start/End Time and Project
 
-Clicking on Jinja2 in the left panel will show top level configuration items that be edited. This includes the start and end time of the experiment.
+Clicking on jinja2 in the left panel will show top level configuration items that can be edited. These includes the start and end times of the experiment. It is important that you enter a project that you are connected to in the PROJECT field or your job will fail. Users with multiple projects can change to another project by changing this variable in this panel or by editing $HOME/roses/au-aa025/rose-suite.conf on accessdev.
 
-![accessedit.png,700](/access/ACCESS1.0_rose/accessedit.png,700)
+![accessedit3.png,700](/access/ACCESS1.0_rose/accessedit3.png,700)
 
 
 ### Editing the Namelists
@@ -63,12 +79,6 @@ Namelists for the ocean and sea ice model can be edited from the Rose interface.
 
 ![accessnamelistedit.png,700](/access/ACCESS1.0_rose/accessnamelistedit.png,700)
 
-
-### Editing Input Files
-
-Files that are required for running the model and their respective sources can be viewed by clicking the "file" in the left panel.
-
-![filecoupledmodel.png,700](/access/ACCESS1.0_rose/filecoupledmodel.png,700)
 
 ## Setting up the Post Processing of Data
 
@@ -112,15 +122,28 @@ After compilation all the executables are in ACCESSHOME/bin. Names have a date s
 
 After the suite has compiled the various models it will begin running the model. Each run is done in 3 month chunks, each taking about 70 minutes. 
 
+To scan accessdev for your running suites and bring up the GUI:
+
+```
+rose suite-scan
+rose suite-gcontrol --name=au-aa025
+```
+
+For help:
+
+```
+rose help
+```
+
 ## Viewing the Output
 
 Data files from the model are
 ```
-/short/$PROJECT/$USER/cylc-run/au-aa025/share/data/archive/
+/short/$PROJECT/$USER/cylc-run/au-aa025/share/data/history/
 ```
 
 
-## Suite in Details
+## Suite in Detail
 
  * au-aa025\
   * `rose-suite.info`: Suite information file which describes what the suite is and who is able to edit/read the files.
@@ -165,6 +188,35 @@ $HOME/cylc-run/SUITENAME/log/job/access.YYYYMMDD.1.out
 ### Rose Bush
 
 Log files can be alternatively be viewed via Rose Bush on the Internet (https://accessdev.nci.org.au/rose-bush/). 
+
+
+## Validation
+To validate your run, it is sufficient to compare the first month's atmosphere output with a standard run:
+
+```
+module load cdo
+cdo diffv /short/$PROJECT/$USER/cylc-run/au-aa025/share/data/history/atm/au-aa025.pa-1951-01.nc ~access/data/AccessModelExperimentLibrary/access1.0/std_output/cylc-run/au-aa025/share/data/history/atm/au-aa025.pa-1951-01.nc
+```
+
+If the outputs are the same, you will see the following:
+```
+Warning (cdfScanVarAttributes) : NetCDF: Variable not found - time_bnd0
+Warning (cdfScanVarAttributes) : NetCDF: Variable not found - time_bnd0
+cdo diffn: Processed 112136832 values from 446 variables over 2 timesteps ( 5.04s )
+```
+
+Small differences in the output files can arise due to differences in library versions.  A simple check of their significance can be made by inspecting your data in ncview (and this is recommended anyway).
+
+```
+module load ncview
+ncview filename.nc
+```
+
+Look in particular at the ranges and patterns.
+
+## Help
+
+[Frequently Asked Questions about Rose and Cylc](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/RoseCylcFAQ#)
 # Attachments
 
 - [accesscylc.2.png](https://accessdev.nci.org.au/trac/attachment/access/ACCESS1.0_rose/accesscylc.2.png)
