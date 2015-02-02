@@ -21,7 +21,7 @@
 
 ### 2. Rose-Cylc training and documentation
 
- * Mike has set up a training [cover page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserTraining26Mar2014#) on access_wiki for 26 Mar 2014 ACCESS User Training
+ * Mike has set up a training [cover page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTraining26Mar2014#) on access_wiki for 26 Mar 2014 ACCESS User Training
    * Training materials in preparation; see wiki for more details
  * Cylc demo being arranged for BNOC
    * Several Rose-Cylc aspects have being examined further after last meeting: 
@@ -32,7 +32,7 @@
 
 ### 3. Rose-Cylc suite design
 
- * ACCESS NWP suites meeting was held; Peter S has created [wiki pages](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/SourceDataManagementNWP#).  At this stage, this was a one-off meeting, further work on this topic will be covered in this WG and the [ACCESS NWP WG](http://ngamai:8011/APS1).
+ * ACCESS NWP suites meeting was held; Peter S has created [wiki pages](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/SourceDataManagementNWP#).  At this stage, this was a one-off meeting, further work on this topic will be covered in this WG and the [ACCESS NWP WG](http://ngamai:8011/APS1).
 
 ### 4. Review tools
 
