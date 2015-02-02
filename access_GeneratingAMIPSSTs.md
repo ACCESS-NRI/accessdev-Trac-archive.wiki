@@ -10,7 +10,7 @@ AMIP boundary conditions are different to conventional monthly mean data, becaus
 
 1951-2012 SST and ice netcdf files from http://www-pcmdi.llnl.gov/projects/amip/AMIP2EXPDSN/BCS/amipobs_dwnld.php, combined into single files amipobs_sst_360x180_1951-2012.nc and amipobs_sic_360x180_1951-2012.nc (e.g. with ncrcat from nco).
 
-Note that the AMIP SST interpolation scheme uses mid-month values, so running to the end of 2012 really needs a value for Jan 2009 which is not yet available. The calculation method used here extends the data with the climatological mean plus the anomaly of the last available month. This should be close, but it is not strictly correct.
+Note that the AMIP SST interpolation scheme uses mid-month values, so running to the end of 2012 really needs a value for Jan 2013 which is not yet available. The calculation method used here extends the data with the climatological mean plus the anomaly of the last available month. This should be close, but it is not strictly correct. (Note - as at 2015-01-20, last update of PCMDI data was 2013-05-01.)
 
 ### Creating master ancillary files
 
@@ -20,10 +20,12 @@ I shifted the coordinates of the netcdf files by overwriting the lat/lon values 
 
 Then use `~access/bin/xancil` to convert these to ancillary files ice1951-2012_pcmdi_shifted and sst1951-2012_pcmdi_shifted (see AncillaryFileGeneration#Creatingancillaryfilesfromnetcdf). These are still on the 1 degree grid. Use gregorian calendar at this stage and remove the setting for minimum allowed SST. For ice choose "Use AMIPII ancillary sea-ice format" and unselect "Calculate sea-ce fraction from SST". Also select "Convert to sea-ice fraction from percentage" (the PCMDI sea ice data has concentration as a percentage, in range 0-100 while the UM expects it to be a fraction in range 0-1). Also choose the "Don't calculate land mask" option in both cases.
 
+The 1951-2012 files have been copied to subdirectories of the CAP master ancillary directory, /projects/access/data/master/sst/pcmdi and /projects/access/data/master/seaice/pcmdi
+
 ### Interpolating to the model grid
 
 In climate runs the model uses coastal tiling (grid points are part land, part sea). However these points are set as land in the land mask file so the coastal points will have missing SST if the land mask is used in the interpolation. The solution is to use a zero land mask. The Met Office AMIP ancillary files also do this. The script 
-`~access/apps/pythonlib/umfile_utils/um_zero_field.py` zeros out the land mask in an ancillary file (see wiki:access/UMFiles)
+`~access/apps/pythonlib/umfile_utils/um_zero_field.py` zeros out the land mask in an ancillary file (see wiki:UMFiles)
 
 ```
 module use ~access/modules
@@ -36,7 +38,7 @@ Running CAP on raijin
 module use ~access/modules
 module load cap/7.7
 export DATASETS=sstice
-export SSTIOPTS="-d USER -j $ANCIL_MASTER/sst1951-2012_pcmdi_shifted -i $ANCIL_MASTER/ice1951-2012_pcmdi_shifted -f -l -q -c 0.01"
+export SSTIOPTS="-d USER -j $ANCIL_MASTER/sst/pcmdi/sst1951-2012_pcmdi_shifted -i $ANCIL_MASTER/seaice/pcmdi/ice1951-2012_pcmdi_shifted -f -l -q -c 0.01"
 $ANCIL_PARENT/bin/ancil_top -model n96 -output $WORKDIR/ancil.vn7.7/n96 -memory 2 -mask  $WORKDIR/ancil.vn7.7/n96/qrparm.nomask
 ```
 This uses the normal n96 grid specification, but the non-default output location and non-default mask file. Options specified in SSTIOPTS are
@@ -71,7 +73,11 @@ These ancillary files are using the Gregorian calendar. To use them in a 360 day
 Final files sstbc_1951_2012_n96, sicbc_1951_2012_n96
 
 ### GA6.0 and ENDGAME
-To generate fields on the EG grid, just use an EG version of the mask file. This requires CAP 8.3 which runs quite differently. Documentation in preparation. Other stages are the same.
+Generating fields on the EG grid requires CAP 8.3 which runs quite differently (see [CAP_raijin](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/CAP_raijin#)). Other stages are the same. 
+
+Note that CAP 8.3 should not be used for generating files on the original new dynamics (ND) grid (there's an apparent shift of 1 grid point to the N).
+
+Start with a EG mask file qrparm.nomask generated as before.
 
 ### Comparison to Met Office ancillary files
 
