@@ -111,13 +111,19 @@ Any fields present in both files are taken from the first file.
 
 ### Alter values of a particular field
 
+**um_modify_field.py**
+```
+python um_modify_field.py -a scale -b offset -v var [-v var2 ...] file
+```
+Replace a specified field by `new = scale*old + offset`. Can specify multiple fields, but all use same offset and scale factor. Using `-a 0` gives equivalent of **um_zero_field.py**.
+
 **um_replace_field.py** replaces a field with values from a netcdf file. This only works for single level fields at the moment. NetCDF missing values are handled and should appear as missing values in the UM file.
 
 **um_zero_field.py** sets specified list of fields to zero.
 
 **um_copy_field.py** copies a given list of fields from one file to another (the fields must also be present in the destination). This just copies the data with none of the header information. May be useful for perturbation experiments of various kinds.
 
-**perturbIC.py** applies a spatially varying random perturbation to the theta field of a dump file (constant in vertical so as not to upset vertical stability). This can be useful to get past climate model crashes. Amplitude can be specified by an argument (default 0.01). See [access/UMResubmission](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UMResubmission#) for rationale and details
+**perturbIC.py** applies a spatially varying random perturbation to the theta field of a dump file (constant in vertical so as not to upset vertical stability). This can be useful to get past climate model crashes. Amplitude can be specified by an argument (default 0.01). See [UMResubmission](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMResubmission#) for rationale and details
 
 ### Polar anomalies
 The UM grid has fields defined at the poles. The values in this row should always be equal but the model seems only to enforce equality within a processor. There have been instances of anomalies developing in the polar rows, sometimes from ancillaries and sometimes apparently spontaneously. These may cause the model to crash, especially if the processor decomposition is changed. The script **polar_anom.py** checks for these anomalies and **fix_polar_anom.py** replaces any anomalies by the zonal mean.
