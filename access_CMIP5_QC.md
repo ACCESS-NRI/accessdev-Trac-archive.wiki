@@ -16,4 +16,4 @@ Run these (via qsub) in order for each experiment: Set $model and $exp
  3. call_qc_cim.sh (generates cim files and summary statistics about QC results)
  4. call_qc_assign.sh (finalizes QCL2). For this you will need to analyse the qc log output and the QCL2_statistics file. A comment explaining each of the error and warning messages should be included. 
 
-Comments on QC errors are documented at [CMIP5 QC Errors](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/CMIP5_QC_errors#)
+Comments on QC errors are documented at [CMIP5 QC Errors](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/CMIP5_QC_errors#)
