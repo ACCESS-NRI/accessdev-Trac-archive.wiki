@@ -6,7 +6,7 @@ To run it
 
 ```
 module use ~access/modules
-module load cap
+module load cap/8.3
 ```
 
 The module sets all the environment variables required to run CAP.
