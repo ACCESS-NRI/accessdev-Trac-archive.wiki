@@ -4,7 +4,7 @@
 <h1 style="text-align: center; color: blue"> ACCESS Coding Guidelines </h1>
 ```
 ----
-[Source Data Management for NWP](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/SourceDataManagementNWP#) the top page for NWP Source Code and Input Data Management
+[Source Data Management for NWP](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/SourceDataManagementNWP#) the top page for NWP Source Code and Input Data Management
 
 **The Met Office style guides** are available at: http://ngamai04.bom.gov.au/~access/fm_solar/docs/var_ops_src/ops30.0.0/GTDP.html
 
