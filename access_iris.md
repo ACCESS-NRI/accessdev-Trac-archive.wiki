@@ -27,7 +27,7 @@ module load iris
 
 ### Examples
 
-Galley of example plots with links to scripts is [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/IrisExamples#).
+Galley of example plots with links to scripts is [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/IrisExamples#).
 ### Issues
 
  * cartopy dependencies make installation awkward
