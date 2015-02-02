@@ -66,7 +66,7 @@ kill $(pgrep -f /usr/libexec/postfix/master)
 service postfix start
 puppet apply /puppet/manifests/site.pp
 ```
- 1. Testing of new accessdev system as per [access/AccessDevQAChecklist](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessDevQAChecklist#)
+ 1. Testing of new accessdev system as per [AccessDevQAChecklist](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessDevQAChecklist#)
  1. Related tasks on other systems
    * Upgrade cylc to version 5.4.12 on raijin, twister and ngamai.
      * For Raijin: UpgradingRoseCylc
