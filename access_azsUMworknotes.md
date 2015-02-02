@@ -83,7 +83,7 @@
 
 
   * Test "NMOC Operational vn7.5 Global Executable on ngamai"
-      * [access/azsUMworknotes](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/azsUMworknotes#) 
+      * [azsUMworknotes](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/azsUMworknotes#) 
 
  * [ACCESS Main Documentation Page ](https://trac.nci.org.au/trac/access)  ( trac.nci.org.au/access )
 
