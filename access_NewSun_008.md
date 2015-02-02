@@ -104,13 +104,13 @@ Welcome to Ed Habjan from Oracle attending as observer
 ### /apps
  * python modules being finalised
  * verify and metpy also being installed
- * link for /apps documentation is on NMOC wiki:access/ http://nmoc-svnop.bom.gov.au:8080/
+ * link for /apps documentation is on NMOC wiki: http://nmoc-svnop.bom.gov.au:8080/
  * NMOC wiki pages on SVN repository and the new SMS being used on Ngamai -- http://wiki.bom.gov.au/foswiki/NMOC/SoftwareSystems/NgamaiPortIntro
 
 
 ### MARS
 
-* [MARS report - Robin, 29/08/2013](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_MARSreport#)
+* [MARS report - Robin, 29/08/2013](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_MARSreport#)
 
 
 ### AOB
@@ -139,7 +139,7 @@ Welcome to Ed Habjan from Oracle attending as observer
 
 ### Items arising after meeting for discussions in next Meeting
  * Team members leave plans
- * Items from [task list](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_005#)?
+ * Items from [task list](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#)?
 
 
 
