@@ -18,9 +18,9 @@
  * Review meeting notes
  * Project management
  * Main items in task list 
-   * [Item 26:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_005#) APS1 NWP suites
-   * [Item 6:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_005#) v11 software stack
-   * [Item 17:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_005#) Building executables
+   * [Item 26:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#) APS1 NWP suites
+   * [Item 6:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#) v11 software stack
+   * [Item 17:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#) Building executables
  * Other items from Task List
  * Other business
   
@@ -37,7 +37,7 @@
  * Steering Committee meeting early next week; Robin will include WG progress.
  * Mike reported on discussion with Tim Pugh around understanding relative priorities of Solar switch-off, Project Planning, Configuration Management -- solar switch-off is !#1 priority, others items are also required within project, but not to delay solar switch-off timing, project will continue after solar switch-off until all steps completed. 
 
-## [Item 26:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_005#) APS1 NWP suites
+## [Item 26:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#) APS1 NWP suites
 
 ### AG1
    * Xiao's ngamai AG1 test NWP suite running successfully.
@@ -50,7 +50,7 @@
    * **ACTION:** Continue running for time being -- catch up to current time, then run in current time.
    * Chris, Zhihong have looked at OPS numbers and VAR convergence -- both look as similar to AG1 as expected for parallel run.
    * Chris noted that very first cycle outputs can't be examined, since operational run files are not still available from 25-Jun; this has been discussed with NMOC, who are now keeping output files longer.  First cycles will be examined for operational instance, and AR1 testing.
-   * Martin has produced RMS difference vs time plots for several runs compared to reference solar run, show that compiler and machine differences are comparable to other non-science changes, e.g. changing number of processors.  Results are in [access/APS1G_rmsdifferences](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/APS1G_rmsdifferences#).  Note that this uses "Martin's Worms" ([Item 17i](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#)) diagnostic.
+   * Martin has produced RMS difference vs time plots for several runs compared to reference solar run, show that compiler and machine differences are comparable to other non-science changes, e.g. changing number of processors.  Results are in [APS1G_rmsdifferences](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/APS1G_rmsdifferences#).  Note that this uses "Martin's Worms" ([Item 17i](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#)) diagnostic.
    * **ACTION:** Wenming to produce "ACCESS-GN" charts when chart plotting on ngamai is available.
    * **ACTION:** Look at running Gary Dietachmayer et al.'s prototype diagnostic tools on porting versions.
 
@@ -76,20 +76,20 @@
 
  * **NOTE:** Later on, will probably also want to run summer period for AR1 testing.   
 
-## [Item 18:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_005#) MARS
+## [Item 18:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#) MARS
 
    * new linux version not yet ready on ngamai; Arn's team working on this.
    * old solar version now working on ngamai (Tan Le verbal update before meeting).
    * **ACTION:** Robin to document MARS aspects and status in email and on wiki.
 
-## [Item 6:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_005#) v11 software
+## [Item 6:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#) v11 software
 
    * No further steps on v11 installation since last week; Justin still on leave.
    * Reviewed priority of this task, given successful progress being achieved with v12 build versions.
      * Decided v11 option is now fairly unlikely to be needed, can be re-activated and achieved fairly quickly if the need does arise.  
    * **ACTION:** v11 compiler building request to be placed on hold.
 
-## [Item 17:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_005#) Building executables
+## [Item 17:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#) Building executables
 
  * Documented executable builds
    * Ilia's email after last meeting explained issues with UM & VAR builds.
@@ -105,7 +105,7 @@
 
 ## Other items from Task List
 
- * [Item 3:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_005#) Robin reported /apps progress.  
+ * [Item 3:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#) Robin reported /apps progress.  
    * Perl should be available now, as needed by fcm.
    * Python should be available by end of the week, matching what's available on solar.
    * Items required by Tan for MARS/GRIB are also being worked on.
@@ -114,8 +114,8 @@
 
  * [NMOC 31-Jul Tech Talk on Ngamai Porting](http://wiki.bom.gov.au/foswiki/NMOC/OperationsDevelopment/NMOCTechTalks)
    * Jim will request Ivor to repeat this Tech Talk for CAWCR porting team and others at a later date.
- * [Item 6:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_005#) Openmpi is built with icc on ngamai, gcc at NCI.  Bureau has tried both, icc version is faster on Bureau machines.  Joerg has also tried both on raijin, didn't see the same difference. (Could create new item for this if requierd.)
- * [Item 36:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Tasks_005#) Verify.  
+ * [Item 6:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#) Openmpi is built with icc on ngamai, gcc at NCI.  Bureau has tried both, icc version is faster on Bureau machines.  Joerg has also tried both on raijin, didn't see the same difference. (Could create new item for this if requierd.)
+ * [Item 36:](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Tasks_005#) Verify.  
    * Jim asked about status of verify.  
    * Robin reported that verify porting needs some additional /apps items first, which are on the list for installation.
    * raijin verify installation will require additional required /apps items to go into /access/apps.
