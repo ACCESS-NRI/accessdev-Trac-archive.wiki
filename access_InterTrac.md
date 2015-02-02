@@ -80,9 +80,9 @@ a *compatbility* mode:
 
 Now, given the above configuration, one could create the following links:
  * to this [InterTrac](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/InterTrac) page:
-   * `trac:wiki:access/InterTrac` trac:wiki:InterTrac
-   * `t:wiki:access/InterTrac` t:wiki:InterTrac
-   * Keys are case insensitive: `T:wiki:access/InterTrac` T:wiki:InterTrac
+   * `trac:wiki:InterTrac` trac:wiki:InterTrac
+   * `t:wiki:InterTrac` t:wiki:InterTrac
+   * Keys are case insensitive: `T:wiki:InterTrac` T:wiki:InterTrac
  * to the ticket #234:
    * `trac:#234` trac:#234
    * `trac:#234` trac:#234 
