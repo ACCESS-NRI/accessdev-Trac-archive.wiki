@@ -12,6 +12,6 @@ This system also nests within ACCESS-R, but using UM vn7.6 executable and the sp
 
 resolution is of 4km (vertical resolution of 70 levels).
 
- * [Background](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/re_access_x_vn7.6_4km_background#) 
- * [Run the Model](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/re_access_x_vn7.6_4km_run#)
- * [Model in Details](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/re_access_x_vn7.6_4km_detail#)
+ * [Background](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/re_access_x_vn7.6_4km_background#) 
+ * [Run the Model](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/re_access_x_vn7.6_4km_run#)
+ * [Model in Details](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/re_access_x_vn7.6_4km_detail#)
