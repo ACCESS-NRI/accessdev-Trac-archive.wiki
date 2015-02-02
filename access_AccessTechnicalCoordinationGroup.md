@@ -6,7 +6,7 @@
 
 ----
 
- * [MichaelNaughton 02/11/2012] [Notes from Meeting #3 (19/10/2012)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/ATCGMeeting3Notes#)
- * [MichaelNaughton 27/09/2012] [Notes from Meeting #2 (20/09/2012)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/ATCGMeeting2Notes#)
+ * [MichaelNaughton 02/11/2012] [Notes from Meeting #3 (19/10/2012)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ATCGMeeting3Notes#)
+ * [MichaelNaughton 27/09/2012] [Notes from Meeting #2 (20/09/2012)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ATCGMeeting2Notes#)
 
 
