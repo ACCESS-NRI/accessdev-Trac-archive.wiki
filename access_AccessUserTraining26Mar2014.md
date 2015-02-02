@@ -27,12 +27,12 @@ Bureau of Meteorology, 700 Collins St, Melbourne
 |  9:30 | Martin Dix      | [attachment:access_env_intro.pdf Introduction to the new ACCESS modelling environment (accessdev, rose and cylc)] |
 | --- | --- | --- |
 | 10:45 | Morning Tea     |                                                              |
-| 11:15 | Ian Campbell    | [Rose version of ACCESS 1.0 Coupled Climate Model suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/ACCESS1.0_rose#)       |
+| 11:15 | Ian Campbell    | [Rose version of ACCESS 1.0 Coupled Climate Model suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESS1.0_rose#)       |
 | 12:30 | Lunch           |                                                              |
-|  1:30 | Wenming Lu      | [ACCESS-City and ACCESS Domain-on-Demand High Resolution NWP forecast suites](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/Training_access_c#)  |
+|  1:30 | Wenming Lu      | [ACCESS-City and ACCESS Domain-on-Demand High Resolution NWP forecast suites](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Training_access_c#)  |
 |  2:15 | Scott Wales     | [attachment:"Sharing UM Jobs.pdf"]                               |
 |  2:45 | Afternoon Tea   |                                                              |
-|  3:15 | Ian Campbell    | [Building and managing UM executables](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUmBuild#)      |
+|  3:15 | Ian Campbell    | [Building and managing UM executables](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUmBuild#)      |
 |  3:45 | Finish          |                                                              |
 
 ## Information for participants
@@ -41,9 +41,9 @@ The workshop will involve presentations and demonstrations, not hands-on.  Parti
 
 ## Links
 
- * [ACCESS wiki home page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/WikiStart#)
- * [ACCESS CWSL -- main page for CWSL WP1 ACCESS project](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessNectarCwsl#)
- * [ACCESS Model Experiment Library wiki page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessModelExperimentLibrary#)# Attachments
+ * [ACCESS wiki home page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Home#)
+ * [ACCESS CWSL -- main page for CWSL WP1 ACCESS project](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessNectarCwsl#)
+ * [ACCESS Model Experiment Library wiki page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessModelExperimentLibrary#)# Attachments
 
 - [ACCESS%20Couple%20Model%202.pptx](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTraining26Mar2014/ACCESS%20Couple%20Model%202.pptx)
 - [Building%20the%20UM%20within%20Rose.pptx](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTraining26Mar2014/Building%20the%20UM%20within%20Rose.pptx)
