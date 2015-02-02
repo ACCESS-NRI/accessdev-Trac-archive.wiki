@@ -13,7 +13,7 @@ Present: Joerg, ilia, Wen Ming, Zhihong, Xiao, ciwt, azs, rab,
 
 
 ### Configuration Management of systems/suites that go into operation
- Discussion on this subject moved to [access/APS_ConfigurationManagement](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/APS_ConfigurationManagement#).
+ Discussion on this subject moved to [APS_ConfigurationManagement](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/APS_ConfigurationManagement#).
 
 
 
@@ -37,7 +37,7 @@ This table contains the main current items relevant to the working group.  Issue
 | |ACTION | **Close.** |
 |. |
 
-| **6** | Intel compiler 11.0.83 | Details moved to [access/NewSun_IntelCompiler_11.0.83](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_IntelCompiler_11.0.83#) **re-download & rebuild of v11 will be attempted by Tim Pugh and Justin Freeman. If newly built, it will be compatible with openMPI and there will be no need for MPI/Sun. - No report on this this week.**   |ilia,rab, group|
+| **6** | Intel compiler 11.0.83 | Details moved to [NewSun_IntelCompiler_11.0.83](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_IntelCompiler_11.0.83#) **re-download & rebuild of v11 will be attempted by Tim Pugh and Justin Freeman. If newly built, it will be compatible with openMPI and there will be no need for MPI/Sun. - No report on this this week.**   |ilia,rab, group|
 | --- | --- | --- | --- |
 | | | *Question: Will executable built with identical compiler options that is non-machine specific), identical compiler version, openMPI library give bit identical result when copied between rainin-ngamai-solar*| |    |
 | |ACTION | **Continue investigations** |
@@ -59,7 +59,7 @@ This table contains the main current items relevant to the working group.  Issue
 
 | **11** | ~access directory | **Goal of having interoperability with raijin is not straightforward, particularly with executable and libraries. Need to handle case by case. $HOST or $MACH subdirectory required in some instances.**|access.admin |
 | --- | --- | --- | --- |
-| | | **See [access/tildeAccess](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/tildeAccess#). For those not using browser, url is https://trac.nci.org.au/trac/access/wiki/tildeAccess** | |
+| | | **See [tildeAccess](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/tildeAccess#). For those not using browser, url is https://trac.nci.org.au/trac/access/wiki/tildeAccess** | |
 | |ACTION | **Address case by case as ~access is being setup.** |
 |. |
 
@@ -91,13 +91,13 @@ This table contains the main current items relevant to the working group.  Issue
 | **17** | Re-compile/build UM 7.5/7.6 Executables for APS1 - Global, Regional, Access-C ...| Documentation of build procedure, UI job id, wiki page of build or similar to UKMO Parallel suite page.  **Sample of build documention to be created for discussion.** EXAMPLE FOR REF, see [UKMO ParallelSuites documentation on collab wiki.](http://collab.metoffice.gov.uk/twiki/bin/view/Support/ParallelSuites) | Ilia, Xiao, azs, **Wenming, Martin** |
 | --- | --- | --- | --- |
 
-| **--17a** | ACCESS-G  | VN7.6 (PS2**5**) **[access/AccessGBuild](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessGBuild#)** | Ilia, Xiao, azs |
+| **--17a** | ACCESS-G  | VN7.6 (PS2**5**) **[AccessGBuild](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessGBuild#)** | Ilia, Xiao, azs |
 | --- | --- | --- | --- |
 
 | **--17b** | ACCESS-R/R12  | VN7.6 (PS2**5**)  | Ilia, Xiao, azs |
 | --- | --- | --- | --- |
 
-| **--17c** | ACCESS-C  | Wenming & azs trying out build job from vn7.6, PS2**5** UK4. UKMO qazga, Xiao's xbdec. **[access/AccessCBuild](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessCBuild#)**  | Wenming, Ilia, Xiao, azs |
+| **--17c** | ACCESS-C  | Wenming & azs trying out build job from vn7.6, PS2**5** UK4. UKMO qazga, Xiao's xbdec. **[AccessCBuild](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessCBuild#)**  | Wenming, Ilia, Xiao, azs |
 | --- | --- | --- | --- |
 
 | **--17d** | ACCESS-TC  | VN7.6 (PS2**5**)  | Ilia, Xiao, azs |
@@ -114,7 +114,7 @@ This table contains the main current items relevant to the working group.  Issue
 
 | **--17h** | SURF | Compile/build of SURF not done through UI| Ilia, Xiao |
 | --- | --- | --- | --- |
-| |ACTION | ** Detailed documentation for each build should be available on wiki.Separate page set up for discussion on [access/APS_ConfigurationManagement](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/APS_ConfigurationManagement#)** |
+| |ACTION | ** Detailed documentation for each build should be available on wiki.Separate page set up for discussion on [APS_ConfigurationManagement](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/APS_ConfigurationManagement#)** |
 |. |
 
 | **--17i** | **Martin's Worm** | Diff plots, ensemble plots etc will be useful for verification | Martin |
