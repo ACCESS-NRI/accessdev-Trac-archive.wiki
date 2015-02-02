@@ -1,1 +1,1 @@
-Superseded by wiki:access/ACCESSRepository
+Superseded by wiki:ACCESSRepository
