@@ -10,7 +10,7 @@
 
 
 # OPS DOCUMENTATION
- * [OPS26.1 Build Procedure](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/OPS26.1_BuildProcedure#)
+ * [OPS26.1 Build Procedure](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/OPS26.1_BuildProcedure#)
 
 
 
@@ -35,11 +35,11 @@
 
 
 ## OLD LINKS -- MISC DOCUMENTATION (Copied from Porting to Ngamai page)
- * [Tilde ACCESS](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/tildeAccess#)
- * [MARS report - Robin, 29/08/2013](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_MARSreport#)
- * [Apps locations - Robin, 04/09/2013](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/NewSun_Apps#)
+ * [Tilde ACCESS](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/tildeAccess#)
+ * [MARS report - Robin, 29/08/2013](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_MARSreport#)
+ * [Apps locations - Robin, 04/09/2013](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_Apps#)
  * Bureau Project porting documentation  S:\Head Office\Shared\NMOC\Ngamai Porting Project  (BoM Internal only)
- * [ RMS differences from a set of APS1 G runs](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/APS1G_rmsdifferences#)
+ * [ RMS differences from a set of APS1 G runs](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/APS1G_rmsdifferences#)
  * /apps documentation  http://nmoc-svnop.bom.gov.au:8080/ (NMOC Wiki - BoM Internal only)
  * NMOC wiki pages on SVN repository and the new SMS being used on Ngamai -- http://wiki.bom.gov.au/foswiki/NMOC/SoftwareSystems/NgamaiPortIntro (Bom Internal only)
 
