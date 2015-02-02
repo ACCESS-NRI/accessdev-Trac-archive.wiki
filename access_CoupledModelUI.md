@@ -10,7 +10,7 @@ One of the main aims of WP1 is to develop a new UI and experiment configuration 
 
 ### Approach
 
-The UM is moving to using ROSE/cylc for model configuration and control ([local documentation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/rose#)) and the UMUI will eventually become redundant. For this reason we have chose to use ROSE for the new UI along with the rosie database for storing the experiment configuration. For ACCESS 1.0 and 1.3 the atmospheric model configuration will still be edited by the existing UMUI. However the UMUI will be modified so that the basis files can be stored in the rosie DB along with the rest of the configuration rather than in the existing UMUI DB. 
+The UM is moving to using ROSE/cylc for model configuration and control ([local documentation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/rose#)) and the UMUI will eventually become redundant. For this reason we have chose to use ROSE for the new UI along with the rosie database for storing the experiment configuration. For ACCESS 1.0 and 1.3 the atmospheric model configuration will still be edited by the existing UMUI. However the UMUI will be modified so that the basis files can be stored in the rosie DB along with the rest of the configuration rather than in the existing UMUI DB. 
 
 We expect that for ACCESS 2 the whole model configuration will use the ROSE UI.
 
