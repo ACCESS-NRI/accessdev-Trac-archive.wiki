@@ -1,31 +1,72 @@
+----
+```
+#!html
+<h3 style="text-align: center; color: blue"> NECTAR Climate and Weather Science Laboratory</h3>
+<h3 style="text-align: center; color: blue"> Work Package 1</h2>
+<h3 style="text-align: center; color: blue"> ACCESS Simulation and Modelling</h3>
+<h3 style="text-align: center; color: darkgreen"> ACCESS Model Experiment Library</h3>
+<h4 style="text-align: center; color: black">ACCESS Global model standard experiment access_g-vn8.2_25km</h4>
+<h4 style="text-align: center; color: black">Running the model</h4>
+```
+----
+[[PageOutline]]
+
+
+
+
+
+
 ## Rose/Cylc environment
+The global model run described here runs under the **Rose/Cylc** framework on NCI machines **accessdev** and **Raijin**. 
 
-ACCESS-G is a Global NWP model that runs under the Rose/Cylc framework on NCI machines accessdev and Raijin. Users
 
-must have an account with NCI and belong to the access group to be able use Rose for running ACCESS or the UM on Accessdev. 
 
+Users must have an account with NCI and belong to the **access** group in order to be able to use **accessdev** and have the necessary permissions to access required files on **raijin**. Users must also belong to a project group that have the required CPU and disk allocations.
+
+
+
+Since the model run suite operate in client-server mode between two computer system, necessary ssh setup is required to allow **raijin** and **accessdev** to communicate between each other and within themselves.
 If you are a new user of Rose and Cylc the following wiki pages have information about setting up ssh keys and and how to use Rose.
 
-[ssh Guide for accessdev](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/sshUserGuide#)
+[ssh Guide for accessdev](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/sshUserGuide#)
 
-[Guide to Rose on AccessDev](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/RunningRoseAcessdev#)
+[Guide to Rose on accessdev](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/RunningRoseAcessdev#)
+
+
+
+Once the pre-requisites are in place, the actual steps in trying out a test run are very straightforward.
+
+
+
 
 
 ## Running ACCESS-G
 
-Specifally to run ACCESS-G, on accessdev type;
+Specifically to run this UM global model configuration on accessdev, type:
 
-  `rosie checkout au-aa087`
+```
+rosie checkout au-aa087
+```
 
-This will checkout the suite on accessdev into your local directory $HOME/roses/au-aa087. Modify the file ~/roses/au-aa087/rose-suite.conf to set email address and NCI project.
+This will checkout the suite on accessdev into your local directory $HOME/roses/au-aa087. 
+
+
+
+Modify the file **~/roses/au-aa087/rose-suite.conf** to set **email address** and **NCI project**.
 
 To run the suite, type
 
-  `rose suite-run -C ~/roses/au-aa087` 
+```
+rose suite-run -C ~/roses/au-aa087
+``` 
 
 or within $HOME/roses/au-aa087
 
- `rose suite-run `
+```
+rose suite-run
+```
+
+
 
 ## Specify Running Dates
 
@@ -38,6 +79,36 @@ because the test case only has data for 201403 and 201405 under /projects/access
 Please update those two variables for different test cases. `initial cycle time` and `final cycle time` do not need to be same but 
 
 `final cycle time` should not be earlier than `initial cycle time`.
+
+
+
+----
+## gcylc graph display
+
+
+Below is an example screenshot of gcylc graphical display of tasks and their inter-dependencies. Two cycles of the suite are shown below.
+
+
+
+Note: While it is common for users to connect to accessdev using a graphic capable xterms, cylc can work quite well without graphical displays.
+
+
+
+![aa087_graph.png](/access/access_g_vn8.2_25km_run/aa087_graph.png)
+
+
+----
+[---> Forward to model suite 'detail' page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access_g_vn8.2_25km_detail#)
+
+[<-- Back to Research UM vn8.2 25km Global Model Start Page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/re_access_g_vn8.2_25km#)
+
+[ <-- Back to ACCESS Model Experiment Library](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessModelExperimentLibrary#)
+
+[WikiStart <--- Back to Main ACCESS page ] 
+
+----
+
+
 
 
 # Attachments
