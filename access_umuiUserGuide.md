@@ -7,7 +7,7 @@ The UMUI is the UM graphical interface, used for setting up UM version 7 and 8 j
 
 The UMUI requires passwordless connection to the UM code repository and to the supercomputer.
 
-Passwordless access to the supercomputer is only available using a passphrase-protected `ssh-agent` set up on your local computer. Instructions for setting this up are available in the [SSH user guide](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/sshUserGuide#).
+Passwordless access to the supercomputer is only available using a passphrase-protected `ssh-agent` set up on your local computer. Instructions for setting this up are available in the [SSH user guide](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/sshUserGuide#).
 
 Verify that you don't need a password to connect to Raijin and the UM code repository:
 ```
