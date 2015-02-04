@@ -168,3 +168,7 @@ Rotated grid calculations
 **um_grid_flip.py** Flip an ancillary file grid to run S-N (very old ones were the other way around).
 
 **change_endianness.py** Change a file from big_endian to little_endian
+
+# Other utilities
+
+The NCAR CMS PP file utilities http://cms.ncas.ac.uk/wiki/ToolsAndUtilities/PpFileTools are installed as module ncar-utils.
