@@ -10,6 +10,8 @@ It allows researchers to:
  - Share model code & configuration
  - Submit and view running jobs on Raijin, NCI's HPC system
 
+# [ACCESS Wiki](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
+
 ## First Steps
 
 Since you can see this page you've already got an account at NCI. To log onto the *accessdev* server (accessdev.nci.org.au) you'll also need to register as an ACCESS user, which you can do by emailing [mailto:access_help@nf.nci.org.au access_help@nf.nci.org.au]. Registering allows you to log on to *accessdev* as well as access the model code repositories at [https://access-svn.nci.org.au/trac/](https://access-svn.nci.org.au/trac/).
