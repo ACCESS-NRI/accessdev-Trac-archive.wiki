@@ -12,7 +12,7 @@ It allows researchers to:
 
 [{
 #!html
-<h1 style="color: blue"><a href="access">ACCESS Wiki</a></h1>
+<h1 style="color: blue"><a href="/trac/wiki/access">ACCESS Wiki</a></h1>
 ```
 
 ## First Steps
