@@ -10,7 +10,10 @@ It allows researchers to:
  - Share model code & configuration
  - Submit and view running jobs on Raijin, NCI's HPC system
 
-# [ACCESS Wiki](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
+[{
+#!html
+<h1 style="color: blue"><a href="access">ACCESS Wiki</a></h1>
+```
 
 ## First Steps
 
@@ -60,7 +63,7 @@ https://trac.nci.org.au/trac/access/wiki/AccessUserBulletins
 
 *accessdev* was developed as part of the NeCTAR [CWSlab](http://www.nectar.org.au/climate-and-weather-science-laboratory) project by BoM, CSIRO, ARCCSS CMS and NCI
 
-[{
+```
 #!html
 <center>
 <a href="http://cawcr.gov.au"><img src="http://www.cawcr.gov.au/image/banner2.jpg" alt="CAWCR Logo" height=50></a><br/>
