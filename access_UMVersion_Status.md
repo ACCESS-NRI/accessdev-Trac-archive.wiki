@@ -3,6 +3,23 @@
 ** *Newest at the top* **
 
 
+## ps34
+[AsriSulaiman 9/2/2015] 
+
+Testing the "build" and "run" jobs with Global N768L70 EndGame settings from UKMO's PS34 suite (http://collab.metoffice.gov.uk/twiki/bin/view/Support/ParallelSuite34)
+
+
+* UKMO PS34 N768L70 Endgame setups are based on UM8.5
+* Both UMUI and rose suite are available.
+ * For start, UMUI jobs will be tried first.
+* Details of this test will be documented in this page: [Access PS34 Test](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessPS34Test#)
+
+
+
+
+
+
+
 
 ## vn10.0
 [MartinDix 3/2/15]
