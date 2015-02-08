@@ -24,6 +24,8 @@ The AMIP run configuration is basically the same as for access1.0 and 1.3.
 
 The job uses a script insert to run `~access/AMEL/access1.4/cable_init.sh` which copies the standard CABLE namelist file `cable.nml` to the run directory.
 
+The UMUI job is set to run on 3 month chunks. These take about 6o minutes walltime on 64 processors.
+
 ## Atmospheric model parameters
 
 Atmospheric model parameters are mainly the same as in the access1.3 AMIP configuration.
