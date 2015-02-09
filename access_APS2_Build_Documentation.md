@@ -49,18 +49,36 @@ For example, source code for APS2-G (vn8.2-n512) will be at
 
 
 ## Build Documentation for APS2 Global Executable
-   * Include test run script
-   * Add to ~access/nwpdir/share/APS/scripts/build_scripts
+
+The executable is built using ~access/nwpdir/share/APS/scripts/build_scripts/build_n512_8.2.ksh build script based on ~access/nwpdir/share/APS/scripts/build_scripts/build_um.ksh. 
+
+Usage: build_n512_8.2.ksh <build_dir> 
+
+where build_dir – directory in which the build will be produced.
+
+The corresponding testing job is /access/nwpdir/share/APS/scripts/run_jobs/R_aps2_n512
+and instructions on how to run this job are provided in a README file located in the same as the job directory /access/nwpdir/share/APS/scripts/run_jobs. 
 
 
 ## Build Documentation for APS2 Regional Executable
-   * Include test run script
-   * Add to ~access/nwpdir/share/APS/scripts/build_scripts
+The executable is built using ~access/nwpdir/share/APS/scripts/build_scripts/build_r12_8.4.ksh build script based on ~access/nwpdir/share/APS/scripts/build_scripts/build_um.ksh. 
+
+Usage: build_r12_8.4.ksh <build_dir> 
+
+where build_dir – directory in which the build will be produced.
+
+The corresponding testing job is /access/nwpdir/share/APS/scripts/run_jobs/R_aps2_r12
+and instructions on how to run this job are provided in a README file located in the same as the job directory /access/nwpdir/share/APS/scripts/run_jobs. 
 
 
 ## Build Documentation for APS2 ACCESS-C executable
-   * Include test run script
-   * Add to ~access/nwpdir/share/APS/scripts/build_scripts
+The executable is built using ~access/nwpdir/share/APS/scripts/build_scripts/ build_c1.5_8.2.ksh build script based on ~access/nwpdir/share/APS/scripts/build_scripts/build_um.ksh. 
+
+Usage: build_c1.5_8.2.ksh <build_dir> 
+
+where build_dir – directory in which the build will be produced.
+
+The corresponding testing job is /access/nwpdir/share/APS/scripts/run_jobs/R_aps2_vt for the Vic-Tas domain and the instructions on how to run this job are provided in a README file located in the same as the job directory /access/nwpdir/share/APS/scripts/run_jobs. 
 
 
 ## Build Documentation for APS2 ODB executables
