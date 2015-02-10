@@ -27,7 +27,7 @@ As at the end of May 2014, this library is being made available to the broad ACC
 
 ## Climate experiment configurations
 
- * [ACCESS 1.0 and 1.3 AMIP configurations](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESS_AMIP_testcases_jhan#) (MartinDix)
+ * [ACCESS 1.0 and 1.3 AMIP configurations](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESS_AMIP_testcases#) (MartinDix)
  * [ACCESS 1.0 coupled model](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESS1.0_raijin#) (MartinDix)
  * [ACCESS 1.0 coupled model under Rose](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESS1.0_rose#) (IanCampbell & MartinDix)
  * [ACCESS 1.4 coupled model](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESS1.4#) (Hailin Yan, Dave Bi and Martin Dix)
