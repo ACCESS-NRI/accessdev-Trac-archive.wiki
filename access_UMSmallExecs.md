@@ -21,3 +21,12 @@ MACHINE_CONFIG  = linux-openmpi-nci-raijin
 ```
 
 Build runs in `/short/$PROJECT/$USER/REVISION/normal/exec_build` on raijin, where REVISION is the revision number given as a command option with log files in `/short/$PROJECT/$USER/UM_Install_files/NCI/Logfiles/REVISION`.
+
+To build the serial reconfiguration executable, change `Configs/Linux-nci` to load the gcom serial module rather than the standard one, i.e.
+```
+module load gcom/4.4_serial
+```
+and run
+```
+ ./UmBuildSmllExecs -f Configs/Linux-nci -r fcm:um_br/dev/vn8.2/access_config -v [6792] --envver 8.2 -e qxreconf_serial64
+```
