@@ -4,7 +4,7 @@
 
 ## Overview
 
-The UM Consortium Technical Infrastructure Project is a collaborative project involving the core and associate UM Consortium members.  Project documentation is available on the [Technical Infrastructure TRAC wiki](http://collab.metoffice.gov.uk/trac/TI) ([registration required](http://collab.metoffice.gov.uk)), in particular, in the [Advisory Group](http://collab.metoffice.gov.uk/trac/TI/wiki/TIAG) sub-page.  The project [vision statement](http://collab.metoffice.gov.uk/trac/TI/wiki/TIAG/ProgrammeVisionStatement) therein gives the context, purpose, scope and goals of the project.
+The UM Consortium Technical Infrastructure Project is a collaborative project involving the core and associate UM Consortium members.  Project documentation is available on the [Technical Infrastructure TRAC wiki](http://code.metoffice.gov.uk/trac/TI) ([registration required](http://code.metoffice.gov.uk)), in particular, in the [Advisory Group](http://code.metoffice.gov.uk/trac/TI/wiki/TIAG) sub-page.  The project [vision statement](http://code.metoffice.gov.uk/trac/TI/wiki/TIAG/ProgrammeVisionStatement) therein gives the context, purpose, scope and goals of the project.
 
 Participation of core members (UK Met Office, CAWCR, KMA, and NCMRWF) is part of the UM Licence Agreement.  Under the terms of the UM Licence Agreement, the UM core partners have each agreed to 4 Full Time Equivalent (FTE) staff commitment to this programme.  In the ACCESS case, CAWCR is the core partner, the commitment is 2 FTEs each for BoM and CSIRO.  The ARCCSS is not required to have a formal resource commitment to the partnership, but they are also involved in the project as UM associate members.
 
@@ -71,6 +71,6 @@ Plan to move access_wiki to accessdev, which will provide greater flexibility in
 
 ## Links
 
- * [UM Consortium Technical Infrastructure Trac wiki main page](http://collab.metoffice.gov.uk/trac/TI)
+ * [UM Consortium Technical Infrastructure Trac wiki main page](http://code.metoffice.gov.uk/trac/TI)
 
  * Back to [ACCESS wiki main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Home#)
