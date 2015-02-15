@@ -8,11 +8,6 @@
 ```
 ----
 [[PageOutline]]
-
-
-
-
-
 # UKMO Documentation on Parallel Suite 34 (PS34)
  
  * This is published on collab wiki with this url: ​http://collab.metoffice.gov.uk/twiki/bin/view/Support/ParallelSuite34
@@ -32,9 +27,53 @@
 
  * In finalising my local ps34 branch, the following also requires consideration
    * !https://access-svn.nci.org.au/svn/um/branches/dev/vn8.5/local_changes
-     * 
-   * !https://access-svn.nci.org.au/svn/um/branches/dev/vn8.5/metoffice_patches
+   * !https://access-svn.nci.org.au/svn/um/branches/dev/vn8.5/metoffice_patches 
 
+ * List of changes in ...vn8.5/local_changes compared to trunk@vn8.5
+   ```
+
+Modified files (14):
+    fcm-make/meto-x86-ifort/inc/um-atmos.cfg
+    fcm-make/meto-x86-ifort/inc/x86-ifort-mpich.cfg
+    src/script/control/qsatmos      src/script/control/make_parexe.pl
+    src/script/control/qsresubmit   src/script/control/qsoasissetup
+
+    src/atmosphere/dynamics_advection/set_halos.F90
+    src/atmosphere/convection/shallow_conv-shconv5a.F90
+    src/atmosphere/convection/deep_conv-dpconv5a.F90
+
+    src/configs/machines/linux-ifort-nci/ext_libs/gcom_mpp.cfg
+    src/configs/machines/linux-ifort-nci/ext_libs/netcdf.cfg    
+    src/configs/machines/linux-ifort-nci/ext_libs/gcom_serial.cfg
+    src/configs/machines/linux-ifort-nci/ext_libs/drhook.cfg    
+    src/configs/machines/linux-ifort-nci/machine.cfg
+
+New files: 11
+    fcm-make/linux-ifort-nci/inc/um-scm.cfg      
+    fcm-make/linux-ifort-nci/inc/um-atmos.cfg
+    fcm-make/linux-ifort-nci/inc/ifort-nci.cfg   
+    fcm-make/linux-ifort-nci/inc/um-utils.cfg
+    fcm-make/linux-ifort-nci/um-scm-debug.cfg    
+    fcm-make/linux-ifort-nci/um-atmos-debug.cfg
+    fcm-make/linux-ifort-nci/um-utils-safe.cfg
+    fcm-make/linux-ifort-nci/um-scm-safe.cfg
+    fcm-make/linux-ifort-nci/um-atmos-safe.cfg   
+    fcm-make/linux-ifort-nci/um-scm-high.cfg
+    fcm-make/linux-ifort-nci/um-atmos-high.cfg
+
+
+    ```
+   * Merge local changes to my working copy of !https://access-svn.nci.org.au/svn/um/branches/dev/axs599/um8.5_ps34 and commit it.
+   ```
+    cd /g/sc/data/azs/ps34/um8.5_ps34
+    svn merge  https://access-svn.nci.org.au/svn/um/branches/dev/vn8.5/local_changes
+    svn commit
+   ```
+   * Inspect !https://access-svn.nci.org.au/svn/um/branches/dev/vn8.5/metoffice_patches
+    * This branch contains 2 modified sources
+     * src/script/control/qsoasissetup 
+     * src/atmosphere/dynamics_advection/set_halos.F90
+    * Both already in "local_changes"
 
 ###   azs's local jules ps34 branch
 
