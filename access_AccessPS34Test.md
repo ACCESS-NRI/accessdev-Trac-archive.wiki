@@ -81,8 +81,166 @@ New files: 11
    * Create branch from trunk (tagged at vn8.5) and apply patch. URL=!https://access-svn.nci.org.au/svn/jules/branches/dev/axs599/jules8.5b_ps34
 
 
+### Build job
+ * Upload UKMO basis_dljub into vajda in accessdev's UMUI
+ 
+ * Apply local customisations:
+ ```
+----------------------------------------------------------------------------------------------------------------
+Job 1: Accessdev-vajd.a		 "ps34_Build_and_forecast_job (from basis_dljub)"
+Job 2: Accessdev-vajd.x		 "ps34_Build_and_forecast_job (from basis_dljub) Orig"
+Date: 20150216			 LONG COMPARISON
+----------------------------------------------------------------------------------------------------------------
+	
+00007:		Entry box: Mail-id for notification of end-of-run
+00008:		   Job vajd.a: Entry is set to 'axs599@accessdev.nci.org.au'
+00009:		   Job vajd.x: Entry is set to 'nomail'
+00010:		
+00012:		Entry box: Specify alternative name
+00013:		   Job vajd.a: Entry is set to 'vajd'
+00014:		   Job vajd.x: Entry is set to 'umgl'
+00015:	
+00017:		Entry box: Target Machine user-id:
+00018:		   Job vajd.a: Entry is set to '$USER'
+00019:		   Job vajd.x: Entry is set to 'frpe'
+	    
+00026:	
+00027:		Check box: Change machine config file ($UM_MACHINE)
+00028:		   Job vajd.a: Entry is set to 'ON'
+00029:		   Job vajd.x: Entry is set to 'OFF'
+00030:	
+00031:	
+00032:		Check box: Change target machine name ($TARGET_MC)
+00033:		   Job vajd.a: Entry is set to 'ON'
+00034:		   Job vajd.x: Entry is set to 'OFF'
+00035:	
+00036:	
+00037:		Entry box: Repository directory containing FCM machine.cfg file
+00038:		   Job vajd.a: Entry is set to 'linux-ifort-nci'
+00039:		   Job vajd.x: Entry is inactive
+00040:	
+00041:	
+00042:		Entry box: Host name
+00043:		   Job vajd.a: Entry is set to 'raijin.nci.org.au'
+00044:		   Job vajd.x: Entry is set to 'hpc2e'
+00045:	
+00046:	
+00047:		Radio button: Define submission method
+00048:		   Job vajd.a: Entry is set to 'PBS Pro (Raijin)'
+00049:		   Job vajd.x: Entry is set to 'LoadLeveler'
+00050:	
+00051:	
+00052:		Entry box: Target machine name
+00053:		   Job vajd.a: Entry is set to 'linux'
+00054:		   Job vajd.x: Entry is inactive
 
+00062:		Entry box: DATAM            : Define the directory for written output with time-stamped names
+00063:		   Job vajd.a: Entry is set to '/short/$PROJECT/$USER/85/$RUNID'
+00064:		   Job vajd.x: Entry is set to '$DATADIR/$RUNID'
+00065:	
+00066:	
+00067:		Entry box: DATAW            : Define the directory for other output file
+00068:		   Job vajd.a: Entry is set to '/short/$PROJECT/$USER/85/$RUNID'
+00069:		   Job vajd.x: Entry is set to '$DATADIR/$RUNID'
 
+00077:		Differences in Table Hand edits
+00078:	 	1,10c1,10
+00079:		<  /g/data1/dp9/axs599/ps34/hand_edits/GL_HANDEDITS_8.5_stashc_DUSTPS32 Y
+00080:		<  /g/data1/dp9/axs599/ps34/hand_edits/GL_HANDEDITS_8.5_foamblk Y
+00081:		<  /g/data1/dp9/axs599/ps34/hand_edits/GL_HANDEDITS_8.5_SMNSout_7p5minTS Y
+00082:		<  /g/data1/dp9/axs599/ps34/hand_edits/vn8.5_p2t_weight_fix.pl Y
+00083:		<  /g/data1/dp9/axs599/ps34/hand_edits/vn8.5_eta_s_0.5.pl Y
+00084:		<  /g/data1/dp9/axs599/ps34/hand_edits/vn8.5_sc_1361.pl Y
+00085:		<  /g/data1/dp9/axs599/ps34/hand_edits/vn8.5_filter_cloud_tau0.01 Y
+00086:		<  /g/data1/dp9/axs599/ps34/hand_edits/vn8.5_srf_agg.ed Y
+00087:		<  /g/data1/dp9/axs599/ps34/hand_edits/vn8.5_emis_ssi_full.pl Y
+00088:		<  /g/data1/dp9/axs599/ps34/hand_edits/vn8.5_EG_package_hack.ed Y
+00089:		---
+00090:		>  ~gmdd/um/handedits/vn8.5/GL_HANDEDITS_8.5_stashc_DUSTPS32 Y
+00091:		>  ~gmdd/um/handedits/vn8.5/GL_HANDEDITS_8.5_foamblk Y
+00092:		>  ~gmdd/um/handedits/vn8.5/GL_HANDEDITS_8.5_SMNSout_7p5minTS Y
+00093:		>  ~gmdd/um/handedits/vn8.5/vn8.5_p2t_weight_fix.pl Y
+00094:		>  ~gmdd/um/handedits/vn8.5/vn8.5_eta_s_0.5.pl Y
+00095:		>  ~gmdd/um/handedits/vn8.5/vn8.5_sc_1361.pl Y
+00096:		>  ~gmdd/um/handedits/vn8.5/vn8.5_filter_cloud_tau0.01 Y
+00097:		>  ~gmdd/um/handedits/vn8.5/vn8.5_srf_agg.ed Y
+00098:		>  ~gmdd/um/handedits/vn8.5/vn8.5_emis_ssi_full.pl Y
+00099:		>  ~gmdd/um/handedits/vn8.5/vn8.5_EG_package_hack.ed Y
+
+00108:		Entry box: Local machine root extract directory (UM_OUTDIR)
+00109:		   Job vajd.a: Entry is set to '$HOME/UM_OUTDIR'
+00110:		   Job vajd.x: Entry is set to '$HOME/um_extracts'
+00111:	
+00112:	
+00113:		Entry box: Target machine root extract directory (UM_ROUTDIR)
+00114:		   Job vajd.a: Entry is set to '/short/$PROJECT/$USER/UM_ROUTDIR'
+00115:		   Job vajd.x: Entry is set to '/data/nwp/nm'
+
+00123:		Entry box: Specify revision number or keyword of code base to use
+00124:		   Job vajd.a: Entry is set to 'HEAD'
+00125:		   Job vajd.x: Entry is inactive
+00126:	
+00127:	
+00128:		Check box: Use precompiled build
+00129:		   Job vajd.a: Entry is set to 'OFF'
+00130:		   Job vajd.x: Entry is set to 'ON'
+00131:	
+00132:	
+00133:		Check box: Include modifications from branches
+00134:		   Job vajd.a: Entry is set to 'OFF'
+00135:		   Job vajd.x: Entry is set to 'ON'
+00136:	
+00137:	
+00138:		Check box: Use different version of the UM code base from the default for this UMUI version
+00139:		   Job vajd.a: Entry is set to 'ON'
+00140:		   Job vajd.x: Entry is set to 'OFF'
+00141:	
+00142:	
+00143:		Entry box: The Subversion URL (UM_SVN_URL)
+00144:		   Job vajd.a: Entry is set to 'https://access-svn.nci.org.au/svn/um/branches/dev/axs599/um8.5_ps34'
+00145:		   Job vajd.x: Entry is set to 'fcm:um-tr'
+
+00153:		Entry box: Specify revision number or keyword of JULES code base
+00154:		   Job vajd.a: Entry is set to 'HEAD'
+00155:		   Job vajd.x: Entry is set to 'um8.5'
+00156:	
+00157:	
+00158:		Entry box: The Subversion URL (JULES_SVN_URL)
+00159:		   Job vajd.a: Entry is set to 'https://access-svn.nci.org.au/svn/jules/branches/dev/axs599/jules8.5b_ps34'
+00160:		   Job vajd.x: Entry is set to 'fcm:jules-tr'
+00161:	
+00162:	
+00163:		Check box: Include modifications from branches
+00164:		   Job vajd.a: Entry is set to 'OFF'
+00165:		   Job vajd.x: Entry is set to 'ON'
+
+00173:		Entry box: Filename for the Model executable
+00174:		   Job vajd.a: Entry is set to '${RUNID}_um-atmos.exe'
+00175:		   Job vajd.x: Entry is set to 'um-atmos.exe'
+00176:	
+00177:	
+00178:		Entry box: Filename for the Reconfiguration executable
+00179:		   Job vajd.a: Entry is set to '${RUNID}_um-recon.exe'
+00180:		   Job vajd.x: Entry is set to 'um-recon.exe'
+
+00188:		Check box: Including the following list of user file overrides
+00189:		   Job vajd.a: Entry is set to 'OFF'
+00190:		   Job vajd.x: Entry is set to 'ON'
+
+00199:		Differences in Table Specify the STASHmaster files
+00200:	 	1,4c1,4
+00201:		<  /g/data1/dp9/axs599/ps34/user_stashmaster/st_0_246
+00202:		<  /g/data1/dp9/axs599/ps34/user_stashmaster/tca_up_to_6km
+00203:		<  /g/data1/dp9/axs599/ps34/user_stashmaster/STASHmaster_thermal
+00204:		<  /g/data1/dp9/axs599/ps34/user_stashmaster/eg_test_stmaster
+00205:		---
+00206:		>  ~gmdd/um/userstash/vn8.5/st_0_246
+00207:		>  ~gmdd/um/userstash/vn8.5/tca_up_to_6km
+00208:		>  ~gmdd/um/userstash/vn8.5/STASHmaster_thermal
+00209:		>  ~gmdd/um/userstash/vn8.5/eg_test_stmaster
+00210:		
+
+   ```
 
 
 # Run Job
