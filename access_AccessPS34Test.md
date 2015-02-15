@@ -242,6 +242,17 @@ Date: 20150216			 LONG COMPARISON
 
    ```
 
+ * On "Submit" qsub command not found
+ ```
+Submitting umui_runs/vajda-047163645/stage_1_submit via 'qsub' on raijin.nci.org.au
+/bin/bash: qsub: command not found
+MAIN_SCR: Submit failed
+```
+  * Try adding "module load pbs" in .profile
+  * For now work-around by manually qsubbing on raijin
+  * Investigate if UMUIX setup on accessdev can be updated
+
+
 
 # Run Job
 
