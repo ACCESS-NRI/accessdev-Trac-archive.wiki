@@ -20,9 +20,9 @@
    * Rose 10-2014 installation on `accesdev` (**Action: Xiao, Arn**).
    * Testing the new `Rose/Cylc` installation on `accessdev`: Wenming could not submit job to `raijin` from `accessdevtest`; 
 
-     Martin tested few suites without any problems. The instakllation will roll over to `accessdev`. 
+     Martin tested few suites without any problems. The installation will roll over to `accessdev`. 
 
-     wiki to illustrate how to use `Cylc5/6`
+     wiki to illustrate how to choose `Cylc5/6`
    * Rosebud default value for the content display (Jin & Wenming)
 
 
