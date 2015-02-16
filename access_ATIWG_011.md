@@ -2,13 +2,14 @@
 
 # Meeting Notes: ACCESS Technical Infrastructure Working Group
 
-**MON 01-Dec-2014 9NORTH**
+**MON 03-Feb-2015 6CONF2**
 
-**Attendees**: Michael Naughton, Martin Dix, Yi Xiao, Peter Steinle, Chris Tingwell, Asri Sulaiman, Scott Wales, Fabrizio Baordo, Imtiaz Dharssi, Guo Liu, Ng Say Teong, Wenming Lu
+**Attendees**: Michael Naughton, Martin Dix, Peter Steinle, Chris Tingwell, Scott Wales, Fabrizio Baordo, Paul Gregory, Jim Fraser, Jin Lee, Wenming Lu
 
-**Video**: None
+**Video**: 
 
-**Apologies**: Robin Bowen
+**Apologies**: 
+
 
 ## 1. Rose and Cylc
 
