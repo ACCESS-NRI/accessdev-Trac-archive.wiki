@@ -31,12 +31,6 @@
 
 ### Suite design & Executables Working Groups
    * No updates; Xiao to report in the next meeting
-   * These are separate groups to handle those issues; only report to this meeting with no deep discussion.
-   * Xiao is in charge of the APS Suite Design Working Group.
-   * Asri & Xiao are in charge of the APS Exectuables Working Group.
-   * Currently focussing on passing APS2 suites to BNOC.
-   * Subject to further discussion, longer term scope may include climate suites, research suites, common working practice etc.
-   * Non-NWP aspects currently covered by TIWG (i.e. this group)
 
 ## 2. UM
 
