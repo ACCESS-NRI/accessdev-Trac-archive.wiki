@@ -14,12 +14,13 @@
 ## 1. Rose and Cylc
 
 ### `Rose/Cylc` upgrades
-   * Cylc6 installed on `accessdev` (Martin).
-   * Rose 10-2014 installed on `accessdev` (Martin).
+   * Cylc6 installation on `accessdev` (Martin).
+   * Rose 10-2014 installation on `accessdev` (Martin).
    * Cylc6 installed on `twister` (Xiao).
-   * Rose 10-2014 yet to be installed on `accesdev` by Arnold (**Action: Xiao**).
-   * Scott to check puppet side on `accessdev` (**Action: Scott**).
-   * Xiao & Wenming test the new Rose/Cylc installation on `accessdev` (**Action: Xiao & Wenming**).
+   * Rose 10-2014 installation on `accesdev` (**Action: Xiao, Arn**).
+   * Testing the new Rose/Cylc installation on `accessdev`: Wenming could not submit job to `raijin` from `accessdevtest`; 
+     Martin tested few suites without any problems. The instakllation will roll over to `accessdev`.
+
 
 ### BoM Rosebush web server
  * No update.  To follow up with Arnold (**Action: Xiao & Robin**).
