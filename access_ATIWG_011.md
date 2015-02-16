@@ -70,30 +70,28 @@
 
 ## 4. Training and Documentation
 
-### Hilary Oliver BoM visit
- * Hilary has produced [attachment:HilaryOliver-TripReport-BoM-Oct2014-Final.docx report] on his BoM visit (Mike).
+### Next `Rose/Cylc` Training Workshop
+   * Next Rose/Cylc Training Workshop is re-scheduled in Oct 2015.  
 
-### Next Rose/Cylc Training Workshop
- * Next Rose/Cylc Training Workshop is planned to be in Mar 2015, aligned with next ACCESS Model Evaluation Workshop (Mike).  
- * Aiming to set up standard ACCESS Training Course for this.
 
 ### Access Bulletin
- * This is needed! (Robin).
- * Shared repository, CWSLab, etc. would be good to notify users about (Martin). 
+   * Shared repository, CWSLab, etc. would be good to notify users about (Martin). 
 
 ## 5. Other Issues
 
-### BoM HPC Tender
- * Tender has closed; evaluation is in progress (Robin).
+### NeCTAR2
+   * N512, APS2 City etc into CWSLab.
 
-### NeCTAR CWSLab
- * NeCTAR CWSLab project is wrapping up by end of 2014. Likely extension to "NeCTAR 2" project for 1H2015 (Martin, Mike).
+### Collabration with Met Office
+
+### Shared Dataset
+
 
 ## 6. Next Meeting
 
- * Tuesday 3 Feb 2015, 9E Conference Room.
+   * Tuesday 10 Mar 2015, 6CONF1 Conference Room.
 
 ## 7. Links
 
- * Back to [ACCESS Technical Infrastructure Working Group main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessTechnicalInfrastructureWorking#)
+   * Back to [ACCESS Technical Infrastructure Working Group main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessTechnicalInfrastructureWorking#)
   
