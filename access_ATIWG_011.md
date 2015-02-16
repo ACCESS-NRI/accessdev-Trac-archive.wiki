@@ -32,6 +32,8 @@
 ### Suite design & Executables Working Groups
    * No updates; Xiao to report in the next meeting
 
+
+
 ## 2. UM
 
 ### UM shared repository
@@ -42,6 +44,8 @@
    * prebuild (Martin?).
    * Coupled model bilding to be done.
    * Removing UM non-sensible warning messages (Mike & Ilia, 2016?)
+
+
 
 ## 3. NCI
 
@@ -63,6 +67,8 @@
 ### RDSI 
    * /g/data/rr4 data accessible from MARS-like utility? (Tan)
 
+
+
 ## 4. Training and Documentation
 
 ### Next `Rose/Cylc` Training Workshop
@@ -71,6 +77,8 @@
 
 ### Access Bulletin
    * Shared repository, CWSLab, etc. would be good to notify users about (Martin). 
+
+
 
 ## 5. Other Issues
 
