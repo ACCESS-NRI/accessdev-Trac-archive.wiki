@@ -52,21 +52,18 @@
 ## 3. NCI
 
 ### Switch off `accesscollab`
- * Scott to contact Ben for the complete shutdown. 
+   * Scott to contact Ben for the complete shutdown. 
 
 ### `/apps` tools on `accessdev`
  
 ### IT security
- *  No updates.
+   *  No updates.
 
 ### Tester account
- * Mostly done, more testing to expose limitations is needed by access.admin members (Robin).
+   * Done; Martin and Xiao have been using the account.
 
 ### Trac wiki to `accessdev`
- * One porting test has been done to prove it is feasible (Scott).
- * Attachments also need to be copied (Martin).
- * Simple mechanism for addition of outside users required (Mike). 
- * Changeover timing and steps to be actioned (**Action: Scott & Wenming**).
+   * Changeover timing and steps to be actioned (**Action: Scott & Wenming**).
 
 ### RDSI 
  * NCI /g/data1 RDSI filesystems.
