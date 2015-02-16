@@ -43,7 +43,7 @@
 ### UM shared repository
    * Group registration took place in Feb 2015 (Note: registration works with `Firefox` not `IE`) (Mike and others).
    * Mirror of UM shared repository to be on `ngamai` (Asri).
-   * Rosestem in the shared repository; first tasl um vn10 (Martin & Scott)
+   * Rosestem in the shared repository; first task um vn10 (Martin & Scott)
 
 ## 3. NCI
 
