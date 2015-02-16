@@ -27,9 +27,10 @@
 
 
 ### BoM Rosebush web server
- * No update.  To follow up with Arnold (**Action: Xiao & Robin**).
+   * No update.  To follow up with Arnold (**Action: Xiao & Robin**).
 
 ### Suite design & Executables Working Groups
+   * No updates; Xiao to report in the next meeting
    * These are separate groups to handle those issues; only report to this meeting with no deep discussion.
    * Xiao is in charge of the APS Suite Design Working Group.
    * Asri & Xiao are in charge of the APS Exectuables Working Group.
@@ -40,8 +41,9 @@
 ## 2. UM
 
 ### UM shared repository
- * UK Met Office's UM shared repository is online and open for registration (Mike and others).
- * Mirror of UM shared repository available on `accessdev` (Scott).
+   * Group registration took place in Feb 2015 (Note: registration works with `Firefox` not `IE`) (Mike and others).
+   * Mirror of UM shared repository to be on `ngamai` (Asri).
+   * Rosestem in the shared repository; first tasl um vn10 (Martin & Scott)
 
 ## 3. NCI
 
