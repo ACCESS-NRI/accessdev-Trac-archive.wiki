@@ -71,7 +71,7 @@
 ## 4. Training and Documentation
 
 ### Next `Rose/Cylc` Training Workshop
-   * Next Rose/Cylc Training Workshop is re-scheduled in Oct 2015.  
+   * Next `Rose/Cylc` Training Workshop is re-scheduled in Oct 2015.  
 
 
 ### Access Bulletin
