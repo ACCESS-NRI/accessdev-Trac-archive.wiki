@@ -18,8 +18,12 @@
    * Rose 10-2014 installation on `accessdev` (Martin).
    * Cylc6 installed on `twister` (Xiao).
    * Rose 10-2014 installation on `accesdev` (**Action: Xiao, Arn**).
-   * Testing the new Rose/Cylc installation on `accessdev`: Wenming could not submit job to `raijin` from `accessdevtest`; 
-     Martin tested few suites without any problems. The instakllation will roll over to `accessdev`.
+   * Testing the new `Rose/Cylc` installation on `accessdev`: Wenming could not submit job to `raijin` from `accessdevtest`; 
+
+     Martin tested few suites without any problems. The instakllation will roll over to `accessdev`. 
+
+     wiki to illustrate how to use `Cylc5/6`
+   * Rosebud default value for the content display (Jin & Wenming)
 
 
 ### BoM Rosebush web server
