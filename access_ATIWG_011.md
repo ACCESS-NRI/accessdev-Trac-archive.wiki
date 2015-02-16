@@ -66,13 +66,8 @@
    * Changeover timing and steps to be actioned (**Action: Scott & Wenming**).
 
 ### RDSI 
- * NCI /g/data1 RDSI filesystems.
- * Ben Hu has assembled collections metadata.
- * Operational ACCESS NWP current data being copied daily (Tan Le).
- * Ben Hu has moved some historical ACCESS NWP data; no one available at this time to complete task.
- * Metadata collecting still underway.
- * Management processes including licensing, ownership, permissions: work in progress by ISS/EIM.
- 
+   * /g/data/rr4 data accessible from MARS-like utility? (Tan)
+
 ## 4. Training and Documentation
 
 ### Hilary Oliver BoM visit
