@@ -12,7 +12,7 @@
 
 ## 1. Rose and Cylc
 
-### **Rose/Cylc** upgrades
+### `Rose/Cylc` upgrades
    * Cylc6 installed on `accessdev` (Martin).
    * Rose 10-2014 installed on `accessdev` (Martin).
    * Cylc6 installed on `twister` (Xiao).
