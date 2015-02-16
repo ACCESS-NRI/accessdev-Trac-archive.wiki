@@ -55,7 +55,8 @@
    * Scott to contact Ben for the complete shutdown. 
 
 ### `/apps` tools on `accessdev`
- 
+   * Align `/apps` to that on `raijin`. 
+
 ### IT security
    *  No updates.
 
