@@ -252,7 +252,29 @@ MAIN_SCR: Submit failed
   * For now work-around by manually qsubbing on raijin
   * Investigate if UMUIX setup on accessdev can be updated
 
-
+ * With manual qsub, job failed exceeding walltime
+```
+axs599@raijin4 5056>   tail -18  /home/599/axs599/output/vajda000.vajda.d15047.t163647.comp.leave
+mpif90 -o ni_conv_ctl.o -I/short/dp9/axs599/UM_ROUTDIR/axs599/vajda/umatmos/inc -I/short/dp9/axs599/UM_ROUTDIR/axs599/vajda/baserepos/JULES/inc -I/short/dp9/axs599/UM_ROUTDIR/axs599/vajda/baserepos/JULES/inc -I/short/dp9/axs599/UM_ROUTDIR/axs599/vajda/baserepos/UMATMOS/inc -O3 -xHost -fp-model precise -g -traceback -mcmodel=medium -g -i8 -8e3262e565652ac69b4b02b09b064c4f88b8c8e2      -openmp -c /short/dp9/axs599/UM_ROUTDIR/axs599/vajda/umatmos/ppsrc/UM/atmosphere/convection/ni_conv_ctl.f90
+ifort: command line warning #10212: -fp-model precise evaluates in source precision with Fortran.
+ifort: command line remark #10010: option '-pthread' is deprecated and will be removed in a future release. See '-help deprecated'
+=>> PBS: job killed: walltime 3647 exceeded limit 3600
+make: *** [ni_conv_ctl.o] Terminated
+======================================================================================
+			Resource Usage on 2015-02-17 15:00:51.891711:
+	JobId:  9268436.r-man2  
+	Project: dp9 
+	Exit Status: 271 (Linux Signal 15)
+	Service Units: 6.08
+	NCPUs Requested: 6				NCPUs Used: 6
+							CPU Time Used: 01:00:14
+	Memory Requested: 9000mb 			Memory Used: 664mb
+							Vmem Used: 818mb
+	Walltime requested: 01:00:00 			Walltime Used: 01:00:49
+	jobfs request: 100mb				jobfs used: 1mb
+======================================================================================
+axs599@raijin4 5057>  
+```
 
 # Run Job
 
