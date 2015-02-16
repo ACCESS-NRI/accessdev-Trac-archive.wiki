@@ -52,13 +52,10 @@
 ## 3. NCI
 
 ### Switch off `accesscollab`
- * Only two users left on `accesscollab`. Contact the two users and proceed to shutdown (**Action: Scott & Ben**). 
+ * Scott to contact Ben for the complete shutdown. 
 
 ### `/apps` tools on `accessdev`
-   * `/apps` available on `accessdev`; to align with `/apps` on `raijin` (Scott?).
-   * Standard module commands work, eg., module av, module load (Robin).
-   * Switch to align `accessdev` modules practices with `raijin` and BoM.
-
+ 
 ### IT security
  *  No updates.
 
