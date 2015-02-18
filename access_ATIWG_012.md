@@ -38,6 +38,7 @@
 
 ## Other Business
 
+* CWSLab closure
 * CWSLab 2
 * Accessdev change management
 * GA/GL/GC tracs moved to shared repository
