@@ -19,16 +19,26 @@ Use the default key location. You **MUST** enter a passphrase when prompted, thi
 
 # Distributing the SSH Key
 
-To enable access to another computer using your key the public key must first be sent to it. This is done using `ssh-copy-id`. To copy your key to *accessdev* and *raijin* run
+To enable access to another computer using your key the public key must first be sent to it. The easiest way to do this is to use `ssh-copy-id`, unfortunately it isn't available on all systems. If it is, you can use the following commands to copy your key to *accessdev* and *raijin*:
 
 ```
 $ ssh-copy-id USER@accessdev.nci.org.au
 $ ssh-copy-id USER@raijin.nci.org.au
 ```
 
-You will be prompted for your NCI password on each copy. Behind the scenes the command adds the public key to the file `~/.ssh/authorized_keys` on the remote machine. If for any reason you want to revoke access using the key go to this file and delete the corresponding line (each has a comment saying what machine the key originated on).
+You will be prompted for your NCI password on each copy. 
 
-Note that ssh-copy-id will fail if your login shell on raijin is csh or tcsh. In that case you need to manually add the line from ~/.ssh/id_rsa.pub on accessdev to ~/.ssh/authorized_keys on raijin, being careful not to add any extra line breaks.
+If it is not available, or fails for any reason, you will have to manually add the public key to the file `~/.ssh/authorized_keys` on the remote machine, for example like this:
+
+```
+$ scp .ssh/id_rsa.pub USER@raijin.nci.org.au:.ssh/id_rsa.office.pub
+$ ssh USER@raijin.nci.org.au
+raijin$ cat .ssh/id_rsa.office.pub >> .ssh/authorized_keys
+```
+
+Then you need to repeat this for *accessdev*. You could also open both files in a text editor and copy and paste, but you have to be careful to not accidentally add any newline characters while doing so.
+
+If for any reason you want to revoke access using the key go to this file and delete the corresponding line (each has a comment saying what machine the key originated on).
 
 You should now try connecting to *accessdev* using ssh:
 
