@@ -31,12 +31,11 @@ You will be prompted for your NCI password on each copy.
 If it is not available, or fails for any reason, you will have to manually add the public key to the file `~/.ssh/authorized_keys` on the remote machine, for example like this:
 
 ```
-$ scp .ssh/id_rsa.pub USER@raijin.nci.org.au:.ssh/id_rsa.office.pub
-$ ssh USER@raijin.nci.org.au
-raijin$ cat .ssh/id_rsa.office.pub >> .ssh/authorized_keys
+$ cat ~/.ssh/id_rsa.pub | ssh USER@raijin.nci.org.au "mkdir -p ~/.ssh/; cat >> ~/.ssh/authorized_keys"
+$ cat ~/.ssh/id_rsa.pub | ssh USER@accessdev.nci.org.au "mkdir -p ~/.ssh/; cat >> ~/.ssh/authorized_keys"
 ```
 
-Then you need to repeat this for *accessdev*. You could also open both files in a text editor and copy and paste, but you have to be careful to not accidentally add any newline characters while doing so.
+You could also open both files in a text editor and copy and paste, but you have to be careful to not accidentally add any newline characters while doing so.
 
 If for any reason you want to revoke access using the key go to this file and delete the corresponding line (each has a comment saying what machine the key originated on).
 
