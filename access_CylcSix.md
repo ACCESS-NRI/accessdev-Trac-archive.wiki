@@ -2,7 +2,7 @@
 
 ## Differences
 
-Cylc6 introduces a new format for dates based on the ISO 8601 standard for date-time instants, intervals, and sequences. Although it tries to upgrade times specified in the older format automatically this doesn't always work.
+Cylc6 introduces a new format for dates based on the ISO 8601 standard for date-time instants, intervals, and sequences. 
 
 See Appendix J of the user guide for information on migration http://cylc.github.io/cylc/html/single/cug-html.html#J
 
@@ -17,6 +17,8 @@ rather than
 ```
 
 See the full list of changes at http://cylc.github.io/cylc/changes.html#6.0.0.
+
+Many suites should work unchanged with cylc6. In other cases cylc6 tries to upgrade times specified in the older format automatically when processing the suite, though this doesn't always work and manual changes may be required.
 
 ## Setup on accessdev
 
