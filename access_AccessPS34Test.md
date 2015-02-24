@@ -313,13 +313,13 @@ IF (lhook) CALL dr_hook('DECODE',zhook_out,zhook_handle)
   * Seek advice from Scott Wales and Martin Dix
 
   * Try out standard um8.5 build job
-   * This job (**vajdy**) built and rnn successfully.
+   * This job (**vajdy**) built and ran successfully.
  
   * Use **vajdy** to build qxreconf executable using ps34 source (from my branch).
    * This also built successfully.
 
 
-======================================================================================
+----------------------------------------------------------------------------------------------------------------
 
 
 # Reconfiguration job to re-instate ancil fields
@@ -447,12 +447,17 @@ mpiexec: killing job...
 
 
 
+----------------------------------------------------------------------------------------------------------------
+
 # UM model run job
 
 
 * TO--BE--ADDED
 
 
+
+
+----------------------------------------------------------------------------------------------------------------
 
 # UKD Suite
 
@@ -467,6 +472,7 @@ mpiexec: killing job...
 
 
 
+======================================================================================
 
 
 
