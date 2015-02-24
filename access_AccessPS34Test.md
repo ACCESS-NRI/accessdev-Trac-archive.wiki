@@ -8,26 +8,43 @@
 ```
 ----
 [[PageOutline]]
-# UKMO Documentation on Parallel Suite 34 (PS34)
- 
- * This is published on collab wiki with this url: ​http://collab.metoffice.gov.uk/twiki/bin/view/Support/ParallelSuite34
-  * Note: Login into collab wiki ( http://collab.metoffice.gov.uk ) is required to access PS34 page.
+
+
+
+
+# UKMO Documentation on Parallel Suite 34 (PS34) 
+
+
+
+
+ * Documentation on PS34 is published on collab wiki at this url: ​!http://collab.metoffice.gov.uk/twiki/bin/view/Support/ParallelSuite34  
+
+
+  * Note: Login into collab wiki ( !http://collab.metoffice.gov.uk ) is required to access PS34 page.
+
+
   * Files accociated with "Global N768L70 (ENDGame)" have been downloaded and available on raijin and ngamai in:
    *  ~access/downloads/ 
 
-# Building executable
 
-##   Requires patching standard UM VN8.5  with UM PS34 Patch and JULES PS34 Patch
 
-###     azs's local um ps34 branch
+
+# Building PS34 Global executable
+
+## Requires patching standard UM VN8.5  with UM PS34 Patch and JULES PS34 Patch
+
+###  azs's local um ps34 branch
 
   * Apply patches from vn8.5_PS34_Global_and_EG_Configuration_patch.tgz
-   * Create branch from trunk at vn8.5 and apply patch. URL=!https://access-svn.nci.org.au/svn/um/branches/dev/axs599/um8.5_ps34
+   * Create branch from trunk at vn8.5 and apply patch. 
+    * Branch URL=!https://access-svn.nci.org.au/svn/um/branches/dev/axs599/um8.5_ps34
 
 
  * In finalising my local ps34 branch, the following also requires consideration
    * !https://access-svn.nci.org.au/svn/um/branches/dev/vn8.5/local_changes
    * !https://access-svn.nci.org.au/svn/um/branches/dev/vn8.5/metoffice_patches 
+
+
 
  * List of changes in ...vn8.5/local_changes compared to trunk@vn8.5
    ```
@@ -75,14 +92,17 @@ New files: 11
      * src/atmosphere/dynamics_advection/set_halos.F90
     * Both already in "local_changes"
 
+
+
 ###   azs's local jules ps34 branch
 
   * Apply patch from JULES_um8.5_PS34_Global_Configuration_patch.tgz
    * Create branch from trunk (tagged at vn8.5) and apply patch. URL=!https://access-svn.nci.org.au/svn/jules/branches/dev/axs599/jules8.5b_ps34
 
 
-### Build job
- * Upload UKMO basis_dljub into vajda in accessdev's UMUI
+
+## Build job vajda
+ * Upload UKMO **basis_dljub** into **vajda** in accessdev's UMUI
  
  * Apply local customisations:
  ```
@@ -242,6 +262,8 @@ Date: 20150216			 LONG COMPARISON
 
    ```
 
+
+
  * On "Submit" qsub command not found
  ```
 Submitting umui_runs/vajda-047163645/stage_1_submit via 'qsub' on raijin.nci.org.au
@@ -251,6 +273,8 @@ MAIN_SCR: Submit failed
   * Try adding "module load pbs" in .profile
   * For now work-around by manually qsubbing on raijin
   * Investigate if UMUIX setup on accessdev can be updated
+
+
 
  * With manual qsub, job failed exceeding walltime
 ```
@@ -277,7 +301,8 @@ axs599@raijin4 5057>
 ```
 
 
- * Increasing wall time significantly, build job finally succeeded in building um-atmos executable, but fail to build qxreconf executable.
+
+ * With wall time increased significantly, build job finally succeeded in building um-atmos executable, but fail to build qxreconf executable.
  ``` 
 
 /short/dp9/axs599/UM_ROUTDIR/axs599/vajda/umrecon/ppsrc/UM/control/misc/ukmo_grib_mod.f90(108): error #6404: This name does not have a type, and must have an explicit type.   [ZHOOK_OUT]
@@ -285,22 +310,28 @@ IF (lhook) CALL dr_hook('DECODE',zhook_out,zhook_handle)
 ---------------------------------^
  ```
 
- * Seek advice from Scott Wales and Martin Dix
+  * Seek advice from Scott Wales and Martin Dix
 
- * Try out standard um8.5 build job
-  * This job (**vajdy**) built and rnn successfully.
+  * Try out standard um8.5 build job
+   * This job (**vajdy**) built and rnn successfully.
  
- * Use **vajdy** to build qxreconf executable using ps34 source (from my branch).
-  * This also built successfully.
+  * Use **vajdy** to build qxreconf executable using ps34 source (from my branch).
+   * This also built successfully.
+
+
+======================================================================================
+
 
 # Reconfiguration job to re-instate ancil fields
 
-    Reconfiguration job to re-instate ancil fields stripped from daily-downloaded UKMO initial conditions files qwqg00.reduced.YYYYMMDD400.T+3.gz 
+    Reconfiguration job to add ancil fields stripped from daily-downloaded UKMO initial conditions files qwqg00.reduced.YYYYMMDD400.T+3.gz 
 
  * Set up job **vajdf** from UKMO's dljtc 
-   * from !http://collab.metoffice.gov.uk/twiki/pub/Support/ParallelSuite34/basis_dljtc.rcf.um8.5.gz
+   * from **!http://collab.metoffice.gov.uk/twiki/pub/Support/ParallelSuite34/basis_dljtc.rcf.um8.5.gz**
 
- * Ran into problem with incompatible namelists:
+
+
+ * Ran into problem due to unrecognised namelists:
  ```
 
 ????????????????????????????????????????????????????????????????????????????????
@@ -314,7 +345,9 @@ IF (lhook) CALL dr_hook('DECODE',zhook_out,zhook_handle)
 
 ```
 
- * The above problem and similar was solved by turning off all hand-edits in vajdf
+ * The above problem and similar namelist issues was solved by turning off all hand-edits in **vajdf**
+
+
 
  * The job then complained about vertlev file
 
@@ -332,7 +365,9 @@ Vertical Levels file: /projects/access/umdir/vn8.5/ctldata/vert/vertlevs_L70_50t
 
 ```
 
- * Replace reference to vertlevs_L70_50t_20s_80km with vertlevs_L70_80km
+ * Replace reference to **vertlevs_L70_50t_20s_80km** with **vertlevs_L70_80km**
+
+
 
  * After that the reconf job went on to produce an astart files with 142 field types 
    * but alas eventually aborted complaining the absence of **Field 418 Sec 0:**
@@ -351,7 +386,7 @@ Vertical Levels file: /projects/access/umdir/vn8.5/ctldata/vert/vertlevs_L70_50t
 
 ```
 
- * According to STASHmaster, the files is Dust parent soil clay fraction
+ * According to STASHmaster, the field is "Dust parent soil clay fraction"
 ```
 
 >  grep 418   STASHmaster_A
@@ -360,14 +395,14 @@ Vertical Levels file: /projects/access/umdir/vn8.5/ctldata/vert/vertlevs_L70_50t
 ```
 
 
- * Study UMUI job vajdf again and realised that the ancil settings to add  "SOILDUST" through
+ * Study UMUI job vajdf again and found that the ancil settings to add  "SOILDUST" is through Scientific section.
   * Model Selection
    * Atmosphere
     * Scientific Parameters and Sections
      * Section by section choices
       * -- Section 17: Aerosols
        * Follow-up panel "DUST"
- * Turn "dust" on.  Add $UM_ANCIL_SOILDUST_DIR & $UM_ANCIL_SOILDUST_FILE in relevant section
+ * Turn "dust" on.  Enter $UM_ANCIL_SOILDUST_DIR & $UM_ANCIL_SOILDUST_FILE in relevant boxes
 
  * Job ran much further but failed due to memory limitation.
 ```
@@ -398,6 +433,10 @@ mpiexec: killing job...
 ```
 
 
+
+ * Even after significant increase in memory allocation, memory problem persist
+ 
+ * ... to be continued
 
 
 
