@@ -23,7 +23,7 @@ The following root definition is recommended for jobs running on `raijin`:
 [runtime]
     [[root]]
         initial scripting = """
-            module use /g/data/access/modules
+            module use ~access/modules
             module load cylc
             """
         [[[remote]]]
