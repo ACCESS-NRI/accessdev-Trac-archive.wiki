@@ -2,6 +2,22 @@
 
 ## Differences
 
+Cylc6 introduces a new format for dates based on the ISO 8601 standard for date-time instants, intervals, and sequences. Although it tries to upgrade times specified in the older format automatically this doesn't always work.
+
+See Appendix J of the user guide for information on migration http://cylc.github.io/cylc/html/single/cug-html.html#J
+
+There is also a change in the directory structure for log and work directories, https://github.com/cylc/cylc/pull/1069. This requires a newer version of rose. Now uses
+```
+    log/job/CYCLE/TASK/{01,02,...,NN}/{job,job.out,job.err,job.status}
+    work/CYCLE/TASK/
+```
+rather than
+```
+    log/job/{job.CYCLE.TASK,job.CYCLE.TASK.out,...}
+```
+
+See the full list of changes at http://cylc.github.io/cylc/changes.html#6.0.0.
+
 ## Setup on accessdev
 
 The current default versions have not changed, rose 2014-05 and cylc 5.4.14. New versions installed alongside are rose 2015.02.0 and cylc 6.3.0. accessdev doesn't support the same module environment as on raijin so these are selected via environment variables rather than loading modules. 
@@ -32,6 +48,13 @@ CYLC_VERSION=6.3.0
 The version environment variables are passed to raijin so that matching versions are used there.
 
 Trying to run with the old rose and new cylc or vice-versa will cause problems due to the different log file paths if nothing else.
+
+## Upgrading suites
+Running
+```
+CYLC_VERSION=6.3.0 cylc 5to6 suite.rc
+```
+will give suggested changes. See the manual for more details http://cylc.github.io/cylc/html/single/cug-html.html#D.2.1
 
 ## Issues
 
