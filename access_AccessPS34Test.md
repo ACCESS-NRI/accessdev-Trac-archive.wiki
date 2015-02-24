@@ -285,17 +285,17 @@ IF (lhook) CALL dr_hook('DECODE',zhook_out,zhook_handle)
 ---------------------------------^
  ```
 
- * Seek advice from Scott Wales and Martin
+ * Seek advice from Scott Wales and Martin Dix
 
  * Try out standard um8.5 build job
-  * This job (**vajdy**) builds and run successfully.
+  * This job (**vajdy**) built and rnn successfully.
  
- * Use **vajdy** build qxreconf from my ps34 branch
+ * Use **vajdy** to build qxreconf executable using ps34 source (from my branch).
   * This also built successfully.
 
-# Reconfiguration job to re-instate ancil fields=
+# Reconfiguration job to re-instate ancil fields
 
-    Reconfiguration job to re-instate ancil fields  files stripped from daily-downloaded UKMO initial condition qwqg00.reduced.YYYYMMDD400.T+3.gz 
+    Reconfiguration job to re-instate ancil fields stripped from daily-downloaded UKMO initial conditions files qwqg00.reduced.YYYYMMDD400.T+3.gz 
 
  * Set up job **vajdf** from UKMO's dljtc 
    * from !http://collab.metoffice.gov.uk/twiki/pub/Support/ParallelSuite34/basis_dljtc.rcf.um8.5.gz
@@ -408,14 +408,14 @@ mpiexec: killing job...
 
 
 
-# Run Job
+# UM model run job
 
 
 * TO--BE--ADDED
 
 
 
-# 4th section
+# UKD Suite
 
 
 * TO--BE--ADDED
