@@ -48,4 +48,4 @@ Other parameters are the same, except for a reordering of the parameters of the 
 ## Ancillary files
 
 Model uses the standard access1.3 ancillary files from `~access/data/ancil/access_v2`, including `cable_veg2_2000.anc`
-and `cable_vegfunc_N96.anc`. Initial dump is `/projects/access/data/ACCESS_initial/atm/hg3_cable_PD.astart.800` which has the vegetation fractions from `cable_veg2_2000.anc`.
+and `cable_vegfunc_N96.anc`. Initial dump is `/projects/access/data/ACCESS_initial/atm/hg3_cable_PD.astart.800` which has the vegetation fractions from `cable_vegfracN96.2005.anc`.
