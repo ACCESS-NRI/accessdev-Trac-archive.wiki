@@ -18,6 +18,7 @@
 * Suite design group update
 * UM trunk testing on Raijin
 * Updates to GCOM
+* Widening availability of Raijin's ~access/apps
 
 ## ACCESS servers
 
