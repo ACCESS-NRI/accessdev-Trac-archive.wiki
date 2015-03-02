@@ -10,7 +10,7 @@ As an example of building a single executable,
 ```
 svn co https://access-svn.nci.org.au/svn/UM_Admin/branches/dev/Share/VN8.2_local_changes Admin_VN8.2_local_changes
 cd Admin_VN8.2_local_changes/Install_scripts/
-./UmBuildSmllExecs -f Configs/Linux-nci -r fcm:um_br/dev/vn8.2/access_config -v [6792] --envver 8.2 -e qxsetup64
+./UmBuildSmllExecs -f Configs/Linux-nci -r fcm:um_br/dev/vn8.2/access_config -v [9266] --envver 8.2 -e qxsetup64
 ```
 
 This submits a build job to raijin and monitors it until complete (by looking for an output file).
@@ -28,5 +28,5 @@ module load gcom/4.4_serial
 ```
 and run
 ```
- ./UmBuildSmllExecs -f Configs/Linux-nci -r fcm:um_br/dev/vn8.2/access_config -v [6792] --envver 8.2 -e qxreconf_serial64
+ ./UmBuildSmllExecs -f Configs/Linux-nci -r fcm:um_br/dev/vn8.2/access_config -v [9266] --envver 8.2 -e qxreconf_serial64
 ```
