@@ -1,3 +1,5 @@
+For more recent information see CentralAncillaryProgram
+
 Version 6.6 of the ancillary file generation code is installed on cherax. Unless otherwise specified all paths here refer to cherax (an earlier version of this document described the vn6.3 setup on d2).
 
 ## Purpose of ancillary files
