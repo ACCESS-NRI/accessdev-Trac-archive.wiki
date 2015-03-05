@@ -8,7 +8,7 @@ Config files for UMUI servers are located under `/usr/local/umui/ghui3.0/apps`
 
 GHUI servers are defined in the file `$HOSTNAME.conf`
 
-Add a new server `collab` to server the old database on port 55556
+Add a new server `collab` to server the old database on port 55556 (note new dbse location)
 
 ```
 collab server
