@@ -53,3 +53,11 @@ umuix    "collab-copy"  localhost        55556  normal
 ```
 
 'collab-copy' now visible at the top of UMUIX
+
+----
+
+Now add this config to a puppet branch - saw562/collab-umui
+
+Collab's umui can be accessed through umuix or umui_collab
+
+Import Collab's database using rsync
