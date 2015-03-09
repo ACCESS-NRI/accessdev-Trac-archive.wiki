@@ -1,0 +1,106 @@
+= ACCESS apps
+[[PageOutline]]
+
+ACCESS supports a number of climate-science related programs and libraries on Raijin that we make available to the community.
+
+To make use of these modules you'll first need to run
+```
+module use ~access/apps
+```
+If you make regular use of the modules you can also add this to your `~/.bashrc` or `~/.cshrc` file.
+
+For help with using these libraries at NCI, or to request a library be added, email access_help@nf.nci.org.au
+
+== Python Libraries
+
+The base Python module at NCI comes with Numpy and Scipy. We also have the following libraries available, which can be loaded using
+```
+module load pythonlib/$PACKAGE
+```
+
+=== Plotting
+
+* [basemap](https://pypi.python.org/pypi/basemap) -- Plot data on map projections with matplotlib
+* [cartopy](http://scitools.org.uk/cartopy/index.html) -- A library providing cartographic tools for python
+* [cdat-lite](https://pypi.python.org/pypi/cdat-lite) -- Core components of the Climate Data Analysis tools
+* [iris](http://scitools.org.uk/iris/index.html) -- A Python library for Meteorology and Climatology
+* [PIL](https://pypi.python.org/pypi/PIL) -- Python Imaging Library
+* [Shapely](https://pypi.python.org/pypi/Shapely) -- Geometric objects, predicates, and operations
+* [pyshp](https://pypi.python.org/pypi/pyshp) -- Pure Python read/write support for ESRI Shapefile format
+
+=== Scientific coding
+
+* [Biggus](https://pypi.python.org/pypi/Biggus)
+* [ScientificPython](https://pypi.python.org/pypi/ScientificPython)
+* [netCDF4](https://pypi.python.org/pypi/netCDF4)
+* [numpy](https://pypi.python.org/pypi/numpy)
+* [pandas](https://pypi.python.org/pypi/pandas)
+* [umfile_utils](https://trac.nci.org.au/trac/access_tools)
+* [bufr-metadb](https://github.com/mraspaud/python-bufr)
+* [bufr-transform](https://github.com/mraspaud/python-bufr)
+* [cmor](http://www2-pcmdi.llnl.gov/cmor)
+* [drslib](https://pypi.python.org/pypi/drslib)
+* [f90nml](https://pypi.python.org/pypi/f90nml)
+* [python-bufr](https://pypi.python.org/pypi/python-bufr)
+* [payu](https://pypi.python.org/pypi/payu)
+
+=== Other coding
+
+* [Cython](https://pypi.python.org/pypi/Cython)
+* [ipython](https://pypi.python.org/pypi/ipython)
+* [mock](https://pypi.python.org/pypi/mock)
+* [nose](https://pypi.python.org/pypi/nose)
+* [pep8](https://pypi.python.org/pypi/pep8)
+* [pip](https://pypi.python.org/pypi/pip)
+* [pytest](https://pypi.python.org/pypi/pytest)
+* [six](https://pypi.python.org/pypi/six)
+* [MySQL-python](https://pypi.python.org/pypi/MySQL-python)
+* [PyYAML](https://pypi.python.org/pypi/PyYAML)
+* [pp](https://pypi.python.org/pypi/pp)
+* [pyke](https://pypi.python.org/pypi/pyke)
+* [pyzmq](https://pypi.python.org/pypi/pyzmq)
+
+== Other Packages
+
+```
+module load $PACKAGE
+```
+
+* bufrdc
+* cap
+* cawcr-utils
+* cylc
+* drhook
+* dummygrib
+* emos340
+* fcm
+* gapi199
+* gcom
+* geos
+* grib-api
+* jasper
+* libmo_unpack
+* libpng
+* magics++
+* magics2
+* mars
+* metview
+* mysql
+* mysql5.1
+* ncas-utils
+* nmoc-utils
+* oasis3
+* oasis3-mct
+* odb
+* openjpeg
+* pspline
+* py_utils
+* pythonlib
+* rose
+* sidl
+* sms
+* verify
+* xxdiff
+* zlib
+
+
