@@ -30,19 +30,19 @@ module load pythonlib/$PACKAGE
 
 === Scientific coding
 
-* [Biggus](https://pypi.python.org/pypi/Biggus)
-* [ScientificPython](https://pypi.python.org/pypi/ScientificPython)
-* [netCDF4](https://pypi.python.org/pypi/netCDF4)
-* [numpy](https://pypi.python.org/pypi/numpy)
-* [pandas](https://pypi.python.org/pypi/pandas)
+* [Biggus](https://pypi.python.org/pypi/Biggus) -- Virtual large arrays and lazy evaluation
+* [ScientificPython](https://pypi.python.org/pypi/ScientificPython) -- Various Python modules for scientific computing
+* [netCDF4](https://pypi.python.org/pypi/netCDF4) -- python/numpy interface to netCDF library
+* [numpy](https://pypi.python.org/pypi/numpy) -- NumPy: array processing for numbers, strings, records, and objects.
+* [pandas](https://pypi.python.org/pypi/pandas) -- Powerful data structures for data analysis, time series,and statistics
 * [umfile_utils](https://trac.nci.org.au/trac/access_tools)
-* [bufr-metadb](https://github.com/mraspaud/python-bufr)
-* [bufr-transform](https://github.com/mraspaud/python-bufr)
-* [cmor](http://www2-pcmdi.llnl.gov/cmor)
-* [drslib](https://pypi.python.org/pypi/drslib)
-* [f90nml](https://pypi.python.org/pypi/f90nml)
-* [python-bufr](https://pypi.python.org/pypi/python-bufr)
-* [payu](https://pypi.python.org/pypi/payu)
+* [bufr-metadb](https://github.com/mraspaud/python-bufr) [bufr-transform](https://github.com/mraspaud/python-bufr) -- 
+Generic BUFR file reader written in python. File support is similar to the ECMWF BUFR library.
+* [cmor](http://www2-pcmdi.llnl.gov/cmor) -- Climate Model Output Rewriter
+* [drslib](https://pypi.python.org/pypi/drslib) -- A library for processing the CMIP5 Data Reference Syntax
+* [f90nml](https://pypi.python.org/pypi/f90nml) -- Fortran 90 namelist parser
+* [python-bufr](https://pypi.python.org/pypi/python-bufr) -- Generic Python BUFR file reader based on the ECMWF BUFR library
+* [payu](https://pypi.python.org/pypi/payu) -- A climate model workflow manager for supercomputing environments.
 
 === Other coding
 
