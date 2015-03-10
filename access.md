@@ -14,19 +14,14 @@ This is the main landing page for all general users and developers of the Austra
  * [Reporting problems and asking for help](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/ReportingProblems#)
 
 
- * [Fixing ACCESS UM jobs affected by bash shell update ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/FixToUMParexeWithUpdatedBash#)
+ 
+# Upcoming events
 
+ * [Program for Keir Bovis and Charline Marzin visit, 24-27 March 2014](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/KeirBovidCharlineMarzinVisitMar2015#) (Work in progress)
 
-# Training
-
- * [Program and materials for 14 Oct 2014 ACCESS User Training](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserTraining14Oct2014#) (Work in progress)
-
-# Accessdev
+# accessdev & access-svn
 
  * [Documentation on *accessdev* model control server](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/accessdev#) (incl. SSH, Rose, Cylc, UMUI, SMS, access-svn) 
-
-# Access-svn
-
   * [Documentation on *access-svn* source code repository](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/access-svn#) - um, cable, mom4, oasis, ops, var, etc
 
 # ACCESS user bulletins
@@ -40,7 +35,8 @@ This is the main landing page for all general users and developers of the Austra
 # NeCTAR Climate and Weather Science Laboratory
 
  * [NECTAR-CWSLab Work Package 1 - ACCESS Simulation and Modelling Project](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessNectarCwsl#)
- * [ACCESS Model Experiment Library](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessModelExperimentLibrary#)
+   * Includes material on ACCESS User Training Workshops
+   * Includes [ACCESS Model Experiment Library](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessModelExperimentLibrary#)
 
 # ACCESS Technical Infrastructure Projects
 
