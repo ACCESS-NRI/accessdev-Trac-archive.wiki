@@ -12,7 +12,7 @@ Bureau of Meteorology, 700 Collins St, Melbourne
 
 |  9:30 | Kamal Puri and Michael Naughton, L10  | Welcome and introductory discussion |
 | --- | --- | --- |
-| 10:30 | Peter Craig, Peter May, Kamal Puri, Tony Hirst, L9       | CAWCR science collaboration initial discussion
+| 10:30 | Peter Craig, Peter May, Kamal Puri, Beth Ebert, Tony Hirst, L9       | CAWCR science collaboration initial discussion
  * Other participants?? 
  * How to develop the joint science programme (governance, areas where formally joining efforts would be beneficial). So far, ideas discussed for possible projects have been around global model development and evaluation, joint convective-scale model development, tropical convection, Earth System modelling (especially CMIP6 contribution to MIPs, chemistry and aerosols and land surface), DA, and possibly identify directed joint efforts to deliver new science and capability.  |
 | *12:30* | *Lunch*     | |  |
@@ -37,6 +37,7 @@ Bureau of Meteorology, 700 Collins St, Melbourne
  * Xiaoxi Wu, Yi Xiao |
 | *12:30* | *Lunch*     | |
 |  2:00 | Scott Wales & Wenming Lu, ??   | Roundtable discussion with ACCESS TI Working Group members |
+|  3:00 | Zhian Sun, Yi Xiao and others  | Model evaluation packages -- AutoAssess and Maverick |
 |  3:30 | Lawrie Rikus     | TIUT - Model diagnostic, debugging, utility and optimisation tools 
  * Gary Dietachmayer, Greg Roff, Peter Steinle, Martin Dix, Wenming Lu                 |
 |  *5:00* | *Finish*    | |
@@ -71,7 +72,7 @@ Bureau of Meteorology, 700 Collins St, Melbourne
 | 11:00 | Keir Bovis       | Met Office use of Trac tickets for UM Development and Scientific Research  |
 |  2:00 | Keir Bovis       | UM Users Workshop |
 |  2:30 | Keir Bovis & ACCESS TI Working Group | UM Training -- UM Users Tutorial & ACCESS Users Tutorial |
-|  3:00 |                  | Wrap-up discussion |
+|  3:00 | Kamal Puri and Michael Naughton | Wrap-up discussion |
 |  *4:00* | *Finish*    | |
 
 ## Links
