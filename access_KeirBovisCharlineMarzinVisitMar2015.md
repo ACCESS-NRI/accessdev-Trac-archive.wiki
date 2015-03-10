@@ -1,0 +1,83 @@
+[[PageOutline]]
+# Programme for Keir Bovis and Charline Marzin visit, 24-27 March 2015
+
+WORK-IN-PROGRESS
+
+
+Keir Bovis and Charline Marzin are visiting from 24-27 March for discussions on the UM Technical Infrastructure Programme and devlopment of the joint science programme.
+
+## Tuesday 24th March
+
+Bureau of Meteorology, 700 Collins St, Melbourne
+
+|  9:30 | Kamal Puri and Michael Naughton, L10  | Welcome and introductory discussion |
+| --- | --- | --- |
+| 10:30 | Peter Craig, Peter May, Kamal Puri, Tony Hirst, L9       | CAWCR science collaboration initial discussion
+ * Other participants?? 
+ * How to develop the joint science programme (governance, areas where formally joining efforts would be beneficial). So far, ideas discussed for possible projects have been around global model development and evaluation, joint convective-scale model development, tropical convection, Earth System modelling (especially CMIP6 contribution to MIPs, chemistry and aerosols and land surface), DA, and possibly identify directed joint efforts to deliver new science and capability.  |
+| *12:30* | *Lunch*     | |  |
+|  2:00 | Christian Jakob, L10                  | ARC CSS collaboration |
+|  2:00 | Scott Wales      | ARCCSS TI Collaboration
+ * CMS Team |
+|  2:45 | Peter Steinle    | TIDA - Data Assimilation work package
+ * Tan Le, Yi Xiao |
+|  3:30 | Robin Bowen      | TIHP - High Performance Computing, benchmarking and optimisation
+ * Ilia Bermous, Ben Evans, Mrk Cheeseman, Tim Pugh, Martin Dix, Peter Steinle, Michael Naughton |
+|  *4:30* | *Finish*    | |
+
+## Wednesday 25th March
+
+Bureau of Meteorology, 700 Collins St, Melbourne
+
+|  9:30 | Kamal Puri and Michael Naughton  | Welcome |
+| --- | --- | --- |
+| 10:00 | Keir Bovis and Charline Marzin | CAWCR Seminar, 9E Seminar Room 
+ UM Consortium Technical Infrastructure Collaboration Programme and Plans for a Modelling Science Collaboration Programme |  |
+| 11:30 | Beth Ebert & Chris Bridge | TIVE - Verification 
+ * Xiaoxi Wu, Yi Xiao |
+| *12:30* | *Lunch*     | |
+|  2:00 | Scott Wales & Wenming Lu, ??   | Roundtable discussion with ACCESS TI Working Group members |
+|  3:30 | Lawrie Rikus     | TIUT - Model diagnostic, debugging, utility and optimisation tools 
+ * Gary Dietachmayer, Greg Roff, Peter Steinle, Martin Dix, Wenming Lu                 |
+|  *5:00* | *Finish*    | |
+
+## Thursday 26th March
+
+CSIRO Atmospheric Research, Station St, Aspendale
+
+|  9:30 | Tony Hirst and Martin Dix  | Welcome and introductions |
+| --- | --- | --- |
+| 10:00 | Tony Hirst       | CSIRO Science Collaboration |
+| 11:00 | Martin Dix & Tony Hirst | CSIRO TI Collaboration |
+| 11:30 | Martin Dix       | TIFF/TIAN - NetCDF file format for Ancil and UM
+ * Peter Dobrohotoff |
+| 12:00 | Rachel Law       | TILS - CABLE and JULES land surface models
+ * Jhan Srbinovsky  |  |
+| *12:30* | *Lunch*     | |
+|  *5:00* | *Finish*    | |
+
+## Friday 27th March
+
+Bureau of Meteorology, 700 Collins St, Melbourne
+
+|  9:30 | Kamal Puri and Michael Naughton  | Welcome |
+| --- | --- | --- |
+|  9:30 | Peter May, Kamal Puri, Michael Naughton, Martin Dix, Scott Wales | TIAG - Technical Advisory Group and UM Consortium Board |
+| 10:00 | Yi Xiao & Fabrizio Baordo | NWP Suite Design discussion 
+ * Peter Steinle, Michael Naughton, Gary Dietachmayer, Kamal Puri, Chris Tingwell, Jin Lee, Imtiz Dharssi, Robin Bowen, Asri Sulaiman, Wenming Lu, Jim Fraser, Joan Fernon |
+| 11:00 | Jim Fraser & Joan Fernon  | Bureau Operational Job Scheduler Evaluation Project |
+| 12:00 | Imtiaz Dharssi   | Ancillary data |
+| *12:30* | *Lunch*     | |
+| 11:00 | Keir Bovis       | Met Office use of Trac tickets for UM Development and Scientific Research  |
+|  2:00 | Keir Bovis       | UM Users Workshop |
+|  2:30 | Keir Bovis & ACCESS TI Working Group | UM Training -- UM Users Tutorial & ACCESS Users Tutorial |
+|  3:00 |                  | Wrap-up discussion |
+|  *4:00* | *Finish*    | |
+
+## Links
+
+ * [ACCESS wiki home page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Home#)# Attachments
+
+- [marzin_programme_mar2015.v0.doc](https://accessdev.nci.org.au/trac/attachment/access/KeirBovisCharlineMarzinVisitMar2015/marzin_programme_mar2015.v0.doc)
+- [marzin_programme_mar2015.v1.doc](https://accessdev.nci.org.au/trac/attachment/access/KeirBovisCharlineMarzinVisitMar2015/marzin_programme_mar2015.v1.doc)
+- [marzin_programme_mar2015.v2.doc](https://accessdev.nci.org.au/trac/attachment/access/KeirBovisCharlineMarzinVisitMar2015/marzin_programme_mar2015.v2.doc)
