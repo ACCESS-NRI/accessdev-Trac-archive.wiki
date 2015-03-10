@@ -17,7 +17,7 @@ This is the main landing page for all general users and developers of the Austra
  
 # Upcoming events
 
- * [Program for Keir Bovis and Charline Marzin visit, 24-27 March 2014](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/KeirBovidCharlineMarzinVisitMar2015#) (Work in progress)
+ * [Program for Keir Bovis and Charline Marzin visit, 24-27 March 2015](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/KeirBovidCharlineMarzinVisitMar2015#) (Work in progress)
 
 # accessdev & access-svn
 
