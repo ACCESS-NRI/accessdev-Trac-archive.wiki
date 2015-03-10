@@ -140,12 +140,12 @@ module load fcm
 
 To extract the appropriate branch directly from the repository
 ```
-fcm make -f fcm:ancil_br/dev/Share/ANCIL8.3_nci/fcm-make.cfg
+fcm make -f https://access-svn.nci.org.au/svn/cap/branches/dev/Share/ANCIL8.3_nci/fcm-make.cfg
 ```
 
 Alternatively to use a locally modified  copy of the code or of the build configuration files
 ```
-fcm co fcm:ancil_br/dev/Share/ANCIL8.3_nci
+fcm co https://access-svn.nci.org.au/svn/cap/branches/dev/Share/ANCIL8.3_nci
 cd ANCIL8.3_nci/src/config/Ancil_Dev
 ```
 To use the local configuration files rather than the repository versions
