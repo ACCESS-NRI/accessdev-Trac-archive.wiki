@@ -8,7 +8,7 @@
 
 ## Next Meeting
 
- * **WED 25 MAR 2015 &WEST  **
+ * **WED 25 MAR 2015 7WEST  **
 
 ## Meeting Notes
 
