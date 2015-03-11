@@ -20,7 +20,7 @@ In their own words ...
 
 ### Charline Marzin, Science Partnerships
 
-Discuss how to develop the science programme (governance, areas where formally joining efforts would be beneficial). So far, ideas discussed for possible projects have been around global model development and evaluation, joint convective-scale model development, tropical convection, Earth System modelling (especially CMIP6 contribution to MIPs, chemistry and aerosols and land surface), DA, and possibly identify directed joint efforts to deliver new science and capability. 
+Discuss how to develop the joint science programme (governance, areas where formally joining efforts would be beneficial). So far, ideas discussed for possible projects have been around global model development and evaluation, joint convective-scale model development, tropical convection, Earth System modelling (especially CMIP6 contribution to MIPs, chemistry and aerosols and land surface), DA, and possibly identify directed joint efforts to deliver new science and capability. 
 
 I could give a talk on progress with GA7/GC3 development, or focus on our tropical research agenda and convective-scale modelling, or a general status and plans etc...
 
