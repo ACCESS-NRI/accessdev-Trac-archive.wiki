@@ -16,7 +16,7 @@ In their own words ...
 3.    Review TI activities undertaken away from Met Office to identify areas for development
 4.    Develop relationships.
 
-Draft program for Keir's visit is below. 
+Draft program for Keir's visit is [#DraftprogramforKeirBovisvisit below]. 
 
 ### Charline Marzin, Science Partnerships
 
