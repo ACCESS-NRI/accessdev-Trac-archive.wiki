@@ -24,6 +24,36 @@ I could give a talk on progress with GA7/GC3 development, or focus on our tropic
 
 I would also like to take the opportunity if possible to discuss some of my personal research over the maritime continent that I’ve been working on with my Singaporean colleagues.
 
+## CAWCR Seminars, 10:00am Wednesday 25th March, 9E Conference Room
+
+Wednesday, 25th March 2015, 10:00am - TBD
+
+Conference Room, 9th floor East, Bureau of Meteorology, 700 Collins St, Melbourne
+
+
+**Recent developments in the UM Technical Infrastructure Programme**
+
+Keir Bovis (UK Met Office, Exeter)
+
+
+The Partner Technical Infrastructure Programme focuses on delivering capabilities that resolve priority weaknesses of the UM Infrastructure rather than ongoing maintenance. The medium term goal is a more streamlined system that is more flexible, easier to use and easier to adopt for both Research and Production requirements. 
+
+This presentation will summarise some of the achievements to-date, planned collaborative work in 2015/16 and identify benefits that when fully realised, will fulfil the Programme vision.
+
+More information about the Technical Infrastructure Programme can be found in Trac pages contained within the Met Office Science Repository Service https://code.metoffice.gov.uk/trac/TI/wiki
+
+Wednesday, 25th March 2015, 10:00am - TBD
+
+Conference Room, 9th floor East, Bureau of Meteorology, 700 Collins St, Melbourne
+
+
+**Title TBA**
+
+Charline Marzin (UK Met Office, Exeter)
+
+
+Abstract TBA
+
 ## Tuesday 24th March
 
 Bureau of Meteorology, 700 Collins St, Melbourne
