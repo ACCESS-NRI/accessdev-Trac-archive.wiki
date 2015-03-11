@@ -99,7 +99,7 @@ m_ar_162x108
 
 ----
 
-## ECSP
+## ECSP (no longer available on raijin)
 
 # m_glbl_73x145
 
