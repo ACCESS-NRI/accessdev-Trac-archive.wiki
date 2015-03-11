@@ -3,8 +3,26 @@
 
 WORK-IN-PROGRESS
 
+Keir Bovis and Charline Marzin from the UK Met Office External Collaboration Team are visiting from 24-27 March for discussions on the UM Technical Infrastructure Programme and development of the joint science programme.
 
-Keir Bovis and Charline Marzin are visiting from 24-27 March for discussions on the UM Technical Infrastructure Programme and devlopment of the joint science programme.
+## Purpose of visits
+
+In their own words ...
+
+### Keir Bovis, Project Manager, UM Technical Infrastructure Programme
+
+1.    Raise awareness of TI programme across BoM/CSIRO/CoECSS
+2.    Help facilitate TI planning with you and other key staff through face-to-face discussions.
+3.    Review TI activities undertaken away from Met Office to identify areas for development
+4.    Develop relationships.
+
+### Charline Marzin, Science Partnerships
+
+Discuss how to develop the science programme (governance, areas where formally joining efforts would be beneficial). So far, ideas discussed for possible projects have been around global model development and evaluation, joint convective-scale model development, tropical convection, Earth System modelling (especially CMIP6 contribution to MIPs, chemistry and aerosols and land surface), DA, and possibly identify directed joint efforts to deliver new science and capability. 
+
+I could give a talk on progress with GA7/GC3 development, or focus on our tropical research agenda and convective-scale modelling, or a general status and plans etc...
+
+I would also like to take the opportunity if possible to discuss some of my personal research over the maritime continent that I’ve been working on with my Singaporean colleagues.
 
 ## Tuesday 24th March
 
