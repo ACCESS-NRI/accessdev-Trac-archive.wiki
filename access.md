@@ -42,7 +42,7 @@ This is the main landing page for all general users and developers of the Austra
 
  * [Access Technical Infrastructure Working Group](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessTechnicalInfrastructureWorking#) (Jan 2014 onwards)
 
- * [UMVersion_Status](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMVersion_Status#) Status of local implementation and testing of UM versions]
+ * [UMVersion_Status](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UMVersion_Status#) - Status of local implementation and testing of UM versions
 
  * [UM Consortium Technical Infrastructure Collaboration Project](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UmPartnersTechnicalInfrastructureProject#)
  
