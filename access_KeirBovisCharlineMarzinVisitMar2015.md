@@ -16,6 +16,8 @@ In their own words ...
 3.    Review TI activities undertaken away from Met Office to identify areas for development
 4.    Develop relationships.
 
+Draft program for Keir's visit is below. 
+
 ### Charline Marzin, Science Partnerships
 
 Discuss how to develop the science programme (governance, areas where formally joining efforts would be beneficial). So far, ideas discussed for possible projects have been around global model development and evaluation, joint convective-scale model development, tropical convection, Earth System modelling (especially CMIP6 contribution to MIPs, chemistry and aerosols and land surface), DA, and possibly identify directed joint efforts to deliver new science and capability. 
@@ -54,7 +56,9 @@ Charline Marzin (UK Met Office, Exeter)
 
 Abstract TBA
 
-## Tuesday 24th March
+## Draft program for Keir Bovis visit
+
+### Tuesday 24th March
 
 Bureau of Meteorology, 700 Collins St, Melbourne
 
@@ -73,7 +77,7 @@ Bureau of Meteorology, 700 Collins St, Melbourne
  * Ilia Bermous, Ben Evans, Mrk Cheeseman, Tim Pugh, Martin Dix, Peter Steinle, Michael Naughton |
 |  *4:30* | *Finish*    | |
 
-## Wednesday 25th March
+### Wednesday 25th March
 
 Bureau of Meteorology, 700 Collins St, Melbourne
 
@@ -90,7 +94,7 @@ Bureau of Meteorology, 700 Collins St, Melbourne
  * Gary Dietachmayer, Greg Roff, Peter Steinle, Martin Dix, Wenming Lu                 |
 |  *5:00* | *Finish*    | |
 
-## Thursday 26th March
+### Thursday 26th March
 
 CSIRO Atmospheric Research, Station St, Aspendale
 
@@ -105,7 +109,7 @@ CSIRO Atmospheric Research, Station St, Aspendale
 | *12:30* | *Lunch*     | |
 |  *5:00* | *Finish*    | |
 
-## Friday 27th March
+### Friday 27th March
 
 Bureau of Meteorology, 700 Collins St, Melbourne
 
