@@ -24,6 +24,7 @@
  * First version is ukd_rj1, run from 20140501
   * raijin:~axs599/sms/suites/ukd_rj1
  * Selected model output fields archived through MARS opendap /g/data/dp9/axs599/opendap/uk01
+  * export GRB_ROOT=/g/data/dp9/axs599/opendap/ (Note the slash at end, '/')
  * Comparison with Xiao's APS2 job (xbjin - made identical copy to baapq)
    *  [Differences between baajb and xbjin](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/diff_baajb_xbjin#)
 
