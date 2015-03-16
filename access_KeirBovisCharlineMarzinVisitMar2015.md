@@ -64,15 +64,13 @@ Abstract TBA
 
 Bureau of Meteorology, 700 Collins St, Melbourne
 
-|  9:30 | Kamal Puri and Michael Naughton, L10  | Welcome and introductory discussion |
+|  9:30 | Michael Naughton, L10  | Welcome and introductory discussion |
 | --- | --- | --- |
-| 10:30 | Peter Craig, Peter May, Kamal Puri, Beth Ebert, Tony Hirst, L9       | CAWCR science collaboration initial discussion
- * Other participants?? 
- * How to develop the joint science programme (governance, areas where formally joining efforts would be beneficial). So far, ideas discussed for possible projects have been around global model development and evaluation, joint convective-scale model development, tropical convection, Earth System modelling (especially CMIP6 contribution to MIPs, chemistry and aerosols and land surface), DA, and possibly identify directed joint efforts to deliver new science and capability.  |
+
 | *12:30* | *Lunch*     | |  |
-|  2:00 | Christian Jakob, L10                  | ARC CSS collaboration |
-|  2:00 | Scott Wales      | ARCCSS TI Collaboration
- * CMS Team |
+| --- | --- | --- | --- |
+| 13:30 - 14:30 | Debbie Hudson and Jing-Jia Luo        | Maritime Continent and Seasonal Prediction collaboration |
+| 15:00 - 16:30 | Christian Jakob & Scott Wales, L10    | ARCCSS Science & Technical collaboration |
 |  2:45 | Peter Steinle    | TIDA - Data Assimilation work package
  * Tan Le, Yi Xiao |
 |  3:30 | Robin Bowen      | TIHP - High Performance Computing, benchmarking and optimisation
@@ -90,6 +88,9 @@ Bureau of Meteorology, 700 Collins St, Melbourne
 | 11:30 | Beth Ebert & Chris Bridge | TIVE - Verification 
  * Xiaoxi Wu, Yi Xiao |
 | *12:30* | *Lunch*     | |
+| 2:00 | Peter Craig, Peter May, L9       | CAWCR science collaboration initial discussion
+ * Other participants?? 
+ * How to develop the joint science programme (governance, areas where formally joining efforts would be beneficial). So far, ideas discussed for possible projects have been around global model development and evaluation, joint convective-scale model development, tropical convection, Earth System modelling (especially CMIP6 contribution to MIPs, chemistry and aerosols and land surface), DA, and possibly identify directed joint efforts to deliver new science and capability.  |
 |  2:00 | Scott Wales & Wenming Lu, ??   | Roundtable discussion with ACCESS TI Working Group members |
 |  3:00 | Zhian Sun, Yi Xiao and others  | Model evaluation packages -- AutoAssess and Maverick |
 |  3:30 | Lawrie Rikus     | TIUT - Model diagnostic, debugging, utility and optimisation tools 
