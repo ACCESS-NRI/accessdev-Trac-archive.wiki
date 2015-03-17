@@ -26,7 +26,7 @@ I could give a talk on progress with GA7/GC3 development, or focus on our tropic
 
 I would also like to take the opportunity if possible to discuss some of my personal research over the maritime continent that I’ve been working on with my Singaporean colleagues.
 
-*Draft program for Charline's visit is in the following attachment: [attachment:marzin_programme_mar2015.v0.doc]*
+*Draft program for Charline's visit is in the following attachment: [attachment:marzin_programme_mar2015.v1.doc]*
 
 ## CAWCR Seminars, 10:00am Wednesday 25th March, 9E Conference Room
 
