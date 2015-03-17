@@ -71,10 +71,8 @@ Bureau of Meteorology, 700 Collins St, Melbourne
 
 |  9:30 | Michael Naughton, L10  | Welcome and introductory discussion |
 | --- | --- | --- |
-
 | 10:00 - 10:30 | Robin Bowen, Level 6, Room 6.2 | TIHP - High Performance Computing, benchmarking and optimisation
  * Ilia Bermous, Ben Evans, Mark Cheeseman, Tim Pugh, Martin Dix, Peter Steinle, Michael Naughton |
-| --- | --- | --- |
 | 10:30 - 11:30 | Yi Xiao, Fabrizio Baordo and others
 Level 6, Room 6.2 | NWP Suite Design discussion 
  * Peter Steinle, Michael Naughton, Robin Bowen, Asri Sulaiman, Wenming Lu, Ilia Bermous, Chris Tingwell, Jin Lee, Imtiaz Dharssi, Jim Fraser, Joan Fernon, Gary Dietachmayer, Kamal Puri, ... |
