@@ -82,8 +82,9 @@ Level 6, Room 6.2 | NWP Suite Design discussion
 | 12:00 - 12:30 | Peter Steinle    | TIDA - Data Assimilation work package
  * Tan Le, Yi Xiao |
 | *12:30* | *Lunch*     | |  |
-| 13:30 - 14:30 | Debbie Hudson and Jing-Jia Luo          | Maritime Continent and Seasonal Prediction collaboration |
-| 15:00 - 16:30 | Christian Jakob and Scott Wales, L10    | ARCCSS Science & Technical collaboration |
+| 13:30 - 14:15 | Debbie Hudson and Jing-Jia Luo          | Seasonal Prediction collaboration |
+| 14:15 - 15:00 | Jing-Jia Luo, Harun Rashid, Matt Wheeler, et al. | Maritime Continent collaboration |
+| 15:00 - 16:30 | Christian Jakob and Scott Wales         | ARCCSS Science & Technical collaboration |
 | *16:30* | *Finish*    | |
 
 ### Wednesday 25th March
