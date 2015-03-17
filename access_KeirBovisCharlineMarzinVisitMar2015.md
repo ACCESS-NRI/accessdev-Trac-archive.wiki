@@ -1,9 +1,9 @@
 [[PageOutline]]
 # Programme for Keir Bovis and Charline Marzin visit, 24-27 March 2015
 
-WORK-IN-PROGRESS
+Keir Bovis and Charline Marzin from the UK Met Office External Collaboration Team are visiting from 24-27 March for discussions on the UM Technical Infrastructure Programme and development of the joint science programme.  
 
-Keir Bovis and Charline Marzin from the UK Met Office External Collaboration Team are visiting from 24-27 March for discussions on the UM Technical Infrastructure Programme and development of the joint science programme.
+They will be visiting both CAWCR-BoM and CMAR Aspendale sites; at the Bureau, they will be sitting in one of the visitor offices on 10 North. 
 
 ## Purpose of visits
 
@@ -30,7 +30,7 @@ I would also like to take the opportunity if possible to discuss some of my pers
 
 ## CAWCR Seminars, 10:00am Wednesday 25th March, 9E Conference Room
 
-Wednesday, 25th March 2015, 10:00am - TBD
+Wednesday, 25th March 2015, 10:00am - 10:45am
 
 Conference Room, 9th floor East, Bureau of Meteorology, 700 Collins St, Melbourne
 
@@ -46,17 +46,22 @@ This presentation will summarise some of the achievements to-date, planned colla
 
 More information about the Technical Infrastructure Programme can be found in Trac pages contained within the Met Office Science Repository Service https://code.metoffice.gov.uk/trac/TI/wiki
 
-Wednesday, 25th March 2015, 10:00am - TBD
+Wednesday, 25th March 2015, 11:00am - 11:45am
 
 Conference Room, 9th floor East, Bureau of Meteorology, 700 Collins St, Melbourne
 
 
-**Title TBA**
+**Update on Met Office’s recent model developments and system implementation**
 
 Charline Marzin (UK Met Office, Exeter)
 
 
-Abstract TBA
+The upgrades made to the global modelling system in PS34 (June 2014) and to the Limited Area Models in PS35 (February 2015) comprise the biggest changes made to the Met Office’s Unified Model systems in the last 10 years, including the implementation of the new dynamical core ENDGame. 
+
+This seminar will outline these changes and benefits, and present other aspects of Unified Model system development from convective scale to earth system application, model performance, tropical convection, and a future look to the next generation dynamical core and associated software infrastructure. Recent developments towards the next Global Coupled configuration (GC3) that will be the foundation of the future Met Office’s seamless suite of coupled operational systems will be presented. 
+
+Finally, as the UM Partnership has entered a mature phase, there is scope to jointly develop some new science capability in key areas identified as joint priorities.
+
 
 ## Draft program for Keir Bovis visit
 
@@ -128,6 +133,10 @@ Bureau of Meteorology, 700 Collins St, Melbourne
 | 15:30 - 16:00 | Keir Bovis       | UM Users Workshop, UM Users Tutorial & ACCESS Users Tutorial  |
 | 16:00 - 16:30 | Kamal Puri and Michael Naughton | Wrap-up discussion |
 | *16:30* | *Finish*    | |
+
+## Contacts
+
+For further information, please contact Kamal Puri (k.puri@...) or Michael Naughton (m.naughton@...; 9669 4411; 0430 422420 )
 
 ## Links
 
