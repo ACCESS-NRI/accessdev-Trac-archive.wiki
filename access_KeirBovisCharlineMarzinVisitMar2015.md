@@ -69,12 +69,14 @@ Bureau of Meteorology, 700 Collins St, Melbourne
 | 10:00 - 10:30 | Peter Steinle    | TIDA - Data Assimilation work package
  * Tan Le, Yi Xiao |
 | 10:30 - 11:00 | Robin Bowen      | TIHP - High Performance Computing, benchmarking and optimisation
- * Ilia Bermous, Ben Evans, Mrk Cheeseman, Tim Pugh, Martin Dix, Peter Steinle, Michael Naughton |
-| 11:00 - 12:00 | Scott Wales & Wenming Lu  | Roundtable discussion with ACCESS TI Working Group members |
-| *12:00* | *Lunch*     | |  |
+ * Ilia Bermous, Ben Evans, Mark Cheeseman, Tim Pugh, Martin Dix, Peter Steinle, Michael Naughton |
+| 11:00 - 11:30 | Keir Bovis       | Met Office use of Trac tickets for UM Development and Scientific Research  |
+| 11:30 - 12:30 | Yi Xiao, Fabrizio Baordo and others | NWP Suite Design discussion 
+ * Peter Steinle, Michael Naughton, Robin Bowen, Asri Sulaiman, Wenming Lu, Ilia Bermous, Chris Tingwell, Jin Lee, Imtiaz Dharssi, Jim Fraser, Joan Fernon, Gary Dietachmayer, Kamal Puri, ... |
+| *12:30* | *Lunch*     | |  |
 | 13:30 - 14:30 | Debbie Hudson and Jing-Jia Luo        | Maritime Continent and Seasonal Prediction collaboration |
 | 15:00 - 16:30 | Christian Jakob and Scott Wales, L10    | ARCCSS Science & Technical collaboration |
-|  *4:30* | *Finish*    | |
+| *16:30* | *Finish*    | |
 
 ### Wednesday 25th March
 
@@ -89,7 +91,7 @@ Bureau of Meteorology, 700 Collins St, Melbourne
 | *12:30* | *Lunch*     | |
 | 14:00 - 14:30 | Peter Craig, Peter May, L9      | CAWCR science and technical collaboration; UM Consortium Board and TAG aspects |
 | 14:30 - 17:00 | Kamal Puri et al., Level 9E Meeting Room    | Meeting with Earth System Modelling Programme Team Leaders |
-|  *17:00* | *Finish*    | |
+| *17:00* | *Finish*    | |
 
 ### Thursday 26th March
 
@@ -104,14 +106,7 @@ CSIRO Atmospheric Research, Station St, Aspendale
 | | Rachel Law       | TILS - CABLE and JULES land surface models
  * Jhan Srbinovsky  |  |
 | *12:30* | *Lunch*     | |
-
-Bureau of Meteorology, 700 Collins St, Melbourne
-
-| 14:30 - 15:30 | Lawrie Rikus     | TIUT - Model diagnostic, debugging, utility and optimisation tools 
- * Gary Dietachmayer, Greg Roff, Peter Steinle, Martin Dix, Wenming Lu  |
-| --- | --- | --- |
-| 15:30 - 16:00 | Zhian Sun, Yi Xiao and others  | Model evaluation packages -- AutoAssess and TRUI |
-|  *17:00* | *Finish*    | |
+| *17:00* | *Finish*    | |
 
 ### Friday 27th March
 
@@ -120,15 +115,16 @@ Bureau of Meteorology, 700 Collins St, Melbourne
 |  9:30 | Kamal Puri and Michael Naughton  | Welcome |
 | --- | --- | --- |
 |  9:30 - 10:00 | Michael Naughton, Martin Dix, Scott Wales | TIAG - Technical Advisory Group and UM Consortium Board |
-| 10:00 | Yi Xiao & Fabrizio Baordo | NWP Suite Design discussion 
- * Peter Steinle, Michael Naughton, Gary Dietachmayer, Kamal Puri, Chris Tingwell, Jin Lee, Imtiaz Dharssi, Robin Bowen, Asri Sulaiman, Wenming Lu, Jim Fraser, Joan Fernon |
-| 11:00 | Jim Fraser & Joan Fernon  | Bureau Operational Job Scheduler Evaluation Project |
-| 12:00 | Imtiaz Dharssi   | Ancillary data |
+| 10:00 - 11:00 | Scott Wales & Wenming Lu  | Roundtable discussion with ACCESS TI Working Group members |
+| 11:00 - 12:00 | Jim Fraser & Joan Fernon  | Bureau Operational Job Scheduler Evaluation Project |
+| 12:00 - 12:30 | Imtiaz Dharssi   | Ancillary data |
 | *12:30* | *Lunch*     | |
-| 14:00 - 14:30 | Keir Bovis       | Met Office use of Trac tickets for UM Development and Scientific Research  |
-| 14:30 - 15:00 | Keir Bovis       | UM Users Workshop, UM Users Tutorial & ACCESS Users Tutorial  |
-| 15:00 | Kamal Puri and Michael Naughton | Wrap-up discussion |
-|  *16:00* | *Finish*    | |
+| 14:00 - 15:00 | Lawrie Rikus     | TIUT - Model diagnostic, debugging, utility and optimisation tools 
+ * Gary Dietachmayer, Greg Roff, Peter Steinle, Martin Dix, Wenming Lu  |
+| 15:00 - 15:30 | Zhian Sun, Yi Xiao, Lawrie Rikus and others | Model evaluation packages -- AutoAssess and TRUI |
+| 15:30 - 16:00 | Keir Bovis       | UM Users Workshop, UM Users Tutorial & ACCESS Users Tutorial  |
+| 16:00 - 16:30 | Kamal Puri and Michael Naughton | Wrap-up discussion |
+| *16:30* | *Finish*    | |
 
 ## Links
 
