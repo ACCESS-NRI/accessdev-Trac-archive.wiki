@@ -66,15 +66,18 @@ Bureau of Meteorology, 700 Collins St, Melbourne
 
 |  9:30 | Michael Naughton, L10  | Welcome and introductory discussion |
 | --- | --- | --- |
-| 10:00 - 10:30 | Peter Steinle    | TIDA - Data Assimilation work package
- * Tan Le, Yi Xiao |
-| 10:30 - 11:00 | Robin Bowen      | TIHP - High Performance Computing, benchmarking and optimisation
+
+| 10:00 - 10:30 | Robin Bowen, Level 6, Room 6.2 | TIHP - High Performance Computing, benchmarking and optimisation
  * Ilia Bermous, Ben Evans, Mark Cheeseman, Tim Pugh, Martin Dix, Peter Steinle, Michael Naughton |
-| 11:00 - 11:30 | Keir Bovis       | Met Office use of Trac tickets for UM Development and Scientific Research  |
-| 11:30 - 12:30 | Yi Xiao, Fabrizio Baordo and others | NWP Suite Design discussion 
+| --- | --- | --- |
+| 10:30 - 11:30 | Yi Xiao, Fabrizio Baordo and others
+Level 6, Room 6.2 | NWP Suite Design discussion 
  * Peter Steinle, Michael Naughton, Robin Bowen, Asri Sulaiman, Wenming Lu, Ilia Bermous, Chris Tingwell, Jin Lee, Imtiaz Dharssi, Jim Fraser, Joan Fernon, Gary Dietachmayer, Kamal Puri, ... |
+| 11:30 - 12:00 | Keir Bovis, Level 6, Room 6.2       | Met Office use of Trac tickets for UM Development and Scientific Research  |
+| 12:00 - 12:30 | Peter Steinle    | TIDA - Data Assimilation work package
+ * Tan Le, Yi Xiao |
 | *12:30* | *Lunch*     | |  |
-| 13:30 - 14:30 | Debbie Hudson and Jing-Jia Luo        | Maritime Continent and Seasonal Prediction collaboration |
+| 13:30 - 14:30 | Debbie Hudson and Jing-Jia Luo          | Maritime Continent and Seasonal Prediction collaboration |
 | 15:00 - 16:30 | Christian Jakob and Scott Wales, L10    | ARCCSS Science & Technical collaboration |
 | *16:30* | *Finish*    | |
 
