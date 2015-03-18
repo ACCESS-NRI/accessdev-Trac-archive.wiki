@@ -26,7 +26,7 @@ I could give a talk on progress with GA7/GC3 development, or focus on our tropic
 
 I would also like to take the opportunity if possible to discuss some of my personal research over the maritime continent that I’ve been working on with my Singaporean colleagues.
 
-*Draft program for Charline's visit is in the following attachment: [attachment:marzin_programme_mar2015.v1.doc]*
+*Draft program for Charline's visit is in the following attachment: [attachment:marzin_programme_mar2015.v2.doc]*
 
 ## CAWCR Seminars, 10:00am Wednesday 25th March, 9E Conference Room
 
@@ -91,11 +91,11 @@ Bureau of Meteorology, 700 Collins St, Melbourne
 
 |  9:30 | Kamal Puri and Michael Naughton  | Welcome |
 | --- | --- | --- |
-| 10:00 - 11:30 | Keir Bovis and Charline Marzin   | CAWCR Seminar, 9E Seminar Room 
- UM Consortium Technical Infrastructure Collaboration Programme and Plans for a Science Collaboration Programme |  |
-| 11:30 - 12:00 | Beth Ebert and Chris Bridge | TIVE - Verification 
+| 10:00 - 10:45 | **Keir Bovis**   | **CAWCR Seminar, 9E Seminar Room** |  |
+| 11:00 - 11:45 | **Charline Marzin**   | **CAWCR Seminar, 9E Seminar Room** |  |
+| *12:00* | *Lunch*     | |
+| 13:30 - 14:00 | Beth Ebert and Chris Bridge | TIVE - Verification 
  * Xiaoxi Wu, Yi Xiao |
-| *12:30* | *Lunch*     | |
 | 14:00 - 14:30 | Peter Craig, Peter May, L9      | CAWCR science and technical collaboration; UM Consortium Board and TAG aspects |
 | 14:30 - 17:00 | Kamal Puri et al., Level 9E Meeting Room    | Meeting with Earth System Modelling Programme Team Leaders |
 | *17:00* | *Finish*    | |
