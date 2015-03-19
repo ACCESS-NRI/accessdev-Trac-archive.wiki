@@ -24,7 +24,7 @@ Many suites should work unchanged with cylc6. In other cases cylc6 tries to upgr
 
 The current default versions have not changed, rose 2014-05 and cylc 5.4.14. New versions installed alongside are rose 2015.02.0 and cylc 6.3.0. accessdev doesn't support the same module environment as on raijin so these are selected via environment variables rather than loading modules. 
 
-**Because of the use of wrapper scripts it's no longer necessary to load rose or cylc modules in either your suite or raijin environment (e.g. in .bashrc). Doing so may cause conflicts with the cylc6 wrappers.**
+**Because of the use of wrapper scripts it's no longer necessary to load rose or cylc modules in either your suite or raijin environment (e.g. in .bashrc, .profile, .bash_profile). Doing so may cause conflicts with the cylc6 wrappers.**
 
 ## Running a suite with cylc6
 
@@ -40,7 +40,12 @@ CYLC_VERSION=6.3.0
 ```
 (a value set in rose-suite.conf overrides a shell environment variable). There's no equivalent way to set the rose version.
 
-The version environment variables are passed to raijin so that matching versions are used there.
+The version environment variables need to be passed to raijin so that matching versions are used there. With cylc 6.3.0 this doesn't quite work automatically so your suite should have a section
+```
+[runtime]
+   [[root]]
+       initial scripting = export ROSE_VERSION=[ ROSE_VERSION ]
+```
 
 Trying to run with the old rose and new cylc or vice-versa will cause problems due to the different log file paths if nothing else.
 
