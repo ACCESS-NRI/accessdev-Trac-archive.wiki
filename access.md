@@ -19,10 +19,11 @@ This is the main landing page for all general users and developers of the Austra
 
  * [Program for Keir Bovis and Charline Marzin visit, 24-27 March 2015](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/KeirBovisCharlineMarzinVisitMar2015#) (Work in progress)
 
-# accessdev & access-svn
+# accessdev, access-svn and Met Office shared repository
 
  * [Documentation on *accessdev* model control server](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/accessdev#) (incl. SSH, Rose, Cylc, UMUI, SMS, access-svn) 
  * [Documentation on *access-svn* source code repository](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/access-svn#) - um, cable, mom4, oasis, ops, var, etc
+ * [Wiki page on the UM shared repository](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/science_repository_server#)
 
 # ACCESS user bulletins
 
@@ -58,6 +59,7 @@ This is the main landing page for all general users and developers of the Austra
  * [NCI National Facility Home Page (NF) ](http://nf.nci.org.au) [ NEW](http://nci.org.au/)
  * [Met Office Collab Home (TWiki) ](http://collab.metoffice.gov.uk)
  * [UM Page at UKMO Collab wiki ](http://collab.metoffice.gov.uk/twiki/bin/view/Support/UnifiedModel)
+ * [UM shared repository (Met Office Science Repository Server)](https://code.metoffice.gov.uk)
  * [FCM documentation ](http://www.metoffice.gov.uk/research/collaboration/fcm)
  * [Rose documentation on github](http://metomi.github.io/rose/doc/rose.html)
  * [Cylc documentation on github](http://cylc.github.io/cylc)
