@@ -24,14 +24,7 @@ Many suites should work unchanged with cylc6. In other cases cylc6 tries to upgr
 
 The current default versions have not changed, rose 2014-05 and cylc 5.4.14. New versions installed alongside are rose 2015.02.0 and cylc 6.3.0. accessdev doesn't support the same module environment as on raijin so these are selected via environment variables rather than loading modules. 
 
-cylc6 adds the ability to run an explicit wrapper command so it's no longer necessary to include
-```
-module load cylc
-```
-in the root section of your cylc6 suites. However if you want to test a suite with both cylc5 and cylc6, replace this line with
-```
-module load cylc/wrapper
-```
+**Because of the use of wrapper scripts it's no longer necessary to load rose or cylc modules in either your suite or raijin environment (e.g. in .bashrc). Doing so may cause conflicts with the cylc6 wrappers.**
 
 ## Running a suite with cylc6
 
