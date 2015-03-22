@@ -80,8 +80,8 @@ Level 6, Room 6.2 | NWP Suite Design discussion
 | 12:00 - 12:30 | Peter Steinle    | TIDA - Data Assimilation work package
  * Tan Le, Yi Xiao |
 | *12:30* | *Lunch*     | |  |
-| 13:30 - 14:15 | Debbie Hudson and Jing-Jia Luo          | Seasonal Prediction collaboration |
-| 14:15 - 15:00 | Jing-Jia Luo, Harun Rashid, Matt Wheeler, et al. | Maritime Continent collaboration |
+| 13:30 - 14:15 | Debbie Hudson and Jing-Jia Luo, 9E Meeting Room | Seasonal Prediction collaboration |
+| 14:15 - 15:00 | Jing-Jia Luo, Harun Rashid, Matt Wheeler, et al., 9E Meeting Room | Maritime Continent collaboration |
 | 15:00 - 16:30 | Christian Jakob and Scott Wales         | ARCCSS Science & Technical collaboration |
 | *16:30* | *Finish*    | |
 
@@ -122,7 +122,7 @@ Bureau of Meteorology, 700 Collins St, Melbourne
 | 09:30 | Kamal Puri and Michael Naughton  | Welcome |
 | --- | --- | --- |
 | 09:30 - 10:00 | Michael Naughton, Martin Dix, Scott Wales | TIAG - Technical Advisory Group and UM Consortium Board |
-| 10:00 - 11:00 | Scott Wales & Wenming Lu  | Roundtable discussion with ACCESS TI Working Group members |
+| 10:00 - 11:00 | Scott Wales & Wenming Lu, 9N Meeting Room  | Roundtable discussion with ACCESS TI Working Group members |
 | 11:00 - 12:00 | Jim Fraser & Joan Fernon  | Bureau Operational Job Scheduler Evaluation Project |
 | 12:00 - 12:30 | Imtiaz Dharssi   | Ancillary data |
 | *12:30* | *Lunch*     | |
@@ -139,10 +139,10 @@ Bureau of Meteorology, 700 Collins St, Melbourne
 
 | 09:00 | Kamal Puri and Michael Naughton  | Welcome |
 | --- | --- | --- |
-| 09:00 - 10:00 | Lawrie Rikus, Zhian Sun, Yi Xiao, and others     | 1. TIUT - Model diagnostic, debugging, utility and optimisation tools 
+| 09:00 - 10:00 | Lawrie Rikus, Zhian Sun, Yi Xiao, and others; 9N Meeting Room     | 1. TIUT - Model diagnostic, debugging, utility and optimisation tools 
  * Gary Dietachmayer, Greg Roff, Peter Steinle, Martin Dix, Wenming Lu 
  2. Model evaluation packages -- AutoAssess and TRUI |
-| 10:00 - 11:00 | Scott Wales & Wenming Lu  | Roundtable discussion with ACCESS TI Working Group members |
+| 10:00 - 11:00 | Scott Wales & Wenming Lu, 9N Meeting Room  | Roundtable discussion with ACCESS TI Working Group members |
 | 11:00 - 12:00 | Jim Fraser & Joan Fernon  | Bureau Operational Job Scheduler Evaluation Project |
 | 12:00 - 12:30 | Imtiaz Dharssi   | Ancillary data |
 | *12:30* | *Lunch*     | |
