@@ -8,7 +8,7 @@
 
 GCOM 5.1 built from the shared repository using Intel 14.2.144 and openmpi/1.6.5. Installed as module.
 
-Rose stem requires rose newer than accessdev default. On accessdev-test, N48 rose stem runs ok from the unmodified trunk using the -S argument (or --define-suite) to set suite environment variables for SITE and UMDIR and to override PREBUILDS,
+Rose stem requires rose newer than accessdev default. The N48 rose stem runs ok from the unmodified trunk using the -S argument (or --define-suite) to set suite environment variables for SITE and UMDIR and to override PREBUILDS,
 ```
 CYLC_VERSION=6.3.0 ROSE_VERSION=2015.02.0 rose stem  -S SITE=\'nci\' -S PREBUILDS=false -S UMDIR=\'/projects/access/umdir\'  --group=nci_n48_noomp
 ```
