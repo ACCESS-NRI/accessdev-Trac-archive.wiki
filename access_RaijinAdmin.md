@@ -182,6 +182,8 @@ To build, process the UMUI job then edit the files FCM_EXTR_SCRIPT & FCM_BLD_COM
 
 The hand edit ~access/raijin/create-7.3-prebuild.sh will do this for you, creating a prebuild with the same name as the job.
 
+See RoseSuitePrebuilds for information on using prebuilds from a rose suite.
+
 # Admin tools
 
 There are some useful tools for administration in the ~access/admin directory
