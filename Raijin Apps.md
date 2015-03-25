@@ -41,6 +41,7 @@ Generic BUFR file reader written in python. File support is similar to the ECMWF
 * [cmor](http://www2-pcmdi.llnl.gov/cmor) -- Climate Model Output Rewriter
 * [drslib](https://pypi.python.org/pypi/drslib) -- A library for processing the CMIP5 Data Reference Syntax
 * [f90nml](https://pypi.python.org/pypi/f90nml) -- Fortran 90 namelist parser
+* [nmlcompare](http://climate-cms.unsw.wikispaces.net/nmlcompare) -- Fortran 90 namelist comparison tool
 * [python-bufr](https://pypi.python.org/pypi/python-bufr) -- Generic Python BUFR file reader based on the ECMWF BUFR library
 * [payu](https://pypi.python.org/pypi/payu) -- A climate model workflow manager for supercomputing environments.
 
@@ -88,6 +89,7 @@ module load $PACKAGE
 * mysql
 * mysql5.1
 * ncas-utils
+* [nccompress](http://climate-cms.unsw.wikispaces.net/NetCDF+Compression+Tools) -- netCDF compression tools
 * nmoc-utils
 * oasis3
 * oasis3-mct
@@ -102,5 +104,4 @@ module load $PACKAGE
 * verify
 * xxdiff
 * zlib
-
 
