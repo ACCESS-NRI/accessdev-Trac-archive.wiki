@@ -115,7 +115,7 @@ CSIRO Atmospheric Research, Station St, Aspendale
 | *12:30* | *Lunch*     | |
 | *17:00* | *Finish*    | |
 
-### Friday 27th March (Option 1)
+### Friday 27th March
 
 Bureau of Meteorology, 700 Collins St, Melbourne
 
@@ -130,9 +130,9 @@ Apologies: Robin Bowen, Tim Pugh |
 | 11:30 - 12:00 | Yi Xiao                   | NWP Suites |
 | 12:00 - 12:30 | Imtiaz Dharssi   | Ancillary data |
 | *12:30* | *Lunch*     | |
-| 14:00 - 15:00 | Lawrie Rikus     | TIUT - Model diagnostic, debugging, utility and optimisation tools 
+| 14:00 - 15:00 | Lawrie Rikus, 9E Meeting Room     | TIUT - Model diagnostic, debugging, utility and optimisation tools 
  * Gary Dietachmayer, Greg Roff, Peter Steinle, Martin Dix, Wenming Lu  |
-| 15:00 - 15:30 | Zhian Sun, Yi Xiao, Lawrie Rikus and others | Model evaluation packages -- AutoAssess and TRUI |
+| 15:00 - 15:30 | Zhian Sun, Yi Xiao, Lawrie Rikus; 9E Meeting Room | Model evaluation packages -- AutoAssess and TRUI |
 | 15:30 - 16:00 | Keir Bovis       | UM Users Workshop, UM Users Tutorial & ACCESS Users Tutorial  |
 | 16:00 - 16:30 | Kamal Puri and Michael Naughton | Wrap-up discussion |
 | *16:30* | *Finish*    | |
