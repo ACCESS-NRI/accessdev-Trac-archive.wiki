@@ -63,7 +63,7 @@ This seminar will outline these changes and benefits, and present other aspects 
 Finally, as the UM Partnership has entered a mature phase, there is scope to jointly develop some new science capability in key areas identified as joint priorities.
 
 
-## Draft program for Keir Bovis visit
+# Draft program for Keir Bovis visit
 
 ### Tuesday 24th March
 
