@@ -119,36 +119,21 @@ CSIRO Atmospheric Research, Station St, Aspendale
 
 Bureau of Meteorology, 700 Collins St, Melbourne
 
-| 09:30 | Kamal Puri and Michael Naughton  | Welcome |
+| 09:00 | Kamal Puri and Michael Naughton  | Welcome |
 | --- | --- | --- |
-| 09:30 - 10:00 | Michael Naughton, Martin Dix, Scott Wales | TIAG - Technical Advisory Group and UM Consortium Board |
+| 09:00 - 09:30 | Michael Naughton, Ben Evans, 9N Meeting Room | HPC collaboration: TIHP & ACCESS-Opt - High Performance Computing, benchmarking and optimisation
+ * Mark Cheeseman, Dale Roberts, Marshall Ward, Ben Menadue, Ross Nobes, Tomohiro Yamada, Ilia Bermous, Martin Dix, Peter Steinle
+Apologies: Robin Bowen, Tim Pugh |
+| 09:30 - 10:00 | Michael Naughton, Martin Dix, Scott Wales, 9N Meeting Room | TIAG - Technical Advisory Group and UM Consortium Board |
 | 10:00 - 11:00 | Scott Wales & Wenming Lu, 9N Meeting Room  | Roundtable discussion with ACCESS TI Working Group members |
-| 11:00 - 12:00 | Jim Fraser & Joan Fernon  | Bureau Operational Job Scheduler Evaluation Project |
+| 11:00 - 11:30 | Jim Fraser & Joan Fernon  | Bureau Operational Job Scheduler Evaluation Project |
+| 11:30 - 12:00 | Yi Xiao                   | NWP Suites |
 | 12:00 - 12:30 | Imtiaz Dharssi   | Ancillary data |
 | *12:30* | *Lunch*     | |
 | 14:00 - 15:00 | Lawrie Rikus     | TIUT - Model diagnostic, debugging, utility and optimisation tools 
  * Gary Dietachmayer, Greg Roff, Peter Steinle, Martin Dix, Wenming Lu  |
 | 15:00 - 15:30 | Zhian Sun, Yi Xiao, Lawrie Rikus and others | Model evaluation packages -- AutoAssess and TRUI |
 | 15:30 - 16:00 | Keir Bovis       | UM Users Workshop, UM Users Tutorial & ACCESS Users Tutorial  |
-| 16:00 - 16:30 | Kamal Puri and Michael Naughton | Wrap-up discussion |
-| *16:30* | *Finish*    | |
-
-### Friday 27th March (Option 2; with HPC discussion after lunch)
-
-Bureau of Meteorology, 700 Collins St, Melbourne
-
-| 09:00 | Kamal Puri and Michael Naughton  | Welcome |
-| --- | --- | --- |
-| 09:00 - 10:00 | Lawrie Rikus, Zhian Sun, Yi Xiao, and others; 9N Meeting Room     | 1. TIUT - Model diagnostic, debugging, utility and optimisation tools 
- * Gary Dietachmayer, Greg Roff, Peter Steinle, Martin Dix, Wenming Lu 
- 2. Model evaluation packages -- AutoAssess and TRUI |
-| 10:00 - 11:00 | Scott Wales & Wenming Lu, 9N Meeting Room  | Roundtable discussion with ACCESS TI Working Group members |
-| 11:00 - 12:00 | Jim Fraser & Joan Fernon  | Bureau Operational Job Scheduler Evaluation Project |
-| 12:00 - 12:30 | Imtiaz Dharssi   | Ancillary data |
-| *12:30* | *Lunch*     | |
-| 14:00 - 15:30 | Robin Bowen, Ben Evans, 9E Meeting Room | HPC collaboration: TIHP & ACCESS-Opt - High Performance Computing, benchmarking and optimisation
- * Mark Cheeseman, Dale Roberts, Marshall Ward, Ross Nobes, Tomohiro Yamada, Ilia Bermous, Tim Pugh, Martin Dix, Peter Steinle, Michael Naughton |
-| 15:30 - 16:00 | Michael Naughton, Martin Dix, Scott Wales | TIAG - Technical Advisory Group, UM Users Workshop, UM Users Tutorial & ACCESS Users Tutorial  |
 | 16:00 - 16:30 | Kamal Puri and Michael Naughton | Wrap-up discussion |
 | *16:30* | *Finish*    | |
 
