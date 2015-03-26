@@ -175,4 +175,4 @@ Rotated grid calculations
 
 # Other utilities
 
-The NCAR CMS PP file utilities http://cms.ncas.ac.uk/wiki/ToolsAndUtilities/PpFileTools are installed as module ncar-utils.
+The NCAS CMS PP file utilities http://cms.ncas.ac.uk/wiki/ToolsAndUtilities/PpFileTools are installed as module ncas-utils.
