@@ -19,7 +19,7 @@ and if necessary
 module load cdat-lite
 ```
 
-All files are in `raijin:~access/apps/pythonlib/umfile_utils` and in the svn repository `https://trac.nci.org.au/svn/access_tools/umfile_utils`
+All files are in `raijin:~access/apps/pythonlib/umfile_utils` and in the svn repository https://trac.nci.org.au/svn/access_tools/umfile_utils.
 
 ## Utilities
 
@@ -72,7 +72,9 @@ The -p option extracts only prognostic variables (sections 0,33,34) and so gives
 Note that Alan Iwi of BADC has a utility that does a similar job (http://home.badc.rl.ac.uk/iwi/um/utils.html#subset), though it's a bit less convenient because it prompts for each field individually. This is in ~access/bin.
 
 ### Change an ancillary file calendar
-Even time invariant files like the orography include a calendar flag and the model won't run if it's incorrect (note that this is fixed in vn8.X). change_calendar.py changes a file from Gregorian to 360 day calendar and change_calendar365.py changes to a Gregorian calendar. This also works on files where the fields are time dependent (e.g. AMIP SSTs). In that case it doesn't do any time processing of the data, just changes the calendar code and date fields.
+Even time invariant files like the orography include a calendar flag and the model won't run if it's incorrect (note that this is fixed in vn8.X). **change_calendar.py** changes a file from Gregorian to 360 day calendar and **change_calendar365.py** changes to a Gregorian calendar. This also works on files where the fields are time dependent (e.g. AMIP SSTs). In that case it doesn't do any time processing of the data, just changes the calendar code and date fields.
+
+Version 8.? of the UM introduced an allowable missing value for the calendar which means that time independent and monthly mean files can be used in both 360 day and Gregorian calendar runs. For example the GA6 ancillaries in `~access/data/ancil/GA6_N96` use this. Note that xconv will show these files to use the 360 day calendar. To determine the calendar type use **get_calendar.py**.
 
 ### Change the stash code of a selected field
 
@@ -137,6 +139,8 @@ The UM grid has fields defined at the poles. The values in this row should alway
 um2netcdf.py -s section,item -i input -o output.nc
 ```
 where section and item are the appropriate stash codes for the desired variable.
+
+To convert all the variables in a file use `~access/bin/um2netcdf.py` (to create netCDF3 classic files) or `~access/bin/um2netcdf4.py` (to create netCDF4 classic files). The netCDF4 version allows for larger files and should be preferred unless you really need netCDF3 classic files for some old program. These utilities are part of the CMIP5 post-processor https://trac.nci.org.au/svn/access_tools/post_processor/
 
 ### UM timeseries output
 
