@@ -32,3 +32,23 @@ to pass a `ulimit -s unlimited` setting to the job. The way this is implemented 
 cylc seems to show the debug job in the "ready submitting now" state rather than picking up that it is actually submitted. However it does detect when it starts to run and everything seems to work.
 
 Note that this has only been tested on debugging suites that run a single task, though it should also work for debugging one task out of a set.
+
+## Cylc 6
+
+Cylc 6 submits jobs differently so requires a different configuration to run totalview. As above, except now use
+```
+[[[job submission]]]
+       command template = "qsub -v DISPLAY,PROJECT '%(job)s'"
+```
+
+It seems this isn't sufficient to get the DISPLAY set properly. However starting an xterm in the cylc wrapper script works. At the moment this is done with an alternate wrapper `~access/bin/cylc_totalview`. To use this for a debug job, create `$HOME/.cylc/global.rc` with
+```
+[hosts]
+     [[raijin.*]]
+        cylc executable = /projects/access/bin/cylc_totalview
+```
+
+Only do this temporarily because I'm not sure how it will interact with other running suites.
+
+**TODO** Check for ROSE_LAUNCHER_PREOPTS="--debug" in job before starting the xterm?
+
