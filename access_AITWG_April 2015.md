@@ -6,6 +6,8 @@ Location: BoM 7 West
 
 Attending:
 
+Apologies:
+
 == Development Overview
 
 * [UM](https://code.metoffice.gov.uk/trac/um/roadmap): Version 10.2 closes 2015-06-05
@@ -28,6 +30,9 @@ Attending:
 
 === BoM
 
+ * Twister rose/cylc status
+ * Ngamai repository mirror
+
 === CSIRO
 
 === ARCCSS
@@ -35,7 +40,12 @@ Attending:
 === NCI
 
  * Raijin downtime 2015-04-01
+ * ~access/apps is now globally visible
 
 == Other Discussion
 
  * Keir & Charline's visit
+ * Trac tickets for infrastructure
+ * Trac email notifications
+ * ACCESS Research Leader group meeting
+ * User bulletin
