@@ -15,10 +15,6 @@ This is the main landing page for all general users and developers of the Austra
 
 
  
-# Upcoming events
-
- * [Program for Keir Bovis and Charline Marzin visit, 24-27 March 2015](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/KeirBovisCharlineMarzinVisitMar2015#) (Work in progress)
-
 # accessdev, access-svn and Met Office shared repository
 
  * [Documentation on *accessdev* model control server](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/accessdev#) (incl. SSH, Rose, Cylc, UMUI, SMS, access-svn) 
@@ -52,6 +48,7 @@ This is the main landing page for all general users and developers of the Austra
  * [UMVersion_Status](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UMVersion_Status#) - Status of local implementation and testing of UM versions
 
  * [UM Consortium Technical Infrastructure Collaboration Project](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UmPartnersTechnicalInfrastructureProject#)
+  * [Program for Keir Bovis and Charline Marzin visit, 24-27 March 2015](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/KeirBovisCharlineMarzinVisitMar2015#) 
  
  * [IRIS graphics package](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/iris#)
 
