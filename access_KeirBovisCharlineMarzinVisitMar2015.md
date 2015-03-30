@@ -1,11 +1,21 @@
 [[PageOutline]]
 # Programme for Keir Bovis and Charline Marzin visit, 24-27 March 2015
 
+## Post-visit section
+
+Keir has posted a number of presentations on the shared repository service, covering many of the topics discussed with people during his visit.  
+
+https://code.metoffice.gov.uk/trac/TI/wiki/TIAG/Visits/CAWCR_NIWA_201503
+
+The CAWCR seminar presentation he gave is included as "Presentation given about the TI programme". 
+
+Keir also asked me to pass on message of thanks to everyone:  Please pass on my thanks to all colleagues I met who made my stay in Melbourne so enjoyable. I'll put together my notes and circulate to you in due course. If anyone has any follow up questions please tell them not to hesitate to contact me.
+
+## Purpose of visits
+
 Keir Bovis and Charline Marzin from the UK Met Office External Collaboration Team are visiting from 24-27 March for discussions on the UM Technical Infrastructure Programme and development of the joint science programme.  
 
 They will be visiting both CAWCR-BoM and CMAR Aspendale sites; at the Bureau, they will be sitting in one of the visitor offices on 10 North. 
-
-## Purpose of visits
 
 In their own words ...
 
@@ -63,7 +73,7 @@ This seminar will outline these changes and benefits, and present other aspects 
 Finally, as the UM Partnership has entered a mature phase, there is scope to jointly develop some new science capability in key areas identified as joint priorities.
 
 
-# Draft program for Keir Bovis visit
+## Draft program for Keir Bovis visit
 
 ### Tuesday 24th March
 
