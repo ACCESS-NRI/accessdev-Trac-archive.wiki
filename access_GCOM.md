@@ -43,9 +43,9 @@ nci_raijin_ifort_mpp_sums
 
 To test
 ```
-% mpirun -np 4 /short/p66/mrd599/gcom_build/nci_raijin_ifort_mpp_gcom_test/build/bin/gcom_test.exe 
-% mpirun -np 4 /short/p66/mrd599/gcom_build/nci_raijin_ifort_mpp_mpl_test/build/bin/mpl_test.exe 
-% mpirun -np 4 /short/p66/mrd599/gcom_build/nci_raijin_ifort_mpp_sums/build/bin/sums_test.exe
+% mpirun -np 4 $WORKDIR/gcom_build/nci_raijin_ifort_mpp_gcom_test/build/bin/gcom_test.exe 
+% mpirun -np 4 $WORKDIR/gcom_build/nci_raijin_ifort_mpp_mpl_test/build/bin/mpl_test.exe 
+% mpirun -np 4 $WORKDIR/gcom_build/nci_raijin_ifort_mpp_sums/build/bin/sums_test.exe
 ```
 Note that the gcom_test is supposed to end with an abort.
 
