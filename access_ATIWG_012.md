@@ -13,8 +13,11 @@
 
 ## UM Infrastructure
 
-* Rose upgrade on Accessdev
-  
+* Rose upgrade on `accessdev`
+  * Cylc6 works fine on `accessdevtest`; Martin to install cylc6 on `accessdev`
+  * We may need to fix cylc6 on `twister`; to be chaseb by Xiao(?)
+  * permanent fix for rosebush default value of displaying task info, 15-80?
+  * no updates on BoM rosebush web server  
 * 'Roseanne' program being developed by Say
 * Suite design group update
 * UM trunk testing on Raijin
