@@ -20,6 +20,8 @@
   * no updates on BoM rosebush web server  
 * 'Roseanne' program being developed by Say
 * Suite design group update
+  * will be discussed at Keir's visit to BoM
+  * rosestem9.2 too complicated; go straight to um10.X
 * UM trunk testing on Raijin
 * Updates to GCOM
 * Widening availability of Raijin's ~access/apps
