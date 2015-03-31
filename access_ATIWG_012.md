@@ -82,11 +82,11 @@
 ### NeCTAR2
    * N512, APS2 City etc into CWSLab.
 
-### Collabration with Met Office
+### Collaboration with Met Office
    * BoM/CSIRO to put up a list of proposed projects
    * Keir, Charline to visit BoM Mar 21-25 2015;
    * New policy: no updates on Friday to possibly cause breaks;
-   * Open `~access/modules` to othe rNCI community
+   * Open `~access/modules` to other NCI community
 
 ### Shared Dataset
 
