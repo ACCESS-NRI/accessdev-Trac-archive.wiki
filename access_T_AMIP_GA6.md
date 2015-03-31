@@ -199,7 +199,7 @@ The SAT biases indicate that the GA6 T-AMIP experimental procedure is able to si
 
 All the GA6 T-AMIP scripts, datasets and example outputs discussed above - and covered in more detail in the README file - can be found on raijin at:
 ```
- raijin at /g/data/p66/glr548/tamip_sam/ga6
+ raijin at /g/data/p66/glr548/tamip_sam/ga6 and /projects/access/AMEL/TransposeAMIPII/ga6
 ```
 
 This directory holds sub-directories:
