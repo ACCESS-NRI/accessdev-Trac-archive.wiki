@@ -16,7 +16,8 @@ A more detailed description of the shared repository service is available in the
 
 ## Info on using the shared repository with ACCESS systems
 
- * [UMVersion_Status](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMVersion_Status#) -- info on building um10 versions on accessdev/raijin 
+ * [Guides/Shared Repository Mirror"](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/"Admin#) info on accessdev mirror repositories
+ * [UMVersion_Status](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMVersion_Status#) -- info on building um10 versions on accessdev/raijin
 
 ## Registration
 
