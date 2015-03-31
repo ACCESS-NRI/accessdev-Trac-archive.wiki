@@ -22,7 +22,10 @@
 * Suite design group update
   * will be discussed at Keir's visit to BoM
   * rosestem9.2 too complicated; go straight to um10.X
-* UM trunk testing on Raijin
+* UM shared repository
+  * UM trunk testing on Raijin; some connection problems on `raijin` to shared repository;
+  * Asri to mirror shared repository on BoM platform
+  * 
 * Updates to GCOM
 * Widening availability of Raijin's ~access/apps
 
