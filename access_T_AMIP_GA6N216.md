@@ -41,7 +41,7 @@ cd /short/dp9/glr548/tamip_ic
      export TAMIPga6ancN216=/g/data1/rr4/transpose-amip/n216l85eg/anc
 ```
 
-* get a copy of the GA6 N216L85 T-AMIP RUN job on accessdev:
+* get a copy of the GA6 N216L85 T-AMIP RUN job on accessdev: [up to here greg - wed1apr15???]
  * login to accessdev and open umuix
 ```
 ssh -X glr548@accessdev.nci.org.au
