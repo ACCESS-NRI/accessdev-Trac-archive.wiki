@@ -2,55 +2,103 @@
 
 # Meeting Notes: ACCESS Technical Infrastructure Working Group
 
-**Tuesday 10 Mar 2015, 6CONF1 Conference Room**
+**MON 03-Feb-2015 6CONF2**
 
-**Attendees**: Scott, Mike, Chris, Jin, Wenming, Martin, Guo, Ilia, Peter, Xiao, Asri, Manosnhan 
+**Attendees**: Michael Naughton, Martin Dix, Peter Steinle, Chris Tingwell, Scott Wales, Fabrizio Baordo, Paul Gregory, Jim Fraser, Jin Lee, Wenming Lu
 
 **Video**: 
 
 **Apologies**: 
 
 
-## UM Infrastructure
 
-* Rose upgrade on `accessdev`
-  * Cylc6 works fine on `accessdevtest`; Martin to install cylc6 on `accessdev`
-  * We may need to fix cylc6 on `twister`; to be chaseb by Xiao(?)
-  * permanent fix for rosebush default value of displaying task info, 15-80?
-  * no updates on BoM rosebush web server  
-* 'Roseanne' program being developed by Say
-* Suite design group update
-  * will be discussed at Keir's visit to BoM
-  * rosestem9.2 too complicated; go straight to um10.X
-* UM shared repository
-  * UM trunk testing on Raijin; some connection problems on `raijin` to shared repository;
-  * Asri to mirror shared repository on BoM platform
-  * 
-* Updates to GCOM
-* Widening availability of Raijin's ~access/apps
 
-## ACCESS servers
+## 1. Rose and Cylc
 
-* Access wiki move
-* Accesscollab shutdown
-* Rose web pages now require login
+### `Rose/Cylc` upgrades
+   * Cylc6 installation on `accessdev` (Martin).
+   * Rose 10-2014 installation on `accessdev` (Martin).
+   * Cylc6 installed on `twister` (Xiao).
+   * Rose 10-2014 installation on `accesdev` (**Action: Xiao, Arn**).
+   * Testing the new `Rose/Cylc` installation on `accessdev`: Wenming could not submit job to `raijin` from `accessdevtest`; 
 
-## Data
+     Martin tested few suites without any problems. The installation will roll over to `accessdev`. 
 
-## NCI
+     wiki to illustrate how to choose `Cylc5/6`
+   * Rosebud default value for the content display (Jin & Wenming)
 
-* Helpdesk upgrade
-* Cloud upgrade
- 
-## Communication & Training
- 
-* User bulletin
 
-## Other Business
+### BoM Rosebush web server
+   * No update.  To follow up with Arnold (**Action: Xiao & Robin**).
 
-* CWSLab closure
-* CWSLab 2
-* Accessdev change management
-* GA/GL/GC tracs moved to shared repository
+### Suite design & Executables Working Groups
+   * No updates; Xiao to report in the next meeting
 
-# Next Meeting
+
+
+## 2. UM
+
+### UM shared repository
+   * Group registration took place in Feb 2015 (Note: registration works with `Firefox` not `IE`) (Mike and others).
+   * Mirror of UM shared repository to be on `ngamai` (Asri).
+   * Rosestem in the shared repository; first task um vn10 (Martin & Scott)
+### UM Related Issues
+   * prebuild (Martin?).
+   * Coupled model bilding to be done.
+   * Removing UM non-sensible warning messages (Mike & Ilia, 2016?)
+
+
+
+## 3. NCI
+
+### Switch off `accesscollab`
+   * Scott to contact Ben for the complete shutdown. 
+
+### `/apps` tools on `accessdev`
+   * Align `/apps` to that on `raijin`. 
+
+### IT security
+   *  No updates.
+
+### Tester account
+   * Done; Martin and Xiao have been using the account.
+
+### Trac wiki to `accessdev`
+   * Changeover timing and steps to be actioned (**Action: Scott & Wenming**).
+
+### RDSI 
+   * /g/data/rr4 data accessible from MARS-like utility? (Tan)
+
+
+
+## 4. Training and Documentation
+
+### Next `Rose/Cylc` Training Workshop
+   * Next `Rose/Cylc` Training Workshop is re-scheduled in Oct 2015.  
+
+
+### Access Bulletin
+   * Shared repository, CWSLab, etc. would be good to notify users about (Martin). 
+
+
+
+## 5. Other Issues
+
+### NeCTAR2
+   * N512, APS2 City etc into CWSLab.
+
+### Collabration with Met Office
+
+### Shared Dataset
+
+
+
+## 6. Next Meeting
+
+   * Tuesday 10 Mar 2015, 6CONF1 Conference Room.
+
+
+
+## 7. Links
+
+   * Back to [ACCESS Technical Infrastructure Working Group main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessTechnicalInfrastructureWorking#)
