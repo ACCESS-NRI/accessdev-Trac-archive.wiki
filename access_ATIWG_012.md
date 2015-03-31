@@ -4,7 +4,7 @@
 
 **Tuesday 10 Mar 2015, 6CONF1 Conference Room**
 
-**Attendees**: 
+**Attendees**: Scott, Mike, Chris, Jin, Wenming, Martin, Guo, Ilia, Peter, Xiao, Asri, Manosnhan 
 
 **Video**: 
 
@@ -14,6 +14,7 @@
 ## UM Infrastructure
 
 * Rose upgrade on Accessdev
+  
 * 'Roseanne' program being developed by Say
 * Suite design group update
 * UM trunk testing on Raijin
