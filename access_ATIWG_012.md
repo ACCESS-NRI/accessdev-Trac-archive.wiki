@@ -17,7 +17,7 @@
 
 ### `Rose/Cylc` upgrades
    * Cylc6/Rose2015-02 installed and tested on `accessdevtest`; to be done on `accessdev` (Martin).
-   * Rose 10-2014 installation on `accesdev`; we may fix this without Arn.
+   * Rose 2014-10 (2015-02?) installation on `accesdev`; we may fix cylc6 without Arn.
    * Permanent fix for rosebud default value for the content display (Scott, Asri)
 
 
