@@ -2,9 +2,9 @@
 
 # Meeting Notes: ACCESS Technical Infrastructure Working Group
 
-**MON 03-Feb-2015 6CONF2**
+**Tuesday 10 Mar 2015, 6CONF1 Conference Room**
 
-**Attendees**: Michael Naughton, Martin Dix, Peter Steinle, Chris Tingwell, Scott Wales, Fabrizio Baordo, Paul Gregory, Jim Fraser, Jin Lee, Wenming Lu
+**Attendees**: Scott, Mike, Chris, Jin, Wenming, Martin, Guo, Ilia, Peter, Xiao, Asri, Manosnhan 
 
 **Video**: 
 
@@ -16,16 +16,9 @@
 ## 1. Rose and Cylc
 
 ### `Rose/Cylc` upgrades
-   * Cylc6 installation on `accessdev` (Martin).
-   * Rose 10-2014 installation on `accessdev` (Martin).
-   * Cylc6 installed on `twister` (Xiao).
-   * Rose 10-2014 installation on `accesdev` (**Action: Xiao, Arn**).
-   * Testing the new `Rose/Cylc` installation on `accessdev`: Wenming could not submit job to `raijin` from `accessdevtest`; 
-
-     Martin tested few suites without any problems. The installation will roll over to `accessdev`. 
-
-     wiki to illustrate how to choose `Cylc5/6`
-   * Rosebud default value for the content display (Jin & Wenming)
+   * Cylc6/Rose 10-2014 installed and tested on `accessdevtest`; to be done on 1accessdev` (Martin).
+   * Rose 10-2014 installation on `accesdev`; we may fix this without Arn.
+   * Permanent fix for rosebud default value for the content display (Scott, Asri)
 
 
 ### BoM Rosebush web server
@@ -93,12 +86,7 @@
 
 
 
-## 6. Next Meeting
 
-   * Tuesday 10 Mar 2015, 6CONF1 Conference Room.
-
-
-
-## 7. Links
+## 6. Links
 
    * Back to [ACCESS Technical Infrastructure Working Group main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessTechnicalInfrastructureWorking#)
