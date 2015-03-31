@@ -80,7 +80,7 @@ As at the end of May 2014, this library is being made available to the broad ACC
  * [ACCESS 1.3 N96L38 Transpose-AMIP II procedure](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/T-AMIP_ACCESS_1.3#) (GregRoff)
  * ACCESS 1.0 N96L38 Transpose-AMIP II procedure - to come (GregRoff)
  * [GA6 N96L85 Transpose-AMIP II procedure](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/T-AMIP_GA6#) (GregRoff)
- * [wiki:T-AMIP_GA6N216 GA6 N216L85 Transpose-AMIP II procedure - to come (GregRoff)
+ * [GA6 N216L85 Transpose-AMIP II procedure - under construction](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/T-AMIP_GA6N216#) (GregRoff)
  * [A procedure for creating ACCESS Global N512L70 AG2 ic from ERA-Interim grib fields - in progress](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AG2_ERA_IC#) (GregRoff)
  * ACCESS-G2 N512 NWP Transpose-AMIP II procedure - to come (GregRoff)
 
