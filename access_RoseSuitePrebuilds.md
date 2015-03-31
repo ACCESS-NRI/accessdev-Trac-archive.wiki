@@ -38,6 +38,8 @@ Now on accessdev, copy directory `~/cylc-run/vn10.1_prebuilds/share/fcm_make_CON
 On raijin, copy directory `~/cylc-run/vn10.1_prebuilds/share/fcm_make_CONFIG` to 
 `~access/prebuilds/vn10.1_prebuilds`
 
+Moving prebuilds is tricky, see https://github.com/metomi/fcm/issues/185
+
 ## Using prebuilds
 
 Use 
