@@ -1,14 +1,8 @@
 [[PageOutline]]
 
-# Meeting Notes: ACCESS Technical Infrastructure Working Group
+# Meeting Agenda: ACCESS Technical Infrastructure Working Group
 
 **Tuesday 10 Mar 2015, 6CONF1 Conference Room**
-
-**Attendees**: Scott, Mike, Chris, Jin, Wenming, Martin, Guo, Ilia, Peter, Xiao, Asri, Manosnhan 
-
-**Video**: 
-
-**Apologies**: 
 
 
 ## UM Infrastructure
