@@ -18,12 +18,14 @@ cp ~access/openbox/xstartup ~/.vnc/xstartup
 chmod +x ~/.vnc/xstartup
 ```
 
-## Running VNC
+## Starting VNC
 1. Login via SSH to accessdev and run:
 ```
 vncserver -geometry 1024x800 -autokill 
 ```
-This will tell you which display your vncserver is using. e.g. :1 
+This will tell you which display your vncserver is using. e.g. :1.
+
+If you want to connect to an old session vncserver -list will show the display.
 
 ## Connecting
 
@@ -67,6 +69,12 @@ When you're finished, log out of the desktop and close the VNC client.
 
 Note, if you don't log out correctly you might need to kill your vnc session manually, otherwise it will keep running in the background. This can be done by running the following command on accessdev:
 ```
-vncserver -kill :1 
+vncserver -kill :N 
+```
+where :N  is the display shown when running
+```
+vncserver -list
 ```
 
+## Problems
+Cut/paste work as normal within the VNC session but not to and from external programs.
