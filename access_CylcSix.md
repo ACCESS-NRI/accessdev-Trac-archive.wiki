@@ -73,6 +73,22 @@ CYLC_VERSION=6.3.0 cylc 5to6 suite.rc
 ```
 will give suggested changes. See the manual for more details http://cylc.github.io/cylc/html/single/cug-html.html#D.2.1
 
+## Viewing the Shared Repository Rose jobs
+
+Currently the Rose repository on code.metoffice.gov.uk is not configured centrally. To view the Met Office Rose repository you'll need to add a custom configuration to your personal Rose config file.
+
+Your personal Rose config file is located at `~/.metmi/rose.conf`. To see the shared repository add the following text to this file, replacing `{METO_USER}` with your Shared Repository username:
+
+```
+[rosie-id]
+prefix-username.u = {METO_USER}
+prefix-location.u = https://code.metoffice.gov.uk/svn/roses-u
+prefix-web.u      = https://code.metoffice.gov.uk/trac/intertrac/source:
+prefix-ws.u       = https://code.metoffice.gov.uk/rosie/u
+```
+
+This will be added to the central config file when we update the default Rose.
+
 ## Issues
 
 ### rose-bush with cylc6
