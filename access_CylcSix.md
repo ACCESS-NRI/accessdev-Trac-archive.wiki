@@ -20,6 +20,22 @@ See the full list of changes at http://cylc.github.io/cylc/changes.html#6.0.0.
 
 Many suites should work unchanged with cylc6. In other cases cylc6 tries to upgrade times specified in the older format automatically when processing the suite, though this doesn't always work and manual changes may be required.
 
+### PBS directives
+
+With cylc 5 all the `-l` directives had to be on one line, e.g.,
+```
+  [[[directives]]]
+    -l = 'walltime=1000,ncpus=64,mem=64gb'
+```
+With cylc6 (actually introduced in 6.1.0), these can be separated
+```
+  [[directives]]
+    -l walltime = 1000
+    -l ncpus = 64
+    -l mem = 64gb
+```
+This makes inheritance more useful because directives can be overridden individually.
+
 ## Setup on accessdev
 
 The current default versions have not changed, rose 2014-05 and cylc 5.4.14. New versions installed alongside are rose 2015.02.0 and cylc 6.3.0. accessdev doesn't support the same module environment as on raijin so these are selected via environment variables rather than loading modules. 
