@@ -20,14 +20,14 @@ ssh -X glr548@raijin.nci.org.au
 ```
 mkdir /short/dp9/glr548/tamip_ic
 ```
- * decide which T-AMIP date you want to use (here I select 0600 UTC on 2009-01-16) and in this dir create
+ * decide which T-AMIP date you want to use (here I select 1800 UTC on 2009-08-02) and in this dir create
    soft links to the corresponding initial dump file and the appropriate SST and SICE ancillary files
 ```
 cd /short/dp9/glr548/tamip_ic 
 
-   ln -s /projects/access/AMEL/TransposeAMIPII/ga6/sstice/iceN216_20090101nd59ga6       GA6N216tamipice
-   ln -s /projects/access/AMEL/TransposeAMIPII/ga6/sstice/sstN216_20090101nd59ga6       GA6N216tamipsst
-   ln -s /g/data1/rr4/transpose-amip/n216l85eg/ic/ga6N216L85tamip2009-01-16-h06         GA6N216tamipic
+   ln -s /projects/access/AMEL/TransposeAMIPII/ga6/sstice/iceN216_20090701nd62ga6       GA6N216tamipice
+   ln -s /projects/access/AMEL/TransposeAMIPII/ga6/sstice/sstN216_20090701nd62ga6       GA6N216tamipsst
+   ln -s /g/data1/rr4/transpose-amip/n216l85eg/ic/ga6N216L85tamip2009-08-02-h18         GA6N216tamipic
 ```
   Note: feb2015: GA6 N216L85 T-AMIP ic data is in /g/data1/rr4/transpose-amip/n216l85eg/ic
  * get a copy of the ancillary version files - these point to which ancillary files we want to use for GA6, in particular the sst+sice files
@@ -36,7 +36,8 @@ cd /short/dp9/glr548/tamip_ic
 
    cp /projects/access/AMEL/TransposeAMIPII/ga6/ga6N216ancdirnames .
    cp /projects/access/AMEL/TransposeAMIPII/ga6/ga6N216ancfilnames .
-   edit ga6N216ancdirnames and change TAMIPga6 and TAMIPga6anc to point to your tamip_ic dir eg in my case /short/dp9/glr548/tamip_ic, and the anc files ie
+   edit ga6N216ancdirnames and change TAMIPga6 and TAMIPga6anc to point to your tamip_ic dir
+   eg in my case /short/dp9/glr548/tamip_ic, and the anc files ie
      export TAMIPga6=/short/dp9/glr548/tamip_ic
      export TAMIPga6ancN216=/g/data1/rr4/transpose-amip/n216l85eg/anc
 ```
@@ -67,10 +68,10 @@ umuix
        from /g/data1/p66/glr548/tamip_sam/ga6/ga6N216ancdirnames
        to   /short/dp9/glr548/tamip_ic/ga6N216ancdirnames
 ```
- * edit your run time from 12000s to 900s
+ * edit your run time from 12000s to 1200s (you will only need <20min for one 5day forecast)
 ```
    umuix -> vacev -> User -> Job submission -> PBSpro
-     change Job time limit from 12000 to 900
+     change Job time limit from 12000 to 1200
 ```
 
 * submit your new job: 
@@ -108,37 +109,34 @@ ssh -X glr548@raijin.nci.org.au
 ```
 qstat -u $USER
 ```
-  * using 256 processors the single 5day forecast should take ~4min 
+  * using 512 processors the single 5day forecast should take <20min 
 
     Standard Error and Output will be in your home_dir/um_output eg in my case 
 
       cd /home/548/glr548/um_output 
 
-      vacew000.vacew.d14322.t153807.leave 
+      vacev000.vacev.d15092.t100335.leave 
 
     Data output files will be in 
 
-      DATAM # DATAW /short/$PROJECT/$USER/$RUNID eg /short/dp9/glr548/vacew in my case 
+      DATAM # DATAW /short/$PROJECT/$USER/$RUNID eg /short/dp9/glr548/vacev in my case 
 
-      cd /short/dp9/glr548/vacew 
+      cd /short/dp9/glr548/vacev 
 
-      vahdb.astart = start dump 
+      vacev.astart = start dump 
 
-      vacewa.p* = forecast output files which show 3hrly outputs for the 5day forecast 
+      vaceva.p* = forecast output files which show 3hrly outputs for the 5day forecast 
 
   * you can view the pp output, plot them or convert them to netcdf using xconv eg
 
 ```
-cd /short/dp9/glr548/vacew
-xconv vacewa.pc20090802
-```
-   We can create TOA (top of atmosphere) OLR (outgoing longwave radiation) and outgoing shortwave radiation plots at day 5.25 of the forecast run, and they are shown in the section "Example of GA6 T-AMIP outputs" below. 
+cd /short/dp9/glr548/vacev
+xconv vaceva.pg20090806
 
-   Note: As of wed29oct14 the T-AMIP data which is in
-     /g/data/p66/glr548/tamip_sam/ga6
-   is also now also in
-     /projects/access/AMEL/TransposeAMIPII/ga6
-   so all projects should be able to access it
+```
+   We can create U and V zonal mean logP plots at day 5.6875 5.25 of the forecast run, and they are shown in the section "Example of GA6N216L85 T-AMIP outputs" below. 
+
+
 
 --------------------
 
