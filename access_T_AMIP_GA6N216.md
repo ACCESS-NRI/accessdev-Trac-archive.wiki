@@ -151,9 +151,9 @@ Plots of U and V zonal mean logP at day 5.6875 5.25 of the forecast run by GA6 T
 
 ![zmlogP_u_5.6875.png](/access/T-AMIP_GA6N216/zmlogP_u_5.6875.png)  ![zmlogP_v_5.6875.png](/access/T-AMIP_GA6N216/zmlogP_v_5.6875.png)
 
-#### GA6 T-AMIP scripts, datasets, sample outputs and documentation
+#### GA6 N216L85 T-AMIP scripts, datasets, sample outputs and documentation
 
-All the GA6 T-AMIP scripts, datasets and example outputs discussed above - and covered in more detail in the README file - can be found on raijin at:
+All the GA6 N216L85 T-AMIP scripts, datasets and example outputs discussed above - or required and corresponding to the equivalent outputs discussed in the GA6 N96L85 section - can be found on raijin in the following directories. Note that mseveral files (eg ERA grib) are used for GA6 N96L85 and N216L85.
 ```
  raijin at /g/data/p66/glr548/tamip_sam/ga6 and /projects/access/AMEL/TransposeAMIPII/ga6
 ```
