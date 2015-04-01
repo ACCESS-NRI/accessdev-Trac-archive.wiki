@@ -153,12 +153,27 @@ Plots of U and V zonal mean logP at day 5.6875 5.25 of the forecast run by GA6 T
 
 #### GA6 N216L85 T-AMIP scripts, datasets, sample outputs and documentation
 
-All the GA6 N216L85 T-AMIP scripts, datasets and example outputs discussed above - or required and corresponding to the equivalent outputs discussed in the GA6 N96L85 section - can be found on raijin in the following directories. Note that mseveral files (eg ERA grib) are used for GA6 N96L85 and N216L85.
+All the GA6 N216L85 T-AMIP scripts, datasets and example outputs discussed above - or required and corresponding to the equivalent outputs discussed in the GA6 N96L85 section - can be found on raijin in the following directories. Note that several files (eg ERA grib) are used for T-AMIP ACCESS1.3, GA6 N96L85 and N216L85 and so are also included here.
+
 ```
- raijin at /g/data/p66/glr548/tamip_sam/ga6 and /projects/access/AMEL/TransposeAMIPII/ga6
+ raijin: /g/data1/rr4/transpose-amip/n216l85eg
 ```
 
 This directory holds sub-directories:
+ * anc: holds the GA6N216L85 anc files for BC, Bio, OCFF and sulp 
+
+```
+ raijin: /projects/access/AMEL/TransposeAMIPII
+```
+
+This directory holds sub-directories:
+
+ * access1.3/grib: holds the YOTC grib files used to create all the T-AMIP ic for ACCESS1.3, GA6 N96L85 and GA6N216L85
+ * ga6: holds the ga6N216ancdirnames and ga6N216ancfilnames files
+ * ga6/ga6anc: holds the GA6N216L85 anc files for BC, Bio, OCFF and sulp ie
+     ga6ancBC_hi_RCP45_2000_2100.N216  ga6ancOCFF_RCP45_2000_2100.N216
+     ga6ancBio_RCP45_2000_2100.N216    ga6ancsulp_RCP45_2000_2100f.N216
+
 
  * ../era-recon: holds the saacb reconfiguration dump files created from the YOTC grib files in directory grib
  * ../obs: holds the corresponding YOTC files used as “truth” for the 5day simulation surface forecasts discussed in Roff (2014)
