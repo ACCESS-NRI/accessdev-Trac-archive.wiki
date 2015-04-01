@@ -18,7 +18,7 @@ ssh -X glr548@raijin.nci.org.au
 ```
  * create a directory where you will keep the initial condition and ancillary version files for your run
 ```
-mkdir /short/dp9/glr548/tamip_ic/GA6N216tamipic
+mkdir /short/dp9/glr548/tamip_ic
 ```
  * decide which T-AMIP date you want to use (here I select 0600 UTC on 2009-01-16) and in this dir create
    soft links to the corresponding initial dump file and the appropriate SST and SICE ancillary files
@@ -27,9 +27,9 @@ cd /short/dp9/glr548/tamip_ic
 
    ln -s /projects/access/AMEL/TransposeAMIPII/ga6/sstice/iceN216_20090101nd59ga6       GA6N216tamipice
    ln -s /projects/access/AMEL/TransposeAMIPII/ga6/sstice/sstN216_20090101nd59ga6       GA6N216tamipsst
-   ln -s /g/data1/rr4/transpose-amip/n216l85/ic/ga6N216L85tamip2009-01-16-h06           GA6N216tamipic
+   ln -s /g/data1/rr4/transpose-amip/n216l85eg/ic/ga6N216L85tamip2009-01-16-h06         GA6N216tamipic
 ```
-  Note: feb2015: GA6 N216L85 T-AMIP ic data is in /g/data1/rr4/transpose-amip/n216l85
+  Note: feb2015: GA6 N216L85 T-AMIP ic data is in /g/data1/rr4/transpose-amip/n216l85eg/ic
  * get a copy of the ancillary version files - these point to which ancillary files we want to use for GA6, in particular the sst+sice files
 ```
 cd /short/dp9/glr548/tamip_ic 
@@ -41,41 +41,47 @@ cd /short/dp9/glr548/tamip_ic
      export TAMIPga6ancN216=/g/data1/rr4/transpose-amip/n216l85eg/anc
 ```
 
-* get a copy of the GA6 N216L85 T-AMIP RUN job on accessdev: [up to here greg - wed1apr15???]
+* get a copy of the GA6 N216L85 T-AMIP RUN job on accessdev:
  * login to accessdev and open umuix
 ```
 ssh -X glr548@accessdev.nci.org.au
 umuix
 ```
- * in umuix cp glr548 "tamip RUN GA6 N216L85" vacep to your own job eg to vacew
- * edit your new job (vacew) to point to the directory of the initial condition files you created via links on rajin above 
+ * in umuix cp glr548 "tamip RUN GA6 N216L85 cp vacep tue3feb15" vaceq to your own job eg to vacev
+ * edit your new job (vacev) to point to the directory of the initial condition files you created via links on rajin above 
 
 ```
-   umuix -> vacew -> Input -> Time_convention:
+   umuix -> vacev -> Input -> Time_convention:
      change TAMIP_DATA
        from /short/dp9/glr548/tamip_ic
        to   your new dir (in my case I leave it as /short/dp9/glr548/tamip_ic)
 ```
- * edit your new job (vacew) to point to the ancillary version files you copied above 
+ * edit your new job (vacev) to point to the ancillary version files you copied above 
 
 ```
-   umuix -> vacew -> Atm -> Anc -> In file related options -> Ancillary version files:
+   umuix -> vacev -> Atm -> Anc -> In file related options -> Ancillary version files:
      change Ancil filenames version
-       from /g/data1/p66/glr548/tamip_sam/ga6/ga6ancfilnames
-       to   /short/dp9/glr548/tamip_ic/ga6ancfilnames
+       from /g/data1/p66/glr548/tamip_sam/ga6/ga6N216ancfilnames
+       to   /short/dp9/glr548/tamip_ic/ga6N216ancfilnames
      change Ancil versions file
-       from /glr548/tamip_sam/ga6/ga6ancdirnames
-       to   /short/dp9/glr548/tamip_ic/ga6ancdirnames
+       from /g/data1/p66/glr548/tamip_sam/ga6/ga6N216ancdirnames
+       to   /short/dp9/glr548/tamip_ic/ga6N216ancdirnames
 ```
+ * edit your run time from 12000s to 900s
+```
+   umuix -> vacev -> User -> Job submission -> PBSpro
+     change Job time limit from 12000 to 900
+```
+
 * submit your new job: 
 
-   umuix -> vacew -> Check/Save/Process/Submit 
+   umuix -> vacev -> Check/Save/Process/Submit 
 
    Check == you will get 1 error, related to the STASH but just ignore this - in fact you need not do this step 
 
-   Save/Process == this saves and then processes the job and so creates the umui_jobs/vacew directory 
+   Save/Process == this saves and then processes the job and so creates the umui_jobs/vacev directory 
 
-     /home/548/glr548/umui_jobs/vaceb 
+     /home/548/glr548/umui_jobs/vacev 
 
      and this holds the job parameter control files
 
