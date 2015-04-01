@@ -153,14 +153,14 @@ Plots of U and V zonal mean logP at day 5.6875 5.25 of the forecast run by GA6 T
 
 #### GA6 N216L85 T-AMIP scripts, datasets, sample outputs and documentation
 
-All the GA6 N216L85 T-AMIP scripts, datasets and example outputs discussed above - or required and corresponding to the equivalent outputs discussed in the GA6 N96L85 section - can be found on raijin in the following directories. Note that several files (eg ERA grib) are used for T-AMIP ACCESS1.3, GA6 N96L85 and N216L85 and so are also included here.
+All the GA6 N216L85 T-AMIP scripts, datasets and example outputs discussed above - or required and corresponding to the equivalent outputs discussed in the GA6 N96L85 section - can be found on raijin in the following directories (large datasets are in rr4). Note that several files (eg ERA grib) are used for T-AMIP ACCESS1.3, GA6 N96L85 and N216L85 and so are also included here.
 
 ```
  raijin: /g/data1/rr4/transpose-amip/n216l85eg
 ```
 
 This directory holds sub-directories:
- * anc: holds the GA6N216L85 anc files for BC, Bio, OCFF, sulp slt and smow ie
+ * anc: holds the GA6N216L85 anc files for BC, Bio, OCFF, sulp, slt(SoilTemp) and smow(SoilMoistureAndSnow) ie
      ga6ancBC_hi_RCP45_2000_2100.N216  , ga6ancOCFF_RCP45_2000_2100.N216  , ga6ancN216L85amip_slt  
 
      ga6ancBio_RCP45_2000_2100.N216    , ga6ancsulp_RCP45_2000_2100f.N216 , ga6ancN216L85amip_smow 
@@ -176,26 +176,15 @@ This directory holds sub-directories:
 
  * access1.3/docs: holds a pdf copy of the paper "ACCESS Transpose-AMIP: Experimental Procedure and Preliminary Results", Greg Roff (accepted CAWCR Res.Let., Oct 2014) which describes in more detail the Transpose-AMIP II experimental design and its application to the ACCESS 1.3 model as well as a companion README file; also a pdf copy of the paper "GA6 Transpose-AMIP: Procedure and preliminary comparison with ACCESS 1.3", Greg Roff (accepted CAWCR Res.Let., Feb 2015) and its corresponding README file which descibe the GA6 N96L85 T-AMIP setup in more detail. These are the files:
     tamip_GA6N96L85_CAWCRresLet.pdf , tamip_GA6N96L85_README.pdf , tamip_access1.3_CAWCRresLet.pdf , tamip_access1.3_README.pdf
-
  * access1.3/grib: holds the YOTC grib files used to create all the T-AMIP ic for ACCESS1.3, GA6 N96L85 and GA6N216L85
  * ga6: holds the ga6N216ancdirnames and ga6N216ancfilnames files
  * ga6/lsm: holds netcdf LSM climatology ts_clim_GA6N216L85amip.nc taken from the GA6 N216L85 AMIP run and used to create the slt and smow anc files above
  * ga6/sstice: holds the sst and ice anc files for the T-AMIP period ie
     sstN216_20081001nd61ga6 , sstN216_20090401nd61ga6 , sstN216_20090101nd59ga6 , sstN216_20090701nd62ga6
     iceN216_20081001nd61ga6 , iceN216_20090401nd61ga6 , iceN216_20090101nd59ga6 , iceN216_20090701nd62ga6
- * ga6/sstice/method_files/N216: hold the CAP files needed to create the sst and ice anc files above
-
- * ../access1.3/docs: holds a pdf copy of the paper "ACCESS Transpose-AMIP: Experimental Procedure and Preliminary Results", Greg Roff (accepted CAWCR Res.Let., Oct 2014) which describes in more detail the Transpose-AMIP II experimental design and its application to the ACCESS 1.3 model as well as a companion README file; also a pdf copy of the paper "GA6 Transpose-AMIP: Procedure and preliminary comparison with ACCESS 1.3", Greg Roff (accepted CAWCR Res.Let., Feb 2015) and its corresponding README file which descibe the GA6 N96L85 T-AMIP setup in more detail. These are the files:
-
- * lsm: holds the Snow and Soil Moisture and Soil Temperature T-AMIP ancillaries and the scripts and files needed to create them from the GA6 AMIP climatology
- * sstsice: holds the GA6 N97L85 T-AMIP sst+ice ancillary files, listed below, as well as the scripts used to create to create them
-   sstN96_20081001nd61ga6  sstN96_20090101nd59ga6  sstN96_20090401nd61ga6  sstN96_20090701nd62ga6
-   iceN96_20081001nd61ga6  iceN96_20090101nd59ga6  iceN96_20090401nd61ga6  iceN96_20090701nd62ga6
- * tamipGA6_run: which holds the GA6 T-AMIP automatic run script (run_tamipGA6), the corresponding control files directory (standard) and sample postprocessing
-   scripts: postproc00_tamip_cloud_ga6, conv2ncREGRID_tamip02_uvtem_ga6 and conv2ncREGRID_tamip02_cloud_ga6.
-   tamipGA6_run_recon: which holds the GA6 T-AMIP reconfiguration automatic run script (run_tamipGA6_recon), the corresponding control files directory (standard).
- * example_output/tamipGA6_run_recon: example output files for GA6 T-AMIP reconfiguration for date 2008101500
- * example output/tamipGA6_run: example output files for GA6 T-AMIP for date 2008101500
+ * ga6/sstice/method_files/N216: hold the CAP scripts/files needed to create the sst and ice anc files above
+ * ga6/tamipGA6N216_run_recon: holds the GA6 N216L85 T-AMIP reconfiguration automatic run script (run_tamipGA6N216_recon) and the corresponding control files directory (standard)
+ * ga6/tamipGA6N216_run: holds the GA6 N216L85 T-AMIP automatic run script (run_tamipGA6N216) and the corresponding control files directory (standard)
 
 
 
