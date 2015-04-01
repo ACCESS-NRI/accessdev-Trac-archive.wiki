@@ -171,8 +171,10 @@ This directory holds sub-directories:
  * access1.3/grib: holds the YOTC grib files used to create all the T-AMIP ic for ACCESS1.3, GA6 N96L85 and GA6N216L85
  * ga6: holds the ga6N216ancdirnames and ga6N216ancfilnames files
  * ga6/ga6anc: holds the GA6N216L85 anc files for BC, Bio, OCFF and sulp ie
-     ga6ancBC_hi_RCP45_2000_2100.N216  ga6ancOCFF_RCP45_2000_2100.N216
-     ga6ancBio_RCP45_2000_2100.N216    ga6ancsulp_RCP45_2000_2100f.N216
+     ga6ancBC_hi_RCP45_2000_2100.N216  ga6ancOCFF_RCP45_2000_2100.N216  
+
+     ga6ancBio_RCP45_2000_2100.N216    ga6ancsulp_RCP45_2000_2100f.N216 
+
 
 
  * ../era-recon: holds the saacb reconfiguration dump files created from the YOTC grib files in directory grib
