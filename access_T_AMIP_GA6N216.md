@@ -160,7 +160,13 @@ All the GA6 N216L85 T-AMIP scripts, datasets and example outputs discussed above
 ```
 
 This directory holds sub-directories:
- * anc: holds the GA6N216L85 anc files for BC, Bio, OCFF and sulp 
+ * anc: holds the GA6N216L85 anc files for BC, Bio, OCFF, sulp slt and smow ie
+     ga6ancBC_hi_RCP45_2000_2100.N216  , ga6ancOCFF_RCP45_2000_2100.N216  , ga6ancN216L85amip_slt  
+
+     ga6ancBio_RCP45_2000_2100.N216    , ga6ancsulp_RCP45_2000_2100f.N216 , ga6ancN216L85amip_smow 
+
+   and the Xancil jobs that created them as job_(anc_file_name).job
+ * ic: holds GA6 N216L85 T-AMIP ic dump files reconfigured from the YOTC grib data
 
 ```
  raijin: /projects/access/AMEL/TransposeAMIPII
@@ -170,18 +176,14 @@ This directory holds sub-directories:
 
  * access1.3/grib: holds the YOTC grib files used to create all the T-AMIP ic for ACCESS1.3, GA6 N96L85 and GA6N216L85
  * ga6: holds the ga6N216ancdirnames and ga6N216ancfilnames files
- * ga6/ga6anc: holds the GA6N216L85 anc files for BC, Bio, OCFF, sulp slt and smow ie
-     ga6ancBC_hi_RCP45_2000_2100.N216  ga6ancOCFF_RCP45_2000_2100.N216  ga6ancN216L85amip_slt  
-
-     ga6ancBio_RCP45_2000_2100.N216    ga6ancsulp_RCP45_2000_2100f.N216 ga6ancN216L85amip_smow 
-
-   and the Xancil jobs that created them as job_(anc_file_name).job
+ * ga6/lsm: holds netcdf LSM climatology ts_clim_GA6N216L85amip.nc taken from the GA6 N216L85 AMIP run and used to create the slt and smow anc files above
+ * ga6/sstice: holds the sst and ice anc files for the T-AMIP period ie
+     iceN216_20081001nd61ga6 , iceN216_20090401nd61ga6 , iceN216_20090101nd59ga6 , iceN216_20090701nd62ga6
 
 
  * ../era-recon: holds the saacb reconfiguration dump files created from the YOTC grib files in directory grib
  * ../obs: holds the corresponding YOTC files used as “truth” for the 5day simulation surface forecasts discussed in Roff (2014)
  * ../access1.3/docs: holds a pdf copy of the paper "ACCESS Transpose-AMIP: Experimental Procedure and Preliminary Results", Greg Roff (accepted CAWCR Res.Let., Oct 2014) which describes in more detail the Transpose-AMIP II experimental design and its application to the ACCESS 1.3 model as well as a companion README file; also a pdf copy of the paper "GA6 Transpose-AMIP: Procedure and preliminary comparison with ACCESS 1.3", Greg Roff (accepted CAWCR Res.Let., Feb 2015) and its corresponding README file which descibe the GA6 T-AMIP setup in more detail
- * ic: holds GA6 N96L85 T-AMIP dump files reconfigured from YOTC grib data
  * lsm: holds the Snow and Soil Moisture and Soil Temperature T-AMIP ancillaries and the scripts and files needed to create them from the GA6 AMIP climatology
  * sstsice: holds the GA6 N97L85 T-AMIP sst+ice ancillary files, listed below, as well as the scripts used to create to create them
    sstN96_20081001nd61ga6  sstN96_20090101nd59ga6  sstN96_20090401nd61ga6  sstN96_20090701nd62ga6
