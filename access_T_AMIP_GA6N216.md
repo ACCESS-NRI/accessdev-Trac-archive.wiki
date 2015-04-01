@@ -175,7 +175,8 @@ This directory holds sub-directories:
 
      ga6ancBio_RCP45_2000_2100.N216    ga6ancsulp_RCP45_2000_2100f.N216 ga6ancN216L85amip_smow 
 
-   and the Xancil jobs that created them as job_*.job
+   and the Xancil jobs that created them as job_(anc_file_name).job
+
 
  * ../era-recon: holds the saacb reconfiguration dump files created from the YOTC grib files in directory grib
  * ../obs: holds the corresponding YOTC files used as “truth” for the 5day simulation surface forecasts discussed in Roff (2014)
