@@ -187,11 +187,11 @@ All the ACCESS 1.3 T-AMIP scripts, datasets and example outputs discussed above 
 
 This directory holds sub-directories:
 
- * ../era-recon: holds the saacb reconfiguration dump files created from the YOTC grib files in directory grib
- * ../obs: holds the corresponding YOTC files used as “truth” for the 5day simulation surface forecasts discussed in Roff (2014)
- * docs: holds a pdf copy of the paper "ACCESS Transpose-AMIP: Experimental Procedure and Preliminary Results", Greg Roff (accepted CAWCR Res.Let., Oct 2014) which describes in more detail the Transpose-AMIP II experimental design and its application to the ACCESS 1.3 model as well as a companion README file with even more detail and referred to above
+ * era-recon: holds the saacb reconfiguration dump files created from the YOTC grib files in directory grib
+ * obs: yotcu10v10T2*nc hold the corresponding YOTC files U10m, V10m and T2m fields used as “truth” for the 5day simulation surface forecasts discussed in Figs 1, 2 and 3 in Roff (2014)
+ * ../docs: holds a pdf copy of the paper "ACCESS Transpose-AMIP: Experimental Procedure and Preliminary Results", Greg Roff (accepted CAWCR Res.Let., Oct 2014) which describes in more detail the Transpose-AMIP II experimental design and its application to the ACCESS 1.3 model as well as a companion README file with even more detail and referred to above - these are in files tamip_access1.3_CAWCRresLet.pdf and tamip_access1.3_README.pdf, respectively
  * example_output: example output files for ACCESSS 1.3 T-AMIP run for date 2009071500 as well as the postprocessed file 2009071500.nc produced by postproc00_tamip
- * grib: holds the combined YOTC T-AMIP grib files used in the reconfiguration to create the ../era-recon dump files
+ * ../grib: holds the combined YOTC T-AMIP grib files used in the reconfiguration to create the era-recon dump files
  * lsm: holds the scripts and files needed to overwrite the dump file with CABLE LSM fields using the AMIP CABLE climatology ts_clim_a1.3N96L38amip_cableFLDS.nc
  * na1.3c: holds the ACCESS 1.3 T-AMIP ic dump files and the raijin python scripts used to create these from the saacb reconfigured dump files in ../era-recon
  * sstsice: holds the YOTC sst+ice fields and the scripts used to create the T-AMIP sst+ice ancillary files:
