@@ -54,6 +54,8 @@ This is the main landing page for all general users and developers of the Austra
 
  * [Model Evaluation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/ModelEvaluation#)
 
+ * [wiki:access/SMOCS SMOCS
+
 # Links
 
  * [CAWCR Earth System Modelling](http://www.cawcr.gov.au/research/esm/index.php) 
