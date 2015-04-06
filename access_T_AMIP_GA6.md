@@ -204,6 +204,7 @@ All the GA6 T-AMIP scripts, datasets and example outputs discussed above - and c
 
 This directory holds sub-directories:
 
+ * ../grib: holds the original ECMWF YOTC grib files used to create the GA6 N96L85 ic dump files
  * ../docs: holds a pdf copy of the paper "ACCESS Transpose-AMIP: Experimental Procedure and Preliminary Results", Greg Roff (accepted CAWCR Res.Let., Oct 2014) which describes in more detail the Transpose-AMIP II experimental design and its application to the ACCESS 1.3 model as well as a companion README file; also a pdf copy of the paper "GA6 Transpose-AMIP: Procedure and preliminary comparison with ACCESS 1.3", Greg Roff (accepted CAWCR Res.Let., Feb 2015) and its corresponding README file which descibe the GA6 T-AMIP setup in more detail - held in files tamip_access1.3_CAWCRresLet.pdf, tamip_access1.3_README.pdf, tamip_GA6N96L85_CAWCRresLet.pdf and tamip_GA6N96L85_README.pdf, respectively
  * ic: holds GA6 N96L85 T-AMIP ic dump files reconfigured from YOTC grib data
  * lsm: holds the Snow and Soil Moisture and Soil Temperature T-AMIP ancillaries and the scripts and files needed to create them from the GA6 AMIP climatology
