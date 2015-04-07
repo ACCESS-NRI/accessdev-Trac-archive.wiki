@@ -59,6 +59,19 @@ instead.
 
 **It's no longer necessary to load rose or cylc modules in your raijin environment (e.g. in .bashrc, .profile, .bash_profile). Doing so may cause conflicts with the cylc6 wrappers.**
 
+If you were an early adopter of cylc you may have a $HOME/.cylc/user.rc configuration file. If there is a raijin section in this it might cause job submission problems by overriding the path specification. If you get problems with job submission try running
+```
+% CYLC_VERSION=6.3.0 cylc get-site-config
+```
+Output from this should include
+```
+[hosts]
+  ... 
+  [[raijin.*]]
+     .... 
+     cylc executable = /projects/access/bin/cylc
+```
+
 ## Running a suite with cylc6
 
 Specify the rose and cylc versions with environment variables, either persistently or on the command line as
