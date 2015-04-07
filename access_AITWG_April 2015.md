@@ -49,3 +49,4 @@ Apologies:
  * Trac email notifications
  * ACCESS Research Leader group meeting
  * User bulletin
+ * Presentations for Model Evaluation Workshop
