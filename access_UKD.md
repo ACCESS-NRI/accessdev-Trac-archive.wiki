@@ -82,6 +82,7 @@
 ----
 ## QUICK LINKS
  * Prevous page: [BoM ACCESS documentation page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/BomAccessDocumentation#)
+ * azs test page [azs test page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/azs_test_page#)
  * BoM ACCESS NWP Working Group http://ngamai:8011/APS1 ( Hosted at BoM ngamai )
  * ACCESS NWP Build Procedures Page [Access NWP Build Procedures](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Access_NWP_Build_Procedures#)
  * APS Executable portal on ngamai: http://ngamai:8011/APS1/wiki/APS2_Executables
