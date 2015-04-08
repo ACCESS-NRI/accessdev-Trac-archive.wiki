@@ -275,12 +275,13 @@ This should be done manually after a new version of Rose installed. Apache will 
 
 ## Handling of MetOffice Meta data
 
-Meta data for the UM and other various software is usually installed on the access-svn.nci.org.au server. This needs to be checkout on Accessdev in order for the Rose Editor to display items correctly. Currently the meta data is __manually__ checkout and placed in /g/data1/access.dev/rose-meta as specified in rose/templates/roseconf.erb. 
-To checkout later version of the UM meta data, type the following on Accessdev;
+Meta data for the UM and other various software is usually installed on the access-svn.nci.org.au server. This needs to be checked out on accessdev in order for the Rose Editor to display items correctly. Currently the meta data is __manually__ checked out and placed in /g/data1/access/rose-meta as specified in rose/templates/roseconf.erb. 
+To update the metadata, run the following on accessdev, 
 
 ```
 newgrp access.dev
-svn checkout LOCATION/OF/ROSE-META/DIRECTORY  /g/data1/access.dev/rose-meta
+cd /g/data1/access/rose-meta
+fcm update
 ```
 
 ----
