@@ -1,5 +1,7 @@
 
- # azs test page
+
+
+#   azs test page
 [[PageOutline]]
 
 
@@ -34,7 +36,14 @@
 
 
 ## BNOC guidelines for handover of development suites to operations
+
+ * REF FROM http://ngamai04.bom.gov.au:8011/APS1/wiki/WG20150402 (ngamai)
+   * refer to word doc http://ngamai04.bom.gov.au:8011/APS1/attachment/wiki/WG20150402/BNOChandover_guidelines.docx (ngamai)
+
+
+
 ```
+
 
 (Copied from Word Document)  
 
