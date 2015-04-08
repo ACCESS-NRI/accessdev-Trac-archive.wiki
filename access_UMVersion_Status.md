@@ -18,6 +18,16 @@ Alternately set these variables in the `rose-stem/rose-suite.conf` file and just
 CYLC_VERSION=6.3.0 ROSE_VERSION=2015.02.0 rose stem --group=nci_n48_noomp
 ```
 
+Branch https://code.metoffice.gov.uk/trac/um/browser/main/branches/dev/martindix/vn10.1_nci_rose_stem includes test cases
+ * nci_n96_amip_eg
+ * nci_n48_nd_noomp
+ * nci_n48_eg_noomp
+ * nci_n48_eg_omp_noios
+ * nci_n512_eg
+ * nci_scm_nwp
+ * nci_scm_hadgem
+ * nci_scm_togacoare_ga6 
+
 ## ps34
 
 ###     Global N768L70 EndGame
