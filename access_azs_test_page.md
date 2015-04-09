@@ -1,14 +1,19 @@
 
 
 
-#   azs test page
+#   AZS TEST PAGE
 [[PageOutline]]
 
 
 
 
 
- ## access ge links
+
+
+
+
+-----
+## access ge links
 
   * APS2 ACCESS-GE Master Table  (ngamai)
   * [ APS2 ACCESS_GE Portal](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G) (ngamai)
@@ -109,6 +114,15 @@ Executables
 Datasets
 •	Start files to initiate the first warm run
 ```
+-----
+# LINKS 
+ * [ACCESS TRAC WIKI MAIN PAGE (nci)](https://accessdev.nci.org.au/trac/wiki/access)
+
+
+ * [NWP-WG Trac Wiki Main (ngamai)](http://ngamai04.bom.gov.au:8011/APS1)
+
+
+ * [UM Source browser (old access-svn um repository)](https://access-svn.nci.org.au/trac/um/browser)
 
 
 
@@ -118,3 +132,9 @@ Datasets
 
 
 
+
+
+
+
+= =
+-----
