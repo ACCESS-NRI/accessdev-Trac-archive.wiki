@@ -38,6 +38,7 @@ Location: BoM 7 West
 === NCI
 
  * Raijin downtime 2015-04-01
+ * /g/data downtime 2015-04-14
  * ~access/apps is now globally visible
  * Accesscollab is now offline
 
