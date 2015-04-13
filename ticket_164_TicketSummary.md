@@ -17,4 +17,5 @@ Before I can put in the changes related to commandline arguments there are a few
 3. Vinod's local copy on Ngamai, Ngamai:/g/sc/home/vinodk/public/bias_correction/scripts was copied to Raijin
 
 4. Did recursive diff between Vinod's and mine and put diff into my working copy
-   a. renaming of mtsat to mtsatclr
+   a. code changes associated with renaming of mtsat to mtsatclr
+   b. use of a single coefficient update script, CalculateBiasCoeffs.ksh (called by launch script) and associated change
