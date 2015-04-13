@@ -45,3 +45,4 @@ Tickets with keyword 'TIWG'
  * User bulletins
  * 2015-05-01 Research Leader group meeting
  * 2015-05-19 Model Evaluation Workshop
+ * 2015-06-08 UM User Workshop
