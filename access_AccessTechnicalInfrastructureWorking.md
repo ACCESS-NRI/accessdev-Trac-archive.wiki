@@ -7,8 +7,8 @@
 ----
 ===========================## == Next Meeting
 
- * **TUE 07 JUL 2015 9CONF  ** 
- * **TUE 26 MAY 2015 9CONF  ** 
+ * **TUE 07 JUL 2015 7WEST  ** 
+ * **TUE 26 MAY 2015 7WEST  ** 
  * **TUE 14 APR 2015 7WEST  **
 
 ## Meeting Agenda
