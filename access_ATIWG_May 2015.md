@@ -21,7 +21,7 @@ Tickets with keyword 'TIWG'
 [[TicketQuery(format=table,keywords=TIWG, modified=2015-04-15..2015-05-26)]]
 
 === Open
-[[TicketQuery(format=table,keywords=TIWG, modified=..2015-04-15)]]
+[[TicketQuery(format=table,keywords=TIWG, modified=..2015-04-15, status!=closed)]]
 
 == Shared Repository Tickets
 
