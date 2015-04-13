@@ -14,4 +14,7 @@ Before I can put in the changes related to commandline arguments there are a few
 
    This is copied to my working dir (raijin3:/home/548/jtl548/da/sat_da/aps2/scripts/shell/r51_bias_correction)
 
-3. 
+3. Vinod's local copy on Ngamai, Ngamai:/g/sc/home/vinodk/public/bias_correction/scripts was copied to Raijin
+
+4. Did recursive diff between Vinod's and mine and put diff into my working copy
+   a. renaming of mtsat to mtsatclr
