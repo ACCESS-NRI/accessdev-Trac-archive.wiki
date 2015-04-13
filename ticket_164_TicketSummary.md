@@ -1,0 +1,17 @@
+**Procedure of updating bias update code**
+
+Before I can put in the changes related to commandline arguments there are a few changes that Vinod made on his local copy. I've put Vinod's changes first followed by my changes. The steps I'm following are:
+
+1. Check out a working copy to, 
+
+   raijin3:/home/548/jtl548/da/sat_da/aps2/scripts/shell/r51_bias_correction/scripts 
+
+
+2. I have an updated copy of LaunchBiasCorrection.ksh called 'LaunchBiasCorrection.au-aa094.ksh' under: 
+
+   raijin3:/home/548/jtl548/da/sat_da/aps2/scripts/shell/bias_correction/scripts/LaunchBiasCorrection.au-aa094.ksh 
+
+
+   This is copied to my working dir (raijin3:/home/548/jtl548/da/sat_da/aps2/scripts/shell/r51_bias_correction)
+
+3. 
