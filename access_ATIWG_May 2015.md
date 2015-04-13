@@ -18,7 +18,7 @@ Location: 9CONF
 Tickets with keyword 'TIWG'
 
 === Active last month
-[[TicketQuery(format=table,keywords=TIWG, modified=2015-04-15..2015-05-14)]]
+[[TicketQuery(format=table,keywords=TIWG, modified=2015-04-15..2015-05-26)]]
 
 === Open
 [[TicketQuery(format=table,keywords=TIWG, modified=..2015-04-15)]]
