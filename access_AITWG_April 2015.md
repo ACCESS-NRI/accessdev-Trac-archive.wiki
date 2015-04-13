@@ -30,6 +30,7 @@ Location: BoM 7 West
  * Rosebush
  * Ngamai repository mirror
  * Suite design group (Xiao)
+ * Seasonal
 
 === CSIRO
 
