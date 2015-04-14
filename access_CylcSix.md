@@ -106,7 +106,7 @@ will give suggested changes. See the manual for more details http://cylc.github.
 
 Currently the Rose repository on code.metoffice.gov.uk is not configured centrally. To view the Met Office Rose repository you'll need to add a custom configuration to your personal Rose config file.
 
-Your personal Rose config file is located at `~/.metmi/rose.conf`. To see the shared repository add the following text to this file, replacing `{METO_USER}` with your Shared Repository username:
+Your personal Rose config file is located at `~/.metomi/rose.conf`. To see the shared repository add the following text to this file, replacing `{METO_USER}` with your Shared Repository username:
 
 ```
 [rosie-id]
