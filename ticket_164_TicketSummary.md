@@ -1,6 +1,6 @@
 **Procedure of updating bias update code**
 
-Before I can put in the changes related to commandline arguments there are a few changes that Vinod made on his local copy. I've put Vinod's changes first followed by my changes. The steps I'm following are:
+Before I can put in the changes related to my commandline arguments there are a few changes that Vinod made on his local copy. I've put Vinod's changes first followed by my changes. The steps I've followed to put Vinod changes are:
 
 1. Check out a working copy to, 
 
@@ -19,3 +19,5 @@ Before I can put in the changes related to commandline arguments there are a few
 4. Did recursive diff between Vinod's and mine and put diff into my working copy
    a. code changes associated with renaming of mtsat to mtsatclr
    b. use of a single coefficient update script, CalculateBiasCoeffs.ksh (called by launch script) and associated change
+
+My changes involve replacing hard-wired values with values supplied from an input file. 
