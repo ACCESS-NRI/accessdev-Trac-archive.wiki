@@ -52,12 +52,10 @@ Did recursive diff between Vinod's and mine and put diff into my working copy:
 
 ## 6
 
-Once Vinod's changes were test I then put in my changes: 
+Once Vinod's changes were tested I then put in my changes: 
 
 
 Replaced hard-wired variables/values with those supplied from an input file.
-
-----
 
 ## Warning
 After installing the new version of the code in ~access/da make sure to update "BC_ROOTDIR" of the input file so that the launch script uses correct scripts and executables.
