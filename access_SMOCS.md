@@ -1,6 +1,6 @@
-== Statistical Model Output Collection System==  (nee: Bodo)
+# Statistical Model Output Collection System  (nee: Bodo)
 
-===To Do List===
+### To Do List
 
   * Energy integral calculation
   * Add in percentile binning
@@ -9,8 +9,8 @@
        * parallelize in python
   
 
-==Preliminary results==
+## Preliminary results
 
-=Model Comparisons=
+## Model Comparisons
 
-[ACCESS-G  APS1 vs 00pl]
+[ACCESS-G  APS1 vs 00pl](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/SMOCS/g-aps1-00pl#)
