@@ -42,9 +42,12 @@
 
 ## BNOC guidelines for handover of development suites to operations
 
- * REF FROM http://ngamai04.bom.gov.au:8011/APS1/wiki/WG20150402 (ngamai)
-   * refer to word doc http://ngamai04.bom.gov.au:8011/APS1/attachment/wiki/WG20150402/BNOChandover_guidelines.docx (ngamai)
 
+* [BNOC guidelines for handover of development suites to operations](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Handover_Documentation) APS2 Agreps G Handover Documentation (ngamai)
+    * REF FROM http://ngamai04.bom.gov.au:8011/APS1/wiki/WG20150402 (ngamai)
+     * refer to word doc http://ngamai04.bom.gov.au:8011/APS1/attachment/wiki/WG20150402/BNOChandover_guidelines.docx (ngamai)
+
+    * Initial Revision (1) [http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Handover_Documentation?version=1](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Handover_Documentation?version=1) ( also known as Revision Zero ).
 
 
 ```
