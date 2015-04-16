@@ -12,5 +12,14 @@ svn checkout https://access-svn.nci.org.au/svn/um/branches/dev/azs/vn82_wrk/ps32
 
 3. Check out the building script provided by Ilia,
 ```
-svn https://access-svn.nci.org.au/svn/um/branches/dev/lwenming/build_aps2c/build_scripts/ $WORKDIR/.
+cd $WORKDIR/APS2_C
+rm -rf .svn
+svn checkout https://access-svn.nci.org.au/svn/um/branches/dev/lwenming/build_aps2c/ 
 ```
+
+4. Go to the folder that contains the building script and run the script to compile the executable,
+```
+cd $WORKDIR/APS2_C/build_scripts/um
+./build_um.ksh $WORKDIR/APS2_C
+```
+
