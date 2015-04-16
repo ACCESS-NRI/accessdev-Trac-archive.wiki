@@ -20,6 +20,66 @@ Darwin, are detailed in the following table,
 | `Adelaide`| `AD` |-39.5S, -29.5S |132.00E, 142.0E | 742X742  |  1.5km | 42 |  |
 | `Perth`   | `PH` |-37.0S, -28.0S |112.00E, 123.0E | 668X816  |  1.5km | 42 |  |
 | `Darwin`  | `DN` |-16.0S,  -8.0S |128.50E, 140.0E | 594X852  |  1.5km | 42 |  |
+
+
+
+The decomposition and wall-clock times for each domain are listed in the following tables for your reference,
+
+**BN**
+| **Decomposition**  | **Total Cores** | **Best Time**|
+| --- | --- | --- |
+|18X21	|378	|3460 |
+|24X24	|576	|2387 |
+|28X28	|784	|1838 |
+|34X33	|1122	|1423 |
+
+**SY**
+| **Decomposition**  | **Total Cores** | **Best Time**|
+| --- | --- | --- |
+|18X22|396  |3216  |
+|22X26|572  |2390  |
+|28X28|784  |1879  |
+|34X33|1122 |1481  |
+
+
+**VT** (Ilia)
+| **Decomposition**  | **Total Cores** | **Best Time**|
+| --- | --- | --- |
+| 32x36 |1152  |  3404 |  |
+| 32x42 |1344  |  3246 |   |
+| 32x48 |1536  |  2764 |  |
+| 40x48 |1920  |  2437 |  |
+
+
+**AD**
+| **Decomposition**  | **Total Cores** | **Best Time**|
+| --- | --- | --- |
+|22X28|616	|3400|
+|22X36|792	|2764|
+|32X31|992	|2333|
+|32X38|1216	|2038|
+
+
+**PH**
+| **Decomposition**  | **Total Cores** | **Best Time**|
+| --- | --- | --- |
+|22X28	|616	|3260|
+|28X28	|784	|2696|
+|42X24	|1008	|2245|
+|36X34	|1224	|1939|
+
+
+**DN**
+| **Decomposition**  | **Total Cores** | **Best Time**|
+| --- | --- | --- |
+|22X27	|594	|3210|
+|34X22	|748	|2697|
+|32X30	|960	|2229|
+|36X34	|1224	|1896|
+
+Note:
+
+**Best Time** is the shortest time in seconds from 3 runs with full IO and exclusive nodes with run hours=36 on BoM HPC `ngamai`.
 # Attachments
 
 - [AD1.5km.PNG](https://accessdev.nci.org.au/trac/attachment/access/aps2_access_c_background/AD1.5km.PNG)
