@@ -17,7 +17,7 @@ forecasting science.
 
 
 
-This wiki includes three parts, which covers the background of the ACCESS-C system, how to run the 
+This wiki includes four parts, which covers the background of the ACCESS-C system, how to run the 
 
 model on NCI HPC platform and the details of the structure of the system for advanced research works.
 
