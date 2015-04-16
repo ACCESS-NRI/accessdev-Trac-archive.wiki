@@ -7,9 +7,9 @@
 
 
 
-Please see [APS1 ACCESS City (aps1_access_c)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/op_aps1_access_c#) for the introduction of this ACCESS City 
+Please see [APS1 ACCESS City (aps1_access_c)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/op_aps1_access_c#) for the introduction of this ACCESS City NWP forecasting suite. 
 
-NWP forecasting suite. APS2 ACCESS City suite is an upgrade from APS1 ACCESS-C, in which the UM version is updated 
+APS2 ACCESS City suite is an upgrade from APS1 ACCESS-C, in which the UM version is updated 
 
 from 7.6 to 8.2, and the spatial resolution is increased from 4km to 1.5km.
 
