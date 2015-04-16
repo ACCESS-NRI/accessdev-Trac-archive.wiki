@@ -47,6 +47,7 @@ As at the end of May 2014, this library is being made available to the broad ACC
  * [APS1 ACCESS Variable Domain (access_x_vn7.8_1.5km)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/re_access_x_vn7.8_1.5km#) - Research 1.5km High-resolution NWP Forecast Domain-on-demand Model (WenmingLu)
  * [APS1 ACCESS Variable Domain (access_x_vn7.6_4km)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/re_access_x_vn7.6_4km#) - Research 4km High-resolution NWP Forecast Domain-on-demand Model (WenmingLu)
 
+ * [APS2 ACCESS City (aps2_access_c)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/op_aps2_access_c#) - Operational 1.5km High-resolution NWP Forecast City Model (WenmingLu)
 
  * [AMOS 2014 ACCESS-C presentation and poster](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/APS1_ACCESS_C_amos_slides#) (WenmingLu & MichaelNaughton)
 
