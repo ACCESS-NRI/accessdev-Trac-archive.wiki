@@ -80,6 +80,23 @@ The decomposition and wall-clock times for each domain are listed in the followi
 Note:
 
 **Best Time** is the shortest time in seconds from 3 runs with full IO and exclusive nodes with run hours=36 on BoM HPC `ngamai`.
+
+
+
+
+The data usage is detailed as follows,
+
+| **Domain**  | **IC** | **LBC**| **pa**   | **pb** | **pc** | **pd**   | **pe** | **pf** | **pg** | **pj** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `BN` |  4.6  |  4.2   |  2     |  161M  |  2     |  738M   | 8.8   | 650M    |  15   | 1.5   |    |
+| `SY` |  4.1  |  3.9   |  1.8   |  147M  |  1.9   |  771M   | 8.2   | 2.1     |  21   | 1.5   |        |
+| `VT` |  9.8  |  6.1   |  4.2   |  347M  |  4.4   |  2      | 20    | 3.8     |  45   | 3.2   |         |
+| `AD` |  6.4  |  4.9   |  2.7   |  222M  |  2.8   |  1.2    | 12    | 1.6     |  25   | 2     |     |
+| `PH` |  6.3  |  4.9   |  2.7   |  214M  |  2.6   |  1.1    | 12    | 2.6     |  31   | 2     |      |
+| `DN` |  5.8  |  4.8   |  2.4   |  198M  |  2.2   |  841M   | 9.9   | 506M    |  17   | 1.7   |   |
+
+Note: All data is in GBytes excpet those ending with M in MBytes.
+
 # Attachments
 
 - [AD1.5km.PNG](https://accessdev.nci.org.au/trac/attachment/access/aps2_access_c_background/AD1.5km.PNG)
