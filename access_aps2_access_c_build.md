@@ -4,3 +4,8 @@
 ```
 export WORKDIR=YOUR_SPECIFIED_PATH
 ```
+
+2. Check-out the APS2 ACCESS-C UKV source code
+```
+svn checkout https://access-svn.nci.org.au/svn/um/branches/dev/azs/vn82_wrk/ps32_ukv $WORKDIR/APS2_C
+```
