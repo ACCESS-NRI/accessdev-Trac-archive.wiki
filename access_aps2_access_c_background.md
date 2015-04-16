@@ -97,6 +97,27 @@ The data usage is detailed as follows,
 
 Note: All data is in GBytes excpet those ending with M in MBytes.
 
+
+
+The topography of six domains is displayed as below for reference: From top to bottom and left to right, 
+
+**BN**, **SY**, **VT**, **AD**, **PH** and **DN**
+
+Note: The aspect ratio is not in line with the actual one.
+
+
+
+| ![BN.png, 80%](/access/aps2_access_c_background/BN.png, 80%) | ![SY.png, 80%](/access/aps2_access_c_background/SY.png, 80%)   |
+| --- | --- |
+
+
+| ![VT.png, 80%](/access/aps2_access_c_background/VT.png, 80%) | ![AD.png, 80%](/access/aps2_access_c_background/AD.png, 80%)  |
+| --- | --- |
+
+ 
+| ![PH.png, 80%](/access/aps2_access_c_background/PH.png, 80%) | ![DN.png, 80%](/access/aps2_access_c_background/DN.png, 80%)   |
+| --- | --- |
+
 # Attachments
 
 - [AD1.5km.PNG](https://accessdev.nci.org.au/trac/attachment/access/aps2_access_c_background/AD1.5km.PNG)
