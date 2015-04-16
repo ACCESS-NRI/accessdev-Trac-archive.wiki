@@ -23,3 +23,4 @@ cd $WORKDIR/APS2_C/build_scripts/um
 ./build_um.ksh $WORKDIR/APS2_C
 ```
 
+5. You should be able to find the executable at ```$WORKDIR/APS2_C/umatmos/bin/UM8.2_C_165.exe```
