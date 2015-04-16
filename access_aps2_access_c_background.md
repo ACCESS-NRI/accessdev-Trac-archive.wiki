@@ -107,15 +107,15 @@ Note: The aspect ratio is not in line with the actual one.
 
 
 
-| ![BN.png, 80%](/access/aps2_access_c_background/BN.png, 80%) | ![SY.png, 80%](/access/aps2_access_c_background/SY.png, 80%)   |
+| ![BN1.5km.png, 80%](/access/aps2_access_c_background/BN1.5km.png, 80%) | ![SY1.5km.png, 80%](/access/aps2_access_c_background/SY1.5km.png, 80%)   |
 | --- | --- |
 
 
-| ![VT.png, 80%](/access/aps2_access_c_background/VT.png, 80%) | ![AD.png, 80%](/access/aps2_access_c_background/AD.png, 80%)  |
+| ![VT1.5km.png, 80%](/access/aps2_access_c_background/VT1.5km.png, 80%) | ![AD1.5km.png, 80%](/access/aps2_access_c_background/AD1.5km.png, 80%)  |
 | --- | --- |
 
  
-| ![PH.png, 80%](/access/aps2_access_c_background/PH.png, 80%) | ![DN.png, 80%](/access/aps2_access_c_background/DN.png, 80%)   |
+| ![PH1.5km.png, 80%](/access/aps2_access_c_background/PH1.5km.png, 80%) | ![DN1.5km.png, 80%](/access/aps2_access_c_background/DN1.5km.png, 80%)   |
 | --- | --- |
 
 # Attachments
