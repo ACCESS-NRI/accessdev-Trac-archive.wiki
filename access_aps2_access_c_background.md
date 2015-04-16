@@ -77,9 +77,7 @@ The decomposition and wall-clock times for each domain are listed in the followi
 |32X30	|960	|2229|
 |36X34	|1224	|1896|
 
-Note:
-
-**Best Time** is the shortest time in seconds from 3 runs with full IO and exclusive nodes with run hours=36 on BoM HPC `ngamai`.
+Note:**Best Time** is the shortest time in seconds from 3 runs with full IO and exclusive nodes with run hours=36 on BoM HPC `ngamai`.
 
 
 
