@@ -17,9 +17,9 @@ and the spatial resolution is increased from 4km to 1.5km.
 
 
 
-This wiki includes following parts, which covers the background of the ACCESS-C system, how to run the 
+This wiki includes following parts, which covers the background of the ACCESS-C system, how to run the model and 
 
-model and build the UM executable on NCI HPC platform and the details of the structure of the system for advanced research works.
+build the UM executable on NCI HPC platform and the details of the structure of the system for advanced research works.
 
 
  * [Background](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/aps2_access_c_background#) 
