@@ -1,7 +1,13 @@
 
-
-
+----
+```
+#!html
+<h1 style="text-align: center; color: blue">AZS TEST / SCRATCH PAGE</h1>
+<h1 style="text-align: center; color: blue">   ---------------------------------------</h1>
+```
+----
 #   AZS TEST PAGE
+
 [[PageOutline]]
 
 
@@ -13,31 +19,40 @@
 
 
 
+
 -----
+
+
 ## ACCESS WIKI LINKS
+
  * [https://accessdev.nci.org.au/trac/wiki/access](https://accessdev.nci.org.au/trac/wiki/access) ACCESS MAIN PAGE (nci)
 
  * [NWP WG - APS1 TRAC WIKI MAIN PAGE](http://ngamai04.bom.gov.au:8011/APS1) 
 
  * [APS2ImplementationProject APS2 Implementation Project Planning and Documentation](http://ngamai.bom.gov.au:8011/APS1/wiki/APS2ImplementationProject) Gary's APS2 Implementation Project Planning and Documentation (ngamai APS1 trac wiki)
+
 -----
+
+
 ## access ge links
+
   * [NWP-WG trac wiki Main Page ](http://ngamai04.bom.gov.au:8011/APS1/wiki) 
  
   * [APS2 ACCESS_GE Portal](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G) == APS2_Agreps_G (ngamai)
     * [AGREPS Suite Documentation Page](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Suites_Documentation) (ngamai)
     * [ACCESS-GE Master Table](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Master_Table) == APS2_Agreps_G_Master_Table (ngamai) 
 
+
+
 == HANDOVER Documentation
-
-
 
   * [APS2_Agreps_G_Handover_Documentation](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Handover_Documentation) (ngamai)
 
 
   * [APS2_Handover_Documentation ](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Handover_Documentation)(ngamai)
 
-  * [http://ngamai.bom.gov.au:8011/APS1/wiki/APS2ImplementationProject  APS2ImplementationProject
+  * [gsd's APS2ImplementationProject](http://ngamai.bom.gov.au:8011/APS1/wiki/APS2ImplementationProject)
+
 
 
 
@@ -56,6 +71,13 @@
 
 
 
+== UKMO Shared Repository and repositories at access-svn==
+
+ * [FAQ/Getting Started](https://code.metoffice.gov.uk/trac/home/wiki/FAQ)
+   * [Authentication Caching](https://code.metoffice.gov.uk/trac/home/wiki/AuthenticationCaching) How to cache your password
+
+ * [On nci repositories with ngamai mirror](https://accessdev.nci.org.au/trac/wiki/access/BoM_ngamai_mirror) 
+
 ## azs UKD Links
 
   * UKD page (nci) https://accessdev.nci.org.au/trac/wiki/access/UKD
@@ -68,6 +90,9 @@
 
 
 -----
+
+
+
 
 # LINKS 
 
