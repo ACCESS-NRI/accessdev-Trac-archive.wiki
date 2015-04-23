@@ -64,7 +64,7 @@ Most also have associated trac project on ngamai.
 
 
 
-#### Synchronicity of the ngamai mirror with the master at NCI is done by 3 cron jobs with run every 10 minutes on ngamai04 under the **'access**' userid
+#### Synchronicity of the ngamai mirror with the master at NCI is done by 3 cron jobs which run every 10 minutes on ngamai04 under the **'access**' userid
 ```
 */10  * * * * /access/svnrep/beans/svnsync_um_rep.csh
 */10  * * * * /access/svnrep/beans/svnsync_ops_rep.csh
