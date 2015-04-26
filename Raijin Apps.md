@@ -5,7 +5,7 @@ ACCESS supports a number of climate-science related programs and libraries on Ra
 
 To make use of these modules you'll first need to run
 ```
-module use ~access/apps
+module use ~access/modules
 ```
 If you make regular use of the modules you can also add this to your `~/.bashrc` or `~/.cshrc` file.
 
