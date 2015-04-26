@@ -26,7 +26,7 @@ Sydney, Melbourne-Hobart, Adelaide, Perth and Darwin. These domains are detailed
 | `Brisbane`| `BN` |-31.00S, -22.04S |148.00E, 156.03E | 250x224  |  4km | 36 |
 | `Sydney`  | `SY` |-38.00S, -29.98S |147.00E, 155.03E | 224x224  |  4km | 36 |
 | `VicTas`  | `VT` |-46.00S, -33.04S |139.00E, 150.99E | 362x334  |  4km | 36 |
-| `Adelaide`| `AD` |-39.50S, -29.53S |132.00E, 141.98E | 278x306  |  4km | 36 |
+| `Adelaide`| `AD` |-39.50S, -29.53S |131.00E, 141.98E | 278x306  |  4km | 36 |
 | `Perth`   | `PH` |-37.00S, -28.04S |112.00E, 122.98E | 250x306  |  4km | 36 |
 | `Darwin`  | `DN` |-16.00S,  -7.97S |128.50E, 139.98E | 224x320  |  4km | 36 |
 
