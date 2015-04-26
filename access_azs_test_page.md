@@ -70,6 +70,13 @@
   * [AccessUmBuild](https://accessdev.nci.org.au/trac/wiki/access/AccessUmBuild) mjn's Building and Managing ACCESS UM Executables(nci)
 
 
+* APS2 build scripts and svn repositories:
+```
+Repository:      https://access-svn.nci.org.au/svn/nwp/APS2/
+Build scripts:   ngamai:access/nwpdir/share/APS/scripts/build_scripts
+```
+
+
 
 
 
