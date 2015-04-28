@@ -22,6 +22,30 @@
 
 
 -----
+## GE2-G1 HandOver Documentation
+
+  * [APS2_Agreps_G_Handover_Documentation](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Handover_Documentation) (ngamai)
+
+
+  * [APS2_Handover_Documentation ](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Handover_Documentation)(ngamai)
+
+  * [gsd's APS2ImplementationProject](http://ngamai.bom.gov.au:8011/APS1/wiki/APS2ImplementationProject)
+
+
+
+
+
+
+## ACCESS GE links
+
+  * [APS2 ACCESS_GE Portal](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G) == APS2_Agreps_G (ngamai)
+    * [AGREPS Suite Documentation Page](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Suites_Documentation) (ngamai)
+    * [ACCESS-GE Master Table](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Master_Table) == APS2_Agreps_G_Master_Table (ngamai) 
+
+    * [Daily Running Log](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Daily_Running_Log)
+
+
+
 
 
 ## ACCESS WIKI LINKS
@@ -33,30 +57,6 @@
  * [APS2ImplementationProject APS2 Implementation Project Planning and Documentation](http://ngamai.bom.gov.au:8011/APS1/wiki/APS2ImplementationProject) Gary's APS2 Implementation Project Planning and Documentation (ngamai APS1 trac wiki)
 
 -----
-
-
-
-## ACCESS GE links
-
-  * [APS2 ACCESS_GE Portal](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G) == APS2_Agreps_G (ngamai)
-    * [AGREPS Suite Documentation Page](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Suites_Documentation) (ngamai)
-    * [ACCESS-GE Master Table](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Master_Table) == APS2_Agreps_G_Master_Table (ngamai) 
-
-
-
-
-
-## HandOver Documentation
-
-  * [APS2_Agreps_G_Handover_Documentation](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Handover_Documentation) (ngamai)
-
-
-  * [APS2_Handover_Documentation ](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Handover_Documentation)(ngamai)
-
-  * [gsd's APS2ImplementationProject](http://ngamai.bom.gov.au:8011/APS1/wiki/APS2ImplementationProject)
-
-
-
 
 
 
@@ -85,12 +85,19 @@ Build scripts:   ngamai:access/nwpdir/share/APS/scripts/build_scripts
  * [FAQ/Getting Started](https://code.metoffice.gov.uk/trac/home/wiki/FAQ)
    * [Authentication Caching](https://code.metoffice.gov.uk/trac/home/wiki/AuthenticationCaching) How to cache your password
 
- * [On nci repositories with ngamai mirror](https://accessdev.nci.org.au/trac/wiki/access/BoM_ngamai_mirror) 
-
  * [access svn page](https://accessdev.nci.org.au/trac/wiki/access/access-svn) on accessdev
    * [access-svn trac projects](https://access-svn.nci.org.au/trac/) (nci)
    * [Repositories at access-svn](https://access-svn.nci.org.au/svn/) (nci)
 
+ * [On nci repositories with ngamai mirror](https://accessdev.nci.org.au/trac/wiki/access/BoM_ngamai_mirror) 
+``` 
+Repository mirrors to be added to current list:
+ 1. UM_Admin
+ 2. UTILS
+ 3. GCOM
+
+ Add UKMO Shared Repository mirrors to documentation
+```
 
 
 
