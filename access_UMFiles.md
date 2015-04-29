@@ -111,6 +111,13 @@ python mergefiles.py file1 file2 outfile
 combines fields from file1 and file2 into outfile. Basic header information is taken from the first file.
 Any fields present in both files are taken from the first file.
 
+### Merge a subregion
+```
+python mergefiles_region.py -x x0,nx -y y0,ny file1 file2 outfile
+```
+Merges the specified region (defined as for subset_ancillary) from the field in file1 to the field in file2
+Merge region is specified by the indices of the lower left corner (x0,y0) and the extents nx, ny. Files must have exactly same fields, grids etc.
+
 ### Alter values of a particular field
 
 **um_modify_field.py**
