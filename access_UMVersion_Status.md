@@ -2,6 +2,9 @@
 # Status of local implementation of UM versions
 ** *Newest at the top* **
 
+See also our page on the MOSRS wiki https://code.metoffice.gov.uk/trac/um/wiki/StandardJobs
+
+
 
 
 ## vn10.1
