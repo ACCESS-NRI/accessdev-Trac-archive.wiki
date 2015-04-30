@@ -35,6 +35,8 @@ The following links go into more detail about the various components of *accessd
 [Rose repository browser](https://accessdev.nci.org.au/rosie/au/search?s=*)
 ### UMUI
   - [nciwiki:umuiUserGuide Getting Started with UMUI]
+### Rosanne
+  - [nciwiki:rosanneUserGuide Getting Started with Rosanne]
 ### UM
   - [UM Documentation pages](https://accessdev.nci.org.au/umdocs)
 ### SMS
