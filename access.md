@@ -37,7 +37,7 @@ This is the main landing page for all general users and developers of the Austra
 
 # ACCESS Research Leaders Group
 
- * [ACCESS Research Leaders Group main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessResearchLeadersGroup#) (April 2015 onwards)
+ * [ACCESS Research Leaders Group main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessResearchLeadersGroup#) (April 2015 onwards)
 
 # NeCTAR Climate and Weather Science Laboratory
 
