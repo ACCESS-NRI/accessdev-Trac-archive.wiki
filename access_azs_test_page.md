@@ -123,6 +123,8 @@ Repository mirrors to be added to current list:
  * [UM Source browser (old access-svn um repository)](https://access-svn.nci.org.au/trac/um/browser)
 
 
+ * [Getting Started with Rosanne](https://accessdev.nci.org.au/trac/wiki/access/rosanneUserGuide)
+ * [ResetRosanne Page](https://accessdev.nci.org.au/trac/wiki/access//ResetRosanne)
 
 
 
