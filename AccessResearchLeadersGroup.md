@@ -23,7 +23,7 @@ Co-chairs are Tony Hirst, Christian Jakob and Kamal Puri.
 
 == Terms of Reference
  
-[attachment:'Hirst RLG ToR.DOCX' Link to draft terms of reference]
+[wiki](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ARLG_ToR#)[attachment:'Hirst RLG ToR.DOCX' Link to draft terms of reference] 
 
 == Governance
 
