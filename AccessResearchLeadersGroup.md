@@ -9,7 +9,7 @@ This is initially a placeholder until further information is available.
 
 The first meeting of the ARLG was held at CSIRO, Aspendale on Friday 1st May 2015.  
 
- * [attachment:"Hirst RLG Agenda - 1 May 2015.doc" Link to agenda]   
+ * [ALRG_Agenda_1May2015](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ALRG_Agenda_1May2015#) [attachment:"Hirst RLG Agenda - 1 May 2015.doc" Link to agenda]   
  * Links to presentations on the main meeting topic: Model version control and model release strategy
   * [attachment:Naughton_AccResLdrGrp_May2015_NWP_Versions.pptx Michael Naughton -- ACCESS NWP Release Versions]
   * [attachment:Dix_climate_release_strategy.ppt Martin Dix -- ACCESS Climate Version Releases]
@@ -23,7 +23,7 @@ Co-chairs are Tony Hirst, Christian Jakob and Kamal Puri.
 
 == Terms of Reference
  
-[wiki](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ARLG_ToR#)[attachment:'Hirst RLG ToR.DOCX' Link to draft terms of reference] 
+Link to draft terms of reference. ([ARLG_ToR wiki](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ARLG_ToR#) | [attachment:'Hirst RLG ToR.DOCX' word])
 
 == Governance
 
