@@ -11,13 +11,15 @@ The first meeting of the ARLG was held at CSIRO, Aspendale on Friday 1st May 201
 
  * [attachment:"AccessResearchLeadersGroup/Hirst RLG Agenda - 1 May 2015.doc" Link to agenda]   
  * Links to presentations on the main meeting topic: Model version control and model release strategy
-  * Michael Naughton -- ACCESS NWP Release Versions
-  * Martin Dix -- ACCESS Climate Version Releases
-  * Scott Wales -- ACCESS Release Management  
+  * [attachment: Michael Naughton -- ACCESS NWP Release Versions]
+  * [attachment: Martin Dix -- ACCESS Climate Version Releases]
+  * [attachment: Scott Wales -- ACCESS Release Management]
 
 The next meeting is planned to be held in early July.
 
 == Membership
+
+Co-chairs are Tony Hirst, Christian Jakob and Kamal Puri.
 
 == Terms of Reference
  
