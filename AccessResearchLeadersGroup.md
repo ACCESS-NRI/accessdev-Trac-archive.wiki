@@ -14,6 +14,7 @@ The first meeting of the ARLG was held at CSIRO, Aspendale on Friday 1st May 201
   * [attachment:Naughton_AccResLdrGrp_May2015_NWP_Versions.pptx Michael Naughton -- ACCESS NWP Release Versions]
   * [attachment:Dix_climate_release_strategy.ppt Martin Dix -- ACCESS Climate Version Releases]
   * [attachment:"Wales Release Management.pdf" Scott Wales -- ACCESS Release Management]
+  * [attachment:"CABLE_version_control.pdf" Rachel Law -- Notes on CABLE version control and release strategy]
 
 The next meeting is planned to be held in early July.
 
