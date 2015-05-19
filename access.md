@@ -58,7 +58,9 @@ This is the main landing page for all general users and developers of the Austra
 
  * [Model Evaluation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/ModelEvaluation#)
 
- * [wiki:access/SMOCS SMOCS
+ * [SMOCS](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/SMOCS#)
+
+ * [ Technical Infrastructure Small Utilities Work Package](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/TISU#) 
 
 # Links
 
