@@ -8,7 +8,7 @@
 
 |Number|Date| Link to programme and presentations |
 | --- | --- | --- |
-|17| 19 May 2015 | [MEWS 17 ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ModelEvaluation#)|
+|17| 19 May 2015 | [MEWS 17 ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ModelEvaluation/MEWS17#)|
 # Attachments
 
 - [PROGRAMME.html](https://accessdev.nci.org.au/trac/attachment/access/ModelEvaluation/PROGRAMME.html)
