@@ -1,6 +1,6 @@
 # APS2 ACCESS-C Experiment: BoM Operational City Model
 
-`Wenming LU lwenming@bom.gov.au,  Michael NAUGHTON mjn@bom.gov.au`
+`Wenming LU lwenming@bom.gov.au`
 
 
 
