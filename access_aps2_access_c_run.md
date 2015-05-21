@@ -28,3 +28,21 @@ and a window pops up in seconds to let you monitor/control the running of the su
 
 Please go to `/short/$PROJECT/$USER/au-aa295_S` to check the input/output data, including initial conditions, lateral boundary conditions,
 forecast data etc.
+
+
+# Running ACCESS-C aps2_access_x
+
+We also provide aps2_access_x to let users run variable domain. You need to specify at your `$HOME` two files, `SW1` nad `SW2`, which look like,
+
+```
+# for ancil
+ LAT_START=-38.0
+ LAT_END=-30
+ LON_START=147
+ LON_END=155
+ DELTA=0.0135
+```
+
+and check out suite `au-aa318`. Please run this suite as `au-aa295`. This aps2_access_x suite has more jobs, such as reading the `SW1` and `SW2`
+
+to produce all the namelist files, create necessary ancillary files to the variable domains. `au-aa318` is quite similar to `au-aa295` in other respects.
