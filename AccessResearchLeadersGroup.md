@@ -15,7 +15,7 @@ The first meeting of the ARLG was held at CSIRO, Aspendale on Friday 1st May 201
   * [attachment:Dix_climate_release_strategy.ppt Martin Dix -- ACCESS Climate Version Releases]
   * [attachment:"Wales Release Management.pdf" Scott Wales -- ACCESS Release Management]
   * [attachment:"CABLE_version_control.pdf" Rachel Law -- Notes on CABLE version control and release strategy]
- * Actions ([ARLG/2015-05/Actions](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ARLG/2015-05/Actions#) | [attachment:"RLG Meeting - 1 May 2015 - Draft notes actions.doc" word])
+ * Actions ([2015-05/Actions](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/2015-05/Actions#) | [attachment:"RLG Meeting - 1 May 2015 - Draft notes actions.doc" word])
 
 The next meeting is planned to be held in early July.
 
