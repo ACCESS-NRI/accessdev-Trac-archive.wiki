@@ -9,13 +9,13 @@ This is initially a placeholder until further information is available.
 
 The first meeting of the ARLG was held at CSIRO, Aspendale on Friday 1st May 2015.  
 
- * Links to agenda ([ARLG/2015-05/Agenda](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ARLG/2015-05/Agenda#) | [attachment:"Hirst RLG Agenda - 1 May 2015.doc" word])   
+ * Links to agenda ([./2015-05/Agenda](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./2015-05/Agenda#) | [attachment:"Hirst RLG Agenda - 1 May 2015.doc" word])   
  * Links to presentations on the main meeting topic: Model version control and model release strategy
   * [attachment:Naughton_AccResLdrGrp_May2015_NWP_Versions.pptx Michael Naughton -- ACCESS NWP Release Versions]
   * [attachment:Dix_climate_release_strategy.ppt Martin Dix -- ACCESS Climate Version Releases]
   * [attachment:"Wales Release Management.pdf" Scott Wales -- ACCESS Release Management]
   * [attachment:"CABLE_version_control.pdf" Rachel Law -- Notes on CABLE version control and release strategy]
- * Actions ([2015-05/Actions](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/2015-05/Actions#) | [attachment:"RLG Meeting - 1 May 2015 - Draft notes actions.doc" word])
+ * Actions ([./2015-05/Actions](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./2015-05/Actions#) | [attachment:"RLG Meeting - 1 May 2015 - Draft notes actions.doc" word])
 
 The next meeting is planned to be held in early July.
 
