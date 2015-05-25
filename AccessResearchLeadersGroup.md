@@ -19,6 +19,8 @@ The first meeting of the ARLG was held at CSIRO, Aspendale on Friday 1st May 201
 
 The next meeting is planned to be held in early July.
 
+[[TitleIndex(AccessResearchLeadersGroup/,hideprefix,format=hierarchy)]]
+
 == Membership
 
 Co-chairs are Tony Hirst, Christian Jakob and Kamal Puri.
