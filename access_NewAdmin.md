@@ -9,7 +9,7 @@ The membership of access_help is the same as the group access.admin plus NCI sys
 
 access_users@lists.hpsc.csiro.au
 
-This email list notifies access group users of changes to access infrastructure at NCI. Administrators: Robin Bowen, Tim Pugh, Ashley Sulaiman, Scott Wales, Martin Dix, Ian Campbell. When new user is added to access group they must be added to access_users list. The membership of access_users is the same as the group access minus NCI sysadmins (900 group), foreign users and gmail users. Exclusion list is at raijin:~rmb548/docum/access_users/list_access_exclusion. Robin Bowen checks for new users every couple of weeks, process is documented in raijin:~rmb548/docum/access_users/how_to_do_group_chk.txt .
+This email list notifies access group users of changes to access infrastructure at NCI. Note this website is now behind CSIRO firewall ! A Nexus account is required. Only Martin Dix can edit it at this time. Administrators: Martin Dix, Robin Bowen, Tim Pugh, Ashley Sulaiman, Scott Wales. When new user is added to access group they must be added to access_users list. The membership of access_users is the same as the group access minus NCI sysadmins (900 group), foreign users and gmail users. Exclusion list is at raijin:~rmb548/docum/access_users/list_access_exclusion. Robin Bowen checks for new users every couple of weeks, process is documented in raijin:~rmb548/docum/access_users/how_to_do_group_chk.txt .
 
 # Trac Admin
 
