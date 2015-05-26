@@ -62,6 +62,8 @@ This is the main landing page for all general users and developers of the Austra
 
  * [ Technical Infrastructure Small Utilities Work Package](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/TISU#) 
 
+ * [Automated Rose-Stem Tests](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./Jenkins#)
+
 # Links
 
  * [CAWCR Earth System Modelling](http://www.cawcr.gov.au/research/esm/index.php) 
