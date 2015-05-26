@@ -1,6 +1,7 @@
-
-----
 ```
+#!div style="max-width: 1000px; margin: 0 auto;"
+----
+[{
 #!html
 <h1 style="text-align: center; color: blue"> ACCESS Project Documentation Wiki Pages </h1>
 ```
@@ -77,4 +78,4 @@ This is the main landing page for all general users and developers of the Austra
  * [Rose documentation on github](http://metomi.github.io/rose/doc/rose.html)
  * [Cylc documentation on github](http://cylc.github.io/cylc)
  * [umdocs on accessdev](https://accessdev.nci.org.au/umdocs/)
-
+]}
