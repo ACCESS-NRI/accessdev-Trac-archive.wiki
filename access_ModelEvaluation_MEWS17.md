@@ -26,12 +26,9 @@ Programme
 |  09.55 – 10.10 | ***Andy* *Taylor*** | “ACCESS-G surface fluxes inputs to OceanMAPS forecasts” |
 | --- | --- | --- |
 
-| 10.10 – 10.25  | [[span(style=color:9AC0CD, ***Jaclyn Brown*** | “How would ACCESS-OM output change if it was run at higher resolution in the tropical Pacific?”]] |
+| 10.10 – 10.25  | [[span(style=color: #68838B, Jaclyn Brown)]] | [[span(style=color: #68838B, “How would ACCESS-OM output change if it was run at higher resolution in the tropical Pacific?”)]] |
 | --- | --- | --- |
 
-
-| 10.25 – 10.30 ||  Discussion |
-| --- | --- | --- |
 
 ||| [[span(style=color: #0000FF, **ACCESS, Rain and Cloud**)]] =|
 | --- | --- | --- |
