@@ -7,9 +7,9 @@
 ----
 ===========================## == Next Meeting
 
- * **TUE 07 JUL 2015 7WEST  ** 
- * **TUE 26 MAY 2015 7WEST  ** 
- * **TUE 14 APR 2015 7WEST  **
+ * **TUE 07 JUL 2015 9E CONF  ** 
+ * **TUE 26 MAY 2015 9E CONF  ** 
+ * **TUE 14 APR 2015 9E CONF  **
 
 ## Meeting Agenda
  * 20150526 [ATIWG/May 2015](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ATIWG/May 2015#)
