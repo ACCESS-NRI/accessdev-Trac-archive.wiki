@@ -123,3 +123,9 @@ This will be added to the central config file when we update the default Rose.
 ### rose-bush with cylc6
 
 rose-bush uses the default version of rose and so doesn't understand the new cylc6 log structure. It shows the cycle list properly but not the job list. This will be fixed when we make the new versions the default.
+
+# New default versions
+After the default versions are updated to rose 2015.04.1 and cylc 6.4.1 it's possible to run older versions by specifying environment variables, e.g.
+```
+CYLC_VERSION=5.4.14 ROSE_VERSION=2014.05.0 rose suite-run
+```
