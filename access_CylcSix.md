@@ -127,5 +127,6 @@ rose-bush uses the default version of rose and so doesn't understand the new cyl
 # New default versions
 After the default versions are updated to rose 2015.04.1 and cylc 6.4.1 it's possible to run older versions by specifying environment variables, e.g.
 ```
-CYLC_VERSION=5.4.14 ROSE_VERSION=2014.05.0 rose suite-run
+CYLC_VERSION=5.4.14 ROSE_VERSION=2014-05 rose suite-run
 ```
+**Beware the change in format of the rose version numbers between 2014 and 2015.**
