@@ -1,3 +1,5 @@
+[[PageOutline]]
+
 # Reporting problems and asking for help
 
 To report a problem or ask for help with any aspect of the ACCESS modelling system at NCI, please use access_help@nf.nci.org.au.
@@ -19,11 +21,7 @@ Unless you're sure that the file is readable by the access group, please create 
 
 If you are reporting a Rose/Cylc related problem/issue, please go to the page [RoseCylcFAQ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/RoseCylcFAQ#) to check whether the problem has been reported previously. Go ahead with reporting if not.
 
-## Links
-
- * [Fixing ACCESS UM jobs affected by bash shell update ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/FixToUMParexeWithUpdatedBash#)
-
-## While Robin Bowen is away
+## For Bureau staff -- While Robin Bowen is away
 
 Robin has said:
 ```
@@ -49,3 +47,7 @@ At NCI
   ACCESS issues - access_help@nf.nci.org.au
 ```
 
+## Links
+
+ * [ACCESS Wiki main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
+ * [Fixing ACCESS UM jobs affected by bash shell update](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/FixToUMParexeWithUpdatedBash#) (Oct 2014)
