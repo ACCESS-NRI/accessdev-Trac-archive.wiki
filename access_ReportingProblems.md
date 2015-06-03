@@ -22,3 +22,30 @@ If you are reporting a Rose/Cylc related problem/issue, please go to the page [R
 ## Links
 
  * [Fixing ACCESS UM jobs affected by bash shell update ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/FixToUMParexeWithUpdatedBash#)
+
+## While Robin Bowen is away
+
+Robin has said:
+```
+I am currently on leave and will reply when I return on Mon June 29.
+
+For management issues consult with R&D/ESM managers.
+For NCI project management issues consult with Tim Pugh.
+
+For technical issues use the appropriate email help addresses
+
+Bureau
+  ACCESS issues - access@bom.gov.au 
+  Modules - appsadmin@bom.gov.au 
+  Flurry - flurryhelp@bom.gov.au 
+  Ngamai - ngamaihelp@bom.gov.au 
+  Twister - css-servicedesk@bom.gov.au        put "Twister:" in the subject
+  SAM/Disk Storage - lsdss@bom.gov.au 
+  MDT PCs - CSS-ServiceDesk@bom.gov.au 
+  Networking - css-servicedesk@bom.gov.au     put "Networking:" in the subject
+
+At NCI
+  Bureau staff - bom_help@nf.nci.org.au 
+  ACCESS issues - access_help@nf.nci.org.au
+```
+
