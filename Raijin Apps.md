@@ -44,6 +44,7 @@ Generic BUFR file reader written in python. File support is similar to the ECMWF
 * [nmlcompare](http://climate-cms.unsw.wikispaces.net/nmlcompare) -- Fortran 90 namelist comparison tool
 * [python-bufr](https://pypi.python.org/pypi/python-bufr) -- Generic Python BUFR file reader based on the ECMWF BUFR library
 * [payu](https://pypi.python.org/pypi/payu) -- A climate model workflow manager for supercomputing environments.
+* [h5py](https://pypi.python.org/pypi/h5py) -- Read and write HDF5 files from Python
 
 === Other coding
 
