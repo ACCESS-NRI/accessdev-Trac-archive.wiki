@@ -78,8 +78,16 @@ Only ? scripts need modifying to allow OPS30.0.0 to run within the SMS suite. Th
 
 
 
-Note 1. "OpsList_Main" processes all obsgroups except IASI. This is different to the way OPS tasks run in an assimilation cycle where one OPS task processes one obsgroup
+##### Notes
+
+1. "OpsList_Main" processes all obsgroups except IASI. This is different to the way OPS tasks run in an assimilation cycle where one OPS task processes one obsgroup
+
+2. Obsgroups currently processed by the suite are SURFACE, SONDE, AIRCRAFT, ATOVS, SATWIND, SCATWIND, AIRS, GPSRO, IASI. Additional obsgroups which need to be processed in GE2 are SSMIS, MTSATCSR, CrIS, ATMS
  
+
+
+
+
 ### 2. Wrap OPSUI processed job scripts within an SMS suite
 
 * Asri to work on this
