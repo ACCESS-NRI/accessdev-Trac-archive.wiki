@@ -25,6 +25,7 @@ Following table records changes required for "OpsList_Main" to run OPS30.0.0
 | Fortran namelist groups, &FieldsControlNL | retain just 'ForecastPeriods=9,12,15' |
 | Fortran namelist groups, &ProcessControlNL | &ProcessControlNL for IASI, SEVIRIClear, GOESClear are not needed |
 | Fortran namelist groups, &VarobsControlNL | not needed as default set of VarFields should be O.K. |
+| Fortran namelist groups, &CxControlNL | ???? should some be removed ???? |
 
 Following table records changes required for "OpsList_IASI" to run OPS30.0.0
 
