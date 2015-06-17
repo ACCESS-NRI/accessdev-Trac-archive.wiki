@@ -1,8 +1,30 @@
 ## Updating agrepsGP to use OPS30.0.0
 
-* David and Jin to work on this
+### Preliminary
+
 * The original OPS27.2 task was: ????
-* New OPSUI job that runs OPS30.0.0 is jinlee/oande - it processes IASI
+
+* Obsgroups currently processed by the suite are SURFACE/SCATWIND, AIRCRAFT/SONDE, SATWIND, ATOVS, AIRS, IASI (separate smsfile), GPSRO. Additional obsgroups which need to be processed in GE2 are SSMIS, CrIS, ATMS, MTSATCSR
+
+* For other obsgroups following table lists OPSUI job ID's
+
+| ID | Owner | Obsgroup |
+| --- | --- | --- |
+| | |
+| oamkn | vinodk | SURFACE/SCATWIND |
+| oamko | vinodk | AIRCRAFT/SONDE |
+| oajsl | pgregory | SATWIND |
+| oamkb | fbaordo | ATOVS |
+| oameb | fbaordo | AIRS |
+| oamec | fbaordo | IASI |
+| oamkl | vinodk | GPSRO |
+| oamka | vinodk | SSMIS |
+| oamge | jinlee | CrIS |
+| oameh | fbaordo | ATMS |
+| oameg | fbaordo | MTSATCSR |
+
+
+
 
 ### Modifying suite scripts
 
@@ -77,5 +99,3 @@
 #### Notes
 
 1. "OpsList_Main" processes all obsgroups except IASI. This is different to the way OPS tasks run in an assimilation cycle where one OPS task processes one obsgroup
-
-2. Obsgroups currently processed by the suite are SURFACE, SONDE, AIRCRAFT, ATOVS, SATWIND, SCATWIND, AIRS, GPSRO, IASI. Additional obsgroups which need to be processed in GE2 are SSMIS, MTSATCSR, CrIS, ATMS
