@@ -26,11 +26,11 @@
 
 
 
-### Modifying suite scripts
+### Modifying suite tasks
 
 4 scripts need modifying to allow OPS30.0.0 to run within the SMS suite. This is the procedure that we will follow:
 
-#### Following table records changes required for "OpsList_Main" to run OPS30.0.0
+#### Following changes were made to "OpsList_Main" to run OPS30.0.0
 
 | Parts of script needing modification | Actual modification |
 | --- | --- |
@@ -49,7 +49,7 @@
 
 
 
-#### Following table records changes required for "OpsList_IASI" to run OPS30.0.0
+#### Following changes were made to "OpsList_IASI" to run OPS30.0.0
 
 | Parts of script needing modification | Actual modification |
 | --- | --- |
@@ -74,7 +74,7 @@
 
 
 
-#### Following table records changes required for "EGP_ProduceModelObs_Main.sms" to run OPS30.0.0
+#### Following changes were made to "EGP_ProduceModelObs_Main.sms" to run OPS30.0.0
 
 | Parts of script needing modification | Actual modification |
 | --- | --- |
@@ -86,7 +86,7 @@
 
 
 
-#### Following table records changes required for "EGP_ProduceModelObs_IASI.sms" to run OPS30.0.0
+#### Following changes were made to "EGP_ProduceModelObs_IASI.sms" to run OPS30.0.0
 
 | Parts of script needing modification | Actual modification |
 | --- | --- |
