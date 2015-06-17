@@ -2,11 +2,11 @@
 
 ### Preliminary
 
-* The original OPS27.2 task was: ????
+* GE1 used OPS27.2 and the obsgroups used were SURFACE/SCATWIND, AIRCRAFT/SONDE, SATWIND, ATOVS, AIRS, IASI (separate smsfile), GPSRO.
 
-* Obsgroups currently processed by the suite are SURFACE/SCATWIND, AIRCRAFT/SONDE, SATWIND, ATOVS, AIRS, IASI (separate smsfile), GPSRO. Additional obsgroups which need to be processed in GE2 are SSMIS, CrIS, ATMS, MTSATCSR
+* GE2 uses OPS30.0.9 and the additional obsgroups are introduced: SSMIS, CrIS, ATMS, MTSATCSR
 
-* For other obsgroups following table lists OPSUI job ID's
+* In this work following OPSUI jobs are used to update agrepsGP suite tasks:
 
 | ID | Owner | Obsgroup |
 | --- | --- | --- |
