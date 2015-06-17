@@ -60,7 +60,22 @@ Only ? scripts need modifying to allow OPS30.0.0 to run within the SMS suite. Th
 | --- | --- |
 | OPS_BACKERRUM | removed as this is used only in BackErrCreate - looks like a confusion |
 | OPS_UMBACK_LIST | This env var should point to CX background so it now directly assigned to $PP_012_DIR/ens$ENS_MEMBER.pp_012.$yyyymmddhh_m12h  |
-|  |  |
+| Stationlist | ???? Need to use same stationlist as deterministic ????  |
+| Bias regression coefficients | ???? What coefficients need to be used - for each obsgroup OPS runs N times using at each time CX background from one ensemble member; so in theory the bias coefficient should be unique to each ensemble member ???? |  |
+
+
+
+
+##### Following table records changes required for "EGP_ProduceModelObs_IASI.sms" to run OPS30.0.0
+
+| Parts of script needing modification | Actual modification |
+| --- | --- |
+| OPS_BACKERRUM | removed as this is used only in BackErrCreate - looks like a confusion |
+| OPS_UMBACK_LIST | This env var should point to CX background so it now directly assigned to $PP_012_DIR/ens$ENS_MEMBER.pp_012.$yyyymmddhh_m12h  |
+| Stationlist | ???? Need to use same stationlist as deterministic ????  |
+| Bias regression coefficients | ???? What coefficients need to be used - for each obsgroup OPS runs N times using at each time CX background from one ensemble member; so in theory the bias coefficient should be unique to each ensemble member ???? |  |
+
+
 
 
 Note 1. "OpsList_Main" processes all obsgroups except IASI. This is different to the way OPS tasks run in an assimilation cycle where one OPS task processes one obsgroup
