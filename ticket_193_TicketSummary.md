@@ -12,7 +12,7 @@ Two approaches are suggested. In the interest of reaching our goal quickly both 
 
 Only ? scripts need modifying to allow OPS30.0.0 to run within the SMS suite. This is the procedure that we will follow:
 
-Following table records changes required for "OpsList_Main" to run OPS30.0.0
+##### Following table records changes required for "OpsList_Main" to run OPS30.0.0
 
 | Parts of script needing modification | Actual modification |
 | --- | --- |
@@ -27,7 +27,10 @@ Following table records changes required for "OpsList_Main" to run OPS30.0.0
 | Fortran namelist groups, &VarobsControlNL | not needed as default set of VarFields should be O.K. |
 | Fortran namelist groups, &CxControlNL | ???? should some be removed ???? |
 
-Following table records changes required for "OpsList_IASI" to run OPS30.0.0
+
+
+
+##### Following table records changes required for "OpsList_IASI" to run OPS30.0.0
 
 | Parts of script needing modification | Actual modification |
 | --- | --- |
@@ -47,6 +50,17 @@ Following table records changes required for "OpsList_IASI" to run OPS30.0.0
 | Fortran namelist groups, &ProcessControlNL | &ProcessControlNL for for all obsgroups removed except for IASI |
 | Fortran namelist groups, &VarobsControlNL | not needed as default set of VarFields should be O.K. |
 | Fortran namelist groups, &CxControlNL | not needed |
+
+
+
+
+##### Following table records changes required for "EGP_ProduceModelObs_Main.sms" to run OPS30.0.0
+
+| Parts of script needing modification | Actual modification |
+| --- | --- |
+| OPS_BACKERRUM | removed as this is used only in BackErrCreate - looks like a confusion |
+| OPS_UMBACK_LIST | This env var should point to CX background so it now directly assigned to $PP_012_DIR/ens$ENS_MEMBER.pp_012.$yyyymmddhh_m12h  |
+|  |  |
 
 
 Note 1. "OpsList_Main" processes all obsgroups except IASI. This is different to the way OPS tasks run in an assimilation cycle where one OPS task processes one obsgroup
