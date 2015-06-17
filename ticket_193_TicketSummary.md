@@ -2,7 +2,7 @@
 
 ### Preliminary
 
-* GE1 used OPS27.2 and the obsgroups used were SURFACE/SCATWIND, AIRCRAFT/SONDE, SATWIND, ATOVS, AIRS, IASI (separate smsfile), GPSRO.
+* GE1 used OPS27.2 and the obsgroups used were SURFACE, SCATWIND, AIRCRAFT/SONDE, SATWIND, ATOVS, AIRS, IASI (separate smsfile), GPSRO.
 
 * GE2 uses OPS30.0.9 and the additional obsgroups are introduced: SSMIS, CrIS, ATMS, MTSATCSR
 
@@ -11,7 +11,8 @@
 | ID | Owner | Obsgroup |
 | --- | --- | --- |
 | | |
-| oamkn | vinodk | SURFACE/SCATWIND |
+| oamkn | vinodk | SURFACE |
+| oajsm | pgregory | SCATWIND |
 | oamko | vinodk | AIRCRAFT/SONDE |
 | oajsl | pgregory | SATWIND |
 | oamkb | fbaordo | ATOVS |
