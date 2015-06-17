@@ -10,30 +10,38 @@ Two approaches are suggested. In the interest of reaching our goal quickly both 
 
 #### Modifying suite scripts
 
-Only 2 scripts need modifying to allow OPS30.0.0 to run within the SMS suite. This is the procedure that we will follow:
+Only ? scripts need modifying to allow OPS30.0.0 to run within the SMS suite. This is the procedure that we will follow:
 
 Following table records changes required for "OpsList_Main" to run OPS30.0.0
 
-| Modifications | |
+| Parts of script needing modification | Actual modification |
 | --- | --- |
 | | |
-| OPS env vars | No need to change |
-| Fortran namelist groups, &GeneralControlNL | remove namelist variables as default values given to these variables are correct |
+| OPS_DOMAINFROMHEADER | changed from false to blank (i.e. no value) |
+| OPS_MAKE_NEW_ODB | changed from true to false |
+| Fortran namelist groups, &GeneralControlNL | remove all namelist variables except "CapSupersat=F" as default values given to these variables are correct |
 | Fortran namelist groups, &QcNL | remove this namelist group entirely |
 | Fortran namelist groups, &ExtractControlNL | &ExtractControlNL for IASI, SEVIRIClear, GOESClear are not needed |
 | Fortran namelist groups, &FieldsControlNL | retain just 'ForecastPeriods=9,12,15' |
 | Fortran namelist groups, &ProcessControlNL | &ProcessControlNL for IASI, SEVIRIClear, GOESClear are not needed |
 | Fortran namelist groups, &VarobsControlNL | not needed |
 
-  For the following Fortran namelist groups
-     - &GeneralControlNL - remove namelist variables (defaults?)
-     - &QcNL - remove this namelist group entirely
-     - &ExtractControlNL for {obsgroup}.nl - &ExtractControlNL for IASI, SEVIRIClear, GOESClear are not needed
-     - &FieldsControlNL - retain just 'ForecastPeriods=9,12,15'
-     - &ProcessControlNL for {obsgroup}.nl - &ProcessControlNL for IASI, SEVIRIClear, GOESClear are not needed
-     - &VarobsControlNL - not needed
+Following table records changes required for "OpsList_IASI" to run OPS30.0.0
 
-  Q. "OpsList_Main" processes all obsgroups except IASI. So how do Fortran namelist groups work for each obsgroup?
+| Parts of script needing modification | Actual modification |
+| --- | --- |
+| | |
+| OPS env vars, export OPS_GPSROCOEFFS_DIR | removed |
+| OPS_DOMAINFROMHEADER | changed from false to blank (i.e. no value) |
+| OPS_SSMIS | changed from true to false |
+| OPS_SEVIRICLR | changed from true to false |
+| OPS_GOESCLR | changed from true to false |
+| OPS_MAKE_NEW_ODB | changed from true to false |
+| Fortran namelist groups, &GeneralControlNL | remove namelist variables except "CapSupersat=F" as default values given to these variables are correct |
+| Fortran namelist groups, &QcNL | remove this namelist group entirely |
+
+
+Note 1. "OpsList_Main" processes all obsgroups except IASI. This is different to the way OPS tasks run in an assimilation cycle where one OPS task processes one obsgroup
  
 ### 2. Wrap OPSUI processed job scripts within an SMS suite
 
