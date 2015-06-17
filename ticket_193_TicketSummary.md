@@ -1,18 +1,14 @@
-## Plan of Attack for Updating agrepsGP to use OPS30.0.0
-
-Two approaches are suggested. In the interest of reaching our goal quickly both approaches are tried.
-
-### 1. Updating EGP_ProduceModelObs_Main.sms and OpsList_Main for OPS30.0.0
+## Updating agrepsGP to use OPS30.0.0
 
 * David and Jin to work on this
 * The original OPS27.2 task was: ????
 * New OPSUI job that runs OPS30.0.0 is jinlee/oande - it processes IASI
 
-#### Modifying suite scripts
+### Modifying suite scripts
 
-Only ? scripts need modifying to allow OPS30.0.0 to run within the SMS suite. This is the procedure that we will follow:
+4 scripts need modifying to allow OPS30.0.0 to run within the SMS suite. This is the procedure that we will follow:
 
-##### Following table records changes required for "OpsList_Main" to run OPS30.0.0
+#### Following table records changes required for "OpsList_Main" to run OPS30.0.0
 
 | Parts of script needing modification | Actual modification |
 | --- | --- |
@@ -30,7 +26,7 @@ Only ? scripts need modifying to allow OPS30.0.0 to run within the SMS suite. Th
 
 
 
-##### Following table records changes required for "OpsList_IASI" to run OPS30.0.0
+#### Following table records changes required for "OpsList_IASI" to run OPS30.0.0
 
 | Parts of script needing modification | Actual modification |
 | --- | --- |
@@ -54,7 +50,7 @@ Only ? scripts need modifying to allow OPS30.0.0 to run within the SMS suite. Th
 
 
 
-##### Following table records changes required for "EGP_ProduceModelObs_Main.sms" to run OPS30.0.0
+#### Following table records changes required for "EGP_ProduceModelObs_Main.sms" to run OPS30.0.0
 
 | Parts of script needing modification | Actual modification |
 | --- | --- |
@@ -66,7 +62,7 @@ Only ? scripts need modifying to allow OPS30.0.0 to run within the SMS suite. Th
 
 
 
-##### Following table records changes required for "EGP_ProduceModelObs_IASI.sms" to run OPS30.0.0
+#### Following table records changes required for "EGP_ProduceModelObs_IASI.sms" to run OPS30.0.0
 
 | Parts of script needing modification | Actual modification |
 | --- | --- |
@@ -78,16 +74,8 @@ Only ? scripts need modifying to allow OPS30.0.0 to run within the SMS suite. Th
 
 
 
-##### Notes
+#### Notes
 
 1. "OpsList_Main" processes all obsgroups except IASI. This is different to the way OPS tasks run in an assimilation cycle where one OPS task processes one obsgroup
 
 2. Obsgroups currently processed by the suite are SURFACE, SONDE, AIRCRAFT, ATOVS, SATWIND, SCATWIND, AIRS, GPSRO, IASI. Additional obsgroups which need to be processed in GE2 are SSMIS, MTSATCSR, CrIS, ATMS
- 
-
-
-
-
-### 2. Wrap OPSUI processed job scripts within an SMS suite
-
-* Asri to work on this
