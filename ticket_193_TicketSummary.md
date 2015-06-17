@@ -24,7 +24,7 @@ Following table records changes required for "OpsList_Main" to run OPS30.0.0
 | Fortran namelist groups, &ExtractControlNL | &ExtractControlNL for IASI, SEVIRIClear, GOESClear are not needed |
 | Fortran namelist groups, &FieldsControlNL | retain just 'ForecastPeriods=9,12,15' |
 | Fortran namelist groups, &ProcessControlNL | &ProcessControlNL for IASI, SEVIRIClear, GOESClear are not needed |
-| Fortran namelist groups, &VarobsControlNL | not needed |
+| Fortran namelist groups, &VarobsControlNL | not needed as default set of VarFields should be O.K. |
 
 Following table records changes required for "OpsList_IASI" to run OPS30.0.0
 
@@ -39,6 +39,13 @@ Following table records changes required for "OpsList_IASI" to run OPS30.0.0
 | OPS_MAKE_NEW_ODB | changed from true to false |
 | Fortran namelist groups, &GeneralControlNL | remove namelist variables except "CapSupersat=F" as default values given to these variables are correct |
 | Fortran namelist groups, &QcNL | remove this namelist group entirely |
+| Fortran namelist groups, &ExtractControlNL | &ExtractControlNL for all obsgroups removed except for IASI |
+| Fortran namelist groups, IASI.nl -> &ExtractControlNL | 1. namelist variable, MetdbSubtype changed from "IASI" to "IASIG" 
+ 2. Added BufferSize=2500 and MaxBatchesSubType=40 (are these needed for extraction from obstore????) |
+| Fortran namelist groups, &FieldsControlNL | retain just 'ForecastPeriods=9,12,15' |
+| Fortran namelist groups, &ProcessControlNL | &ProcessControlNL for for all obsgroups removed except for IASI |
+| Fortran namelist groups, &VarobsControlNL | not needed as default set of VarFields should be O.K. |
+| Fortran namelist groups, &CxControlNL | not needed |
 
 
 Note 1. "OpsList_Main" processes all obsgroups except IASI. This is different to the way OPS tasks run in an assimilation cycle where one OPS task processes one obsgroup
