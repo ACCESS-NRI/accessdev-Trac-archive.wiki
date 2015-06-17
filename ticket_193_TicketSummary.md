@@ -15,7 +15,7 @@
 | oajsm | pgregory | SCATWIND |
 | oamko | vinodk | AIRCRAFT/SONDE |
 | oajsl | pgregory | SATWIND |
-| oamkb | fbaordo | ATOVS |
+| oamkb | vinodk | ATOVS |
 | oameb | fbaordo | AIRS |
 | oamec | fbaordo | IASI |
 | oamkl | vinodk | GPSRO |
