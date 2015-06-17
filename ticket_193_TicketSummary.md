@@ -37,7 +37,8 @@
 | | |
 | OPS_DOMAINFROMHEADER | changed from false to blank (i.e. no value) |
 | OPS_MAKE_NEW_ODB | changed from true to false |
-| Fortran namelist groups, &GeneralControlNL | remove all namelist variables except "CapSupersat=F" as default values given to these variables are correct |
+| Fortran namelist groups, &GeneralControlNL | remove all namelist variables except "CapSupersat=F" as default values given to these variables are correct 
+ ???? VarobsVersionNumber may need to be set depending on how old LETKF is - it may not be able to read varobs which has VarobsVersionNumber=4 ???? |
 | Fortran namelist groups, &QcNL | remove this namelist group entirely |
 | Fortran namelist groups, &ExtractControlNL | &ExtractControlNL for IASI, SEVIRIClear, GOESClear are not needed |
 | Fortran namelist groups, &FieldsControlNL | retain just 'ForecastPeriods=9,12,15' |
@@ -59,7 +60,8 @@
 | OPS_SEVIRICLR | changed from true to false |
 | OPS_GOESCLR | changed from true to false |
 | OPS_MAKE_NEW_ODB | changed from true to false |
-| Fortran namelist groups, &GeneralControlNL | remove namelist variables except "CapSupersat=F" as default values given to these variables are correct |
+| Fortran namelist groups, &GeneralControlNL | remove namelist variables except "CapSupersat=F" as default values given to these variables are correct 
+ ???? VarobsVersionNumber may need to be set depending on how old LETKF is - it may not be able to read varobs which has VarobsVersionNumber=4 ???? |
 | Fortran namelist groups, &QcNL | remove this namelist group entirely |
 | Fortran namelist groups, &ExtractControlNL | &ExtractControlNL for all obsgroups removed except for IASI |
 | Fortran namelist groups, IASI.nl -> &ExtractControlNL | 1. namelist variable, MetdbSubtype changed from "IASI" to "IASIG" 
