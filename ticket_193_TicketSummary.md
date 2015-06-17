@@ -102,3 +102,13 @@
 #### Notes
 
 1. "OpsList_Main" processes all obsgroups except IASI. This is different to the way OPS tasks run in an assimilation cycle where one OPS task processes one obsgroup
+
+
+
+
+### ToDo
+
+| Task | Description | Status |
+| --- | --- | --- |
+| | | |
+| All control, coeffs, bias files need to point to BNOC directory | | |
