@@ -4,7 +4,7 @@
 
 * GE1 used OPS27.2 and the obsgroups used were SURFACE, SCATWIND, AIRCRAFT/SONDE, SATWIND, ATOVS, AIRS, IASI (separate smsfile), GPSRO.
 
-* GE2 uses OPS30.0.9 and the additional obsgroups are introduced: SSMIS, CrIS, ATMS, MTSATCSR
+* GE2 uses OPS30.0.0 and additional obsgroups are introduced: SSMIS, CrIS, ATMS, MTSATCSR
 
 * In this work following OPSUI jobs are used to update agrepsGP suite tasks:
 
