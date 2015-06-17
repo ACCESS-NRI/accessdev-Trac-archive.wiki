@@ -19,7 +19,11 @@ Following table records changes required for "OpsList_Main" to run OPS30.0.0
 | | |
 | OPS env vars | No need to change |
 | Fortran namelist groups, &GeneralControlNL | remove namelist variables as default values given to these variables are correct |
-|| 
+| Fortran namelist groups, &QcNL | remove this namelist group entirely |
+| Fortran namelist groups, &ExtractControlNL | &ExtractControlNL for IASI, SEVIRIClear, GOESClear are not needed |
+| Fortran namelist groups, &FieldsControlNL | retain just 'ForecastPeriods=9,12,15' |
+| Fortran namelist groups, &ProcessControlNL | &ProcessControlNL for IASI, SEVIRIClear, GOESClear are not needed |
+| Fortran namelist groups, &VarobsControlNL | not needed |
 
   For the following Fortran namelist groups
      - &GeneralControlNL - remove namelist variables (defaults?)
