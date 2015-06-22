@@ -28,7 +28,7 @@ and add software=totalview to the job directives, e.g.
 ```
 
 
-For totalview to be able to open windows back on accessdev the ssh communication channel must be kept open. At the moment this requires an alternate wrapper script `~access/bin/cylc_totalview` which creates a persistent xmessage window before launching cylc on raijin. To use this for a debug job, create `$HOME/.cylc/global.rc` with
+For totalview to be able to open windows back on accessdev the ssh communication channel must be kept open. At the moment this requires an alternate wrapper script `~access/bin/cylc_totalview` which creates a persistent xmessage window before launching cylc on raijin. To use this for a debug job, on accessdev create `$HOME/.cylc/global.rc` with
 ```
 [hosts]
      [[raijin.*]]
