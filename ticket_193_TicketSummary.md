@@ -115,3 +115,7 @@
 | varobsversion (????) should be checked so that subsequent jobs - LETKF (?) - can read varobs | | Open |
 | Is the format of CX background right as an input to OPS30.0.0? | | Open |
 | Is the format of bgerr right as input/output to/from OPS30.0.0? | | Open |
+| Check Trimobstore accepts new obsgroups | | Open |
+| The ETKF transform matrix calculation is done at N216 resolution - same resolution as the forecast part. In this upgrade need to check any parts which may depend on resolution | The parts which may be resolution-dependent are: 
+ 1. CX background | Open |
+| ???? | ???? | ???? |
