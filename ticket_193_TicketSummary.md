@@ -13,7 +13,7 @@
 | | |
 | oamkn | vinodk | SURFACE |
 | oajsm | pgregory | SCATWIND |
-| oamko | vinodk | AIRCRAFT/SONDE |
+| oamko | vinodk | AIRCRAFT/SONDE (???? separate jobs ????) |
 | oajsl | pgregory | SATWIND |
 | oamkb | vinodk | ATOVS |
 | oameb | fbaordo | AIRS |
