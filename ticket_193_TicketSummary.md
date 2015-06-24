@@ -111,7 +111,7 @@
 | Task | Description | Status |
 | --- | --- | --- |
 | | | |
-| All control, coeffs, bias files need to point to BNOC directory | | Open |
+| All control, coeffs, bias files need to point to BNOC directory. Also the version numbers should be checked against those in UKMO collab wiki page | | Open |
 | varobsversion (????) should be checked so that subsequent jobs - LETKF (?) - can read varobs | | Open |
 | Is the format of CX background right as an input to OPS30.0.0? | | Open |
 | Is the format of bgerr right as input/output to/from OPS30.0.0? | | Open |
