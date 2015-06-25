@@ -10,7 +10,9 @@ Two examples of the outputs are attached over a range of ACCESS models and exper
 
 Further work needs to be done to allow the harvesting of data from the common area so that arbitrary plots and comparisons can be made without having to compute the full set of metrics each time. In addition, it is envisaged that eventually a standard set of metrics, including figures, will be automatically generated throughout ACCESS model runs to allow modellers an objective insight into how the experiment is going.
 
-For further information on this tool contact mark.collier@csiro.au# Attachments
+For further information on this tool contact mark.collier@csiro.au and/or refer to the github
+
+https://github.com/PCMDI/pcmdi_metrics# Attachments
 
 - [PMs.pdf](https://accessdev.nci.org.au/trac/attachment/access/PCMDIMetrics/PMs.pdf)
 - [vars_global_abs.pdf](https://accessdev.nci.org.au/trac/attachment/access/PCMDIMetrics/vars_global_abs.pdf)
