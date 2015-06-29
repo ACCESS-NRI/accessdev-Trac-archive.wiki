@@ -2,7 +2,7 @@
 
 # Reporting problems and asking for help
 
-To report a problem or ask for help with any aspect of the ACCESS modelling system at NCI, please use access_help@nf.nci.org.au.
+To report a problem or ask for help with any aspect of the ACCESS modelling system at NCI, please use access_help at nf.nci.org.au.
 
 This help system is monitored by people from NCI, the ARCCSS CMS team and the CAWCR Model Systems teams.
 
