@@ -3,7 +3,7 @@
 * First I built OPS using compiler and linker flags that enable the geneation of full debugging information in object files: 
 
 
-   https://access-svn.nci.org.au/svn/ops/branches/dev/jtl548/r2688_ops30.0.0
+   https://access-svn.nci.org.au/svn/ops/branches/dev/jtl548/r2688_ops30.0.0_debug
 
 
    The top-level FCM make config file is src/config/ops_x86_64_ifort_debug.cfg
