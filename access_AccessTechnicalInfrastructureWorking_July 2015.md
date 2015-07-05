@@ -6,12 +6,12 @@ Location:
 
 == Development Overview
 
-* [UM](https://code.metoffice.gov.uk/trac/um/roadmap): 
+* [UM](https://code.metoffice.gov.uk/trac/um/roadmap): 10.2 Released, 10.3 Deadline 16th October
 * [GA](https://code.metoffice.gov.uk/trac/GA/roadmap): 
 * PS
 * ACCESS
-* [Rose](https://github.com/metomi/rose/releases): 
-* [Cylc](https://github.com/cylc/cylc/releases): 
+* [Rose](https://github.com/metomi/rose/releases): Latest 2015.06.0 (Cylc 6.4.0)
+* [Cylc](https://github.com/cylc/cylc/releases): Latest 6.4.1
 
 == ACCESS TI Tickets
 
@@ -24,6 +24,10 @@ Tickets with keyword 'TIWG'
 [[TicketQuery(format=table,keywords=TIWG, modified=..2015-05-26, status!=closed)]]
 
 == Shared Repository Tickets
+
+ * Rose stem testing
+ * Functions missing arguments
+ * Warnings cleanup
 
 == Institutions
 
