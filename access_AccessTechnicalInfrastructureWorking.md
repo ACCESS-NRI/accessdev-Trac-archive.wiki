@@ -8,8 +8,6 @@
 ===========================## == Next Meeting
 
  * **TUE 07 JUL 2015 9E CONF  ** 
- * **TUE 26 MAY 2015 9E CONF  ** 
- * **TUE 14 APR 2015 9E CONF  **
 
 ## Meeting Agenda
  * 20150707 [./July 2015](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./July 2015#)
