@@ -16,25 +16,22 @@ A full user-guide for Cylc is available on the [Cylc homepage](http://cylc.githu
 
 ## suite.rc
 
-Cylc jobs running on the supercomputer need to load the Cylc module before they run. NCI uses the PBS queing system - note that Cylc only supports one instance of each flag, so for things like `-l` which have multiple uses these all have to be specified in a single line.
+The cylc installation on accessdev is setup to use a wrapper script raijin:~access/bin/cylc. This loads the module for the appropriate matching version so it's not necessary to load any rose/cylc modules in either your raijin shell environment or your suite.
 
-The following root definition is recommended for jobs running on `raijin`:
+With cylc 6 PBS directives can be specified on separate lines, so a sample suite.rc for raijin might include something like
+
 ```
 [runtime]
     [[root]]
-        initial scripting = """
-            module use ~access/modules
-            module load cylc
-            """
         [[[remote]]]
             host = raijin.nci.org.au
         [[[job submission]]]
             method = pbs
         [[[directives]]]
-            -l = "walltime=1:00,ncpus=1,vmem=500mb"
+            -l walltime=1:00
+            -l ncpus=1
+            -l mem=500mb
 ```
-
-The directives section may be overridden as needed, but the other sections should not be set in your own job definitions.
 
 See TotalviewCylc for notes on using the totalview debugger from within a suite.
 
