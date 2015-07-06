@@ -51,5 +51,12 @@ Note that the gcom_test is supposed to end with an abort.
 
 To install as a module, copy the include and lib directories from `$WORKDIR/gcom_build/nci_raijin_ifort_mpp/build/` to the appropriate directory in `~access/apps/gcom`.
 
+## GCOM 5.2
+
+In GCOM 5.2 the NCI extract scripts are included in the trunk so the procedure above works with the trunk.
+
+Scott has also added rose stem tests that build and optionally install the library. See `rose-stem/site/nci/README` in the GCOM source tree.
+
+There is a module `~access/modules/gcom/5.2_ompi185` built using `openmpi/1.8.5` and `intel-fc/15.0.133`. This is used in the UM vn10.2 rose stem testing.
 
 
