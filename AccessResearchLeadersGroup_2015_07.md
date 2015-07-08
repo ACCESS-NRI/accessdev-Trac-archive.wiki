@@ -35,7 +35,9 @@ Location: L9E Seminar Room, Bureau, 700 Collins St.
   * Decide on main topic(s) for meeting 
   * Time and location
 
-Meeting Chair:  Kamal Puri# Attachments
+Meeting Chair:  Kamal Puri
+
+== Actions# Attachments
 
 - [Hirst_coupled_model_web.pptx](https://accessdev.nci.org.au/trac/attachment/AccessResearchLeadersGroup/2015-07/Hirst_coupled_model_web.pptx)
 - [RLG Agenda - 10 July 2015 - draft.doc](https://accessdev.nci.org.au/trac/attachment/AccessResearchLeadersGroup/2015-07/RLG Agenda - 10 July 2015 - draft.doc)
