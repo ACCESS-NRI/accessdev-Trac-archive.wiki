@@ -7,7 +7,7 @@ This is initially a placeholder until further information is available.
 
 ## Meetings
 
-[[TitleIndex(AccessResearchLeadersGroup/,hideprefix,format=hierarchy,depth=1)]]
+[[TitleIndex(AccessResearchLeadersGroup/,hideprefix,format=hierarchy,depth=0)]]
 
 == Membership
 
