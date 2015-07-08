@@ -119,4 +119,5 @@
 | The ETKF transform matrix calculation is done at N216 resolution - same resolution as the forecast part. In this upgrade need to check any parts which may depend on resolution | The parts which may be resolution-dependent are: 
  1. CX background | Open |
 | An inflation factor is multiplied to the raw transform matrix for each localisation centre. Each inflation factor is made equal to the ratio of the rms error of the ensemble mean (i.e. innovation vector = y_o - H(x_bar), where x_bar is the mean of forecast ensemble from previous cycle and y_o is the vector of current observations) and the rms spread of forecast ensemble (in observation space). This ensemble spread calibration also requires accurate observation error variance (R). For this reason only certain observation error variance and hence certain observations are used. What are the obsgroups and observations that should be used? | | open |
+| Compare varobs/modelobs files from OPS tasks of the control SMS suite with those from OPS30.0.0 | Use print-varobs and other OPS utilities | ???? |
 | ???? | ???? | ???? |
