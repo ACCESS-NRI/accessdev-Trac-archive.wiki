@@ -113,7 +113,9 @@ ngamai03:/g/sc/home/jinlee/da/ens/data/test_ens_ops/new/Process04.varobs
 | --- | --- | --- | --- |
 | | | | |
 | Aircraft | 25795 | 24844 | as far as matching obs are concerned they are identical |
-|| 
+| Sonde | 976 | 973 | For matching obs obs values are slightly different; PGE's are different too |
+| Surface | 38019 | 35594 | For matching obs obs values are; PGE's are different |
+| AIRS | 2315 | 7182 | print-varobs produces large files |
 
 
 
