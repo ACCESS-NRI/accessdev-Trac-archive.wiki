@@ -99,6 +99,25 @@
 
 
 
+### Comparing ensemble OPS tasks
+
+For each obtype one varobs file from the old ensemble OPS task for one member is compared with corresponding varobs file from the newer ensemble OPS task. The varobs files compared are:
+
+ngamai03:/g/sc/home/jinlee/da/ens/data/test_ens_ops/old/Process04.varobs
+   * Copy of ngamai03:/g/sc/fs4/flush/dhsmith/GP1/2015051800/etkf/EnsembleOPS/Process04.varobs
+
+ngamai03:/g/sc/home/jinlee/da/ens/data/test_ens_ops/new/Process04.varobs
+   * copy of ngamai03:/g/sc/fs4/flush/dhsmith/agrepsGP2/2015051800/etkf/EnsembleOPS/Process04.varobs
+
+| obtype | total # obs in old varobs | total # obs in new varobs | remark |
+| --- | --- | --- | --- |
+| | | | |
+| Aircraft | 25795 | 24844 | as far as matching obs are concerned they are identical |
+|| 
+
+
+
+
 #### Notes
 
 1. "OpsList_Main" processes all obsgroups except IASI. This is different to the way OPS tasks run in an assimilation cycle where one OPS task processes one obsgroup
