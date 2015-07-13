@@ -8,21 +8,21 @@
 
 * In this work following OPSUI jobs are used to update agrepsGP suite tasks:
 
-| ID | Owner | Obsgroup |
-| --- | --- | --- |
+| ID | Owner | Obsgroup | Remark |
+| --- | --- | --- | --- |
 | | |
-| oamkn | vinodk | SURFACE |
-| oajsm | pgregory | SCATWIND |
-| oamko | vinodk | AIRCRAFT/SONDE (???? separate jobs ????) |
-| oajsl | pgregory | SATWIND |
-| oamkb | vinodk | ATOVS |
-| oameb | fbaordo | AIRS |
-| oamec | fbaordo | IASI |
-| oamkl | vinodk | GPSRO |
-| oamka | vinodk | SSMIS |
-| oamge | jinlee | CrIS |
-| oameh | fbaordo | ATMS |
-| oameg | fbaordo | MTSATCSR |
+| oamkn | vinodk | SURFACE | |
+| oajsm | pgregory | SCATWIND | |
+| oamko | vinodk | AIRCRAFT/SONDE (???? separate jobs ????) | |
+| oajsl | pgregory | SATWIND | |
+| oamkb | vinodk | ATOVS | |
+| oameb | fbaordo | AIRS | |
+| oamec | fbaordo | IASI | |
+| oamkl | vinodk | GPSRO | |
+| oamka | vinodk | SSMIS | new in APS2 |
+| oamge | jinlee | CrIS | new in APS2 |
+| oameh | fbaordo | ATMS | new in APS2 |
+| oameg | fbaordo | MTSATCSR | new in APS2 |
 
 
 
