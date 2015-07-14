@@ -46,6 +46,7 @@ Generic BUFR file reader written in python. File support is similar to the ECMWF
 * [python-bufr](https://pypi.python.org/pypi/python-bufr) -- Generic Python BUFR file reader based on the ECMWF BUFR library
 * [payu](https://pypi.python.org/pypi/payu) -- A climate model workflow manager for supercomputing environments.
 * [h5py](https://pypi.python.org/pypi/h5py) -- Read and write HDF5 files from Python
+* [pygrib](https://github.com/jswhit/pygrib) -- Read and write GRIB files (edition 1 and 2)
 
 === Other coding
 
