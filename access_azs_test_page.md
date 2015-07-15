@@ -22,7 +22,33 @@
 
 
 -----
-## GE2-G1 HandOver Documentation
+
+## SVN Mirror repositories
+
+
+
+ > Doc page at nci:  https://accessdev.nci.org.au/trac/wiki/access/BoM_ngamai_mirror 
+
+
+ > Mirror of doc page on ngamai: https://accessdev.nci.org.au/trac/wiki/access/BoM_ngamai_mirror 
+
+
+
+
+
+
+[updated on Thu 16th July 2015]
+
+
+
+----
+
+## ACCESS GE HandOver Documentation
+
+ * http://ngamai04.bom.gov.au:8011/APS1/wiki/ACCESS_GE2G2_HandOver_Document
+
+
+#### OLD LINKS
 
   * [APS2_Agreps_G_Handover_Documentation](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Handover_Documentation) (ngamai)
 
