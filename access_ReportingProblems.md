@@ -21,18 +21,10 @@ Unless you're sure that the file is readable by the access group, please create 
 
 If you are reporting a Rose/Cylc related problem/issue, please go to the page [RoseCylcFAQ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/RoseCylcFAQ#) to check whether the problem has been reported previously. Go ahead with reporting if not.
 
-## For Bureau staff -- While Robin Bowen is away
+## Useful help emails for Bureau staff
 
-Robin has said:
 ```
-I am currently on leave and will reply when I return on Mon June 29.
-
-For management issues consult with R&D/ESM managers.
-For NCI project management issues consult with Tim Pugh.
-
-For technical issues use the appropriate email help addresses
-
-Bureau
+At Bureau
   ACCESS issues - access@bom.gov.au 
   Modules - appsadmin@bom.gov.au 
   Flurry - flurryhelp@bom.gov.au 
