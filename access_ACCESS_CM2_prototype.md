@@ -19,3 +19,15 @@ I created MOSRS branch https://code.metoffice.gov.uk/trac/um/browser/main/branch
 
 Starting from a Met Office coupled model suite at vn9.0, mi-ab758 (https://code.metoffice.gov.uk/trac/TI/wiki/TIRS/HadGEM3RunningGC20Rose), Hailin's b96pi1 scripts and Ian's access 1.0 suite I set up a cylc suite for ACCESS CM2. This is u-aa159 in the MOSRS rosie repository.
 
+Both UM and CICE builds use FCM.
+
+MOM won't build with FCM for several reasons. First problem was use of `#include <file.h>` which FCM doesn't support (needs to be `#include "file.h"`. Instead I used a simplified version of the MOM_compile.csh script from the code distribution. The raijin modules are set in this file (`bin/MOM_compile.csh`). The compiler options are set in 
+`app/make_mom2/file/mkmf.template.access-cm2`.
+
+All component builds use a prebuilt library for oasis and the UM uses a prebuilt GCOM library.
+
+## TODO
+
+ * bin/access_coupled and suite.rc have partially duplicated calculations of number of nodes required
+ * Add IO server (will require changes to node calculation in bin/access_coupled and suite.rc 
+ * Upodate CICE to 5.1.2
