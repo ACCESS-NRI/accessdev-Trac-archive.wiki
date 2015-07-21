@@ -11,20 +11,20 @@ See Hailin Yan's evaluation workshop presentation, https://accessdev.nci.org.au/
 
 The original ACCESS CM2 build instructions are in [ACCESS_CM2_Build](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESS_CM2_Build#). Running used a set of scripts similar to those in ACCESS 1.0 and 1.3.
 
-## Rose cylc suite at UM vn10.1
+## Rose/Cylc suite at UM vn10.1
 
 The GA6 physics configuration can also be run with newer versions of the UM code which allows creating a proper rose/cylc suite.
 
 I created MOSRS branch https://code.metoffice.gov.uk/trac/um/browser/main/branches/dev/martindix/vn10.1_access_cm2 and applied Hailin's changes from branches/dev/yan06j/UM8.5_GA6p0.
 
-Starting from a Met Office coupled model suite at vn9.0, mi-ab758 (https://code.metoffice.gov.uk/trac/TI/wiki/TIRS/HadGEM3RunningGC20Rose), Hailin's b96pi1 scripts and Ian's access 1.0 suite I set up a cylc suite for ACCESS CM2. This is u-aa159 in the MOSRS rosie repository.
+Starting from a Met Office coupled model suite at vn9.0, mi-ab758 (https://code.metoffice.gov.uk/trac/TI/wiki/TIRS/HadGEM3RunningGC20Rose), Hailin's b96pi1 scripts and Ian's access 1.0 suite I set up a cylc suite for ACCESS CM2. This is u-aa159 in the MOSRS rosie repository, https://code.metoffice.gov.uk/trac/roses-u/browser/a/a/1/5/9/trunk.
 
 Both UM and CICE builds use FCM.
 
 MOM won't build with FCM for several reasons. First problem was use of `#include <file.h>` which FCM doesn't support (needs to be `#include "file.h"`. Instead I used a simplified version of the MOM_compile.csh script from the code distribution. The raijin modules are set in this file (`bin/MOM_compile.csh`). The compiler options are set in 
 `app/make_mom2/file/mkmf.template.access-cm2`.
 
-All component builds use a prebuilt library for oasis and the UM uses a prebuilt GCOM library.
+All component builds use a prebuilt library for oasis and the UM uses a prebuilt GCOM library. Current testing with intel-fc/15.0.1.133 and openmpi/1.8.5.
 
 ## TODO
 
