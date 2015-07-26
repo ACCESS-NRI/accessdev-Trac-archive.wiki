@@ -30,7 +30,7 @@
  > Doc page at nci:  https://accessdev.nci.org.au/trac/wiki/access/BoM_ngamai_mirror 
 
 
- > Mirror of doc page on ngamai: https://accessdev.nci.org.au/trac/wiki/access/BoM_ngamai_mirror 
+ > Mirror of doc page on ngamai: http://ngamai04.bom.gov.au:8011/APS1/wiki/RepositoryMirror
 
 
 
