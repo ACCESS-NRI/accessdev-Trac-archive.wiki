@@ -22,6 +22,11 @@
 
 
 -----
+# ACCESS PORTAL 
+ * https://accessdev.nci.org.au/trac/wiki/access   
+
+
+
 
 ## SVN Mirror repositories
 
@@ -161,6 +166,9 @@ Repository mirrors to be added to current list:
 
 
 
+# NCI links
+ * http://nci.org.au/
+ * [Raijin Quick Reference ](http://nci.org.au/user-support/getting-help/raijin-quick-reference-guide/)
 
 
 
