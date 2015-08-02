@@ -1,6 +1,6 @@
 = Access Technical Infrastructure
 
-Date: 2015-07-07
+Date: 2015-08-04
 
 Location: 
 
@@ -10,8 +10,8 @@ Location:
 * [GA](https://code.metoffice.gov.uk/trac/GA/roadmap): 
 * PS
 * ACCESS
-* [Rose](https://github.com/metomi/rose/releases): Latest 2015.06.0 (Cylc 6.4.0)
-* [Cylc](https://github.com/cylc/cylc/releases): Latest 6.4.1
+* [Rose](https://github.com/metomi/rose/releases): Latest 2015.06.0 [2015.04.1 installed]
+* [Cylc](https://github.com/cylc/cylc/releases): Latest 6.5.0 [6.4.1 installed]
 
 == ACCESS TI Tickets
 
