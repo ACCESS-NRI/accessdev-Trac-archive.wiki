@@ -18,10 +18,10 @@ Location:
 Tickets with keyword 'TIWG'
 
 === Active last month
-[[TicketQuery(format=table,keywords=TIWG, modified=2015-07-08..2015-08-04)]]
+[[TicketQuery(format=table,keywords=~TIWG, modified=2015-07-08..2015-08-04)]]
 
 === Open
-[[TicketQuery(format=table,keywords=TIWG, modified=..2015-07-08, status!=closed)]]
+[[TicketQuery(format=table,keywords=~TIWG, modified=..2015-07-08, status!=closed)]]
 
 == Shared Repository Tickets
 
