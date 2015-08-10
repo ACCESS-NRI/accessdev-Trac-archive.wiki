@@ -2,6 +2,8 @@
 
 Version 8.3 of the Met Office Central Ancillary Package is installed on raijin. This is based on a slightly modified version of the Met Office trunk https://access-svn.nci.org.au/trac/cap/browser/branches/dev/Share/ANCIL8.3_nci.
 
+For build details see CentralAncillaryProgram
+
 To run it
 
 ```
