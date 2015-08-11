@@ -78,14 +78,14 @@ As at the end of May 2014, this library is being made available to the broad ACC
 ## Transpose-AMIP II configurations
 
  * [Introduction to the Transpose-AMIP II experimental design for ACCESS](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/T-AMIP_Introduction#) (GregRoff)
- * ACCESS 1.0 N96L38 Transpose-AMIP II procedure - to come (GregRoff)
- * [ACCESS 1.3 N96L38 Transpose-AMIP II procedure](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/T-AMIP_ACCESS_1.3#) (GregRoff)
- * ACCESS 1.4 N96L85 Transpose-AMIP II procedure - to come (GregRoff)
+ * ACCESS JULES 1.0 N96L38 Transpose-AMIP II procedure - to come (GregRoff)
+ * [ACCESS CABLE 1.3 N96L38 Transpose-AMIP II procedure](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/T-AMIP_ACCESS_1.3#) (GregRoff)
+ * ACCESS CABLE 1.4 N96L85 Transpose-AMIP II procedure - to come (GregRoff)
  * ACCESS CABLE GA6 N96L85 Transpose-AMIP II procedure - to come (!Greg Roff)
  * [ACCESS-G2 N512L70 ERA ic procedure](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AG2_ERA_IC#) (GregRoff)
  * ACCESS-G2 N512L70 NWP Transpose-AMIP II procedure - to come (GregRoff)
- * [GA6  N96L85 Transpose-AMIP II procedure](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/T-AMIP_GA6#) (GregRoff)
- * [GA6 N216L85 Transpose-AMIP II procedure](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/T-AMIP_GA6N216#) (GregRoff)
+ * [GA6  JULES N96L85 Transpose-AMIP II procedure](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/T-AMIP_GA6#) (GregRoff)
+ * [GA6 JULES N216L85 Transpose-AMIP II procedure](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/T-AMIP_GA6N216#) (GregRoff)
 
 
 ## Special-purpose configurations
