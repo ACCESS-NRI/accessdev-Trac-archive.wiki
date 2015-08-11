@@ -8,7 +8,7 @@
 ```
 ----
 #   AZS TEST PAGE
-
+## misc jot points
 [[PageOutline]]
 
 
@@ -55,8 +55,15 @@
  * [GE2G2 Handover Document ](http://ngamai04.bom.gov.au:8011/APS1/wiki/ACCESS_GE2G2_HandOver_Document)
    * Full URL ( http://ngamai04.bom.gov.au:8011/APS1/wiki/ACCESS_GE2G2_HandOver_Document )
 
+=## Warm start of access_gep
+```             
+ ngamai>  cd /g/sc/flush/azs/access_gep/rolling_exchange
+       >  scp -pr  axs599@raijin.nci.org.au:/g/data1/rr4/access-ge/GP/2015060100 .
+       >  cd /g/sc/flush/azs/access_gep/rolling_exchange/2015060100
+       >  mv analysis/ic.T+0.ens.2015060100 .
+```
 
-#### OLD LINKS
+### OLD LINKS
 
   * [APS2_Agreps_G_Handover_Documentation](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Handover_Documentation) (ngamai)
 
@@ -175,5 +182,11 @@ Repository mirrors to be added to current list:
 
 
 
-= =
+# = MISC NOTES =
+```
+   ls -lF /g/sc/fs2/home_bkp/azs/sms_ge2/suites/access_gep/smsfiles
+   ls -lF /g/sc/fs1/home/azs/sms_ge2/suites/access_gep/smsfiles
+```
+
+
 -----
