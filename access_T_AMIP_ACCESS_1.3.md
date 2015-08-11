@@ -3,7 +3,7 @@
 
 [[PageOutline]]
 
-## ACCESS 1.3 Transpose-AMIP II procedure
+## ACCESS CABLE 1.3 Transpose-AMIP II procedure
 
 --------------------
 #### SUMMARY: Basic steps to run accessdev ACCESS 1.3 T-AMIP
