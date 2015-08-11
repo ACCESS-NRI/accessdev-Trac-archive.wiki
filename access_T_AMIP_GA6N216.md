@@ -3,7 +3,7 @@
 
 [[PageOutline]]
 
-## GA6 N216L85 Transpose-AMIP II procedure
+## GA6 JULES N216L85 Transpose-AMIP II procedure
 
 --------------------
 #### SUMMARY: Basic steps to run accessdev GA6 N216L85 T-AMIP
