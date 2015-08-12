@@ -9,6 +9,8 @@ The CABLE version of GA6 N96L85 T-AMIP employs the same setup procedures and man
 
 Here we will show the extra steps required to run the CABLE version of GA6 N96L85 T-AMIP given that we already have the files needed for the JULES version.
 
+#### Preliminary steps
+
 
 
 ----
