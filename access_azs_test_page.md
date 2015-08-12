@@ -60,6 +60,12 @@
 
  /g/sc/flush/azs/access_gep/rolling_exchange/2015060100/perts/perts.ens01.pp1.2015060100
  
+ 
+   cd /g/sc/flush/azs/access_gep
+   cp -p   rolling_exchange/_2015060100/analysis/ic.T+0.ens.2015060100 rolling_exchange/2015060100/
+   cp -pr  rolling_exchange/_2015060100/perts                          rolling_exchange/2015060100/
+   
+ 
 ```
 
 
