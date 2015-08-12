@@ -50,7 +50,7 @@ emacs control_a13lsmTOga6lsm.ksh&
 ./control_a13lsmTOga6lsm.ksh
 ```
 
-Uses scripts: *control_a13lsmTOga6lsm.ksh*, *convert_ga6n96cDUMPtonc* and AMIP dump files */short/eg3/hqz548/vafva/M/vafvaa.da*10*
+Uses scripts: *control_a13lsmTOga6lsm.ksh*, *convert_ga6n96cDUMPtonc* and A13 AMIP dump files */short/eg3/hqz548/vafva/M/vafvaa.da*10*
 
 The ksh script *control_a13lsmTOga6lsm.ksh* uses the convsh script *convert_ga6n96cDUMPtonc* to convert the required land surface fields found in ACCESS 1.3(CABLE) AMIP monthly dump files to netcdf. You will need to edit  *control_a13lsmTOga6lsm.ksh* to point to your work dir (sdir) and where you want the netcdf files created (odir), which in my case is /short/dp9/glr548/CABLEtest/cableDUMPtoNC. The AMIP run has its output in /short/eg3/hqz548/vafva/M (ddir) and monthly dump files for 23 years. You can of course use a different AMIP run to get similar dump files. A list of the 37 CABLE land surface fields required is in *convert_ga6n96cDUMPtonc* and is:
 ```
@@ -96,7 +96,7 @@ The ksh script *control_a13lsmTOga6lsm.ksh* uses the convsh script *convert_ga6n
 #Note:the fnum column holds the fields location if you xconv a A13 dump file, while
 #     the name column holds the ame the conversion gives to this field
 ```
-The script produces, in the odir, monthly netcdf files vafvaa.da*.nc, monthly means of these in A*.nc, and then a climatology of the monthly means **ts_A.nc**. The va* and A* files take up a bit of room, so are auto deleted in the script after the climatology is created..
+The script produces, in the odir, monthly netcdf files vafvaa.da*.nc, monthly means of these in A*.nc, and then a climatology of the monthly means **ts_A.nc**. The va* and A* files take up a bit of room, so are auto deleted in the script after the climatology is created.
 
 #### 2: Create a GA6 lsm climatology from the A13 CABLE lsm climatology ts_A.nc formed in Step 1 = ts_new00.nc
 ```
@@ -121,7 +121,19 @@ The A13 CABLE lsm climatology ts_A.nc created in step 1 is on the new physics gr
 * all missing and fill values are then defined appropriately for later insertion of these fields into a dummy dump file
 * the individual field files are then merged into a single ACCESS GA6 N96L85(CABLE) lsm climatology **ts_new00.nc**
 
-#### 3: Run an auto reconfiguration script to create ACCESS GA6 N96L85(CABLE) T-AMIP ic dumps using this climatology
+#### 3: Run an auto reconfiguration script to create ACCESS GA6 N96L85(CABLE) T-AMIP ic dumps using this climatology ts_new00.nc
+```
+cd /short/dp9/glr548/CABLEtest
+emacs run_tamipGA6cable_recon&
+  #set a T-AMIP date
+   for idate in 2009011500; do
+  #point preDIR to the work dir you are using and where the scripts are
+   preDIR=/short/dp9/glr548/CABLEtest
+
+```
+
+Uses scripts/datasets/dirs: *run_tamipGA6cable_recon*, *test.astart_orig*, and GA6(JULES) T-AMIP ic dump files */projects/access/AMEL/TransposeAMIPII/ga6/ic/ga6tamip**
+
 #### 4: Run an auto runjob script to create ACCESS GA6 N96L85(CABLE) T-AMIP 5day hindcasts using these dump files
 
 
