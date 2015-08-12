@@ -3,7 +3,7 @@
 
 [[PageOutline]]
 
-## GA6 CABLE N96L85 Transpose-AMIP II procedure
+## ACCESS GA6 N96L85(CABLE) Transpose-AMIP II procedure
 
 --------------------
 #### SUMMARY: Basic steps to run accessdev GA6 CABLE N96L85 T-AMIP
