@@ -119,7 +119,7 @@ The A13 CABLE lsm climatology ts_A.nc created in step 1 is on the new physics gr
 * all the remaining fields are tiled fields and they are then interpolated to the GA6 surface fraction tiles given by the netcdf file *surfFRACvaked.nc*
  * the temp_26 [FLAG FOR 3 LEVEL SNOW SCHEME (TILED)] has extra special treatment as it has integer values
 * all missing and fill values are then defined appropriately for later insertion of these fields into a dummy dump file
-* the individual field files are then merged into a single ACCESS GA6 N96L85(CABLE) lsm climatology
+* the individual field files are then merged into a single ACCESS GA6 N96L85(CABLE) lsm climatology **ts_new00.nc**
 
 #### 3: Run an auto reconfiguration script to create ACCESS GA6 N96L85(CABLE) T-AMIP ic dumps using this climatology
 #### 4: Run an auto runjob script to create ACCESS GA6 N96L85(CABLE) T-AMIP 5day hindcasts using these dump files
