@@ -26,10 +26,11 @@
  * [APS2ImplementationProject APS2 Implementation Project Planning and Documentation](http://ngamai.bom.gov.au:8011/APS1/wiki/APS2ImplementationProject) Gary's APS2 Implementation Project Planning and Documentation (ngamai APS1 trac wiki)
 
 -----
+-----
 
 
 
-## ACCESS GE HandOver Documentation
+# ACCESS GE HandOver Documentation
 
  * [GE2G2 Handover Document ](http://ngamai04.bom.gov.au:8011/APS1/wiki/ACCESS_GE2G2_HandOver_Document)
    * Full URL ( http://ngamai04.bom.gov.au:8011/APS1/wiki/ACCESS_GE2G2_HandOver_Document )
@@ -42,6 +43,16 @@
        >  scp -pr  axs599@raijin.nci.org.au:/g/data1/rr4/access-ge/GP/2015060100 .
        >  cd /g/sc/flush/azs/access_gep/rolling_exchange/2015060100
        >  mv analysis/ic.T+0.ens.2015060100 .
+```
+
+### Starting UM x 24 in access_gep
+```
+
+ /g/sc/flush/azs/access_gep/rolling_exchange/2015060100/ic.T+0.ens.2015060100
+
+ /g/sc/flush/azs/access_gep/rolling_exchange/2015060100/perts/perts.ens01.pp1.2015060100
+
+
 ```
 
 ## ACCESS GE links
@@ -57,7 +68,7 @@
 
 
 
-
+-----
 -----
 
 # SVN Mirror repositories
@@ -81,18 +92,6 @@
 
 
 ----
-
-### OLD LINKS
-
-  * [APS2_Agreps_G_Handover_Documentation](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Handover_Documentation) (ngamai)
-
-
-  * [APS2_Handover_Documentation ](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Handover_Documentation)(ngamai)
-
-  * [gsd's APS2ImplementationProject](http://ngamai.bom.gov.au:8011/APS1/wiki/APS2ImplementationProject)
-
-
-
 
 
 
@@ -139,13 +138,15 @@ Repository mirrors to be added to current list:
 
 ## APS Build Documentation Links
 
-  * [APS2_Build_Documentation Page ](https://accessdev.nci.org.au/trac/wiki/access/APS2_Build_Documentation) (nci)
-   * [Access_NWP_Build_Documentation (old) ](https://accessdev.nci.org.au/trac/wiki/access/Access_NWP_Build_Procedures) (nci)
+  * APS2_Build_Documentation Page (nci) - https://accessdev.nci.org.au/trac/wiki/access/APS2_Build_Documentation  
+   * OLD Access_NWP_Build_Documentation (nci) https://accessdev.nci.org.au/trac/wiki/access/Access_NWP_Build_Procedures 
    * [ AGREPS-GE1_Build_Documentation  ](https://accessdev.nci.org.au/trac/wiki/access/AGREPS-GE1_Build_Documentation)(nci)
 
-  * [UMVersion_Status](https://accessdev.nci.org.au/trac/wiki/access/UMVersion_Status) mdix's Status of local implementation of UM versions (nci)
-  * [AccessUmBuild](https://accessdev.nci.org.au/trac/wiki/access/AccessUmBuild) mjn's Building and Managing ACCESS UM Executables(nci)
+  * APS1 Build Documentation -  https://accessdev.nci.org.au/trac/wiki/access/APS1_Build_Documentation
 
+  * Status of local implementation of UM versions (nci - mdix's ) https://accessdev.nci.org.au/trac/wiki/access/UMVersion_Status UMVersion_Status] mdix's Status of local implementation of UM versions 
+
+  * Building and Managing ACCESS UM Executable  (nci - mjn's) - https://accessdev.nci.org.au/trac/wiki/access/AccessUmBuild ( AccessUmBuild ) 
 
 
 
@@ -192,13 +193,21 @@ Repository mirrors to be added to current list:
 
 
 
-# = MISC NOTES =
+
+# .
+
+
+
+# MISC NOTES
 ```
 
    ls -lF /g/sc/fs2/home_bkp/azs/sms_ge2/suites/access_gep/smsfiles
    ls -lF /g/sc/fs1/home/azs/sms_ge2/suites/access_gep/smsfiles
 
 ```
+
+
+
 ## misc jot points
 
 
@@ -213,11 +222,24 @@ Repository mirrors to be added to current list:
 
 
 
-
 ```
 
 
 
+
+
+
+
+
+
+### OLD LINKS
+
+  * [APS2_Agreps_G_Handover_Documentation](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Handover_Documentation) (ngamai)
+
+
+  * [APS2_Handover_Documentation ](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Handover_Documentation)(ngamai)
+
+  * [gsd's APS2ImplementationProject](http://ngamai.bom.gov.au:8011/APS1/wiki/APS2ImplementationProject)
 
 
 
