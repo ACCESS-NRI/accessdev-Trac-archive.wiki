@@ -124,15 +124,25 @@ The A13 CABLE lsm climatology ts_A.nc created in step 1 is on the new physics gr
 #### 3: Run an auto reconfiguration script to create ACCESS GA6 N96L85(CABLE) T-AMIP ic dumps using this climatology ts_new00.nc
 ```
 cd /short/dp9/glr548/CABLEtest
+mkdir /short/dp9/glr548/CABLEtest/IC
 emacs run_tamipGA6cable_recon&
+  #set job output to go to your work dir
+   #PBS -o /short/dp9/glr548/CABLEtest/out_recon_tamipGA6cable
   #set a T-AMIP date
    for idate in 2009011500; do
   #point preDIR to the work dir you are using and where the scripts are
    preDIR=/short/dp9/glr548/CABLEtest
-
+emacs umuisubmit_rcf_std
+  #change my working dir for yours ie change in lines
+   #PBS -o             /short/dp9/glr548/CABLEtest/out_recon_yyyymmddhh
+   export UMRUN_OUTPUT=/short/dp9/glr548/CABLEtest/out_recon_yyyymmddhh
+   export JOBDIR=      /short/dp9/glr548/CABLEtest/standard_recon
+   UM_DATAW=           /short/dp9/glr548/CABLEtest/$RUNID/yyyymmddhh
+   UM_DATAM=           /short/dp9/glr548/CABLEtest/$RUNID/yyyymmddhh
+qsub run_tamipGA6cable_recon
 ```
 
-Uses scripts/datasets/dirs: *run_tamipGA6cable_recon*, *test.astart_orig*, and GA6(JULES) T-AMIP ic dump files */projects/access/AMEL/TransposeAMIPII/ga6/ic/ga6tamip**
+Uses scripts/datasets/dirs: *run_tamipGA6cable_recon*, *test.astart_orig*, *c0um_copy_field.py*, *cmulti_control_ga6.csh*, *cmulti_um_copy_field_ga6.py*, *change_calendar365.py*, *gchange_dump_date.py*, *umuisubmit_rcf_std*, ***standard_recon***, *umfile.py*, *um_fileheaders.py*  and GA6(JULES) T-AMIP ic dump files */projects/access/AMEL/TransposeAMIPII/ga6/ic/ga6tamip**
 
 #### 4: Run an auto runjob script to create ACCESS GA6 N96L85(CABLE) T-AMIP 5day hindcasts using these dump files
 
