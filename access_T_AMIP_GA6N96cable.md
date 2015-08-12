@@ -17,6 +17,8 @@ mkdir /short/dp9/glr548/CABLEtest
 cd /short/dp9/glr548/CABLEtest
 scp -r /projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts/* .
 ```
+These scripts
+
 *next
  *next1
   *next2 
