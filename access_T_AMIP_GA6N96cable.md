@@ -35,7 +35,7 @@ cmulti_um_copy_field_ga6.py  gchange_dump_date.py        surfFRACvaked.nc       
 cd /short/dp9/glr548/CABLEtest
 ```
 
-#### 1: Create a A13 climatology of cable lsm fields from ACCESS 1.3 N96L38 AMIP dump files
+#### 1: Create a A13 climatology of cable lsm fields from ACCESS 1.3 N96L38 AMIP dump files = ts_A.nc
 ```
 cd /short/dp9/glr548/CABLEtest
 emacs control_a13lsmTOga6lsm.ksh&
@@ -98,7 +98,7 @@ The ksh script *control_a13lsmTOga6lsm.ksh* uses the convsh script *convert_ga6n
 ```
 The script produces, in the odir, monthly netcdf files vafvaa.da*.nc, monthly means of these in A*.nc, and then a climatology of the monthly means **ts_A.nc**. The va* and A* files take up a bit of room, so are auto deleted in the script after the climatology is created..
 
-==== 2: Create a GA6 lsm climatology from the A13 CABLE lsm climatology ts_A.nc formed in Step 1====
+#### 2: Create a GA6 lsm climatology from the A13 CABLE lsm climatology ts_A.nc formed in Step 1 = ts_new00.nc
 ```
 cd /short/dp9/glr548/CABLEtest
 emacs control_a13lsmTOga6lsm.ksh&
