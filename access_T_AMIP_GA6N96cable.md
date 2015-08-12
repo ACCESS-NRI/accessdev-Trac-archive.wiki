@@ -41,7 +41,7 @@ emacs control_ga6n96cDUMPtonc&
 
 Uses scripts: *control_ga6n96cDUMPtonc*, *convert_ga6n96cDUMPtonc* and AMIP dump files */short/eg3/hqz548/vafva/M/vafvaa.da*10*
 
-The ksh script *control_ga6n96cDUMPtonc* uses the convsh script *convert_ga6n96cDUMPtonc* to convert the required land surface fields found in ACCESS 1.3(CABLE) AMIP monthly dump files to netcdf. You will need to edit  *control_ga6n96cDUMPtonc* to point to your work dir (sdir) and where you want the netcdf files created (odir), which in my case is /short/dp9/glr548/CABLEtest/cableDUMPtoNC. The AMIP run has its output in /short/eg3/hqz548/vafva/M (ddir) and monthly dump files for 23 years. You can of course use a different AMIP run to get similar dump files. A list of the 37 CABLE land surface fields is in *convert_ga6n96cDUMPtonc* and is:
+The ksh script *control_ga6n96cDUMPtonc* uses the convsh script *convert_ga6n96cDUMPtonc* to convert the required land surface fields found in ACCESS 1.3(CABLE) AMIP monthly dump files to netcdf. You will need to edit  *control_ga6n96cDUMPtonc* to point to your work dir (sdir) and where you want the netcdf files created (odir), which in my case is /short/dp9/glr548/CABLEtest/cableDUMPtoNC. The AMIP run has its output in /short/eg3/hqz548/vafva/M (ddir) and monthly dump files for 23 years. You can of course use a different AMIP run to get similar dump files. A list of the 37 CABLE land surface fields required is in *convert_ga6n96cDUMPtonc* and is:
 ```
 #  /projects/access/umdir/vn8.5/ctldata/STASHmaster/STASHmaster_A
 #    |Model |Sectn | Item |Name                                |fnum  |name
@@ -85,7 +85,7 @@ The ksh script *control_ga6n96cDUMPtonc* uses the convsh script *convert_ga6n96c
 #Note:the fnum column holds the fields location if you xconv a A13 dump file, while
 #     the name column holds the ame the conversion gives to this field
 ```
-
+The script produces monthly netcdf files vafvaa.da*.nc, monthly means A*.nc, and a timeseries of the monthly mean ts_A.nc.
 
 #### 2: Run an auto reconfiguration script to create ACCESS GA6 N96L85(CABLE) T-AMIP ic dumps using this climatology
 #### 3: Run an auto runjob script to create ACCESS GA6 N96L85(CABLE) T-AMIP 5day hindcasts using these dump files
