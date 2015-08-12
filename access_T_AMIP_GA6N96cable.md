@@ -27,10 +27,16 @@ cd /short/dp9/glr548/CABLEtest
 ```
 
 #### 1: Create a climatology of cable lsm fields from ACCESS 1.3 N96L38 AMIP dump files
-The ksh script *control_ga6n96cDUMPtonc* uses the convsh script *convert_ga6n96cDUMPtonc* to convert the required land surface fields found in ACCESS 1.3(CABLE) AMIP monthly dump files to netcdf. This AMIP run has its output in /short/eg3/hqz548/vafva/M. You will need to edit  *control_ga6n96cDUMPtonc* to point to your work dir and where you want the netcdf files created, which in my case is /short/dp9/glr548/CABLEtest/cableDUMPtoNC.
+The ksh script *control_ga6n96cDUMPtonc* uses the convsh script *convert_ga6n96cDUMPtonc* to convert the required land surface fields found in ACCESS 1.3(CABLE) AMIP monthly dump files to netcdf. This AMIP run has its output in /short/eg3/hqz548/vafva/M (ddir). You will need to edit  *control_ga6n96cDUMPtonc* to point to your work dir (sdir) and where you want the netcdf files created (odir), which in my case is /short/dp9/glr548/CABLEtest/cableDUMPtoNC.
 
 ```
 cd /short/dp9/glr548/CABLEtest
+emacs control_ga6n96cDUMPtonc&
+  #change directories to your directories, in my case these are
+   sdir='/short/dp9/glr548/CABLEtest'
+   ddir='/short/eg3/hqz548/vafva/M'
+   odir='/short/dp9/glr548/CABLEtest/cableDUMPtoNC'
+
 ./control_ga6n96cDUMPtonc
 ```
 
