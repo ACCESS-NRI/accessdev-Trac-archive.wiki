@@ -19,7 +19,7 @@ scp -r /projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts/* .
 
 Here we login, move to a work directory, get required scripts and datasets to completely setup ACCESS GA6 N96L85(CABLE) T-AMIP (note we use dp9/glr548/CABLEtest as the example project/user/dir)
 
-These scripts are:
+These scripts/datasets and directories are listed below and discussed in later sections
 ```
 c0um_copy_field.py           control_ga6n96cDUMPtonc  run_tamipGA6cable_recon  test.astart_orig     umuisubmit_rcf_std
 cable_start.ksh              convEXTRAP_ga6.tcl       run_tamipGA6cable_run    testa0_land_only.nc  umuisubmit_run_std
