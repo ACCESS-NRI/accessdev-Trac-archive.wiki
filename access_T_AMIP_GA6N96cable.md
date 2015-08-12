@@ -123,6 +123,66 @@ cdo showname tsinp.nc
     mv NTnewfld_sm.nc        newfld_sm.nc
     mv NTnewfld_soiltemp.nc  newfld_soiltemp.nc
     mv NTnewfld_field1386.nc newfld_field1386.nc
+  #process tiled flds but NOT 331=temp_26=FLAG FOR 3 LEVEL SNOW SCHEME (TILED)
+   #for each fld:
+   #  ncks get a single field;                 cdo set 0. to missing;
+   #  extrap over missing=creates flddum1x.nc; map to ga6 grid
+   #  interpolate to the surfFRAC tiled areas; \rm flddum* laydum*
+    for fld in temp temp_1 temp_2 temp_3 temp_4 temp_5 temp_6 temp_7 \
+     temp_8 temp_9 temp_10 temp_11 temp_12 temp_13 temp_14 temp_15 temp_16 \
+     temp_17 temp_18 temp_19 temp_20 temp_21 temp_22 temp_23 temp_24 temp_25 \
+             temp_27 temp_28 temp_29 temp_30 temp_31 temp_32; do
+      ncks -v ${fld} tsinp.nc flddum0.nc
+      cdo setctomiss,0.    flddum0.nc flddum1.nc
+      ./convEXTRAP_ga6.tcl flddum1.nc
+      cdo remapnn,endgame_nx192ny144.grid flddum1x.nc flddum1xA.nc
+      cp surfFRACvaked.nc              laydum1.nc
+      ncrename -v field1391,${fld}     laydum1.nc
+      cdo copy laydum1.nc laydum1.nc laydum1.nc laydum1.nc laydum1.nc \
+               laydum1.nc laydum1.nc laydum1.nc laydum1.nc laydum1.nc \
+               laydum1.nc laydum1.nc \
+               laydum.nc
+      cdo ifthenelse laydum.nc flddum1xA.nc laydum.nc    newfld_${fld}.nc
+      \rm flddum* laydum*
+    done
+   #then do for tiled field 331=temp_26
+   #do above but:
+   #  we do not setctomiss,0.
+   #  convert temp_26 to integer values
+   #  set missing values to -32768
+    for fld in temp_26; do
+      ncks -v ${fld} tsinp.nc flddum1.nc
+      ./convEXTRAP_ga6.tcl flddum1.nc
+      cdo remapnn,endgame_nx192ny144.grid flddum1x.nc flddum1xA.nc
+      cp surfFRACvaked.nc              laydum1.nc
+      ncrename -v field1391,${fld}     laydum1.nc
+      cdo copy laydum1.nc laydum1.nc laydum1.nc laydum1.nc laydum1.nc \
+               laydum1.nc laydum1.nc laydum1.nc laydum1.nc laydum1.nc \
+               laydum1.nc laydum1.nc \
+               laydum.nc
+      cdo ifthenelse laydum.nc flddum1xA.nc laydum.nc    newfld_${fld}.nc
+      \rm flddum* laydum*
+    done
+    #now convert temp_26 to integer values
+     cp newfld_temp_26.nc orig_newfld_temp_26.nc
+     mv newfld_temp_26.nc sel_331a.nc
+     cdo setrtoc,-0.5,0.5,0. sel_331a.nc  sel_331a0.nc
+     cdo setrtoc,0.5,1.5,1.  sel_331a0.nc sel_331a1.nc  
+     cdo setrtoc,1.5,2.5,2.  sel_331a1.nc sel_331a2.nc  
+     cdo setrtoc,2.5,3.5,3.  sel_331a2.nc sel_331a3.nc
+    #and set missing values to -32768
+     ncatted -a missing_value,,o,f,-32768. sel_331a3.nc
+     ncatted -a    _FillValue,,o,f,-32768. sel_331a3.nc #=change miss data vals
+  #set all other fields missing values to -1.0737e+9
+   for file in $(ls newfld_*);do
+     echo ${file}
+     ncatted -a missing_value,,o,f,-1.0737e+9 ${file}
+     ncatted -a    _FillValue,,o,f,-1.0737e+9 ${file}
+   done
+  #merge all fields to one netcdf file
+   cdo merge newfld* sel_331a3.nc ts_new00.nc
+  #check seasonnality and values for new ga6n96cable lsm climatology
+   ncview  ts_new00.nc&
 
 ```
 #### 3: Run an auto reconfiguration script to create ACCESS GA6 N96L85(CABLE) T-AMIP ic dumps using this climatology
