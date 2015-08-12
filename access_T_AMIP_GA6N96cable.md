@@ -111,11 +111,15 @@ emacs control_a13lsmTOga6lsm.ksh&
 
 Uses scripts/datasets: *convEXTRAP_ga6.tcl*, *endgame_nx192ny144.grid*, *testa0_land_only.nc*, *surfFRACvaked.nc*
 
-The A13 CABLE lsm climatology ts_A.nc created in step 1 is on the new physics grid while for GA6 we need this to be on the endgame grid. This step does this procedure by processing each field via
+The A13 CABLE lsm climatology ts_A.nc created in step 1 is on the new physics grid while for GA6 we need this to be on the endgame grid. This step does this procedure by processing each field via:
 * *convEXTRAP_ga6.tcl* is a convsh script to extend fields defined over the land out over the oceans (to allow for the different land-sea masks that are used in A13 and GA6)
 * a cdo remapping via nearest neighbor command then regrids the extrapolated A13 field to the GA6 grid defined in the file *endgame_nx192ny144.grid*
 * the non-tiled fields (sm soiltemp snowdepth field1386) are then interpolated to the GA6 land only mask given by the netcdf file *testa0_land_only.nc*
- * the snowdepth field has special treatement as all missing values need to be set to 0.
+ * the snowdepth field has extra special treatment as all its missing values need to be set to 0.
+* all the remaining fields are tiled fields and they are then interpolated to the GA6 surface fraction tiles given by the netcdf file *surfFRACvaked.nc*
+ * the temp_26 [FLAG FOR 3 LEVEL SNOW SCHEME (TILED)] has extra special treatment as it has integer values
+* all missing and fill values are then defined appropriately for later insertion of these fields into a dummy dump file
+* the individual field files are then merged into a single ACCESS GA6 N96L85(CABLE) lsm climatology
 
 #### 3: Run an auto reconfiguration script to create ACCESS GA6 N96L85(CABLE) T-AMIP ic dumps using this climatology
 #### 4: Run an auto runjob script to create ACCESS GA6 N96L85(CABLE) T-AMIP 5day hindcasts using these dump files
