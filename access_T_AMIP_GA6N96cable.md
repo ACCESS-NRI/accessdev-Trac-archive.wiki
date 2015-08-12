@@ -92,8 +92,7 @@ The ksh script *control_ga6n96cDUMPtonc* uses the convsh script *convert_ga6n96c
 #Note:the fnum column holds the fields location if you xconv a A13 dump file, while
 #     the name column holds the ame the conversion gives to this field
 ```
-The script produces monthly netcdf files vafvaa.da*.nc, monthly means A*.nc, and a timeseries of the monthly mean ts_A.nc in the odir.
-
+The script produces, in the odir, monthly netcdf files vafvaa.da*.nc, monthly means of these in A*.nc, and then a climatology of the monthly means **ts_A.nc**.
 #### 2: Run an auto reconfiguration script to create ACCESS GA6 N96L85(CABLE) T-AMIP ic dumps using this climatology
 #### 3: Run an auto runjob script to create ACCESS GA6 N96L85(CABLE) T-AMIP 5day hindcasts using these dump files
 
