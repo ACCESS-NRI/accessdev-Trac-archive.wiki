@@ -6,27 +6,38 @@
 <h1 style="text-align: center; color: blue">   ---------------------------------------</h1>
 <font face="verdana" color="green">
 ```
-----
-#   AZS TEST PAGE
-## misc jot points
 [[PageOutline]]
 
 
 
 
 
+#   AZS TEST PAGE
+----
+# ACCESS PORTALS 
+ * Main ACCESS doc page ( accessdev trac ) - https://accessdev.nci.org.au/trac/wiki/access   
+
+
+ * accessdev trac main page  - https://accessdev.nci.org.au/trac/
+
+
+ * NWP WG (APS) trac main page - http://ngamai04.bom.gov.au:8011/APS1  (ngamai)
+
+ * [APS2ImplementationProject APS2 Implementation Project Planning and Documentation](http://ngamai.bom.gov.au:8011/APS1/wiki/APS2ImplementationProject) Gary's APS2 Implementation Project Planning and Documentation (ngamai APS1 trac wiki)
+
+-----
 
 
 
+## ACCESS GE HandOver Documentation
+
+ * [GE2G2 Handover Document ](http://ngamai04.bom.gov.au:8011/APS1/wiki/ACCESS_GE2G2_HandOver_Document)
+   * Full URL ( http://ngamai04.bom.gov.au:8011/APS1/wiki/ACCESS_GE2G2_HandOver_Document )
+-----
 
 
 
 -----
-# ACCESS PORTAL 
- * https://accessdev.nci.org.au/trac/wiki/access   
-
-
-
 
 ## SVN Mirror repositories
 
@@ -50,10 +61,6 @@
 
 ----
 
-## ACCESS GE HandOver Documentation
-
- * [GE2G2 Handover Document ](http://ngamai04.bom.gov.au:8011/APS1/wiki/ACCESS_GE2G2_HandOver_Document)
-   * Full URL ( http://ngamai04.bom.gov.au:8011/APS1/wiki/ACCESS_GE2G2_HandOver_Document )
 
 =## Warm start of access_gep
 ```             
@@ -87,17 +94,6 @@
 
 
 
-
-
-## ACCESS WIKI LINKS
-
- * [https://accessdev.nci.org.au/trac/wiki/access](https://accessdev.nci.org.au/trac/wiki/access) ACCESS MAIN PAGE (nci)
-
- * [APS1 (NWP-WG) trac wiki Main Page ](http://ngamai04.bom.gov.au:8011/APS1) (ngamai)
-
- * [APS2ImplementationProject APS2 Implementation Project Planning and Documentation](http://ngamai.bom.gov.au:8011/APS1/wiki/APS2ImplementationProject) Gary's APS2 Implementation Project Planning and Documentation (ngamai APS1 trac wiki)
-
------
 
 
 
@@ -184,9 +180,33 @@ Repository mirrors to be added to current list:
 
 # = MISC NOTES =
 ```
+
    ls -lF /g/sc/fs2/home_bkp/azs/sms_ge2/suites/access_gep/smsfiles
    ls -lF /g/sc/fs1/home/azs/sms_ge2/suites/access_gep/smsfiles
+
 ```
+## misc jot points
+
+
+
+
+
+```
+
+
+
+
+
+
+
+
+```
+
+
+
+
+
+
 
 
 -----
