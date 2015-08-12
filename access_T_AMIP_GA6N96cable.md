@@ -21,11 +21,11 @@ Here we login, move to a work directory, get required scripts and datasets to co
 
 These scripts/datasets and directories are listed below and discussed in later sections
 ```
-c0um_copy_field.py           control_ga6n96cDUMPtonc  run_tamipGA6cable_recon  test.astart_orig     umuisubmit_rcf_std
-cable_start.ksh              convEXTRAP_ga6.tcl       run_tamipGA6cable_run    testa0_land_only.nc  umuisubmit_run_std
-change_calendar365.py        convert_ga6n96cDUMPtonc  standard_recon           ts_new00.nc
-cmulti_control_ga6           endgame_nx192ny144.grid  standard_run             um_fileheaders.py
-cmulti_um_copy_field_ga6.py  gchange_dump_date.py     surfFRACvaked.nc         umfile.py
+c0um_copy_field.py           control_a13lsmTOga6lsm.ksh  run_tamipGA6cable_recon  test.astart_orig     umuisubmit_rcf_std
+cable_start.ksh              convEXTRAP_ga6.tcl          run_tamipGA6cable_run    testa0_land_only.nc  umuisubmit_run_std
+change_calendar365.py        convert_ga6n96cDUMPtonc     standard_recon           ts_new00.nc
+cmulti_control_ga6           endgame_nx192ny144.grid     standard_run             um_fileheaders.py
+cmulti_um_copy_field_ga6.py  gchange_dump_date.py        surfFRACvaked.nc         umfile.py
 ```
 
 *next
@@ -35,20 +35,24 @@ cmulti_um_copy_field_ga6.py  gchange_dump_date.py     surfFRACvaked.nc         u
 cd /short/dp9/glr548/CABLEtest
 ```
 
-#### 1: Create a climatology of cable lsm fields from ACCESS 1.3 N96L38 AMIP dump files
+#### 1: Create a A13 climatology of cable lsm fields from ACCESS 1.3 N96L38 AMIP dump files
 ```
 cd /short/dp9/glr548/CABLEtest
-emacs control_ga6n96cDUMPtonc&
+emacs control_a13lsmTOga6lsm.ksh&
   #change directories to your directories, in my case these are
    sdir='/short/dp9/glr548/CABLEtest'
    ddir='/short/eg3/hqz548/vafva/M'
    odir='/short/dp9/glr548/CABLEtest/cableDUMPtoNC'
-./control_ga6n96cDUMPtonc
+  #set control parameters
+   do_conv='yes'              #does dump->netcdf conversion
+   do_mean='yes'              #calc climatology from netcdf monthly mean files
+   do_a13lsmTOga6lsm='yes'    #jump for now, will be done in step 2
+./control_a13lsmTOga6lsm.ksh
 ```
 
-Uses scripts: *control_ga6n96cDUMPtonc*, *convert_ga6n96cDUMPtonc* and AMIP dump files */short/eg3/hqz548/vafva/M/vafvaa.da*10*
+Uses scripts: *control_a13lsmTOga6lsm.ksh*, *convert_ga6n96cDUMPtonc* and AMIP dump files */short/eg3/hqz548/vafva/M/vafvaa.da*10*
 
-The ksh script *control_ga6n96cDUMPtonc* uses the convsh script *convert_ga6n96cDUMPtonc* to convert the required land surface fields found in ACCESS 1.3(CABLE) AMIP monthly dump files to netcdf. You will need to edit  *control_ga6n96cDUMPtonc* to point to your work dir (sdir) and where you want the netcdf files created (odir), which in my case is /short/dp9/glr548/CABLEtest/cableDUMPtoNC. The AMIP run has its output in /short/eg3/hqz548/vafva/M (ddir) and monthly dump files for 23 years. You can of course use a different AMIP run to get similar dump files. A list of the 37 CABLE land surface fields required is in *convert_ga6n96cDUMPtonc* and is:
+The ksh script *control_a13lsmTOga6lsm.ksh* uses the convsh script *convert_ga6n96cDUMPtonc* to convert the required land surface fields found in ACCESS 1.3(CABLE) AMIP monthly dump files to netcdf. You will need to edit  *control_a13lsmTOga6lsm.ksh* to point to your work dir (sdir) and where you want the netcdf files created (odir), which in my case is /short/dp9/glr548/CABLEtest/cableDUMPtoNC. The AMIP run has its output in /short/eg3/hqz548/vafva/M (ddir) and monthly dump files for 23 years. You can of course use a different AMIP run to get similar dump files. A list of the 37 CABLE land surface fields required is in *convert_ga6n96cDUMPtonc* and is:
 ```
 #  /projects/access/umdir/vn8.5/ctldata/STASHmaster/STASHmaster_A
 #    |Model |Sectn | Item |Name                                |fnum  |name
@@ -92,99 +96,27 @@ The ksh script *control_ga6n96cDUMPtonc* uses the convsh script *convert_ga6n96c
 #Note:the fnum column holds the fields location if you xconv a A13 dump file, while
 #     the name column holds the ame the conversion gives to this field
 ```
-The script produces, in the odir, monthly netcdf files vafvaa.da*.nc, monthly means of these in A*.nc, and then a climatology of the monthly means **ts_A.nc**.
-==== 2: Create a GA6 lsm climatology from the ACCESS 1.3(CABLE) N96L38 AMIP lsm climatology ts_A.nc formed in Step 1====
+The script produces, in the odir, monthly netcdf files vafvaa.da*.nc, monthly means of these in A*.nc, and then a climatology of the monthly means **ts_A.nc**. The va* and A* files take up a bit of room, so are auto deleted in the script after the climatology is created..
+
+==== 2: Create a GA6 lsm climatology from the A13 CABLE lsm climatology ts_A.nc formed in Step 1====
 ```
 cd /short/dp9/glr548/CABLEtest
-ln -s /short/dp9/glr548/CABLEtest/cableDUMPtoNC/ts_A.nc tsinp.nc
-cdo showname tsinp.nc
-  ==sm soiltemp snowdepth field1386 temp temp_1 temp_2 temp_3 temp_4 temp_5
-    temp_6 temp_7 temp_8 temp_9 temp_10 temp_11 temp_12 temp_13 temp_14 temp_15
-    temp_16 temp_17 temp_18 temp_19 temp_20 temp_21 temp_22 temp_23 temp_24
-    temp_25 temp_26 temp_27 temp_28 temp_29 temp_30 temp_31 temp_32
-#process non-tiled fields:
-#  ncks get a single field;
-#  extrap over missing=creates flddum1x.nc; map to ga6 grid
-#  interpolate non-tiled lsm fields to the land only mask
-#  \rm flddum* laydum*
-    for fld in sm soiltemp snowdepth field1386; do
-      ncks -v ${fld} tsinp.nc flddum1.nc
-      ./convEXTRAP_ga6.tcl flddum1.nc
-      cdo remapnn,endgame_nx192ny144.grid flddum1x.nc flddum1xA.nc
-      cdo -remapnn,endgame_nx192ny144.grid \
-        -div                flddum1xA.nc \
-        testa0_land_only.nc NTnewfld_${fld}.nc
-      \rm flddum*
-    done
-   #extra special for snow (has all missing values set to 0.)
-    cdo setmisstoc,0. NTnewfld_snowdepth.nc newfld_snowdepth.nc
-    \rm NTnewfld_snowdepth.nc
-   #and rename others just for fun
-    mv NTnewfld_sm.nc        newfld_sm.nc
-    mv NTnewfld_soiltemp.nc  newfld_soiltemp.nc
-    mv NTnewfld_field1386.nc newfld_field1386.nc
-  #process tiled flds but NOT 331=temp_26=FLAG FOR 3 LEVEL SNOW SCHEME (TILED)
-   #for each fld:
-   #  ncks get a single field;                 cdo set 0. to missing;
-   #  extrap over missing=creates flddum1x.nc; map to ga6 grid
-   #  interpolate to the surfFRAC tiled areas; \rm flddum* laydum*
-    for fld in temp temp_1 temp_2 temp_3 temp_4 temp_5 temp_6 temp_7 \
-     temp_8 temp_9 temp_10 temp_11 temp_12 temp_13 temp_14 temp_15 temp_16 \
-     temp_17 temp_18 temp_19 temp_20 temp_21 temp_22 temp_23 temp_24 temp_25 \
-             temp_27 temp_28 temp_29 temp_30 temp_31 temp_32; do
-      ncks -v ${fld} tsinp.nc flddum0.nc
-      cdo setctomiss,0.    flddum0.nc flddum1.nc
-      ./convEXTRAP_ga6.tcl flddum1.nc
-      cdo remapnn,endgame_nx192ny144.grid flddum1x.nc flddum1xA.nc
-      cp surfFRACvaked.nc              laydum1.nc
-      ncrename -v field1391,${fld}     laydum1.nc
-      cdo copy laydum1.nc laydum1.nc laydum1.nc laydum1.nc laydum1.nc \
-               laydum1.nc laydum1.nc laydum1.nc laydum1.nc laydum1.nc \
-               laydum1.nc laydum1.nc \
-               laydum.nc
-      cdo ifthenelse laydum.nc flddum1xA.nc laydum.nc    newfld_${fld}.nc
-      \rm flddum* laydum*
-    done
-   #then do for tiled field 331=temp_26
-   #do above but:
-   #  we do not setctomiss,0.
-   #  convert temp_26 to integer values
-   #  set missing values to -32768
-    for fld in temp_26; do
-      ncks -v ${fld} tsinp.nc flddum1.nc
-      ./convEXTRAP_ga6.tcl flddum1.nc
-      cdo remapnn,endgame_nx192ny144.grid flddum1x.nc flddum1xA.nc
-      cp surfFRACvaked.nc              laydum1.nc
-      ncrename -v field1391,${fld}     laydum1.nc
-      cdo copy laydum1.nc laydum1.nc laydum1.nc laydum1.nc laydum1.nc \
-               laydum1.nc laydum1.nc laydum1.nc laydum1.nc laydum1.nc \
-               laydum1.nc laydum1.nc \
-               laydum.nc
-      cdo ifthenelse laydum.nc flddum1xA.nc laydum.nc    newfld_${fld}.nc
-      \rm flddum* laydum*
-    done
-    #now convert temp_26 to integer values
-     cp newfld_temp_26.nc orig_newfld_temp_26.nc
-     mv newfld_temp_26.nc sel_331a.nc
-     cdo setrtoc,-0.5,0.5,0. sel_331a.nc  sel_331a0.nc
-     cdo setrtoc,0.5,1.5,1.  sel_331a0.nc sel_331a1.nc  
-     cdo setrtoc,1.5,2.5,2.  sel_331a1.nc sel_331a2.nc  
-     cdo setrtoc,2.5,3.5,3.  sel_331a2.nc sel_331a3.nc
-    #and set missing values to -32768
-     ncatted -a missing_value,,o,f,-32768. sel_331a3.nc
-     ncatted -a    _FillValue,,o,f,-32768. sel_331a3.nc #=change miss data vals
-  #set all other fields missing values to -1.0737e+9
-   for file in $(ls newfld_*);do
-     echo ${file}
-     ncatted -a missing_value,,o,f,-1.0737e+9 ${file}
-     ncatted -a    _FillValue,,o,f,-1.0737e+9 ${file}
-   done
-  #merge all fields to one netcdf file
-   cdo merge newfld* sel_331a3.nc ts_new00.nc
-  #check seasonnality and values for new ga6n96cable lsm climatology
-   ncview  ts_new00.nc&
-
+emacs control_a13lsmTOga6lsm.ksh&
+  #set control parameters
+   do_conv='no'               #does dump->netcdf conversion                    = already done in step 1
+   do_mean='no'               #calc climatology from netcdf monthly mean files = already done in step 1
+   do_a13lsmTOga6lsm='yes'    #converts A13 lsm climatology to GA6 lsm climatology
+./control_a13lsmTOga6lsm.ksh
 ```
+
+Uses scripts/datasets: *convEXTRAP_ga6.tcl*, *endgame_nx192ny144.grid*, *testa0_land_only.nc*, *surfFRACvaked.nc*
+
+The A13 CABLE lsm climatology ts_A.nc created in step 1 is on the new physics grid while for GA6 we need this to be on the endgame grid. This step does this procedure by processing each field via
+* *convEXTRAP_ga6.tcl* is a convsh script to extend fields defined over the land out over the oceans (to allow for the different land-sea masks that are used in A13 and GA6)
+* a cdo remapping via nearest neighbor command then regrids the extrapolated A13 field to the GA6 grid defined in the file *endgame_nx192ny144.grid*
+* the non-tiled fields (sm soiltemp snowdepth field1386) are then interpolated to the GA6 land only mask given by the netcdf file *testa0_land_only.nc*
+ * the snowdepth field has special treatement as all missing values need to be set to 0.
+
 #### 3: Run an auto reconfiguration script to create ACCESS GA6 N96L85(CABLE) T-AMIP ic dumps using this climatology
 #### 4: Run an auto runjob script to create ACCESS GA6 N96L85(CABLE) T-AMIP 5day hindcasts using these dump files
 
