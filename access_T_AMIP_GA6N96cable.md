@@ -36,7 +36,6 @@ emacs control_ga6n96cDUMPtonc&
    sdir='/short/dp9/glr548/CABLEtest'
    ddir='/short/eg3/hqz548/vafva/M'
    odir='/short/dp9/glr548/CABLEtest/cableDUMPtoNC'
-
 ./control_ga6n96cDUMPtonc
 ```
 
