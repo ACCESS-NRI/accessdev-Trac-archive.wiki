@@ -93,8 +93,38 @@ The ksh script *control_ga6n96cDUMPtonc* uses the convsh script *convert_ga6n96c
 #     the name column holds the ame the conversion gives to this field
 ```
 The script produces, in the odir, monthly netcdf files vafvaa.da*.nc, monthly means of these in A*.nc, and then a climatology of the monthly means **ts_A.nc**.
-#### 2: Create a GA6 lsm climatology from the ACCESS 1.3(CABLE) N96L38 AMIP lsm climatology ts_A.nc
+==== 2: Create a GA6 lsm climatology from the ACCESS 1.3(CABLE) N96L38 AMIP lsm climatology ts_A.nc formed in Step 1====
+```
+cd /short/dp9/glr548/CABLEtest
+ln -s /short/dp9/glr548/CABLEtest/cableDUMPtoNC/ts_A.nc tsinp.nc
+cdo showname tsinp.nc
+  ==sm soiltemp snowdepth field1386 temp temp_1 temp_2 temp_3 temp_4 temp_5
+    temp_6 temp_7 temp_8 temp_9 temp_10 temp_11 temp_12 temp_13 temp_14 temp_15
+    temp_16 temp_17 temp_18 temp_19 temp_20 temp_21 temp_22 temp_23 temp_24
+    temp_25 temp_26 temp_27 temp_28 temp_29 temp_30 temp_31 temp_32
+#process non-tiled fields:
+#  ncks get a single field;
+#  extrap over missing=creates flddum1x.nc; map to ga6 grid
+#  interpolate non-tiled lsm fields to the land only mask
+#  \rm flddum* laydum*
+    for fld in sm soiltemp snowdepth field1386; do
+      ncks -v ${fld} tsinp.nc flddum1.nc
+      ./convEXTRAP_ga6.tcl flddum1.nc
+      cdo remapnn,endgame_nx192ny144.grid flddum1x.nc flddum1xA.nc
+      cdo -remapnn,endgame_nx192ny144.grid \
+        -div                flddum1xA.nc \
+        testa0_land_only.nc NTnewfld_${fld}.nc
+      \rm flddum*
+    done
+   #extra special for snow (has all missing values set to 0.)
+    cdo setmisstoc,0. NTnewfld_snowdepth.nc newfld_snowdepth.nc
+    \rm NTnewfld_snowdepth.nc
+   #and rename others just for fun
+    mv NTnewfld_sm.nc        newfld_sm.nc
+    mv NTnewfld_soiltemp.nc  newfld_soiltemp.nc
+    mv NTnewfld_field1386.nc newfld_field1386.nc
 
+```
 #### 3: Run an auto reconfiguration script to create ACCESS GA6 N96L85(CABLE) T-AMIP ic dumps using this climatology
 #### 4: Run an auto runjob script to create ACCESS GA6 N96L85(CABLE) T-AMIP 5day hindcasts using these dump files
 
