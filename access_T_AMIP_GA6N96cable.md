@@ -93,8 +93,10 @@ The ksh script *control_ga6n96cDUMPtonc* uses the convsh script *convert_ga6n96c
 #     the name column holds the ame the conversion gives to this field
 ```
 The script produces, in the odir, monthly netcdf files vafvaa.da*.nc, monthly means of these in A*.nc, and then a climatology of the monthly means **ts_A.nc**.
-#### 2: Run an auto reconfiguration script to create ACCESS GA6 N96L85(CABLE) T-AMIP ic dumps using this climatology
-#### 3: Run an auto runjob script to create ACCESS GA6 N96L85(CABLE) T-AMIP 5day hindcasts using these dump files
+#### 2: Create a GA6 lsm climatology from the ACCESS 1.3(CABLE) N96L38 AMIP lsm climatology ts_A.nc
+
+#### 3: Run an auto reconfiguration script to create ACCESS GA6 N96L85(CABLE) T-AMIP ic dumps using this climatology
+#### 4: Run an auto runjob script to create ACCESS GA6 N96L85(CABLE) T-AMIP 5day hindcasts using these dump files
 
 
 
