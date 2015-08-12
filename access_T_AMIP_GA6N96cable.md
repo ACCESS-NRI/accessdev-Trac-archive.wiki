@@ -7,9 +7,14 @@
 
 The CABLE version of GA6 N96L85 T-AMIP employs the same setup procedures and many input data files (ancillaries, ERA-Interim,...) as the JULES version so please see [GA6 N96L85(JULES) Transpose-AMIP II procedure](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/T-AMIP_GA6#) for details.
 
-Here we will show the extra steps required to run the CABLE version of GA6 N96L85 T-AMIP given that we already have the files needed for the JULES version.
+Here we will show the extra steps required to setup the CABLE version of ACCESS GA6 N96L85 T-AMIP given that we already have the files needed for the JULES version. If you just want to run the T-AMIP experiment, then you just need to do the last step (3).
 
-#### Preliminary steps
+#### 0: Get the necessary scripts and datasets
+#### 1: Create a climatology of cable lsm fields from ACCESS 1.3 N96L38 AMIP dump files
+#### 2: Run an auto reconfiguration script to create ACCESS GA6 N96L85(CABLE) T-AMIP ic dumps using this climatology
+#### 3: Run an auto runjob script to create ACCESS GA6 N96L85(CABLE) T-AMIP 5day hindcasts using these dump files
+
+
 
 
 
