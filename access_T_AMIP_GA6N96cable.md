@@ -17,7 +17,7 @@ cd /short/dp9/glr548/CABLEtest
 scp -r /projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts/* .
 ```
 
-Login, move to a work directory, get required scripts and datasets (note we use dp9/glr548/CABLEtest as the example project/user/dir)
+Here we login, move to a work directory, get required scripts and datasets to completely setup ACCESS GA6 N96L85(CABLE) T-AMIP (note we use dp9/glr548/CABLEtest as the example project/user/dir)
 
 These scripts
 
