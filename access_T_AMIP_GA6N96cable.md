@@ -27,6 +27,12 @@ cd /short/dp9/glr548/CABLEtest
 ```
 
 #### 1: Create a climatology of cable lsm fields from ACCESS 1.3 N96L38 AMIP dump files
+```
+cd /short/dp9/glr548/CABLEtest
+./control_ga6n96cDUMPtonc
+```
+
+
 #### 2: Run an auto reconfiguration script to create ACCESS GA6 N96L85(CABLE) T-AMIP ic dumps using this climatology
 #### 3: Run an auto runjob script to create ACCESS GA6 N96L85(CABLE) T-AMIP 5day hindcasts using these dump files
 
