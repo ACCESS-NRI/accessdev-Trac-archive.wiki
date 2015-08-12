@@ -77,7 +77,7 @@ As at the end of May 2014, this library is being made available to the broad ACC
 
 ## Transpose-AMIP II configurations (Greg Roff)
 
- * Transpose-AMIP II experiments
+ Transpose-AMIP II experiments
  * [Introduction to the Transpose-AMIP II experimental design for ACCESS](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/T-AMIP_Introduction#)
  * ACCESS 1.0 N96L38(MOSES) Transpose-AMIP II procedure - to come
  * [ACCESS 1.3 N96L38(CABLE) Transpose-AMIP II procedure](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/T-AMIP_ACCESS_1.3#)
