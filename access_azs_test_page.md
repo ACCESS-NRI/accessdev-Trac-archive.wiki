@@ -18,7 +18,7 @@
  * Main ACCESS doc page ( accessdev trac ) - https://accessdev.nci.org.au/trac/wiki/access   
 
 
- * accessdev trac main page  - https://accessdev.nci.org.au/trac/
+ * accessdev trac main page  - https://accessdev.nci.org.au/trac/ 
 
 
  * NWP WG (APS) trac main page - http://ngamai04.bom.gov.au:8011/APS1  (ngamai)
@@ -36,10 +36,31 @@
 -----
 
 
+### Warm start of access_gep
+```             
+ ngamai>  cd /g/sc/flush/azs/access_gep/rolling_exchange
+       >  scp -pr  axs599@raijin.nci.org.au:/g/data1/rr4/access-ge/GP/2015060100 .
+       >  cd /g/sc/flush/azs/access_gep/rolling_exchange/2015060100
+       >  mv analysis/ic.T+0.ens.2015060100 .
+```
+
+## ACCESS GE links
+
+  * [APS2 ACCESS_GE Portal](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G) == APS2_Agreps_G (ngamai)
+    * [AGREPS Suite Documentation Page](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Suites_Documentation) (ngamai)
+    * [ACCESS-GE Master Table](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Master_Table) == APS2_Agreps_G_Master_Table (ngamai) 
+
+    * [Daily Running Log](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Daily_Running_Log)
+
+
+
+
+
+
 
 -----
 
-## SVN Mirror repositories
+# SVN Mirror repositories
 
 
 
@@ -61,15 +82,6 @@
 
 ----
 
-
-=## Warm start of access_gep
-```             
- ngamai>  cd /g/sc/flush/azs/access_gep/rolling_exchange
-       >  scp -pr  axs599@raijin.nci.org.au:/g/data1/rr4/access-ge/GP/2015060100 .
-       >  cd /g/sc/flush/azs/access_gep/rolling_exchange/2015060100
-       >  mv analysis/ic.T+0.ens.2015060100 .
-```
-
 ### OLD LINKS
 
   * [APS2_Agreps_G_Handover_Documentation](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Handover_Documentation) (ngamai)
@@ -84,27 +96,6 @@
 
 
 
-## ACCESS GE links
-
-  * [APS2 ACCESS_GE Portal](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G) == APS2_Agreps_G (ngamai)
-    * [AGREPS Suite Documentation Page](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Suites_Documentation) (ngamai)
-    * [ACCESS-GE Master Table](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Master_Table) == APS2_Agreps_G_Master_Table (ngamai) 
-
-    * [Daily Running Log](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Daily_Running_Log)
-
-
-
-
-
-
-## APS Build Documentation Links
-
-  * [APS2_Build_Documentation Page ](https://accessdev.nci.org.au/trac/wiki/access/APS2_Build_Documentation) (nci)
-   * [Access_NWP_Build_Documentation (old) ](https://accessdev.nci.org.au/trac/wiki/access/Access_NWP_Build_Procedures) (nci)
-   * [ AGREPS-GE1_Build_Documentation  ](https://accessdev.nci.org.au/trac/wiki/access/AGREPS-GE1_Build_Documentation)(nci)
-
-  * [UMVersion_Status](https://accessdev.nci.org.au/trac/wiki/access/UMVersion_Status) mdix's Status of local implementation of UM versions (nci)
-  * [AccessUmBuild](https://accessdev.nci.org.au/trac/wiki/access/AccessUmBuild) mjn's Building and Managing ACCESS UM Executables(nci)
 
 
 * APS2 build scripts and svn repositories:
@@ -128,13 +119,36 @@ Build scripts:   ngamai:access/nwpdir/share/APS/scripts/build_scripts
 
  * [On nci repositories with ngamai mirror](https://accessdev.nci.org.au/trac/wiki/access/BoM_ngamai_mirror) 
 ``` 
+
 Repository mirrors to be added to current list:
+
  1. UM_Admin
  2. UTILS
  3. GCOM
 
  Add UKMO Shared Repository mirrors to documentation
+
 ```
+
+
+
+
+
+
+
+
+## APS Build Documentation Links
+
+  * [APS2_Build_Documentation Page ](https://accessdev.nci.org.au/trac/wiki/access/APS2_Build_Documentation) (nci)
+   * [Access_NWP_Build_Documentation (old) ](https://accessdev.nci.org.au/trac/wiki/access/Access_NWP_Build_Procedures) (nci)
+   * [ AGREPS-GE1_Build_Documentation  ](https://accessdev.nci.org.au/trac/wiki/access/AGREPS-GE1_Build_Documentation)(nci)
+
+  * [UMVersion_Status](https://accessdev.nci.org.au/trac/wiki/access/UMVersion_Status) mdix's Status of local implementation of UM versions (nci)
+  * [AccessUmBuild](https://accessdev.nci.org.au/trac/wiki/access/AccessUmBuild) mjn's Building and Managing ACCESS UM Executables(nci)
+
+
+
+
 
 
 
