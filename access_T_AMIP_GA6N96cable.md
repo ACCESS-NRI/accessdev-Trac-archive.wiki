@@ -10,16 +10,16 @@ The CABLE version of GA6 N96L85 T-AMIP employs the same setup procedures and man
 Here we will show the extra steps required to setup the CABLE version of ACCESS GA6 N96L85 T-AMIP given that we already have the files needed for the JULES version. If you just want to run the T-AMIP experiment, then you just need to do the last step (3).
 
 #### 0: Get the necessary scripts and datasets
-* setup initial files on raijin:
- * login to raijin, move to a work directory, get required scripts and datsets eg   (note we are using dp9/glr548 as the example project/user login)
+* setup initial files on raijin: login, move to a work directory, get required scripts and datsets eg   (note we are using dp9/glr548 as the example project/user login)
 ```
 ssh -X glr548@raijin.nci.org.au
 mkdir /short/dp9/glr548/CABLEtest
 cd /short/dp9/glr548/CABLEtest
 scp -r /projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts/* .
-
 ```
- * copy required scripts and datasets to this dir
+*next
+ *next1
+  *next2 
 ```
 cd /short/dp9/glr548/CABLEtest
 ```
