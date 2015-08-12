@@ -2,8 +2,8 @@
 ----
 ```
 #!html
-<h1 style="text-align: center; color: blue">AZS TEST / SCRATCH PAGE</h1>
-<h1 style="text-align: center; color: blue">   ---------------------------------------</h1>
+<h1 style="text-align: left; color: blue">AZS TEST</h1>
+<h1 style="text-align: left; color: blue">   ---------------</h1>
 <font face="verdana" color="green">
 ```
 [[PageOutline]]
@@ -11,8 +11,14 @@
 
 
 
-
 #   AZS TEST PAGE
+
+
+
+
+
+
+
 ----
 # ACCESS PORTALS 
  * Main ACCESS doc page ( accessdev trac ) - https://accessdev.nci.org.au/trac/wiki/access   
@@ -38,22 +44,26 @@
 
 
 ### Warm start of access_gep
-```             
+```
+            
  ngamai>  cd /g/sc/flush/azs/access_gep/rolling_exchange
        >  scp -pr  axs599@raijin.nci.org.au:/g/data1/rr4/access-ge/GP/2015060100 .
        >  cd /g/sc/flush/azs/access_gep/rolling_exchange/2015060100
        >  mv analysis/ic.T+0.ens.2015060100 .
+ 
 ```
 
 ### Starting UM x 24 in access_gep
 ```
-
+ 
  /g/sc/flush/azs/access_gep/rolling_exchange/2015060100/ic.T+0.ens.2015060100
 
  /g/sc/flush/azs/access_gep/rolling_exchange/2015060100/perts/perts.ens01.pp1.2015060100
-
-
+ 
 ```
+
+
+
 
 ## ACCESS GE links
 
@@ -96,11 +106,12 @@
 
 
 
-
-* APS2 build scripts and svn repositories:
+## APS2 build scripts and svn repositories:
 ```
+  
 Repository:      https://access-svn.nci.org.au/svn/nwp/APS2/
 Build scripts:   ngamai:access/nwpdir/share/APS/scripts/build_scripts
+
 ```
 
 
@@ -109,14 +120,13 @@ Build scripts:   ngamai:access/nwpdir/share/APS/scripts/build_scripts
 
 == UKMO Shared Repository and repositories at access-svn==
 
- * [FAQ/Getting Started](https://code.metoffice.gov.uk/trac/home/wiki/FAQ)
-   * [Authentication Caching](https://code.metoffice.gov.uk/trac/home/wiki/AuthenticationCaching) How to cache your password
+ * FAQ/Getting Started https://code.metoffice.gov.uk/trac/home/wiki/FAQ
+   *  How to cache your password https://code.metoffice.gov.uk/trac/home/wiki/AuthenticationCaching Authentication Caching
 
- * [access svn page](https://accessdev.nci.org.au/trac/wiki/access/access-svn) on accessdev
-   * [access-svn trac projects](https://access-svn.nci.org.au/trac/) (nci)
-   * [Repositories at access-svn](https://access-svn.nci.org.au/svn/) (nci)
-
- * [On nci repositories with ngamai mirror](https://accessdev.nci.org.au/trac/wiki/access/BoM_ngamai_mirror) 
+ * access svn page on accessdev https://accessdev.nci.org.au/trac/wiki/access/access-svn 
+   * trac projects (nci) - https://access-svn.nci.org.au/trac/ access-svn 
+   * Repositories at access-svn (nci) https://access-svn.nci.org.au/svn/ 
+ * On nci repositories with ngamai mirror - https://accessdev.nci.org.au/trac/wiki/access/BoM_ngamai_mirror  
 ``` 
 
 Repository mirrors to be added to current list:
@@ -124,6 +134,10 @@ Repository mirrors to be added to current list:
  1. UM_Admin
  2. UTILS
  3. GCOM
+
+ 4. JULESX (rsync from ngamai)
+
+ 5. AUX
 
  Add UKMO Shared Repository mirrors to documentation
 
@@ -133,14 +147,11 @@ Repository mirrors to be added to current list:
 
 
 
-
-
-
 ## APS Build Documentation Links
 
   * APS2_Build_Documentation Page (nci) - https://accessdev.nci.org.au/trac/wiki/access/APS2_Build_Documentation  
    * OLD Access_NWP_Build_Documentation (nci) https://accessdev.nci.org.au/trac/wiki/access/Access_NWP_Build_Procedures 
-   * [ AGREPS-GE1_Build_Documentation  ](https://accessdev.nci.org.au/trac/wiki/access/AGREPS-GE1_Build_Documentation)(nci)
+   * AGREPS-GE1_Build_Documentation (nci) -  https://accessdev.nci.org.au/trac/wiki/access/AGREPS-GE1_Build_Documentation  
 
   * APS1 Build Documentation -  https://accessdev.nci.org.au/trac/wiki/access/APS1_Build_Documentation
 
