@@ -137,10 +137,10 @@ qsub run_tamipGA6cable_recon
 
 Uses scripts/datasets/dirs: *run_tamipGA6cable_recon*, *test.astart_orig*, *c0um_copy_field.py*, *cmulti_control_ga6.csh*, *cmulti_um_copy_field_ga6.py*, *change_calendar365.py*, *gchange_dump_date.py*, *umuisubmit_rcf_std*, ***standard_recon***, *umfile.py*, *um_fileheaders.py*, *cable_start.ksh* and GA6(JULES) T-AMIP ic dump files */projects/access/AMEL/TransposeAMIPII/ga6/ic/ga6tamip**
 
-The *run_tamipGA6cable_recon* script is a umui runjob script based on umui job vakef which automatically submits a reconfiguration job for any selected T-AMIP dates. Here we do it for one date 2009011500 and before it submits the reconfiguration job it does some pre-processing in your work dir:
+The *run_tamipGA6cable_recon* script is a umui runjob script based on umui job vakef which automatically submits a reconfiguration job for any selected T-AMIP dates. Here we do it for one date 2009011500 and before it submits the reconfiguration job it does some pre-processing in your work dir, namely:
 * copy *test.astart_orig* to adum0, where *test.astart_orig* is a dummy GA6 N96L85(CABLE) dump file
-* copy  */projects/access/AMEL/TransposeAMIPII/ga6/ic/ga6tamip** for your given date to adum0era. This is the GA6 N96L85(JULES) T-AMIP ic for your chosen date which I have already created
-* *c0um_copy_field.py* is then used to copy the 13 ERA-Interim fields listed below from adum0era to adum0
+* copy  */projects/access/AMEL/TransposeAMIPII/ga6/ic/ga6tamip** for your given date to adum0era. This is the GA6 N96L85(JULES) T-AMIP ic I have already created for your chosen date which has the ERA-Interim fields already on the endgame grid
+* *c0um_copy_field.py* is then used to copy from adum0era to adum0 the 13 ERA-Interim fields listed below:
 ```
 #  /projects/access/umdir/vn8.5/ctldata/STASHmaster/STASHmaster_A
 #    |Model |Sectn | Item |Name                             
@@ -157,6 +157,21 @@ The *run_tamipGA6cable_recon* script is a umui runjob script based on umui job v
 #   1|    1 |    0 |  506 |LAND SURFACE TEMP AFTER TIMESTEP    |
 #   1|    1 |    0 |  507 |OPEN SEA SURFACE TEMP AFTER TIMESTEP|
 #   1|    1 |    0 |  508 |SEA-ICE SURFACE TEMP AFTER TIMESTEP |
+```
+* *c0um_copy_field.py* is then used to copy from adum0era to adum0 the 10 zeroed cloud fields listed below:
+```
+#  /projects/access/umdir/vn8.5/ctldata/STASHmaster/STASHmaster_A
+#    |Model |Sectn | Item |Name                             
+#   1|    1 |    0 |   12 |QCF AFTER TIMESTEP                  |
+#   1|    1 |    0 |   13 |CONV CLOUD AMOUNT AFTER TIMESTEP    |
+#   1|    1 |    0 |   14 |CONV CLOUD BASE LEVEL NO. AFTER TS  |
+#   1|    1 |    0 |   15 |CONV CLOUD TOP LEVEL NO. AFTER TS   |
+#   1|    1 |    0 |   16 |CONV CLOUD LIQUID WATER PATH        |
+#   1|    1 |    0 |  254 |QCL AFTER TIMESTEP                  |
+#   1|    1 |    0 |  265 |AREA CLOUD FRACTION IN EACH LAYER   |
+#   1|    1 |    0 |  266 |BULK CLOUD FRACTION IN EACH LAYER   |
+#   1|    1 |    0 |  267 |LIQUID CLOUD FRACTION IN EACH LAYER |
+#   1|    1 |    0 |  268 |FROZEN CLOUD FRACTION IN EACH LAYER |
 ```
 
 #### 4: Run an auto runjob script to create ACCESS GA6 N96L85(CABLE) T-AMIP 5day hindcasts using these dump files
