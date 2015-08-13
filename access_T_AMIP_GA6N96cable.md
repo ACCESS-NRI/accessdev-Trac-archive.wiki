@@ -9,7 +9,7 @@ The CABLE version of GA6 N96L85 T-AMIP employs the same setup procedures and man
 
 Here we will show the extra steps required to setup the CABLE version of ACCESS GA6 N96L85 T-AMIP given that we already have the files needed for the JULES version. The main difference with the CABLE setup is that we need to create an appropriate CABLE land surface scheme (lsm) climatology, and this is done below.
 
-If you just want to run the T-AMIP experiment, then you only need to do the last step as the earlier steps have been done and the relevant outputs saved.
+If you just want to run the T-AMIP experiment, then you only need to do step 4 as the earlier steps have been done and the relevant outputs saved.
 
 #### 0: Get the necessary scripts and datasets on raijin
 ```
@@ -277,6 +277,9 @@ Note: From the **out_run_tamipGA6** we can see that the runtime info for this jo
         jobfs request: 2048mb                           jobfs used: 8mb
 ```
 and we can see that for 1 T-AMIP date the automatic run job MUST run in the normal queue, uses 256 processors and takes ~6min to run.
+
+#### 5: Example outputs from ACCESS GA6 N96L85(CABLE) T-AMIP 5day hindcasts using these ic dump files
+Example outputs from the above procedure have been placed in */projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts* directories  *example_recon* and *example_run*.
 
 ----
 [Back to ACCESS Model Experiment Library](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessModelExperimentLibrary#)
