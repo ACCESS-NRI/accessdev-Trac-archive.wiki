@@ -14,12 +14,13 @@ If you just want to run the T-AMIP experiment, then you only need to do the last
 #### 0: Get the necessary scripts and datasets on raijin
 ```
 ssh -X glr548@raijin.nci.org.au
-mkdir /short/dp9/glr548/CABLEtest
-cd /short/dp9/glr548/CABLEtest
+wdir=/short/dp9/glr548/CABLEtest
+mkdir ${wdir}
+cd ${wdir}
 scp -r /projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts/* .
 ```
 
-Here we login, move to a work directory, get required scripts and datasets to completely setup ACCESS GA6 N96L85(CABLE) T-AMIP (note we use dp9/glr548/CABLEtest as the example project/user/dir). Useful modules to load at this time are:
+Here we login, move to a work directory, get required scripts and datasets to completely setup ACCESS GA6 N96L85(CABLE) T-AMIP (note we use dp9/glr548 as the example project/user and the work dir is wdir=/short/dp9/glr548/CABLEtest). Useful modules to load at this time are:
 ```
   module use ~access/modules
   module load ncl nco cdo netcdf ncview
@@ -37,16 +38,16 @@ cmulti_um_copy_field_ga6.py  gchange_dump_date.py        surfFRACvaked.nc       
 
 #### 1: Create a ACCESS 1.3 N96L38 (A13) climatology of CABLE lsm fields from A13 AMIP dump files = ts_A.nc
 ```
-cd /short/dp9/glr548/CABLEtest
+cd ${wdir}
 emacs control_a13lsmTOga6lsm.ksh&
   #change directories to your directories, in my case these are
-   sdir='/short/dp9/glr548/CABLEtest'
-   ddir='/short/eg3/hqz548/vafva/M'
-   odir='/short/dp9/glr548/CABLEtest/cableDUMPtoNC'
+   sdir='/short/dp9/glr548/CABLEtest'                #our work dir wdir
+   ddir='/short/eg3/hqz548/vafva/M'                  #location of the amip dump files
+   odir='/short/dp9/glr548/CABLEtest/cableDUMPtoNC'  #dump to netcdf dir for storage 
   #set control parameters
-   do_conv='yes'              #does dump->netcdf conversion
-   do_mean='yes'              #calc climatology from netcdf monthly mean files
-   do_a13lsmTOga6lsm='yes'    #jump for now, will be done in step 2
+   do_conv='yes'                                     #does dump->netcdf conversion
+   do_mean='yes'                                     #calc climatology from netcdf monthly mean files
+   do_a13lsmTOga6lsm='yes'                           #jump for now, will be done in step 2
 ./control_a13lsmTOga6lsm.ksh
 ```
 
@@ -100,7 +101,7 @@ The script produces, in the odir, monthly netcdf files vafvaa.da*.nc, monthly me
 
 #### 2: Create a GA6 lsm climatology from the A13 CABLE lsm climatology ts_A.nc formed in Step 1 = ts_new00.nc
 ```
-cd /short/dp9/glr548/CABLEtest
+cd ${wdir}
 emacs control_a13lsmTOga6lsm.ksh&
   #set control parameters
    do_conv='no'               #does dump->netcdf conversion                    = already done in step 1
@@ -123,15 +124,15 @@ The A13 CABLE lsm climatology ts_A.nc created in step 1 is on the new physics gr
 
 #### 3: Create ACCESS GA6 N96L85(CABLE) T-AMIP ic dumps using this ts_new00.nc climatology
 ```
-cd /short/dp9/glr548/CABLEtest
-mkdir /short/dp9/glr548/CABLEtest/IC
+cd ${wdir}
+mkdir ${wdir}/IC
 emacs run_tamipGA6cable_recon&
   #set job output to go to your work dir
-   #PBS -o /short/dp9/glr548/CABLEtest/out_recon_tamipGA6cable
+    #PBS -o /short/dp9/glr548/CABLEtest/out_recon_tamipGA6cable
   #set a T-AMIP date
-   for idate in 2009011500; do
+    for idate in 2009011500; do
   #point preDIR to the work dir you are using and where the scripts are
-   preDIR=/short/dp9/glr548/CABLEtest
+    preDIR=/short/dp9/glr548/CABLEtest
 qsub run_tamipGA6cable_recon
 ```
 
@@ -175,7 +176,8 @@ The *run_tamipGA6cable_recon* script is a umui runjob script based on umui job *
 ```
 * *cmulti_control_ga6.csh* calls the python script *cmulti_um_copy_field_ga6.py*, which also uses the scripts *umfile.py* and *um_fileheaders.py* to overwrite the lsm fields in adumo with those in the CABLE climatology *ts_new00.nc* we created in step 1 (a copy of which is also in the scripts dir listed in Step 0).
  * Note: In creating the CABLE lsm climatology for the GA6 setup from the A13 outputs we found that A13 did not have any grid points in Tile 10 while GA6 does, as it uses a different land-sea mask. To overcome this  *cmulti_um_copy_field_ga6.py* has hardwired dummy lsm values which it uses for Tile 10. We intend toovercome this problem at a later date when we have a GA6 N96L85(CABLE) AMIP run which we can get dump files from to create a new CABLE lsm climatology.
-
+* qsub *run_tamipGA6cable_recon* results in the wdir outputs:
+ *
  
 #### 4: Create ACCESS GA6 N96L85(CABLE) T-AMIP 5day hindcasts using these ic dump files
 ```
