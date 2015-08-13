@@ -247,8 +247,36 @@ The *run_tamipGA6cable_run* script is a umui runjob script based on umui job **v
 * *cable_start.ksh_std* has the date and wdir changed and saved as cable_start.ksh
 * *umuisubmit_run_std* is edited to use the correct single date and wdir and saved as umuisubmit_run_{date} which is what is actually submitted via ./umuisubmit_run_{date}
 * the **qsub run_tamipGA6cable_run** command results in our case in the wdir outputs:
-
-
+ * **umuisubmit_run_2009011500**, **cable_start.ksh** discussed above and which can be deleted
+ * soft links **GA6N96cablesst**, **GA6N96cableice**, and **GA6N96cableIC** which point to the SST, SICE and T-AMIP ic dump file created in step 3 above, all can be deleted after the run
+ * **out_run_tamipGA6** which is the std output file. Here we can find information such as which ancillary files we use eg:
+```
+grep 'IO: Open' out_run_tamipGA6  |grep anc|sort | uniq -c
+      1 IO: Open: /projects/access/AMEL/TransposeAMIPII/ga6/ga6anc/ga6ancBC_hi_RCP45_2000_2100.N96 on unit 139                              
+      1 IO: Open: /projects/access/AMEL/TransposeAMIPII/ga6/ga6anc/ga6ancBio_RCP45_2000_2100.N96 on unit  76                              
+      1 IO: Open: /projects/access/AMEL/TransposeAMIPII/ga6/ga6anc/ga6ancOCFF_RCP45_2000_2100.N96 on unit 128                              
+      1 IO: Open: /projects/access/AMEL/TransposeAMIPII/ga6/ga6anc/ga6ancsulp_RCP45_2000_2100f.N96 on unit 110                              
+      1 IO: Open: /projects/access/data/ancil/access_cm2_N96/qrclim.biog85 on unit 154                              
+      1 IO: Open: /projects/access/data/ancil/access_cm2_N96/qrclim.ozone_L85_O85 on unit  30                              
+      1 IO: Open: /projects/access/data/ancil/access_cm2_N96/qrclim.sulpdms on unit  95                              
+      1 IO: Open: /projects/access/data/ancil/access_cm2_N96/qrclim.sulpoxid85 on unit 116      
+```
+ * **vakei/2009011500** which is a dir holding the run 5d hindcast hindcast output files
+Note: From the **out_run_tamipGA6** we can see that the runtime info for this job is:
+```
+                        Resource Usage on 2015-08-14 13:11:56.101480:
+        JobId:  1886830.r-man2  
+        Project: dp9 
+        Exit Status: 0 (Linux Signal 0)
+        Service Units: 21.76
+        NCPUs Requested: 256                            NCPUs Used: 256
+                                                        CPU Time Used: 01:14:55
+        Memory Requested: 512000mb                      Memory Used: 4242mb
+                                                        Vmem Used: 12675mb
+        Walltime requested: 00:06:40                    Walltime Used: 00:05:06
+        jobfs request: 2048mb                           jobfs used: 8mb
+```
+and we can see that for 1 T-AMIP date the automatic run job MUST run in the normal queue, uses 256 processors and takes ~6min to run.
 
 ----
 [Back to ACCESS Model Experiment Library](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessModelExperimentLibrary#)
