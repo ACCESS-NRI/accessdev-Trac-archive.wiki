@@ -237,6 +237,16 @@ qsub run_tamipGA6cable_run
 
 Uses scripts/datasets/dirs: 
 
+The *run_tamipGA6cable_run* script is a umui runjob script based on umui job **vakei** which automatically submits a run job for any selected T-AMIP dates. Here we do it for one date 2009011500 and what it does is:
+* soft links are made to point to appropriate SST/SICE and the new reconfig file just created: **GA6N96cablesst**, **GA6N96cableice** and **GA6N96cableIC**, respectively. Note that the SST/SICE files are the same as used for the GA6 JULES T-AMIP experiment.
+* files in the dir *standard_run* are edited eg
+ * SCRIPT: to refer to the correct T-AMIP date
+ * CNTLGEN: is adjusted to use STEPS_PER_PERIODim=72
+ * SHARED: to change the solar constant for the T-AMIP period
+ * STASHC: to provide different outputs
+* *cable_start.ksh_std* has the date changed and saved as cable_start.ksh
+* *umuisubmit_run_std* is edited to use the correct single date and wdir and saved as umuisubmit_run_{date} which is what is actually submitted via ./umuisubmit_run_{date}
+* the **qsub run_tamipGA6cable_run** command results in our case in the wdir outputs:
 
 
 
