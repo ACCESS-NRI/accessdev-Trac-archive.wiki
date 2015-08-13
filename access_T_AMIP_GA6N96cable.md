@@ -29,7 +29,7 @@ Here we login, move to a work directory, get required scripts and datasets to co
 These scripts/datasets and directories are listed below and discussed in later sections
 ```
 c0um_copy_field.py           control_a13lsmTOga6lsm.ksh  run_tamipGA6cable_recon  test.astart_orig     umuisubmit_rcf_std
-cable_start.ksh              convEXTRAP_ga6.tcl          run_tamipGA6cable_run    testa0_land_only.nc  umuisubmit_run_std
+cable_start.ksh_std          convEXTRAP_ga6.tcl          run_tamipGA6cable_run    testa0_land_only.nc  umuisubmit_run_std
 change_calendar365.py        convert_ga6n96cDUMPtonc     standard_recon           ts_new00.nc
 cmulti_control_ga6           endgame_nx192ny144.grid     standard_run             um_fileheaders.py
 cmulti_um_copy_field_ga6.py  gchange_dump_date.py        surfFRACvaked.nc         umfile.py
