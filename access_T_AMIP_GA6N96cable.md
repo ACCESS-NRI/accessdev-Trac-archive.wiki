@@ -185,9 +185,28 @@ The *run_tamipGA6cable_recon* script is a umui runjob script based on umui job *
  * SHARED: to change the solar constant for the T-AMIP period
  * STASHC: to provide different outputs
 * *umuisubmit_rcf_std* is edited to use the correct single date and wdir and saved as umuisubmit_rcf_{date} which is what is actually submitted via ./umuisubmit_rcf_{date}
-* the **qsub run_tamipGA6cable_recon** results in the wdir outputs:
+* the **qsub run_tamipGA6cable_recon** command results in our case in the wdir outputs:
+ * **adum0era**, **umuisubmit_rcf_2009011500**, and **ga6n96tamipCABLE2009-01-15-h00_preRECON** files discussed above and which can be deleted
+ * soft links **GA6N96cablesst**, **GA6N96cableice**, and **GA6N96cable_preRECON** also discussed above and can be deleted
+ * **out_recon_tamipGA6cable** which is the std output file. Here we can find information such as which ancillary files we use eg:
+```
+grep 'IO: Open' out_recon_tamipGA6cable |grep anc|sort | uniq -c
+      3 IO: Open: /projects/access/data/ancil/access_cm2_N96/cable_vegfrac_1850.anc on unit  12                              
+      3 IO: Open: /projects/access/data/ancil/access_cm2_N96/qrclim.rivstor on unit  12                              
+      3 IO: Open: /projects/access/data/ancil/access_cm2_N96/qrclim.sulpvolc85 on unit  12                              
+      3 IO: Open: /projects/access/data/ancil/access_cm2_N96/qrparm.hydtopmn on unit  12                              
+      3 IO: Open: /projects/access/data/ancil/access_cm2_N96/qrparm.hydtopsd on unit  12                              
+      4 IO: Open: /projects/access/data/ancil/access_cm2_N96/qrparm.landfrac on unit  12                              
+      4 IO: Open: /projects/access/data/ancil/access_cm2_N96/qrparm.mask on unit  12                              
+      5 IO: Open: /projects/access/data/ancil/access_cm2_N96/qrparm.orog on unit  12                              
+      3 IO: Open: /projects/access/data/ancil/access_cm2_N96/qrparm.rivseq on unit  12                              
+      6 IO: Open: /projects/access/data/ancil/access_cm2_N96/qrparm.soil on unit  12                              
+      3 IO: Open: /projects/access/data/ancil/access_cm2_N96/qrparm.soil.dust on unit  12           
+```
 
- *
+ * **vakef/2009011500** which is a dir holding the reconfiguration run files
+ * **IC/ga6N96Ctamip2009-01-15-h00** which is the ACCESS GA6 N96L85(CABLE) T-AMIP ic dump, which is a copy of '''vakef/2009011500/vakef.astart
+'''
  
 #### 4: Create ACCESS GA6 N96L85(CABLE) T-AMIP 5day hindcasts using these ic dump files
 ```
