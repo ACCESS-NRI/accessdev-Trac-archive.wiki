@@ -203,11 +203,25 @@ grep 'IO: Open' out_recon_tamipGA6cable |grep anc|sort | uniq -c
       6 IO: Open: /projects/access/data/ancil/access_cm2_N96/qrparm.soil on unit  12                              
       3 IO: Open: /projects/access/data/ancil/access_cm2_N96/qrparm.soil.dust on unit  12           
 ```
-
  * **vakef/2009011500** which is a dir holding the reconfiguration run files
  * **IC/ga6N96Ctamip2009-01-15-h00** which is the ACCESS GA6 N96L85(CABLE) T-AMIP ic dump, which is a copy of '''vakef/2009011500/vakef.astart
-'''
- 
+''' and will be used for the following T-AMIP run job
+Note: From the **out_recon_tamipGA6cable** we can see that the runtime info for this job is:
+```
+                        Resource Usage on 2015-08-14 10:51:21.646754:
+        JobId:  1885540.r-man2  
+        Project: dp9 
+        Exit Status: 0 (Linux Signal 0)
+        Service Units: 0.02
+        NCPUs Requested: 1                              NCPUs Used: 1
+                                                        CPU Time Used: 00:01:02
+        Memory Requested: 2000mb                        Memory Used: 115mb
+                                                        Vmem Used: 2255mb
+        Walltime requested: 00:05:00                    Walltime Used: 00:01:18
+        jobfs request: 100mb                            jobfs used: 1mb
+```
+and we can see that for 1 T-AMIP date the automatic reconfiguration job can run in the express queue, uses 1 processor and takes ~1.5min to run.
+
 #### 4: Create ACCESS GA6 N96L85(CABLE) T-AMIP 5day hindcasts using these ic dump files
 ```
 cd /short/dp9/glr548/CABLEtest
