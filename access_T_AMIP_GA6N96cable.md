@@ -292,7 +292,38 @@ Note: From the **out_run_tamipGA6** we can see that the runtime info for this jo
 and we can see that for 1 T-AMIP date the automatic run job MUST run in the normal queue, uses 256 processors and takes ~6min to run.
 
 #### 5: Example outputs from ACCESS GA6 N96L85(CABLE) T-AMIP 5day hindcasts using these ic dump files
-Example outputs from the above procedure have been placed in */projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts* directories  *example_lsm* *example_recon* and *example_run*.
+Example outputs from the above procedure have been placed in */projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts* directories  *example_lsm* *example_recon* and *example_run*. These contain the files:
+```
+example_lsm:
+total 751708
+drwxr-s---+ 2 glr548 access      4096 Aug 14 13:39 cableDUMPtoNC
+-rw-r-----+ 1 glr548 access 769739908 Aug 14 13:39 ts_new00.nc
+lrwxrwxrwx  1 glr548 access        49 Aug 14 13:39 tsinp.nc -> /short/dp9/glr548/CABLEtest/cableDUMPtoNC/ts_A.nc
+
+example_recon:
+total 2805328
+lrwxrwxrwx  1 glr548 access         67 Aug 14 13:39 GA6N96cable_preRECON -> /short/dp9/glr548/CABLEtest/ga6n96tamipCABLE2009-01-15-h00_preRECON
+lrwxrwxrwx  1 glr548 access         71 Aug 14 13:39 GA6N96cableice -> /projects/access/AMEL/TransposeAMIPII/ga6/sstice/iceN96_20090101nd59ga6
+lrwxrwxrwx  1 glr548 access         71 Aug 14 13:39 GA6N96cablesst -> /projects/access/AMEL/TransposeAMIPII/ga6/sstice/sstN96_20090101nd59ga6
+drwxr-s---+ 2 glr548 access       4096 Aug 14 13:39 IC
+-rw-------+ 1 glr548 access 1099227136 Aug 14 13:39 adum0era
+-rw-------+ 1 glr548 access 2683064320 Aug 14 13:39 ga6n96tamipCABLE2009-01-15-h00_preRECON
+-rw-r-----+ 1 glr548 access    4675085 Aug 14 13:39 out_recon_tamipGA6cable
+-rwx--x---+ 1 glr548 access      10409 Aug 14 13:39 umuisubmit_rcf_2009011500
+drwx--S---+ 3 glr548 access       4096 Aug 14 13:39 vakef
+
+example_run:
+total 24688
+lrwxrwxrwx  1 glr548 access       57 Aug 14 13:39 GA6N96cableIC -> /short/dp9/glr548/CABLEtest/IC/ga6N96Ctamip2009-01-15-h00
+-rw-------+ 1 glr548 access     2131 Aug 14 13:39 cable_start.ksh
+-rw-r-----+ 1 glr548 access 25255646 Aug 14 13:39 out_run_tamipGA6
+-rwx--x---+ 1 glr548 access    10583 Aug 14 13:39 umuisubmit_run_2009011500
+drwx--S---+ 3 glr548 access     4096 Aug 14 13:39 vakei
+```
+Typical hindcast plots can be seen via eg:
+[{
+xconv /projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts/example_run/vakei/2009011500/vakema.pj20090806
+plots pp files in the example_run/vakei dir we can plot
 
 ----
 [Back to ACCESS Model Experiment Library](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessModelExperimentLibrary#)
