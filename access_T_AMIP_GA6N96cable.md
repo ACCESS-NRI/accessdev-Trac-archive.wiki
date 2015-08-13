@@ -7,7 +7,9 @@
 
 The CABLE version of GA6 N96L85 T-AMIP employs the same setup procedures and many input data files (ancillaries, ERA-Interim,...) as the JULES version so please see [GA6 N96L85(JULES) Transpose-AMIP II procedure](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/T-AMIP_GA6#) for details.
 
-Here we will show the extra steps required to setup the CABLE version of ACCESS GA6 N96L85 T-AMIP given that we already have the files needed for the JULES version. If you just want to run the T-AMIP experiment, then you just need to do the last step (3).
+Here we will show the extra steps required to setup the CABLE version of ACCESS GA6 N96L85 T-AMIP given that we already have the files needed for the JULES version. The main difference with the CABLE setup is that we need to create an appropriate CABLE land surface scheme (lsm) climatology, and this is done below.
+
+If you just want to run the T-AMIP experiment, then you only need to do the last step as the earlier steps have been done and the relevant outputs saved.
 
 #### 0: Get the necessary scripts and datasets on raijin
 ```
@@ -17,7 +19,12 @@ cd /short/dp9/glr548/CABLEtest
 scp -r /projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts/* .
 ```
 
-Here we login, move to a work directory, get required scripts and datasets to completely setup ACCESS GA6 N96L85(CABLE) T-AMIP (note we use dp9/glr548/CABLEtest as the example project/user/dir)
+Here we login, move to a work directory, get required scripts and datasets to completely setup ACCESS GA6 N96L85(CABLE) T-AMIP (note we use dp9/glr548/CABLEtest as the example project/user/dir). Useful modules to load at this time are:
+```
+  module use ~access/modules
+  module load ncl nco cdo netcdf ncview
+  module load python/2.7.3 pythonlib/netCDF4 pythonlib/ScientificPython
+```
 
 These scripts/datasets and directories are listed below and discussed in later sections
 ```
@@ -28,14 +35,7 @@ cmulti_control_ga6           endgame_nx192ny144.grid     standard_run           
 cmulti_um_copy_field_ga6.py  gchange_dump_date.py        surfFRACvaked.nc         umfile.py
 ```
 
-*next
- *next1
-  *next2 
-```
-cd /short/dp9/glr548/CABLEtest
-```
-
-#### 1: Create a A13 climatology of cable lsm fields from ACCESS 1.3 N96L38 AMIP dump files = ts_A.nc
+#### 1: Create a ACCESS 1.3 N96L38 (A13) climatology of CABLE lsm fields from A13 AMIP dump files = ts_A.nc
 ```
 cd /short/dp9/glr548/CABLEtest
 emacs control_a13lsmTOga6lsm.ksh&
@@ -121,7 +121,7 @@ The A13 CABLE lsm climatology ts_A.nc created in step 1 is on the new physics gr
 * all missing and fill values are then defined appropriately for later insertion of these fields into a dummy dump file
 * the individual field files are then merged into a single ACCESS GA6 N96L85(CABLE) lsm climatology **ts_new00.nc**
 
-#### 3: Run an auto reconfiguration script to create ACCESS GA6 N96L85(CABLE) T-AMIP ic dumps using this climatology ts_new00.nc
+#### 3: Create ACCESS GA6 N96L85(CABLE) T-AMIP ic dumps using this ts_new00.nc climatology
 ```
 cd /short/dp9/glr548/CABLEtest
 mkdir /short/dp9/glr548/CABLEtest/IC
@@ -137,7 +137,7 @@ qsub run_tamipGA6cable_recon
 
 Uses scripts/datasets/dirs: *run_tamipGA6cable_recon*, *test.astart_orig*, *c0um_copy_field.py*, *cmulti_control_ga6.csh*, *cmulti_um_copy_field_ga6.py*, *change_calendar365.py*, *gchange_dump_date.py*, *umuisubmit_rcf_std*, ***standard_recon***, *umfile.py*, *um_fileheaders.py*, *cable_start.ksh* and GA6(JULES) T-AMIP ic dump files */projects/access/AMEL/TransposeAMIPII/ga6/ic/ga6tamip**
 
-The *run_tamipGA6cable_recon* script is a umui runjob script based on umui job vakef which automatically submits a reconfiguration job for any selected T-AMIP dates. Here we do it for one date 2009011500 and before it submits the reconfiguration job it does some pre-processing in your work dir, namely:
+The *run_tamipGA6cable_recon* script is a umui runjob script based on umui job **vakef** which automatically submits a reconfiguration job for any selected T-AMIP dates. Here we do it for one date 2009011500 and before it submits the reconfiguration job it does some pre-processing in your work dir before submitting the job ie:
 * copy *test.astart_orig* to adum0, where *test.astart_orig* is a dummy GA6 N96L85(CABLE) dump file
 * copy  */projects/access/AMEL/TransposeAMIPII/ga6/ic/ga6tamip** for your given date to adum0era. This is the GA6 N96L85(JULES) T-AMIP ic I have already created for your chosen date which has the ERA-Interim fields already on the endgame grid
 * *c0um_copy_field.py* is then used to copy from adum0era to adum0 the 13 ERA-Interim fields listed below:
@@ -173,9 +173,24 @@ The *run_tamipGA6cable_recon* script is a umui runjob script based on umui job v
 #   1|    1 |    0 |  267 |LIQUID CLOUD FRACTION IN EACH LAYER |
 #   1|    1 |    0 |  268 |FROZEN CLOUD FRACTION IN EACH LAYER |
 ```
+* *cmulti_control_ga6.csh* calls the python script *cmulti_um_copy_field_ga6.py*, which also uses the scripts *umfile.py* and *um_fileheaders.py* to overwrite the lsm fields in adumo with those in the CABLE climatology *ts_new00.nc* we created in step 1 (a copy of which is also in the scripts dir listed in Step 0).
+ * Note: In creating the CABLE lsm climatology for the GA6 setup from the A13 outputs we found that A13 did not have any grid points in Tile 10 while GA6 does, as it uses a different land-sea mask. To overcome this  *cmulti_um_copy_field_ga6.py* has hardwired dummy lsm values which it uses for Tile 10. We intend toovercome this problem at a later date when we have a GA6 N96L85(CABLE) AMIP run which we can get dump files from to create a new CABLE lsm climatology.
 
-#### 4: Run an auto runjob script to create ACCESS GA6 N96L85(CABLE) T-AMIP 5day hindcasts using these dump files
+ 
+#### 4: Create ACCESS GA6 N96L85(CABLE) T-AMIP 5day hindcasts using these ic dump files
+```
+cd /short/dp9/glr548/CABLEtest
+emacs run_tamipGA6cable_run&
+  #set job output to go to your work dir
+   #PBS -o /short/dp9/glr548/CABLEtest/out_run_tamipGA6
+  #set a T-AMIP date
+   for idate in 2009011500; do
+  #point preDIR to the work dir you are using and where the scripts are
+   preDIR=/short/dp9/glr548/CABLEtest
+qsub run_tamipGA6cable_run
+```
 
+Uses scripts/datasets/dirs: 
 
 
 
