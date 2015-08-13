@@ -235,8 +235,8 @@ emacs run_tamipGA6cable_run&
 qsub run_tamipGA6cable_run
 ```
 
-Uses scripts/datasets/dirs: 
-
+Uses scripts/datasets/dirs: *run_tamipGA6cable_run*, *umuisubmit_run_std*, *cable_start.ksh_std, and *standard_run''
+''
 The *run_tamipGA6cable_run* script is a umui runjob script based on umui job **vakei** which automatically submits a run job for any selected T-AMIP dates. Here we do it for one date 2009011500 and what it does is:
 * soft links are made to point to appropriate SST/SICE and the new reconfig file just created: **GA6N96cablesst**, **GA6N96cableice** and **GA6N96cableIC**, respectively. Note that the SST/SICE files are the same as used for the GA6 JULES T-AMIP experiment.
 * files in the dir *standard_run* are edited eg
