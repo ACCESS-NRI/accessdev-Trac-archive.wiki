@@ -179,9 +179,14 @@ The *run_tamipGA6cable_recon* script is a umui runjob script based on umui job *
 * *change_calendar365.py* changes the adum0 calendar from 360d to Gregorian
 * *gchange_dump_date.py* changes the adum0 date to the correct T-AMIP date
 * adum0 is then renamed as ga6n96tamipCABLE{date}_preRECON, and this file is fed into the reconfiguration job
-* soft links are made to point to appropriate SST/SICE and the new reconfig file just created: **GA6N96cablesst**, **GA6N96cableice** and **GA6N96cable_preRECON**. Note that the SST/SICE files are the same as used for the GA6 JULES T-AMIP experiment.
-* *umuisubmit_rcf_std* is copied to 
-* qsub *run_tamipGA6cable_recon* results in the wdir outputs:
+* soft links are made to point to appropriate SST/SICE and the new reconfig file just created: **GA6N96cablesst**, **GA6N96cableice** and **GA6N96cable_preRECON**, respectively. Note that the SST/SICE files are the same as used for the GA6 JULES T-AMIP experiment.
+* files in the dir *standard_recon* are edited eg
+ * SCRIPT: to refer to the correct T-AMIP date
+ * SHARED: to change the solar constant for the T-AMIP period
+ * STASHC: to provide different outputs
+* *umuisubmit_rcf_std* is edited to use the correct single date and wdir and saved as umuisubmit_rcf_{date} which is what is actually submitted via ./umuisubmit_rcf_{date}
+* the **qsub run_tamipGA6cable_recon** results in the wdir outputs:
+
  *
  
 #### 4: Create ACCESS GA6 N96L85(CABLE) T-AMIP 5day hindcasts using these ic dump files
