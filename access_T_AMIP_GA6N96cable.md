@@ -17,7 +17,12 @@ ssh -X glr548@raijin.nci.org.au
 wdir=/short/dp9/glr548/CABLEtest
 mkdir ${wdir}
 cd ${wdir}
-scp -r /projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts/* .
+#get the lsm creation scripts/datasets
+ cp /projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts/step1_and2_lsm/* .
+#get the reconfiguration scripts/datasets and directories
+ cp /projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts/step3_recon/* .
+#get the run scripts/datasets and directories
+ cp /projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts/step4_run/* .
 ```
 
 Here we login, move to a work directory, get required scripts and datasets to completely setup ACCESS GA6 N96L85(CABLE) T-AMIP (note we use dp9/glr548 as the example project/user and the work dir is wdir=/short/dp9/glr548/CABLEtest). Useful modules to load at this time are:
@@ -29,11 +34,19 @@ Here we login, move to a work directory, get required scripts and datasets to co
 
 These scripts/datasets and directories are listed below and discussed in later sections
 ```
-c0um_copy_field.py           control_a13lsmTOga6lsm.ksh  run_tamipGA6cable_recon  test.astart_orig     umuisubmit_rcf_std
-cable_start.ksh_std          convEXTRAP_ga6.tcl          run_tamipGA6cable_run    testa0_land_only.nc  umuisubmit_run_std
-change_calendar365.py        convert_ga6n96cDUMPtonc     standard_recon           ts_new00.nc
-cmulti_control_ga6           endgame_nx192ny144.grid     standard_run             um_fileheaders.py
-cmulti_um_copy_field_ga6.py  gchange_dump_date.py        surfFRACvaked.nc         umfile.py
+step1_and2_lsm:
+cmulti_control_ga6.csh       cmulti_um_copy_field_ga6.py_orig  convEXTRAP_ga6.tcl       surfFRACvaked.nc
+cmulti_control_ga6_orig      control_a13lsmTOga6lsm.ksh        convert_ga6n96cDUMPtonc  testa0_land_only.nc
+cmulti_um_copy_field_ga6.py  control_ga6n96cDUMPtonc           endgame_nx192ny144.grid
+
+step3_recon:
+c0um_copy_field.py     run_tamipGA6cable_recon       test.astart_orig    umfile.py           umuisubmit_rcf_std_orig
+change_calendar365.py  run_tamipGA6cable_recon_orig  um_fileheaders.py   umfile.pyc
+gchange_dump_date.py   standard_recon                um_fileheaders.pyc  umuisubmit_rcf_std
+
+step4_run:
+cable_start.ksh_std       run_tamipGA6cable_run       standard_run        umuisubmit_run_std_orig
+cable_start.ksh_std_orig  run_tamipGA6cable_run_orig  umuisubmit_run_std
 ```
 
 #### 1: Create a ACCESS 1.3 N96L38 (A13) climatology of CABLE lsm fields from A13 AMIP dump files = ts_A.nc
@@ -279,7 +292,7 @@ Note: From the **out_run_tamipGA6** we can see that the runtime info for this jo
 and we can see that for 1 T-AMIP date the automatic run job MUST run in the normal queue, uses 256 processors and takes ~6min to run.
 
 #### 5: Example outputs from ACCESS GA6 N96L85(CABLE) T-AMIP 5day hindcasts using these ic dump files
-Example outputs from the above procedure have been placed in */projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts* directories  *example_recon* and *example_run*.
+Example outputs from the above procedure have been placed in */projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts* directories  *example_lsm* *example_recon* and *example_run*.
 
 ----
 [Back to ACCESS Model Experiment Library](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessModelExperimentLibrary#)
