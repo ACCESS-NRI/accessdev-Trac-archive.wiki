@@ -244,7 +244,7 @@ The *run_tamipGA6cable_run* script is a umui runjob script based on umui job **v
  * CNTLGEN: is adjusted to use STEPS_PER_PERIODim=72
  * SHARED: to change the solar constant for the T-AMIP period
  * STASHC: to provide different outputs
-* *cable_start.ksh_std* has the date changed and saved as cable_start.ksh
+* *cable_start.ksh_std* has the date and wdir changed and saved as cable_start.ksh
 * *umuisubmit_run_std* is edited to use the correct single date and wdir and saved as umuisubmit_run_{date} which is what is actually submitted via ./umuisubmit_run_{date}
 * the **qsub run_tamipGA6cable_run** command results in our case in the wdir outputs:
 
