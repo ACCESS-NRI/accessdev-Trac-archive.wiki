@@ -7,11 +7,21 @@
 
 The CABLE version of GA6 N96L85 T-AMIP employs the same setup procedures and many input data files (ancillaries, ERA-Interim,...) as the JULES version so please see [GA6 N96L85(JULES) Transpose-AMIP II procedure](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/T-AMIP_GA6#) for details.
 
-Here we will show the extra steps required to setup the CABLE version of ACCESS GA6 N96L85 T-AMIP given that we already have the files needed for the JULES version. The main difference with the CABLE setup is that we need to create an appropriate CABLE land surface scheme (lsm) climatology. 
-
 **If you just want to run the T-AMIP experiment, then you only need to do step 4**
 
-as the earlier steps used to create the ic dump files have already been done and the relevant outputs, scripts and datasets saved to */projects/access/AMEL/TransposeAMIPII/ga6cable/ic*.
+as the earlier steps used to create the ic dump files have already been done and the relevant outputs, scripts and datasets saved to */projects/access/AMEL/TransposeAMIPII/ga6cable/ic*
+
+Here we will show the extra steps required to setup the CABLE version of ACCESS GA6 N96L85 T-AMIP given that we already have the files needed for the JULES version. The main difference with the CABLE setup is that we need to create an appropriate CABLE land surface scheme (lsm) climatology. The steps are:
+* 0: Obtain the scripts, datasets and directories for the procedure
+* 1: Convert required CABLE fields in AMIP dump files to netcdf
+* 2: Create a CABLE lsm climatology from these netcdf files
+* 3: Use this climatology to create ACCESS GA6 N96L85(CABLE) Transpose-AMIP II ic dump files
+* 4: Use these ic dump files to run 5 day forecasts (hindcasts) for the T-AMIP period
+* 5: Example outputs from the above steps
+* 6: Further documentation
+
+----
+----
 
 #### 0: Get the necessary scripts and datasets on raijin
 ```
@@ -50,6 +60,8 @@ step4_run:
 cable_start.ksh_std       run_tamipGA6cable_run       standard_run        umuisubmit_run_std_orig
 cable_start.ksh_std_orig  run_tamipGA6cable_run_orig  umuisubmit_run_std
 ```
+
+----
 
 #### 1: Create a ACCESS 1.3 N96L38 (A13) climatology of CABLE lsm fields from A13 AMIP dump files = ts_A.nc
 ```
@@ -114,6 +126,8 @@ The ksh script *control_a13lsmTOga6lsm.ksh* uses the convsh script *convert_ga6n
 ```
 The script produces, in the odir, monthly netcdf files vafvaa.da*.nc, monthly means of these in A*.nc, and then a climatology of the monthly means **ts_A.nc**. The va* and A* files take up a bit of room, so are auto deleted in the script after the climatology is created.
 
+----
+
 #### 2: Create a GA6 lsm climatology from the A13 CABLE lsm climatology ts_A.nc formed in Step 1 = ts_new00.nc
 ```
 cd ${wdir}
@@ -136,6 +150,8 @@ The A13 CABLE lsm climatology ts_A.nc created in step 1 is on the new physics gr
  * the temp_26 [FLAG FOR 3 LEVEL SNOW SCHEME (TILED)] has extra special treatment as it has integer values
 * all missing and fill values are then defined appropriately for later insertion of these fields into a dummy dump file
 * the individual field files are then merged into a single ACCESS GA6 N96L85(CABLE) lsm climatology **ts_new00.nc**
+
+----
 
 #### 3: Create ACCESS GA6 N96L85(CABLE) T-AMIP ic dumps using this ts_new00.nc climatology
 ```
@@ -237,6 +253,8 @@ Note: From the **out_recon_tamipGA6cable** we can see that the runtime info for 
 ```
 and we can see that for 1 T-AMIP date the automatic reconfiguration job can run in the express queue, uses 1 processor and takes ~1.5min to run.
 
+----
+
 #### 4: Create ACCESS GA6 N96L85(CABLE) T-AMIP 5day hindcasts using these ic dump files
 ```
 cd /short/dp9/glr548/CABLEtest
@@ -293,6 +311,8 @@ Note: From the **out_run_tamipGA6** we can see that the runtime info for this jo
 ```
 and we can see that for 1 T-AMIP date the automatic run job MUST run in the normal queue, uses 256 processors and takes ~6min to run.
 
+----
+
 #### 5: Example outputs from ACCESS GA6 N96L85(CABLE) T-AMIP 5day hindcasts using these ic dump files
 Example outputs from the above procedure have been placed in */projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts* directories  *example_lsm* *example_recon* and *example_run*. These contain the files:
 ```
@@ -329,7 +349,11 @@ xconv /projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts/example_run/vake
 and we can create plots of the 5d fcast Boundary Layer Height and 1.5m Temperature fields and these are displayed below
 ![tamip_ga6n96cable_bld.png](/access/T-AMIP_GA6N96cable/tamip_ga6n96cable_bld.png)  ![tamip_ga6n96cable_t1p5m.png](/access/T-AMIP_GA6N96cable/tamip_ga6n96cable_t1p5m.png)
 
-Documentation: Further documentation on ACCESS T-AMIP experiments can be found in */projects/access/AMEL/TransposeAMIPII/docs* as:
+----
+
+#### 6: Transpose-AMIP documentation
+
+Further documentation on ACCESS T-AMIP experiments can be found in */projects/access/AMEL/TransposeAMIPII/docs* as:
 
 * **ACCESS Transpose-AMIP: Experimental Procedure and Preliminary Results**, Greg Roff (accepted CAWCR Res.Let., Oct 2014) describes in more detail the Transpose-AMIP II experimental design and its application to the ACCESS 1.3 model as well as a companion README file (tamip_access1.3_README.pdf and tamip_access1.3_README.pdf, respectively)
 * **GA6 Transpose-AMIP: Procedure and preliminary comparison with ACCESS 1.3**, Greg Roff (accepted CAWCR Res.Let., Feb 2015) and its corresponding README file which descibe the GA6N96L85(JULES) T-AMIP setup in more detail (tamip_GA6N96L85_CAWCRresLet.pdf and tamip_GA6N96L85_README.pdf, respectively)
