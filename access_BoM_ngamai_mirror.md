@@ -8,7 +8,7 @@ The following repositories are mirrored at BoM (url of NCI original and BoM mirr
 Most also have associated trac project on ngamai. 
 
  * UM
-   *  NCI url: https://access-svn.nci.org.au/svn/um              
+   *  NCI url: https://access-svn.nci.org.au/svn/um             
 
    *  BoM Mirror      !svn://ngamai04/access/svnrep/um          
 
@@ -81,24 +81,30 @@ Documentation on how the mirror repositories were set up are documented within t
 
 
 
-# Quick Update on UKMO Shared Repository Mirror
+## TO DO (WORK IN PROGRESS)
+  * nwp
+  * utils
+  * UM_Admin
+  * GCOM
+  * cap
+  * odb
+
+
+
+
+
+# UKMO Shared Repository Mirror on ngamai
  * [ Fri 15/5/2015]
 ```
 
-From: Asri Sulaiman <A.Sulaiman@bom.gov.au>
-Date: Wednesday, 8 April 2015 4:58 pm
-To: "um_tuning-bounces@lists.hpsc.csiro.au" <um_tuning-bounces@lists.hpsc.csiro.au>
-Subject: Shared repositories mirror on ngamai
+The following UKMO shared repositories are available using "svn:" protocol from ngamai04
 
-
-Hi All,
-
-I have set up the following read-only mirror of UK Metoffice shared repositories on ngamai:
    um      :    svn://ngamai04/access/svnrep/umx
    jules   :    svn://ngamai04/access/svnrep/julesx
    gcom    :    svn://ngamai04/access/svnrep/gcomx
    roses-u :    svn://ngamai04/access/svnrep/roses-ux
-As per usual, availability is from within BoM network only.
+
+Availability is from within BoM network only.
 
 Synchronisation is set for every 10 minutes with master repositories:
    https://code.metoffice.gov.uk/svn/um
@@ -107,10 +113,22 @@ Synchronisation is set for every 10 minutes with master repositories:
    https://code.metoffice.gov.uk/svn/roses-u
 
 ```
-* I will update this documentation at a later date
-  * in the meantime there are a few more mirroring job in the todo list
 
 
+
+
+
+# UKMO Shared repositories mirror on raijin
+
+ * Since mirror of UKMO share repository at NCI is made available on accessdev only, rsync is made of ngamai mirror to raijin:~access/bom where it is available to users in "access" group.
+
+
+
+ * The following repositories are available through svn "file://" protocol.
+  * umx file:///projects/access/bom/umx
+  * julesx file:///projects/access/bom/julesx
+  * gcomx file:///projects/access/bom/gcomx
+  * roses-ux file:///projects/access/bom/roses-ux
 
 
 
