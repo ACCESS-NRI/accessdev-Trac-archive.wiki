@@ -9,7 +9,9 @@ The CABLE version of GA6 N96L85 T-AMIP employs the same setup procedures and man
 
 Here we will show the extra steps required to setup the CABLE version of ACCESS GA6 N96L85 T-AMIP given that we already have the files needed for the JULES version. The main difference with the CABLE setup is that we need to create an appropriate CABLE land surface scheme (lsm) climatology. 
 
-**If you just want to run the T-AMIP experiment, then you only need to do step 4** as the earlier steps used to create the ic dump files have already been done and the relevant outputs saved to */projects/access/AMEL/TransposeAMIPII/ga6cable/ic*.
+**If you just want to run the T-AMIP experiment, then you only need to do step 4**
+
+as the earlier steps used to create the ic dump files have already been done and the relevant outputs, scripts and datasets saved to */projects/access/AMEL/TransposeAMIPII/ga6cable/ic*.
 
 #### 0: Get the necessary scripts and datasets on raijin
 ```
