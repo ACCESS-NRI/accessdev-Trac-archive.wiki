@@ -16,7 +16,7 @@ Here we will show the extra steps required to setup the CABLE version of ACCESS 
 * 1: Convert required CABLE fields in AMIP dump files to netcdf
 * 2: Create a CABLE lsm climatology from these netcdf files
 * 3: Use this climatology to create ACCESS GA6 N96L85(CABLE) Transpose-AMIP II ic dump files
-* **4: Use these ic dump files to run ACCESS GA6 N96L85(CABLE) Transpose-AMIP II 5 day forecasts (hindcasts) for the T-AMIP period**
+* **4: Run ACCESS GA6 N96L85(CABLE) Transpose-AMIP II 5 day forecasts (hindcasts) for the T-AMIP period using these ic dump files**
 * 5: Example outputs from the above steps
 * 6: Further documentation
 
