@@ -329,6 +329,12 @@ xconv /projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts/example_run/vake
 and we can create plots of the 5d fcast Boundary Layer Height and 1.5m Temperature fields and these are displayed below
 ![tamip_ga6n96cable_bld.png](/access/T-AMIP_GA6N96cable/tamip_ga6n96cable_bld.png)  ![tamip_ga6n96cable_t1p5m.png](/access/T-AMIP_GA6N96cable/tamip_ga6n96cable_t1p5m.png)
 
+Documentation: Further documentation on ACCESS T-AMIP experiments can be found in */projects/access/AMEL/TransposeAMIPII/docs* as:
+
+* **ACCESS Transpose-AMIP: Experimental Procedure and Preliminary Results**, Greg Roff (accepted CAWCR Res.Let., Oct 2014) describes in more detail the Transpose-AMIP II experimental design and its application to the ACCESS 1.3 model as well as a companion README file (tamip_access1.3_README.pdf and tamip_access1.3_README.pdf, respectively)
+* **GA6 Transpose-AMIP: Procedure and preliminary comparison with ACCESS 1.3**, Greg Roff (accepted CAWCR Res.Let., Feb 2015) and its corresponding README file which descibe the GA6N96L85(JULES) T-AMIP setup in more detail (tamip_GA6N96L85_CAWCRresLet.pdf and tamip_GA6N96L85_README.pdf, respectively)
+* **A Transpose-AMIP comparison of Land Surface Models MOSES, JULES and CABLE**, Greg Roff and Huqiang Zhang, CAWCR Technical Report (in preparation, 2015)
+
 ----
 [Back to ACCESS Model Experiment Library](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessModelExperimentLibrary#)
 
