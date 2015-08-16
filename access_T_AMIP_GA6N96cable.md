@@ -323,8 +323,9 @@ drwx--S---+ 3 glr548 access     4096 Aug 14 13:39 vakei
 Typical hindcast plots can be seen via eg:
 ```
 xconv /projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts/example_run/vakei/2009011500/vakema.pj20090806
-plots pp files in the example_run/vakei dir we can plot
 ```
+and we can create plots of the 5d fcast Boundary Layer Height and 1.5m Temperature fields and these are displayed below
+![tamip_ga6n96cable_bld.png](/access/T-AMIP_GA6N96cable/tamip_ga6n96cable_bld.png)  ![tamip_ga6n96cable_t1p5m.png](/access/T-AMIP_GA6N96cable/tamip_ga6n96cable_t1p5m.png)
 
 ----
 [Back to ACCESS Model Experiment Library](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessModelExperimentLibrary#)
