@@ -11,7 +11,11 @@
 
 
 
+
+
 #   AZS TEST PAGE
+
+
 
 
 
@@ -32,8 +36,6 @@
  * [APS2ImplementationProject APS2 Implementation Project Planning and Documentation](http://ngamai.bom.gov.au:8011/APS1/wiki/APS2ImplementationProject) Gary's APS2 Implementation Project Planning and Documentation (ngamai APS1 trac wiki)
 
 -----
------
-
 
 
 # ACCESS GE HandOver Documentation
@@ -46,24 +48,30 @@
 ### Warm start of access_gep
 ```
             
- ngamai>  cd /g/sc/flush/azs/access_gep/rolling_exchange
-       >  scp -pr  axs599@raijin.nci.org.au:/g/data1/rr4/access-ge/GP/2015060100 .
-       >  cd /g/sc/flush/azs/access_gep/rolling_exchange/2015060100
-       >  mv analysis/ic.T+0.ens.2015060100 .
+ ngamai>  export  WD=/g/flush/azs
+       >  export  RRGE=/g/data1/rr4/access-ge
+       >  cd      $WD/access_gep/rolling_exchange
+       >  scp -pr axs599@raijin.nci.org.au:$RRGE/GP/2015060100 .
+       >  cd      $WD/access_gep/rolling_exchange/2015060100
+       >  mv      analysis/ic.T+0.ens.2015060100 .
  
 ```
+
+
 
 ### Starting UM x 24 in access_gep
 ```
- 
- /g/sc/flush/azs/access_gep/rolling_exchange/2015060100/ic.T+0.ens.2015060100
 
- /g/sc/flush/azs/access_gep/rolling_exchange/2015060100/perts/perts.ens01.pp1.2015060100
+  export WD=/g/sc/flush/azs
+ 
+  $WD/access_gep/rolling_exchange/2015060100/ic.T+0.ens.2015060100
+
+  $WD/access_gep/rolling_exchange/2015060100/perts/perts.ens01.pp1.2015060100
  
  
-   cd /g/sc/flush/azs/access_gep
-   cp -p   rolling_exchange/_2015060100/analysis/ic.T+0.ens.2015060100 rolling_exchange/2015060100/
-   cp -pr  rolling_exchange/_2015060100/perts                          rolling_exchange/2015060100/
+  export DRE=g/sc/flush/azs/access_gep/rolling_exchange
+  cp -p  $DRE/_2015060100/analysis/ic.T+0.ens.2015060100 $DRE/2015060100/
+  cp -pr $DRE/_2015060100/perts                          $DRE/2015060100/
    
  
 ```
@@ -82,9 +90,6 @@
 
 
 
-
-
------
 -----
 
 # SVN Mirror repositories
@@ -105,6 +110,7 @@
 
 
 [updated on Thu 16th July 2015]
+
 
 
 ----
@@ -170,7 +176,6 @@ Repository mirrors to be added to current list:
 
 
 
-
 ## azs UKD Links
 
   * UKD page (nci) https://accessdev.nci.org.au/trac/wiki/access/UKD
@@ -209,11 +214,7 @@ Repository mirrors to be added to current list:
 
 
 
-
-
 # .
-
-
 
 # MISC NOTES
 ```
@@ -225,6 +226,7 @@ Repository mirrors to be added to current list:
 
 
 
+
 ## misc jot points
 
 
@@ -233,7 +235,8 @@ Repository mirrors to be added to current list:
 
 ```
 
-
+pxs working practice page:
+    http://ngamai04.bom.gov.au:8011/APS1/wiki/APSCodeDevPractices
 
 
 
@@ -257,6 +260,12 @@ Repository mirrors to be added to current list:
   * [APS2_Handover_Documentation ](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Handover_Documentation)(ngamai)
 
   * [gsd's APS2ImplementationProject](http://ngamai.bom.gov.au:8011/APS1/wiki/APS2ImplementationProject)
+
+
+
+
+
+
 
 
 
