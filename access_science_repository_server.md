@@ -10,7 +10,7 @@ A more detailed description of the shared repository service is available in the
 
 ## Quick links to particular shared repository pages
 
- * [Getting Started ](https://code.metoffice.gov.uk/trac/home/wiki/FAQ) info for new users 
+ * [Getting Started ](https://code.metoffice.gov.uk/trac/home/wiki/FAQ) info for new users (FAQ) 
  * [Working Practices ](https://code.metoffice.gov.uk/trac/um/wiki/working_practices) for code development, trac tickets, code repositories
  * [UM Repository Trac Home ](https://code.metoffice.gov.uk/trac/um)
 
