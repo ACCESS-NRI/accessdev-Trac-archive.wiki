@@ -20,7 +20,8 @@ This is the main landing page for all general users and developers of the Austra
 
  * [Documentation on *accessdev* model control server](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/accessdev#) (incl. SSH, Rose, Cylc, UMUI, SMS, access-svn) 
  * [Documentation on *access-svn* source code repository](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/access-svn#) - um, cable, mom4, oasis, ops, var, etc
- * [ACCESS Wiki page on the Met Office Shared Repository (MOSRS)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/science_repository_server#)
+
+ * [ACCESS Wiki page on the Shared Repository](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/science_repository_server#) Met Office Science Repository Service (MOSRS)
 
 # ACCESS user bulletins
 
