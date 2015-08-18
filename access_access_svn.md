@@ -10,7 +10,7 @@
 
 # Introduction
 
-Access-svn is the primary source code repository for ACCESS related packages.
+Access-svn is the primary local source code repository for pre-2015 versions of ACCESS related packages.  It will continue to be maintained to support existing work, but new development is now being done in the [MOSRS Shared Repository](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/science_repository_server#).
 
 Each repository has:
  * An svn webpage listing each repo for viewing source code   https://access-svn.nci.org.au/svn
