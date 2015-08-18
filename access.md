@@ -20,17 +20,11 @@ This is the main landing page for all general users and developers of the Austra
 
  * [Documentation on *accessdev* model control server](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/accessdev#) (incl. SSH, Rose, Cylc, UMUI, SMS, access-svn) 
  * [Documentation on *access-svn* source code repository](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/access-svn#) - um, cable, mom4, oasis, ops, var, etc
- * Shared Repository
-   * [ACCESS Wiki page on the UM shared repository](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/science_repository_server#)
-   * [Shared Repository Trac Home](https://code.metoffice.gov.uk/trac/home) (login required) 
-    * [Getting Started ](https://code.metoffice.gov.uk/trac/home/wiki/FAQ)
-    * [Working Practice ](https://code.metoffice.gov.uk/trac/um/wiki/working_practices)
-    * [UM Repository Trac Home ](https://code.metoffice.gov.uk/trac/um)
-    
+ * [ACCESS Wiki page on the Met Office Shared Repository (MOSRS)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/science_repository_server#)
 
 # ACCESS user bulletins
 
- * [Index page for ACCESS user information bulletins](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserBulletins#)
+ * [Index page for ACCESS user information bulletins](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserBulletins#) (most recent June 2014)
 
 # BoM
 
@@ -65,7 +59,7 @@ This is the main landing page for all general users and developers of the Austra
 
  * [ Technical Infrastructure Small Utilities Work Package](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/TISU#) 
 
- * [Automated Rose-Stem Tests](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./Jenkins#)
+ * [Automated Rose-Stem Tests (using Jenkins)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./Jenkins#)
 
 # Links
 
