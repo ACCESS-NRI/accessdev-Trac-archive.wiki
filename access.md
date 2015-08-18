@@ -22,7 +22,7 @@ This is the main landing page for all general users and developers of the Austra
 
  * [ACCESS Wiki page on the Shared Repository](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/science_repository_server#) Met Office Science Repository Service (MOSRS) - um, jules, gcom, rosie, etc. (2015 onwards)
 
- * [Documentation on *access-svn* source code repository](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/access-svn#) - um, cable, mom4, oasis, ops, var, etc. (pre-2015 versions only; new work migrating to MOSRS and accessdev platforms)
+ * [Documentation on *access-svn* source code repository](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/access-svn#) - um, cable, mom4, oasis, ops, var, etc. (primarily pre-2015 versions only; new work migrating to MOSRS and accessdev platforms)
 
 # ACCESS user bulletins
 
