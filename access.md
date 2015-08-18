@@ -59,9 +59,9 @@ This is the main landing page for all general users and developers of the Austra
 
  * [IRIS graphics package](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/iris#)
 
- * [Model Evaluation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/ModelEvaluation#)
+ * [Model Evaluation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/ModelEvaluation#) (including Model Evaluation Workshop info)
 
- * [SMOCS](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/SMOCS#)
+ * [Statistical Model Output Collection System](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/SMOCS#) (SMOCS)
 
  * [ Technical Infrastructure Small Utilities Work Package](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/TISU#) 
 
