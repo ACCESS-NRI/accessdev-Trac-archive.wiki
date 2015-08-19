@@ -11,8 +11,37 @@
 ```
 ----
 [[PageOutline]]
+###  Building executables for APS3 
+**WG meeting notes (Aug. 5 2015)** 
+
+WG will start to build executables for APS3. Ilia will provide recommendation for modules to be used. 
+
+** Aug 6 -- Aug 20, 2015 **
+
+* Susan and Xiao & Ilia have built VAR32 executable from shared repo. Changes are to be reviewed by UKMO.
+* Vinod is working on building SURF from a pre-released SURF package (version 31.XX?)
+  * SURF will not be on the shared repo before the end of Sep. 2015.
+* Zhihong and Xiao are looking into building OPS32 exe.
+* Tan and Jin worked on ODB installation.
+
 
 # Documentation relating to APS2 executables
+**Aug 20 2015**
+
+
+* Updated and tested G2 executable to use I/O services (Ilia & Xiao)
+  * Current timing at R & D is ~ 52 minutes for a 10 days  forecast. Results are identical.
+  * The UM repo and build script are updated (under nwp svn), and passed to BNOC
+* Updated R2 UM and build script (Ilia & Xiao)
+  * Remove the reference to Jorge's directory
+* Discovered a problem in frame exe (Wenming, Zhihong, Xiao)
+  * **Action**: Wenming to find out the source differences between APS1 and APS2 from Martin, and rebuild the frame exe.
+* Updated OPS repo and build script for using updated odb module from /apps/odb (Zhihong & Xiao)
+
+**Remaining executables for APS2: GE2 executables are not under this working group's control**.
+
+
+
 ### Requirements
    * ** There is no clear requirement so far **. We sent out a couple of emails in August, again in November. No response so far.
    * **Group discussion outcome:** 
