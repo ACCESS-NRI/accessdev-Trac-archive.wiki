@@ -2,7 +2,7 @@
 
 
 
-# Repositories with mirror on ngamai
+# access-svn repositories with mirrors on ngamai
 
 The following repositories are mirrored at BoM (url of NCI original and BoM mirror given below). 
 Most also have associated trac project on ngamai. 
@@ -81,44 +81,47 @@ Documentation on how the mirror repositories were set up are documented within t
 
 
 
-## TO DO (WORK IN PROGRESS)
+## [20th Aug 2015] Additional ngamai mirrors of repositories at access-svn at NCI
+* The following access-svn repositories are now also mirrored on ngamai similar repositories listed in the section above.
+
+
   * nwp
   * utils
   * UM_Admin
   * GCOM
   * cap
-  * odb
+  * odb        
+
+
+* Existing cron job /access/svnrep/beans/svnsync_au-jules-surf-var.csh updated to sync the 6 additional mirror repositories.
 
 
 
 
-
-# UKMO Shared Repository Mirror on ngamai
+# ngamai mirrors of UKMO Shared Repositories
  * [ Fri 15/5/2015]
-```
 
-The following UKMO shared repositories are available using "svn:" protocol from ngamai04
-
-   um      :    svn://ngamai04/access/svnrep/umx
-   jules   :    svn://ngamai04/access/svnrep/julesx
-   gcom    :    svn://ngamai04/access/svnrep/gcomx
-   roses-u :    svn://ngamai04/access/svnrep/roses-ux
+ * The following UKMO shared repositories are available using "svn:" protocol from ngamai04
+   * ** um      :    !svn://ngamai04/access/svnrep/umx         ** 
+   * ** jules   :    !svn://ngamai04/access/svnrep/julesx      ** 
+   * **  gcom    :    !vn://ngamai04/access/svnrep/gcomx       ** 
+   * **  roses-u :    !svn://ngamai04/access/svnrep/roses-ux   ** 
 
 Availability is from within BoM network only.
 
-Synchronisation is set for every 10 minutes with master repositories:
-   https://code.metoffice.gov.uk/svn/um
-   https://code.metoffice.gov.uk/svn/jules
-   https://code.metoffice.gov.uk/svn/gcom
-   https://code.metoffice.gov.uk/svn/roses-u
-
-```
+ * Synchronisation is set for every 10 minutes with master repositories:
+  * ** !https://code.metoffice.gov.uk/svn/um      ** 
+  * ** !https://code.metoffice.gov.uk/svn/jules   **
+  * ** !https://code.metoffice.gov.uk/svn/gcom    **
+  * ** !https://code.metoffice.gov.uk/svn/roses-u **
 
 
 
 
 
-# UKMO Shared repositories mirror on raijin
+
+
+# raijin mirrors of  UKMO Shared repositories
 
  * Since mirror of UKMO share repository at NCI is made available on accessdev only, rsync is made of ngamai mirror to raijin:~access/bom where it is available to users in "access" group.
 
@@ -131,6 +134,19 @@ Synchronisation is set for every 10 minutes with master repositories:
   * roses-ux file:///projects/access/bom/roses-ux
 
 
+
+
+
+
+# Useful Links
+
+ * Copy of this page on ngamai -> ​http://ngamai04.bom.gov.au:8011/APS1/wiki/RepositoryMirror  (Accessible from BoM network only)
+ * Met Office Science Repository Service MOSRS (Shared Repository) -> https://code.metoffice.gov.uk  ( MOSRS userid & pw required)
+ * access-svn trac projects -> https://access-svn.nci.org.au/trac/ ( Useful for repository & source browsing,  NCI userid & pw required )
+ * access-svn repository list  - > https://access-svn.nci.org.au/svn/ (Not as useful as trac source browser above)
+ * ACCESS wiki documentation page -> https://accessdev.nci.org.au/trac/wiki/access/access-svn
+ * APS2 Build Documentation -> https://accessdev.nci.org.au/trac/wiki/access/APS2_Build_Documentation
+ * APS1 Build Documentation -> https://accessdev.nci.org.au/trac/wiki/access/APS1_Build_Documentation
 
 
 
