@@ -21,7 +21,13 @@
 ----
 
 # NMOC Operational vn7.5 Global Executable on ngamai
+ * **[azs, Thu 20th Aug 2015] Update to APS1 access-g global executable**
+   * Fix to ..src/atmosphere/dynamics_solver/gcr_elliptic_operator-gcrell2a.F90 to avoid potential memory corruption.
+   * Build using mirror repository on ngamai instead of master repository at access-svn at NCI.
+   * Updated script is: ** ~access/APS1/bld_aps1_global_um7.5/bld_aps1_global_um7.5_memfix.ksh ** 
 
+
+ 
  * ***** SIMPLIFIED BUILD USING SCRIPT *****
 
   
