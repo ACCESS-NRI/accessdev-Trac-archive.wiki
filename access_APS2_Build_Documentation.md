@@ -37,7 +37,15 @@ WG will start to build executables for APS3. Ilia will provide recommendation fo
 * Discovered a problem in frame exe (Wenming, Zhihong, Xiao)
   * **Action**: Wenming to find out the source differences between APS1 and APS2 from Martin, and rebuild the frame exe.
 * Updated OPS repo and build script for using updated odb module from /apps/odb (Zhihong & Xiao)
+* Rebuilt APS1-G Um executable for a bug fix (Ashley & Ilia) 
 
+  Fixed code is under https://access-svn.nci.org.au/svn/um/branches/local/vn7.5_aps1_global_memfix 
+
+  executable is /g/sc/data/azs/bld_aps1/lsrc/ummodel/bin/bld_aps1.exe 
+
+  To be tested by BNOC
+
+  
 **Remaining executables for APS2: GE2 executables are not under this working group's control**.
 
 
