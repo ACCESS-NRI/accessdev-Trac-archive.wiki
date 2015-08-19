@@ -46,7 +46,7 @@ WG will start to build executables for APS3. Ilia will provide recommendation fo
   To be tested by BNOC
 
   
-**Remaining executables for APS2: GE2 executables are not under this working group's control**.
+**Remaining executables for APS2: GE2 executables are not currently under this working group's control. They were built within GE WG**.
 
 
 
