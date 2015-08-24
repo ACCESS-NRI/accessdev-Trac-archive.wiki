@@ -1,6 +1,6 @@
 = Access Technical Infrastructure
 
-Date: 2015-08-04
+Date: 2015-09-15
 
 Location: 
 
@@ -18,10 +18,10 @@ Location:
 Tickets with keyword 'TIWG'
 
 === Active last month
-[[TicketQuery(format=table,keywords=~TIWG, modified=2015-07-08..2015-08-04)]]
+[[TicketQuery(format=table,keywords=~TIWG, modified=2015-08-05..2015-09-15)]]
 
 === Open
-[[TicketQuery(format=table,keywords=~TIWG, modified=..2015-07-08, status!=closed)]]
+[[TicketQuery(format=table,keywords=~TIWG, modified=..2015-09-15, status!=closed)]]
 
 == Shared Repository Tickets
 
