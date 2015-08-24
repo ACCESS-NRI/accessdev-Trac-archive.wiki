@@ -114,6 +114,7 @@ The executable is built using ~access/nwpdir/share/APS/scripts/build_scripts/ bu
 Usage: build_c1.5_8.2.ksh <build_dir> 
 
 where build_dir – directory in which the build will be produced.
+This script build_c1.5_8.2.ksh has been updated to contain Yimin/s wind gust fix. See http://ngamai04:8011/APS1/wiki/aps2_c_exe_log at 5.Wind gust fix provided by Yimin.
 
 The corresponding testing job is /access/nwpdir/share/APS/scripts/run_jobs/R_aps2_vt for the Vic-Tas domain and the instructions on how to run this job are provided in a README file located in the same as the job directory /access/nwpdir/share/APS/scripts/run_jobs. 
 
