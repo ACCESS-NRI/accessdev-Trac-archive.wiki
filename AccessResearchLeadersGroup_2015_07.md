@@ -14,7 +14,7 @@ Location: L9E Seminar Room, Bureau, 700 Collins St.
   * Gary Brassington – Ocean Bluelink
   * Andy Hogg – Ocean and coupling (CoE)
  * Brief break for morning tea
-  * Tony Hirst (for Simon Marsland) – Climate
+  * Tony Hirst (for Simon Marsland) – Climate [attachment:Hirst_coupled_model_web.pptx Presentation]
   * Rachel (and Tony) – Land/Carbon cycle 
   * Ashok – Chemistry
   * Martin & Mike – Infrastructure
