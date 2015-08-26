@@ -6,16 +6,16 @@
 
 *MN: First version (27/8) starting with Bureau aspects*
 
-## Draft Notes for Jun-Aug 2015 Highlight Reports
+= Draft Notes for Jun-Aug 2015 Highlight Reports
 
-=== TIAG Advisory Group
+=== TIAG: Advisory Group
 
  * Michael Naughton, Martin Dix, Tony Hirst travelled to UM Users Workshop
  * Michael Naughton gave presentation summarising UM Partners TI activities in the last 12 months.
  * Scott Wales, Peter Steinle (*), Aurel Moise, Jeff Kepert (*), Charmaine Franklin (*), Yi Xiao, Rachel Law (*), Matt Woodhouse (*) participated remotely in UMUW; those with asterisks gave presentations.
  * Michael Naughton Trip Report circulated to various colleagues.
 
-=== TISD Suite Design
+=== TISD: Suite Design
 
  * Yi Xiao has been nominated as Bureau contact for this work package.
  * Yi Xiao and Milton Woods visited Met Office in June.  Rose and Cylc aspects for Bureau research and operations were one of the main areas of the visit.
@@ -24,7 +24,7 @@
    * N768 runs have been performed from daily downloaded Met Office initial conditions
    * DA aspects have been difficult to progress because of several months delays in Met Office providing OPS/VAR vn31/32 versions.
 
-=== TICT UM Configuration Testing
+=== TICT: UM Configuration Testing
 
  * Michael Naughton, Martin Dix and Scott Wales participated in 23-Jul Checkpoint Meeting.
  * Martin Dix has done check-out runs of UM 10.1 and UM 10.2 versions
@@ -33,18 +33,18 @@
  * Michael Naughton has lodged prototype simplified UM and Recon build jobs in Rosie:u repository; refs are .
  * Ilia Bermous has exchanged email messages with Stuart Whitehouse regarding possibility of parallelising CreateBC, as he has previously done for MakeBC. 
 
-=== TIHP High Performance Optimisation and Benchmarking
+=== TIHP: High Performance Optimisation and Benchmarking
  
  * Ben Evans (NCI) has been involved in regular TIHP discussions with Paul Selwood.
  * ACCESS-Opt work has been communicated to Met Office.
  * Bureau CRAY XC-40 supercomputer purchase announced on 21 July.
  * Ilia Bermous visit has been arranged for September.
 
-=== TIDA Data Assimilation
+=== TIDA: Data Assimilation
 
  * ''Peter Steinle
 
-=== TISU Small Utilities
+=== TISU: Small Utilities
 
  * ''Lawrie Rikus
   
