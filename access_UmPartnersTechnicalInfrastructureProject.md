@@ -67,6 +67,7 @@ Another collaboration step has been to move the access_wiki to accessdev, which 
 
 ## Draft Notes for August Highlight Reports
 
+wiki:UmTechnicalInfrastructureProjectAug15Highlights
 ## Links
 
  * [UM Consortium Technical Infrastructure Trac wiki main page](https://code.metoffice.gov.uk/trac/TI)
