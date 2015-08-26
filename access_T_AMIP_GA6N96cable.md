@@ -32,10 +32,10 @@ mkdir ${wdir}
 cd ${wdir}
 #get the lsm creation scripts/datasets
  cp /projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts/step1_and2_lsm/* .
-#get the reconfiguration scripts/datasets and directories
- cp /projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts/step3_recon/* .
-#get the run scripts/datasets and directories
- cp /projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts/step4_run/* .
+#get the reconfiguration scripts/datasets and directory standard_recon
+ cp -r /projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts/step3_recon/* .
+#get the run scripts/datasets and directory standard_run
+ cp -r /projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts/step4_run/* .
 ```
 
 Here we login, move to a work directory, get required scripts and datasets to completely setup ACCESS GA6 N96L85(CABLE) T-AMIP (note we use dp9/glr548 as the example project/user and the work dir is wdir=/short/dp9/glr548/CABLEtest). Useful modules to load at this time are:
