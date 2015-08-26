@@ -10,7 +10,7 @@
 
 === TIAG: Advisory Group
 
- * Michael Naughton, Martin Dix, Tony Hirst travelled to UM Users Workshop.
+ * Michael Naughton, Martin Dix, Tony Hirst, Ben Evans travelled to UM Users Workshop.
  * Michael Naughton gave presentation summarising UM Partners TI activities in the last 12 months.
  * Scott Wales, Peter Steinle (*), Aurel Moise, Jeff Kepert (*), Charmaine Franklin (*), Yi Xiao, Rachel Law (*), Matt Woodhouse (*) participated remotely in UMUW; those with asterisks gave presentations.
  * Michael Naughton Trip Report circulated to various colleagues.
@@ -35,7 +35,8 @@
 
 === TIHP: High Performance Optimisation and Benchmarking
  
- * Ben Evans (NCI) has been involved in regular TIHP discussions with Paul Selwood.
+ * Ben Evans (NCI) has become involved in this project, with its alignment with the NCI-Fujitsu-BoM ACCESS-Opt Project.
+ * Ben Evans visited Met Office to attend UM Users Workshop, has been involved in regular TIHP discussions with Paul Selwood.
  * ACCESS-Opt work has been communicated to Met Office.
  * Bureau CRAY XC-40 supercomputer purchase announced on 21 July.
  * Ilia Bermous visit has been arranged for September.
