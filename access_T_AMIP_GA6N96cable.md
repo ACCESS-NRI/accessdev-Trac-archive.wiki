@@ -21,8 +21,9 @@ Here we will show the extra steps required to setup the CABLE version of ACCESS 
 * 6: Further documentation
 
 Note: 
-* **thu27aug15: This GA6N96L85 CABLE procedure is based on the executable accessdev umui job vaipr obtained from Jhan Srbinovsky in March 2015**
-* **Anyone wishing to run this procedure please contact Greg Roff (g.roff@bom.gov.au) for access to the latest ACCESS-CABLE executable - otherwise you are *using at your own risk* **
+* **thu27aug15: This GA6N96L85 CABLE procedure is based on the executable accessdev umui job vaipr obtained from Jhan Srbinovsky in March 2015 which is a trial version known to contain bugs**
+
+* **Anyone wishing to run this procedure is *using it at your own risk* and could you please contact Greg Roff `(g.roff@bom.gov.au)` for access to the latest ACCESS-CABLE executable**
 ----
 ----
 
