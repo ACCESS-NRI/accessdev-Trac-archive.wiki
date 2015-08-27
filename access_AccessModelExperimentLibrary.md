@@ -82,7 +82,7 @@ As at the end of May 2014, this library is being made available to the broad ACC
  * ACCESS 1.0 N96L38(MOSES) Transpose-AMIP II procedure - to come
  * [ACCESS 1.3 N96L38(CABLE) Transpose-AMIP II procedure](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/T-AMIP_ACCESS_1.3#)
  * ACCESS 1.4 N96L85(CABLE) Transpose-AMIP II procedure - to come
- * [ACCESS GA6 N96L85(CABLE) Transpose-AMIP II procedure](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/T-AMIP_GA6N96cable#)
+ * [ACCESS GA6 N96L85(CABLE) Transpose-AMIP II procedure (developmental version)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/T-AMIP_GA6N96cable#)
  * [GA6 N96L85(JULES) Transpose-AMIP II procedure](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/T-AMIP_GA6#)
  * [GA6 N216L85(JULES) Transpose-AMIP II procedure](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/T-AMIP_GA6N216#)
 
