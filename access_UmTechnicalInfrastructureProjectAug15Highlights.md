@@ -1,15 +1,10 @@
 [[PageOutline]]
-Last Updated: [[LastModified]]
-
-[Up](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/#)
 
 # UM Technical Infrastructure Collaboration Project
 
-*Work in Progress*
+*Work in Progress -- Starting with Bureau aspects*
 
-*MN: First version (27/8) starting with Bureau aspects*
-
-= Draft Notes for Jun-Aug 2015 Highlight Reports
+= Progress Notes for Jun-Aug 2015 Highlight Reports
 
 === TIAG: Advisory Group
 
@@ -38,7 +33,7 @@ Last Updated: [[LastModified]]
  * Martin Dix has done check-out runs of UM 10.1 and UM 10.2 versions.
  * Scott Wales has set up daily ACCESS Rose-Stem testing.
  * Scott Wales has made major progress with switching off spurious Intel FORTRAN compiler messages, to give clean compilation output.
- * Michael Naughton has lodged prototype simplified UM and Recon build jobs in Rosie:u repository; refs are .
+ * Michael Naughton has lodged prototype simplified UM and Recon build jobs in Rosie:u repository; refs are u-aa160 & u-aa162.
  * Ilia Bermous has exchanged email messages with Stuart Whitehouse regarding possibility of parallelising CreateBC, as he has previously done for MakeBC. 
 
 === TIHP: High Performance Optimisation and Benchmarking
@@ -58,7 +53,6 @@ Last Updated: [[LastModified]]
 
  * ''Lawrie Rikus to add progress items here
   
-
 ## Links
 
  * Back to [ACCESS UMTIP Main Page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#)
