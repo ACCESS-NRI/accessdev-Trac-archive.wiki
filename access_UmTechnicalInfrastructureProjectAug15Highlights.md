@@ -13,7 +13,11 @@
  * Michael Naughton, Martin Dix, Tony Hirst, Ben Evans travelled to UM Users Workshop.
  * Michael Naughton gave presentation summarising UM Partners TI activities in the last 12 months.
  * Scott Wales, Peter Steinle (*), Aurel Moise, Jeff Kepert (*), Charmaine Franklin (*), Yi Xiao, Rachel Law (*), Matt Woodhouse (*) participated remotely in UMUW; those with asterisks gave presentations.
+ * Michael Naughton, Martin Dix, Scott Wales (VC) attended June TAG Meeting.
+ * Michael Naughton took over as TAG Chair for Jun 2015 to Jun 2017 term.
  * Michael Naughton Trip Report circulated to various colleagues.
+ * Michael Naughton participated in 21-Jul catch-up call with Keir Bovis and Mick Carter.
+ * Michael Naughton arranged 31-Aug meeting re 
 
 === TISD: Suite Design
 
