@@ -1,4 +1,7 @@
 [[PageOutline]]
+Last Updated: [[LastModified]]
+
+[Up](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/#)
 
 # UM Technical Infrastructure Collaboration Project
 
@@ -17,15 +20,16 @@
  * Michael Naughton took over as TAG Chair for Jun 2015 to Jun 2017 term.
  * Michael Naughton Trip Report circulated to various colleagues.
  * Michael Naughton participated in 21-Jul catch-up call with Keir Bovis and Mick Carter.
- * Michael Naughton arranged 31-Aug meeting re 
+ * Michael Naughton arranged 31-Aug meeting re Bureau UMTIP progress
 
 === TISD: Suite Design
 
- * Yi Xiao has been nominated as Bureau contact for this work package.
+ * Yi Xiao has been nominated as Bureau contact for TISD work package.
  * Yi Xiao and Milton Woods visited Met Office in June.  Rose and Cylc aspects for Bureau research and operations were one of the main areas of the visit.
  * Yi Xiao, Michael Naughton, Peter Steinle participated in 31-Jul TISD Checkpoint Meeting.
  * Work has been done on PS36 implementation:
-   * N768 runs have been performed from daily downloaded Met Office initial conditions.
+   * Yi Xiao has created version to run UM10.1 N768 forecasts from daily downloaded Met Office initial conditions.
+   * Jin Lee has installed suite at NCI, made progress towards creating running suite.
    * DA aspects have been difficult to progress because of several months delays in Met Office providing OPS/VAR vn31/32 versions.
 
 === TICT: UM Configuration Testing
@@ -39,6 +43,7 @@
 
 === TIHP: High Performance Optimisation and Benchmarking
  
+ * Ben Evans and Paul Selwood have been nominated as TIHP work pacakage leads.
  * Ben Evans (NCI) has become involved in this project, with its alignment with the NCI-Fujitsu-BoM ACCESS-Opt Project.
  * Ben Evans visited Met Office to attend UM Users Workshop, has been involved in regular TIHP discussions with Paul Selwood.
  * ACCESS-Opt work has been communicated to Met Office.
@@ -47,11 +52,11 @@
 
 === TIDA: Data Assimilation
 
- * ''Peter Steinle
+ * ''Peter Steinle to add progress items here
 
 === TISU: Small Utilities
 
- * ''Lawrie Rikus
+ * ''Lawrie Rikus to add progress items here
   
 
 ## Links
