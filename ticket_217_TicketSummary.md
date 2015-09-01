@@ -1,6 +1,18 @@
 ## Recommended workflow for updating the trunk of ODB repos
 
-### Introduction
+### Managing downloaded and received ODB and ODB API sources
+
+From time to time we will need to download or receive ODB or ODB API sources - most likely in the form of tarballs. These tarballs can be stored under the following Raijin subdirectories for ODB and ODB API respectively,
+
+raijin1:/projects/access/downloads/odb
+
+and
+
+raijin1:/projects/access/downloads/odb_api
+
+Each subdirectory has a README file. Try up update these README files.
+
+### Top-level tree for ODB and ODB API sources in ODB Subversion repository
 
 Because ODB and ODB API are not stored in two separate Subversion repositories and instead are stored in one repository (the ODB repository) the directory tree of this repository is different to other repositories. ODB sources are stored under,
 
