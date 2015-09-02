@@ -64,6 +64,7 @@ Generic BUFR file reader written in python. File support is similar to the ECMWF
 * [pyke](https://pypi.python.org/pypi/pyke)
 * [pyzmq](https://pypi.python.org/pypi/pyzmq)
 * [sh](https://pypi.python.org/pypi/sh)
+* [rpy2](https://pypi.python.org/pypi/rpy2)
 
 == Other Packages
 
