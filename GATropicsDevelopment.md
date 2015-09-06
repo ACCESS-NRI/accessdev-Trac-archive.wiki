@@ -8,7 +8,7 @@
 [[PageOutline]]
 [{
 #!html
-<h1 style="color: blue; font-size: 90%">(Abhik Santra, Christian Jakob, Hongyan Zhu, Harry Hendon, Matt Wheeler and J-J Luo)
+<h1 style="color: blue; font-size: 90%">(Abhik Santra, Christian Jakob, Hongyan Zhu, Harry Hendon, Matt Wheeler and J-J Luo)</h1>
 ```
 
 In this section, the standard diagnostics are applied to GA6 output to identify the model biases in simulating the tropical climate during DJF and JJA seasons.
@@ -22,11 +22,7 @@ In this section, the standard diagnostics are applied to GA6 output to identify 
 
 1) __Seasonal Mean Precipitation__
 
-DJF 
-```
-#!html
-"https://accessdev.nci.org.au/trac/wiki/GATropicsDevelopment/Precip.Mean.Obs.Model.Bias.DJF.png
-```# Attachments
+[DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/Precip.Mean.Obs.Model.Bias.DJF.png)# Attachments
 
 - [OLR.Mean.Obs.Model.Bias.DJF.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.DJF.png)
 - [OLR.Mean.Obs.Model.Bias.JJA.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.JJA.png)
