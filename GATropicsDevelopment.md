@@ -1,0 +1,44 @@
+```
+#!div style="max-width: 800px; margin: 0 auto;color: red;"
+[[PageOutline]]
+# **Analysis of GA6** 
+```
+```
+#!div style="max-width: 800px; margin: 0 auto;"
+[[PageOutline]]
+[{
+#!html
+<h1 style="color: blue; font-size: 90%">(Abhik Santra, Christian Jakob, Hongyan Zhu, Harry Hendon, Matt Wheeler and J-J Luo)
+```
+
+In this section, the standard diagnostics are applied to GA6 output to identify the model biases in simulating the tropical climate during DJF and JJA seasons.
+
+**Experimental Design**
+|=**Model**=|=**Resolution\\(grid points)**=|=**Vertical\\Resolution**=|=**Start Date**=|=**SST &\\Sea ice**=|=**Period**=|
+| --- | --- | --- | --- | --- | --- |
+|UM8.6|=N96\\(192x145)=|=85 levels=|=1 September\\1995=|=AMIP=|1996-2010\\(15 years)|
+
+**Level 1 Diagnostics**
+
+1) __Seasonal Mean Precipitation__
+
+# Attachments
+
+- [OLR.Mean.Obs.Model.Bias.DJF.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.DJF.png)
+- [OLR.Mean.Obs.Model.Bias.JJA.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.JJA.png)
+- [Precip.Mean.Obs.Model.Bias.DJF.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/Precip.Mean.Obs.Model.Bias.DJF.png)
+- [Precip.Mean.Obs.Model.Bias.JJA.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/Precip.Mean.Obs.Model.Bias.JJA.png)
+- [RelHum.Mean.Obs.Model.Bias.DJF.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/RelHum.Mean.Obs.Model.Bias.DJF.png)
+- [RelHum.Mean.Obs.Model.Bias.JJA.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/RelHum.Mean.Obs.Model.Bias.JJA.png)
+- [SpHum.Mean.Obs.Model.Bias.DJF.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/SpHum.Mean.Obs.Model.Bias.DJF.png)
+- [SpHum.Mean.Obs.Model.Bias.JJA.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/SpHum.Mean.Obs.Model.Bias.JJA.png)
+- [TK.Mean.Obs.Models.Bias.DJF.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/TK.Mean.Obs.Models.Bias.DJF.png)
+- [TK.Mean.Obs.Models.Bias.JJA.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/TK.Mean.Obs.Models.Bias.JJA.png)
+- [U200.Mean.Obs.Model.Bias.DJF.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/U200.Mean.Obs.Model.Bias.DJF.png)
+- [U200.Mean.Obs.Model.Bias.JJA.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/U200.Mean.Obs.Model.Bias.JJA.png)
+- [U850.Mean.Obs.Model.Bias.DJF.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/U850.Mean.Obs.Model.Bias.DJF.png)
+- [U850.Mean.Obs.Model.Bias.JJA.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/U850.Mean.Obs.Model.Bias.JJA.png)
+- [Uwind.Mean.Obs.Model.Bias.DJF.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/Uwind.Mean.Obs.Model.Bias.DJF.png)
+- [Uwind.Mean.Obs.Model.Bias.JJA.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/Uwind.Mean.Obs.Model.Bias.JJA.png)
+- [VeloPot.Divwind200.Mean.Obs.Model.Bias.DJF.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/VeloPot.Divwind200.Mean.Obs.Model.Bias.DJF.png)
+- [VeloPot.Divwind200.Mean.Obs.Model.Bias.JJA.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/VeloPot.Divwind200.Mean.Obs.Model.Bias.JJA.png)
