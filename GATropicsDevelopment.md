@@ -25,7 +25,15 @@ In this section, the standard diagnostics are applied to GA6 output to identify 
 [DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/Precip.Mean.Obs.Model.Bias.DJF.png)
 [JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/Precip.Mean.Obs.Model.Bias.JJA.png)
 
-2) __Seasonal Mean Outgoing Longwave Radiation at TOA__# Attachments
+2) __Seasonal Mean Outgoing Longwave Radiation at TOA__
+
+[DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.DJF.png)
+[JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.JJA.png)
+
+3) __Seasonal Mean Zonal Wind Profile __
+
+[DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/Uwind.Mean.Obs.Model.Bias.DJF.png)
+[JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/Uwind.Mean.Obs.Model.Bias.JJA.png)# Attachments
 
 - [OLR.Mean.Obs.Model.Bias.DJF.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.DJF.png)
 - [OLR.Mean.Obs.Model.Bias.JJA.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.JJA.png)
