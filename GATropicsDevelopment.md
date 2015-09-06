@@ -22,7 +22,11 @@ In this section, the standard diagnostics are applied to GA6 output to identify 
 
 1) __Seasonal Mean Precipitation__
 
-# Attachments
+DJF 
+```
+#!html
+"https://accessdev.nci.org.au/trac/wiki/GATropicsDevelopment/Precip.Mean.Obs.Model.Bias.DJF.png
+```# Attachments
 
 - [OLR.Mean.Obs.Model.Bias.DJF.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.DJF.png)
 - [OLR.Mean.Obs.Model.Bias.JJA.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.JJA.png)
