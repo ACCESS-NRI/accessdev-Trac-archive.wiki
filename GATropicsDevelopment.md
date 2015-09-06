@@ -33,7 +33,22 @@ In this section, the standard diagnostics are applied to GA6 output to identify 
 3) __Seasonal Mean Zonal Wind Profile __
 
 [DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/Uwind.Mean.Obs.Model.Bias.DJF.png)
-[JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/Uwind.Mean.Obs.Model.Bias.JJA.png)# Attachments
+[JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/Uwind.Mean.Obs.Model.Bias.JJA.png)
+
+4) __Seasonal Mean Temperature Profile __
+
+[DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/TK.Mean.Obs.Model.Bias.DJF.png)
+[JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/TK.Mean.Obs.Model.Bias.JJA.png)
+
+5) __Seasonal Mean Specific Humidity Profile __
+
+[DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/SpHum.Mean.Obs.Model.Bias.DJF.png)
+[JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/SpHum.Mean.Obs.Model.Bias.JJA.png)
+
+6) __Seasonal Mean Relative Humidity Profile __
+
+[DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/RelHum.Mean.Obs.Model.Bias.DJF.png)
+[JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/RelHum.Mean.Obs.Model.Bias.JJA.png)# Attachments
 
 - [OLR.Mean.Obs.Model.Bias.DJF.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.DJF.png)
 - [OLR.Mean.Obs.Model.Bias.JJA.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.JJA.png)
