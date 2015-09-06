@@ -22,7 +22,10 @@ In this section, the standard diagnostics are applied to GA6 output to identify 
 
 1) __Seasonal Mean Precipitation__
 
-[DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/Precip.Mean.Obs.Model.Bias.DJF.png)# Attachments
+[DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/Precip.Mean.Obs.Model.Bias.DJF.png)
+[JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/Precip.Mean.Obs.Model.Bias.JJA.png)
+
+2) __Seasonal Mean Outgoing Longwave Radiation at TOA__# Attachments
 
 - [OLR.Mean.Obs.Model.Bias.DJF.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.DJF.png)
 - [OLR.Mean.Obs.Model.Bias.JJA.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.JJA.png)
