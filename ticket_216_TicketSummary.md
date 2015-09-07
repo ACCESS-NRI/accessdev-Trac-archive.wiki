@@ -59,6 +59,7 @@ I then ran "make" followed by "make install" from the subdirectory, "../build/pr
 
 | Modification | Reason for modification | Additional remark |
 | --- | --- | --- |
+| CMAKE_SKIP_RPATH | ???? | |
 | BUILD_SHARED_LIBS | to build shared libraries | |
 | ENABLE_MIGRATOR, ENABLE_FORTRAN, ENABLE_PYTHON |  | |
 
