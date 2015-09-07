@@ -16,7 +16,7 @@ In this section, the standard diagnostics are applied to GA6 output to identify 
 **Experimental Design**
 |=**Model**=|=**Resolution\\(grid points)**=|=**Vertical\\Resolution**=|=**Start Date**=|=**SST &\\Sea ice**=|=**Period**=|
 | --- | --- | --- | --- | --- | --- |
-|UM8.6|=N96\\(192x145)=|=85 levels=|=1 September\\1995=|=AMIP=|1996-2010\\(15 years)|
+|UM8.6|=N96\\(192x145)=|=85 levels=|=1 September\\1995=|=Observed monthly\\(AMIP)=|1996-2010\\(15 years)|
 
 **Level 1 Diagnostics**
 
