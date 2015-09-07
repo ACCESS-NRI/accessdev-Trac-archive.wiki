@@ -8,7 +8,7 @@
 [[PageOutline]]
 [{
 #!html
-<h1 style="color: blue; font-size: 90%">(Abhik Santra, Christian Jakob, Hongyan Zhu, Harry Hendon, Matt Wheeler and J-J Luo)</h1>
+<h1 style="color: blue; font-size: 90%">(Abhik Santra, Christian Jakob, Hongyan Zhu, Harry Hendon, Matthew Wheeler and Jing-Jia Luo)</h1>
 ```
 
 In this section, the standard diagnostics are applied to GA6 output to identify the model biases in simulating the tropical climate during DJF and JJA seasons.
@@ -48,7 +48,20 @@ In this section, the standard diagnostics are applied to GA6 output to identify 
 6) __Seasonal Mean Relative Humidity Profile __
 
 [DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/RelHum.Mean.Obs.Model.Bias.DJF.png)
-[JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/RelHum.Mean.Obs.Model.Bias.JJA.png)# Attachments
+[JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/RelHum.Mean.Obs.Model.Bias.JJA.png)
+
+
+# Acknowledgements
+
+```
+#!html
+<center>
+<a href="http://cawcr.gov.au"><img src="http://www.cawcr.gov.au/image/banner2.jpg" alt="CAWCR Logo" height=50></a>
+<a href="https://go8.edu.au"><img src="https://go8.edu.au/sites/default/files/images/institution/monash.png" alt="Monash Logo" height=50></a><br/>
+<a href="http://www.climatescience.org.au"><img src="http://www.climatescience.org.au/sites/all/themes/coeclean/images/coe/logo_coecss.jpg" alt="ARCCSS Logo" height=50></a>
+</center>
+</div>
+```# Attachments
 
 - [OLR.Mean.Obs.Model.Bias.DJF.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.DJF.png)
 - [OLR.Mean.Obs.Model.Bias.JJA.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.JJA.png)
