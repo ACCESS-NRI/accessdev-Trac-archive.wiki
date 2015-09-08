@@ -20,7 +20,7 @@ In this section, the standard diagnostics are applied to GA6 output to identify 
 
 **Observed Dataset**
 
-The following dataset are used to evaluate the performance of the model and identify the biases.
+The following dataset are used to evaluate the performance of the model and to identify the model biases.
 |=**Dataset**=|=**Variables**=|=**Horizontal Resolution**=|=**Vertical\\Resolution**=|=**Period**=|
 | --- | --- | --- | --- | --- |
 |=GPCP=|=Rainfall=|=1 degree x 1 degree=|# -|=1997-2010=|
