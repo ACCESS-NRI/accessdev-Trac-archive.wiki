@@ -18,6 +18,15 @@ In this section, the standard diagnostics are applied to GA6 output to identify 
 | --- | --- | --- | --- | --- | --- |
 |UM8.6|=N96\\(192x145)=|=85 levels=|=1 September\\1995=|=Observed monthly\\(AMIP)=|1996-2010\\(15 years)|
 
+**Observed Dataset**
+
+The following dataset are used to evaluate the performance of the model and identify the biases.
+|=**Dataset**=|=**Variables**=|=**Horizontal Resolution**=|=**Vertical\\Resolution**=|=**Period**=|
+| --- | --- | --- | --- | --- |
+|=GPCP=|=Rainfall=|=1 degree x 1 degree=|# -|=1997-2010=|
+|=AVHRR=|=Outgoing Longwave\\Radiation (TOA)=|=2.5 degree x 2.5 degree=|# -|=1996-2010=|
+|=ERA-interim\\(ERAI)=|=u,v,T,q,relative humidity=|=T255(~80 km)=|=60 levels=|=1996-2010=|
+
 **Level 1 Diagnostics**
 
 1) __Seasonal Mean Precipitation__
@@ -30,28 +39,44 @@ In this section, the standard diagnostics are applied to GA6 output to identify 
 [DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.DJF.png)
 [JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.JJA.png)
 
-3) __Seasonal Mean Zonal Wind Profile __
+3) __Seasonal Mean Zonal Wind at 850 hPa __
+
+[DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/U850.Mean.Obs.Model.Bias.DJF.png)
+[JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/U850.Mean.Obs.Model.Bias.JJA.png)
+
+4) __Seasonal Mean Zonal Wind at 200 hPa __
+
+[DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/U200.Mean.Obs.Model.Bias.DJF.png)
+[JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/U200.Mean.Obs.Model.Bias.JJA.png)
+
+5) __Seasonal Mean Velocity Potential and Divergent Wind at 200 hPa __
+
+[DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/VeloPot.Divwind200.Mean.Obs.Model.Bias.DJF.png)
+[JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/VeloPot.Divwind200.Mean.Obs.Model.Bias.JJA.png)
+
+6) __Seasonal Mean Zonal Wind Profile __
 
 [DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/Uwind.Mean.Obs.Model.Bias.DJF.png)
 [JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/Uwind.Mean.Obs.Model.Bias.JJA.png)
 
-4) __Seasonal Mean Temperature Profile __
+7) __Seasonal Mean Temperature Profile __
 
 [DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/TK.Mean.Obs.Model.Bias.DJF.png)
 [JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/TK.Mean.Obs.Model.Bias.JJA.png)
 
-5) __Seasonal Mean Specific Humidity Profile __
+8) __Seasonal Mean Specific Humidity Profile __
 
 [DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/SpHum.Mean.Obs.Model.Bias.DJF.png)
 [JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/SpHum.Mean.Obs.Model.Bias.JJA.png)
 
-6) __Seasonal Mean Relative Humidity Profile __
+9) __Seasonal Mean Relative Humidity Profile __
 
 [DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/RelHum.Mean.Obs.Model.Bias.DJF.png)
 [JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/RelHum.Mean.Obs.Model.Bias.JJA.png)
 
-# Discussion
+# Suggestion
 
+Any advice would be most welcome
 [#221 GA6 Tropics Discussion]
 
 # Acknowledgements
