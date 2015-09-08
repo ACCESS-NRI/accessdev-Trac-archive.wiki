@@ -74,10 +74,11 @@ The following dataset are used to evaluate the performance of the model and iden
 [DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/RelHum.Mean.Obs.Model.Bias.DJF.png)
 [JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/RelHum.Mean.Obs.Model.Bias.JJA.png)
 
-# Suggestion
+# Suggestions
 
-Any advice would be most welcome
-[#221 GA6 Tropics Discussion]
+Any advice would be most welcome.\\
+Please write your comments 
+[#221 here]
 
 # Acknowledgements
 
