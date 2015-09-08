@@ -50,6 +50,9 @@ In this section, the standard diagnostics are applied to GA6 output to identify 
 [DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/RelHum.Mean.Obs.Model.Bias.DJF.png)
 [JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/RelHum.Mean.Obs.Model.Bias.JJA.png)
 
+# Discussion
+
+[#221 GA6 Tropics Discussion]
 
 # Acknowledgements
 
