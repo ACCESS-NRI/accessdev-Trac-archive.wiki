@@ -19,7 +19,7 @@ module load intel-cc/14.2.144
 module load intel-fc/14.2.144
 module load python/2.7.6
 module load cmake/3.0.0
-module load odb/30.0 ???? for cmake or make as well ????
+. /projects/access/da/utilities/odb/scripts/odb.ksh default  # to use UKMO-modified ODB 1.0.0 - temporary
 ```
 
 Note that the ODB API build does not require MPI compiler wrappers such as "mpicc" and "mpif90" (or "mpifort") since none of the C, C++ or Fortran routines makes MPI calls. However if the Fortran90 application which interfaces to the ODB API library makes use of MPI then you will need to compile/link the Fortran90 application using the MPI compiler wrappers (???? check ????).
@@ -53,7 +53,15 @@ out.configure_nci_static.sh.txt 2>err.configure_nci_static.sh.txt
 
 I checked err.* and out.* that there weren't any problems. I then double-checked using ccmake (see #215 for ccmake usage) to check that all the required libraries were found.
 
-I then ran "make" followed by "make install" from the subdirectory, "../build/production".
+Before running "make" the same compile-time environment as was used in the CMake config was set up.
+ 
+I then ran "make":
+
+```
+make -j > out.make.txt 2>err.make.txt
+```
+
+Finally I ran "make install" from the subdirectory, "../build/production".
 
 #### 2. To build shared library and ODB migrator
 
