@@ -53,9 +53,7 @@ out.configure_nci_static.sh.txt 2>err.configure_nci_static.sh.txt
 
 I checked err.* and out.* that there weren't any problems. I then double-checked using ccmake (see #215 for ccmake usage) to check that all the required libraries were found.
 
-Before running "make" the same compile-time environment as was used in the CMake config was set up.
- 
-I then ran "make":
+Before running "make" the same compile-time environment as that used in the CMake config was set up. I then ran "make" ('-j' for a parallel build):
 
 ```
 make -j > out.make.txt 2>err.make.txt
