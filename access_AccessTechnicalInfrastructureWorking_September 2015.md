@@ -10,8 +10,8 @@ Location:
 * [GA](https://code.metoffice.gov.uk/trac/GA/roadmap): 
 * PS
 * ACCESS
-* [Rose](https://github.com/metomi/rose/releases): Latest 2015.06.0 [2015.04.1 installed]
-* [Cylc](https://github.com/cylc/cylc/releases): Latest 6.5.0 [6.4.1 installed]
+* [Rose](https://github.com/metomi/rose/releases): Latest 2015.08.0 [2015.04.1 installed]
+* [Cylc](https://github.com/cylc/cylc/releases): Latest 6.6.1 [6.4.1 installed]
 
 == ACCESS TI Tickets
 
