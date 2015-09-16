@@ -19,4 +19,8 @@
 ## Directories for test data sets
    - There was discussion on [managing data sets for testing utilities](https://accessdev.nci.org.au/trac/ticket/230#ticket)
 
+## Managing the Python ecosystem
+   - How to allow flexibility to add new packages, but also keep track of precise configurations is unclear.
+   - [discussion](https://accessdev.nci.org.au/trac/ticket/231#ticketFurther)
+
 
