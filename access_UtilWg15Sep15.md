@@ -14,7 +14,7 @@
 Tickets with keyword 'UtilsWG'
 
 === Active last month
-[[TicketQuery(format=table,keywords=~UtilsWG, modified=2015-08-05..2015-09-15,order=priority)]]
+[[TicketQuery(format=table,keywords=UtilsWG, modified=2015-08-05..2015-09-15,order=priority)]]
 
 === Open
 [[TicketQuery(format=table,keywords=~UtilsWG, modified=..2015-09-15, status!=closed,order=priority)]]
