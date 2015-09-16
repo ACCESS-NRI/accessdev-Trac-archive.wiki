@@ -14,14 +14,14 @@
 
 ## Priorities for utilities
    - Currently priorities are reflected in [the systems currently being developed](http://ngamai04.bom.gov.au:8011/APS1/wiki/ListOfUtilities). No need for change at this stage.
-   - [Future updates](https://accessdev.nci.org.au/trac/ticket/229#ticket)
+   - [Future updates, ticket 229](https://accessdev.nci.org.au/trac/ticket/229#ticket)
 
 ## Directories for test data sets
-   - There was discussion on [managing data sets for testing utilities](https://accessdev.nci.org.au/trac/ticket/230#ticket)
+   - There was discussion on [managing data sets for testing utilities, ticket 230](https://accessdev.nci.org.au/trac/ticket/230#ticket)
 
 ## Managing the Python ecosystem
    - How to allow flexibility to add new packages, but also keep track of precise configurations is unclear.
-   - [Further discussion](https://accessdev.nci.org.au/trac/ticket/231#ticket)
+   - [Further discussion, ticket 231](https://accessdev.nci.org.au/trac/ticket/231#ticket)
 
 ## Managing Legacy Systems
 
