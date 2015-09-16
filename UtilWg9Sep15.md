@@ -25,5 +25,11 @@
    - [Further discussion, ticket 231](https://accessdev.nci.org.au/trac/ticket/231#ticket)
 
 ## Managing Legacy Systems
+   - Critical existing systems will need to begin introducing & recording testing from now on
+   - The plans are outlined in [ticket 232](https://accessdev.nci.org.au/trac/ticket/232#ticket)
+
+## Transition to operations and/or ISS
+   - ISS would prefer software to be managed by modules, but it is not clear what and how.
+   - This is discussed in [ticket 233](https://accessdev.nci.org.au/trac/ticket/233#ticket)
 
 
