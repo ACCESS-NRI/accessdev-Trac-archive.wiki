@@ -11,4 +11,12 @@
 # Introduction: Role of Working Group
    - Peter Steinle introduced what the Working Group's role and responsibilities are, as outlined in [Utilities Working Group portal](http://ngamai04.bom.gov.au:8011/APS1/wiki/APSUtilsWG) and in [ticket 228](https://accessdev.nci.org.au/trac/ticket/228)
 
-== 
+
+## Priorities for utilities
+   - Currently priorities are reflected in [the systems currently being developed](http://ngamai04.bom.gov.au:8011/APS1/wiki/ListOfUtilities). No need for change at this stage.
+   - [Future updates](https://accessdev.nci.org.au/trac/ticket/229#ticket)
+
+## Directories for test data sets
+   - There was discussion on [managing data sets for testing utilities](https://accessdev.nci.org.au/trac/ticket/230#ticket)
+
+
