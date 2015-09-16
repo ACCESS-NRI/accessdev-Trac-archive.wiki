@@ -23,4 +23,6 @@
    - How to allow flexibility to add new packages, but also keep track of precise configurations is unclear.
    - [Further discussion](https://accessdev.nci.org.au/trac/ticket/231#ticket)
 
+## Managing Legacy Systems
+
 
