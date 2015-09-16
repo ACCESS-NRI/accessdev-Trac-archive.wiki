@@ -21,6 +21,6 @@
 
 ## Managing the Python ecosystem
    - How to allow flexibility to add new packages, but also keep track of precise configurations is unclear.
-   - [discussion](https://accessdev.nci.org.au/trac/ticket/231#ticketFurther)
+   - [Further discussion](https://accessdev.nci.org.au/trac/ticket/231#ticket)
 
 
