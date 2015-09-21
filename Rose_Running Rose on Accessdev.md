@@ -58,6 +58,7 @@ Other useful options for suite-run are:
   * ` rose suite-run --install-only ` Install the suite, but don't run it.
   * ` rose suite-run -- --mode=simulation ` Execute all tasks/apps as 'sleep 10'
   * ` rose suite-run -v -v --debug ` Increase Verbosity and show debug information
+  * ` rose suite-run --restart -- --hold` Restart suite from previous state, but don't start running tasks
 
 Other useful commands when a suite is running:
  
