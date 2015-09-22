@@ -14,6 +14,10 @@
 
 [Rose Stem Documentation](http://metomi.github.io/rose/doc/rose-rug-stem.html)
 
+[The UM rose-stem Suite for External Users](https://code.metoffice.gov.uk/doc/um/vn10.1/papers/umdp_X09.pdf)
+
+[VAR & OPS Rose Stem Documentation](http://ngamai04/~jinlee/var_ops_src/OPS32.0.0/rose-stem/doc/rose-stem.html)
+
 #### Q: Where is the platform-specific information for the rose-stem suite?
 **A:** Under rose-stem/site/<SITE>/ are a series of directories containing suite*.rc files which contain site-specific configurations, environment variables, suite families and groups of tasks to run.
 
