@@ -29,7 +29,10 @@ rose stem -vv --task=fcm_make:ops_x86_64_ifort_opt_mirror
 This specifies the configuration to use (the platform, compiler and optimization level) and in this case extract from a mirror. fcm_make is dependent on fcm_make_extract, so fcm_make_extract will run first, if it hasn't been run yet. Executing this command will result in a gcylc window opening and the fcm_make family of tasks running.
 
 #### Q: How do I run a rose-stem test?
+**A** Like the rose-stem command used to do a build the command option, '--task' is used to specify the ID of the application to run and the FCM make config file to be used in the build.
 
+To run, the command is:
+ 
 ```
 rose stem -vv --task=<task_name>:<config_version> --define-suite=DEP_TASKS_COMPILE=false
 e.g.
