@@ -7,7 +7,10 @@
 ----
 ===========================## == Next Meeting
 
- * **TUE 07 JUL 2015 9E CONF  ** 
+ * **TUE 13 OCT 2015 9E CONF  ** 
+ * **TUE 17 NOV 2015 9E CONF  ** 
+ * **TUE 15 DEC 2015 9E CONF  ** 
+
 
 ## Meeting Agenda
 
