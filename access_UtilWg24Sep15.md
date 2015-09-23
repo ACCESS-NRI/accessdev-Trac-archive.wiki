@@ -11,7 +11,14 @@
 
 # Minutes for 24th September 2015 
 
-
+## Analysis Increment Smoother
+   - https://code.metoffice.gov.uk/trac/admin/ticket/200
+   - Fabrizio reviewed and OK
+   - Code is in gzip file attached to ticket. Needs to be redone (and review process repeated) so
+      0. Need to get Met Office to create repository, AFTER THAT:
+      1. Code is in SVN as proper code, not a gzip 
+      2. Ticket needs to include documentation on how to go from svn checkout, via build to run & test
+    
 
 Tickets with keyword 'UtilsWG'
 
