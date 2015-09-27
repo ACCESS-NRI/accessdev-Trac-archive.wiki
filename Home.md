@@ -34,6 +34,7 @@ The ACCESS community has a support team made up of staff from the Bureau of Mete
 
 There are a number of wikis that you can get information from about the model, including:
  - [ARCCSS CMS Wiki](http://climate-cms.unsw.wikispaces.net/UM)
+ - [Unified Model Shared Repository Service](http://code.metoffice.gov.uk)
  - [Met Office Collaboration Wiki](http://collab.metoffice.gov.uk) (requires registration)
  - [NCAS Wiki](http://cms.ncas.ac.uk)
 
