@@ -18,6 +18,12 @@
 === Active last month
 [[TicketQuery(format=table,keywords=~UtilsWG, modified=2015-09-01..2015-10-01,order=priority)]]
 
+=== Active last month (OPS @ MetOffice)
+[[ops:TicketQuery(format=table,keywords=~UtilsWG, modified=2015-09-01..2015-10-01,order=priority)]]
+
+=== Active last month (Utils @ Met Office)
+[[utils:TicketQuery(format=table,keywords=~UtilsWG, modified=2015-09-01..2015-10-01,order=priority)]]
+
 === Open
 [[TicketQuery(format=table,keywords=~UtilsWG, modified=..2015-10-01, status!=closed,order=priority)]]
 
