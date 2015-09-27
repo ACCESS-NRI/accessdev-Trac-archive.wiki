@@ -15,17 +15,18 @@
 
   ## Tickets with keyword 'UtilsWG'
 
-    === Active last month
+    ### Active last month
       [[TicketQuery(format=table,keywords=~UtilsWG, modified=30daysago..,order=priority)]]
 
       [From OPS @ Met Office](https://code.metoffice.gov.uk/trac/ops/query?status!=closed&keywords=~UtilsWG&modified=30daysago..&col=id&col=summary&col=status&col=type&col=milestone&col=severity&order=priority)
 
       [From Utils @ Met Office](https://code.metoffice.gov.uk/trac/utils/query?status!=closed&keywords=~UtilsWG&modified=30daysago..&col=id&col=summary&col=status&col=type&col=milestone&col=severity&order=priority)
 
-    === Open
+    ### Open
       [[TicketQuery(format=table,keywords=~UtilsWG, modified=..1daysago, status!=closed,order=priority)]]
 
       [From OPS @ Met Office](https://code.metoffice.gov.uk/trac/ops/query?status!=closed&keywords=~UtilsWG&modified=..1daysago&col=id&col=summary&col=status&col=type&col=milestone&col=severity&order=priority)
 
       [From Utils @ Met Office](https://code.metoffice.gov.uk/trac/utils/query?status!=closed&keywords=~UtilsWG&modified=..1daysago&col=id&col=summary&col=status&col=type&col=milestone&col=severity&order=priority)
+
 # Links
