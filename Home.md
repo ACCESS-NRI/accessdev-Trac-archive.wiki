@@ -10,41 +10,23 @@ It allows researchers to:
  - Share model code & configuration
  - Submit and view running jobs on Raijin, NCI's HPC system
 
-[{
-#!html
-<h1 style="color: blue"><a href="/trac/wiki/access">ACCESS Wiki</a></h1>
-```
-
 ## First Steps
 
-Since you can see this page you've already got an account at NCI. To log onto the *accessdev* server (accessdev.nci.org.au) you'll also need to register as an ACCESS user, which you can do by emailing [mailto:access_help@nf.nci.org.au access_help@nf.nci.org.au]. Registering allows you to log on to *accessdev* as well as access the model code repositories at [https://access-svn.nci.org.au/trac/](https://access-svn.nci.org.au/trac/).
+To use Accessdev and the ACCESS model you first need to [create an account](https://my.nci.org.au/mancini/signup/) at NCI and [register for the ACCESS project](https://my.nci.org.au/mancini/project/access/join).
 
-Once you've registered you'll want to log on to *accessdev* and set up [[Guides/SSH|SSH agent access]] so that you don't have to enter your password each time you log on. There are two ways to run the model - the [nciwiki:umuiUserGuide UMUI system] and the new [nciwiki:RunningRoseAcessdev Rose interface]. The one to use depends on the model version you're using - running ACCESS 1.x uses the UMUI while Rose is used for new development.
+Once you've registered you'll want to log on to *accessdev* and set up [[Guides/SSH|SSH agent access]] so that you don't have to enter your password each time you log on. There are two ways to run the model - the [UMUI system](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/umuiUserGuide#) and the new [Rose interface](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/RunningRoseAcessdev#). The one to use depends on the model version you're using - running ACCESS 1.x uses the UMUI while Rose is used for new development.
 
-You may also want to look at setting up [nciwiki:vncUserGuide VNC access] if you're not on a high-bandwidth connection, this can greatly improve the performance of the user interfaces (the UMUI in particular  suffers over a slow X11 connection).
+You may also want to look at setting up [VNC access](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/vncUserGuide#) if you're not on a high-bandwidth connection, this can greatly improve the performance of the user interfaces (the UMUI in particular  suffers over a slow X11 connection).
 
-[nciwiki:'Moving from Accesscollab' Existing users of the UMUI on the accesscollab server] can easily move to *accessdev*, then *accessdev* allows them to see and run jobs on both servers.
+## ACCESS Wiki
 
-## More Information
+ [ACCESS Model Documentation and Reference](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
 
-The following links go into more detail about the various components of *accessdev*:
+ [Supported ACCESS Model Experiments](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessModelExperimentLibrary#)
 
-### Rose & Cylc
-[[TitleIndex(Rose/,hideprefix,format=hierarchy)]]
+ [Updates for the ACCESS Community](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserBulletins#)
 
-[Rose repository browser](https://accessdev.nci.org.au/rosie/au/search?s=*)
-### UMUI
-  - [nciwiki:umuiUserGuide Getting Started with UMUI]
-### Rosanne
-  - [nciwiki:rosanneUserGuide Getting Started with Rosanne]
-### UM
-  - [UM Documentation pages](https://accessdev.nci.org.au/umdocs)
-### SMS
-  - [nciwiki:sms ACCESS SMS documentation (BoM)]
-
-## ACCESS Experiment Library
-
- [nciwiki:AccessModelExperimentLibrary Wiki page of supported ACCESS Model Experiments]
+ [User Guides](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UserGuides#)
 
 ## Getting Help
 
@@ -57,15 +39,11 @@ There are a number of wikis that you can get information from about the model, i
 
 There is also a Met Office collaboration mailing list for external users of the Unified Model, email [mailto:UM_collaboration@metoffice.gov.uk UM_collaboration@metoffice.gov.uk] to sign up.
 
-## ACCESS User (NCI) Bulletins
-
-https://trac.nci.org.au/trac/access/wiki/AccessUserBulletins
-
 # Acknowledgements
 
 *accessdev* was developed as part of the NeCTAR [CWSlab](http://www.nectar.org.au/climate-and-weather-science-laboratory) project by BoM, CSIRO, ARCCSS CMS and NCI
 
-```
+[{
 #!html
 <center>
 <a href="http://cawcr.gov.au"><img src="http://www.cawcr.gov.au/image/banner2.jpg" alt="CAWCR Logo" height=50></a><br/>
