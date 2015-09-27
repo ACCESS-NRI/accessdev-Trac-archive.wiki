@@ -62,8 +62,10 @@
 
 ## Tickets with keyword 'UtilsWG'
 
-=== Active last month
+### Active last month
 [[TicketQuery(format=table,keywords=~UtilsWG, modified=2015-08-25..2015-09-24,order=priority)]]
 
-=== Open
+### Open
 [[TicketQuery(format=table,keywords=~UtilsWG, modified=..2015-09-24, status!=closed,order=priority)]]
+
+# Links
