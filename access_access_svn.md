@@ -50,7 +50,7 @@ Current repos and administration information are listed in the table below.  Not
 | poama | Griffith Young, Robin Wedd | xx |
 | rcm | Marcus Thatcher, Peter Dobrohotoff | xx |
 | surf | Ashley Sulaiman, Robin Bowen, Zhihong Li | Ashley Sulaiman, Imtiaz, Dharssi, Robin Bowen, Zhihong Li |
-| access-svn:um | Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen, Ashley Sulaiman | Ashley Sulaiman, Jhan Srbinovsky, Kai Lu, Martin Dix, Mike Rezny, Rachel Law, Scott Wales |
+| access-svn:um | [LINK](https://access-svn.nci.org.au/trac/um/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen, Ashley Sulaiman | Ashley Sulaiman, Jhan Srbinovsky, Kai Lu, Martin Dix, Mike Rezny, Rachel Law, Scott Wales |
 | access-svn:UM_Admin | [LINK](https://access-svn.nci.org.au/trac/UM_Admin/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
 | access-svn:umui | [LINK](https://access-svn.nci.org.au/trac/umui/admin) Joerg Henrichs, Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
 | utils | Ashley Sulaiman, Peter Steinle, Robin Bowen, Zhihong Li | xx |
