@@ -28,17 +28,17 @@ Current repos and administration information are listed in the table below.  Not
 
 |**Repository** | **TRAC_ADMIN** group ( repo admin ) | **TRUNK** group ( source code admin ) |
 | --- | --- | --- |
-| access-svn:access | Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen  | xx |
-| access-svn:auscom | Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
+| access-svn:access | [LINK](https://access-svn.nci.org.au/trac/access/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen  | xx |
+| access-svn:auscom | [LINK](https://access-svn.nci.org.au/trac/auscom/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
 | [/trac/cable] | Jhan Srbinovsky, Martin Dix, Rachel Law, | xx |
 | cap | Martin Dix | xx |
-| access-svn:cice | Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
-| access-svn:cmip5 | Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
-| access-svn:GCOM | Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
-| access-svn:ghui | Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
+| access-svn:cice | [LINK](https://access-svn.nci.org.au/trac/cice/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
+| access-svn:cmip5 | [LINK](https://access-svn.nci.org.au/trac/cmip5/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
+| access-svn:GCOM | [LINK](https://access-svn.nci.org.au/trac/GCOM/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
+| access-svn:ghui | [LINK](https://access-svn.nci.org.au/trac/ghui/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
 | access-svn:jules | Jhan Srbinovsky, Claire Carouge, Robin Bowen, Ashley Sulaiman | xx |
 | matm | Hailin Yan| xx |
-| access-svn:mom4 | Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
+| access-svn:mom4 | [LINK](https://access-svn.nci.org.au/trac/mom4/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
 | mom4_Dec_2007 | | xx |
 | nemo | Guo Liu, Robin Bowen | Guo Liu, Robin Bowen |
 | nwp | Ashley Sulaiman, Robin Bowen, Zhihong Li | Ashley Sulaiman, Ilia Bermous, Jin Lee, Robin Bowen, Yi Xiao, Zhihong Li |
@@ -51,8 +51,8 @@ Current repos and administration information are listed in the table below.  Not
 | rcm | Marcus Thatcher, Peter Dobrohotoff | xx |
 | surf | Ashley Sulaiman, Robin Bowen, Zhihong Li | Ashley Sulaiman, Imtiaz, Dharssi, Robin Bowen, Zhihong Li |
 | access-svn:um | Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen, Ashley Sulaiman | Ashley Sulaiman, Jhan Srbinovsky, Kai Lu, Martin Dix, Mike Rezny, Rachel Law, Scott Wales |
-| access-svn:UM_Admin | Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
-| access-svn:umui | Joerg Henrichs, Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
+| access-svn:UM_Admin | [LINK](https://access-svn.nci.org.au/trac/UM_Admin/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
+| access-svn:umui | [LINK](https://access-svn.nci.org.au/trac/umui/admin) Joerg Henrichs, Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
 | utils | Ashley Sulaiman, Peter Steinle, Robin Bowen, Zhihong Li | xx |
 | var | Ashley Sulaiman, Robin Bowen, Zhihong Li | Ashley Sulaiman, Ilia Bermous, Jin Lee, Robin Bowen, Yi Xiao, Zhihong Li |
 
