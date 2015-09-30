@@ -11,6 +11,31 @@
 
 # Minutes for 1st October 2015 
 
+  ## RECOMMENDATION
+    - Documentation of all scripts have a Future Developments section or sub-page
+    - If there are definite timelines or due dates (as opposed to "would be nice") there should be a ticket
+
+  ## bufr_split
+     - Waiting for Met Office to create project under MOSRS utils
+
+  ## Satellite Monitoring
+     - Ticket yet to be created (Jin on rec leave so no reviewing this week)
+
+  ## Archiving
+     - Script can wait for a while yet (Important but not needed in the next 2-3 weeks)
+     - Naming convention of files should be driven by OpENDAP requirements
+     - Initially can include a quick hack to make G3 match other APS3 systems
+     - One script should allow for
+         um2netcdf for use under OpENDAP at NCI, and
+         um2grb2 for use by ISS/BNOC for VisualWeather and MARS-op
+     - Two scripts one for grid files and one for ODB2
+     - Future (potential issues)
+         - speed of conversion (can we do away with packing of UM files)
+         - will other optimizations of um2grb2 be required?
+     - **ALL OF THIS TO BE INCLUDED IN TICKET FOR THE DEVELOPMENT OF THIS SUITE**
+     - Do not need to pursue development of Les Logan legacy script.
+  
+
 ----------------------------------------------------------------------------------------------------------------
 
   ## Tickets with keyword 'UtilsWG'
