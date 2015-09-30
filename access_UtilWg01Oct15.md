@@ -33,6 +33,8 @@
          - speed of conversion (can we do away with packing of UM files)
          - will other optimizations of um2grb2 be required?
      - **ALL OF THIS TO BE INCLUDED IN TICKET FOR THE DEVELOPMENT OF THIS SUITE**
+         - best to have as a sub-page to the ticket as can then be editted
+         - Unsure who should dothis, but the 3 main people involved appear to be Xiao, Tan and Wenming
      - Do not need to pursue development of Les Logan legacy script.
   
 
