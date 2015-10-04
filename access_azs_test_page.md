@@ -35,6 +35,8 @@
 
  * [APS2ImplementationProject APS2 Implementation Project Planning and Documentation](http://ngamai.bom.gov.au:8011/APS1/wiki/APS2ImplementationProject) Gary's APS2 Implementation Project Planning and Documentation (ngamai APS1 trac wiki)
 
+ * Access svn tracs https://access-svn.nci.org.au/trac/
+
 -----
 
 
