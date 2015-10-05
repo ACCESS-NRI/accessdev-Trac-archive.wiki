@@ -2,13 +2,20 @@
 
 ### Source code, Odb-1.0.0-Source-meto
 
-1. David Davies sent to Jin Lee the UKMO ODB source code, "Odb-1.0.0-Source-meto" which was imported into ODB trunk,
+1. David Davies sent to Jin Lee the UKMO ODB source code, "Odb-1.0.0-Source-meto". The tarball was saved under, 
 
-https://access-svn.nci.org.au/trac/odb/browser/trunk/odb/Odb-1.0.0-Source-meto
 
-2. Branch of the above trunk for this development work
+   raijin1:/projects/access/downloads/odb
 
-https://access-svn.nci.org.au/trac/odb/browser/branches/dev/jtl548/odb/r64_Odb-1.0.0-Source-meto_nci
+2. "Odb-1.0.0-Source-meto" was imported into ODB trunk, 
+
+
+    https://access-svn.nci.org.au/trac/odb/browser/trunk/odb/Odb-1.0.0-Source-meto
+
+3. Created a branch of the above trunk for this development work, 
+
+
+   https://access-svn.nci.org.au/trac/odb/browser/branches/dev/jtl548/odb/r64_Odb-1.0.0-Source-meto_nci
 
 ### Compile-time environment
 
