@@ -17,6 +17,9 @@
 
    https://access-svn.nci.org.au/trac/odb/browser/branches/dev/jtl548/odb/r64_Odb-1.0.0-Source-meto_nci
 
+
+In this ODB 1.0.0 build the ODB source from UKMO (Odb-1.0.0-Source-meto) was used rather than the source from ECMWF (Odb-1.0.0-Source). This choice was maded to eliminate any possibility of ODB being incompatibility with UKMO OPS. Email exchanges regarding this is [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket/215/TicketSummary#)
+
 ### Compile-time environment
 
 Following module load's are used to set up compile-time environment for building Odb-1.0.0-Source-meto
