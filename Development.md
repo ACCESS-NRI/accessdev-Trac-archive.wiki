@@ -58,5 +58,5 @@ Documentation specific to the NCI cloud team's bundle system
 Guides for administration tasks
 
 [[TitleIndex(Admin Guides/,hideprefix,format=hierarchy)]]
-- [nciwiki:/ResetRosanne Resetting Rosanne]
+
 
