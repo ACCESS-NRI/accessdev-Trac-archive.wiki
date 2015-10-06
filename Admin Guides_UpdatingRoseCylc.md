@@ -2,6 +2,7 @@
 
 ## On raijin
 
+
 ### cylc 
 ```
 % newgrp access.admin
@@ -37,3 +38,63 @@ module load cylc/wrapper
 module load rose/2015.08.0
 module load fcm
 ```
+
+Note that no cylc module is required.
+
+### rose
+
+Procedure for rose is basically the same
+
+```
+% newgrp access.admin
+% cd ~access/apps/cylc
+```
+Update the git repository:
+```
+% cd git
+% git pull
+```
+Check what tags are available
+```
+% git tag
+```
+Clone the local repository for the new version (e.g. if the latest tag is '2015.08.0'):
+```
+% cd ..
+% git clone git 2015.08.0
+```
+Set the new version to the correct tag
+```
+% cd 2015.08.0
+% git checkout 2015.08.0
+```
+
+Create appropriate module in `~access/modules/rose`. 
+Note that new versions may be installed on raijin independent of accessdev, as long as the default rose module isn't changed.
+
+## Puppet configuration for accessdev
+
+`hierdata/project.yaml` has
+```
+# Rose version
+rose::install::default: 2015.04.1
+rose::install::versions:
+  - 2014-05
+  - 2015.02.0
+  - 2015.04.1
+```
+and
+```
+# Cylc version
+cylc::default_version: 6.4.1
+cylc::install_versions: 
+  - 5.4.14
+  - 6.3.0
+  - 6.4.1
+```
+
+Modify this to add new version and update defaults.
+
+## Testing
+
+New puppet configuration should be added on a branch and tested on accessdev-test.
