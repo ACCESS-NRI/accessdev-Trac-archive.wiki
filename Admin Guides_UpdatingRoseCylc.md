@@ -93,8 +93,25 @@ cylc::install_versions:
   - 6.4.1
 ```
 
-Modify this to add new version and update defaults.
+Modify this to add the new versions and update defaults. Older versions should not be removed as there may be running suites depending on them.
 
 ## Testing
 
 New puppet configuration should be added on a branch and tested on accessdev-test.
+
+The suite au-aa398 is a simple test cycling suite that runs background and PBS jobs on raijin and background jobs on accessdev. On accessdev-test, rosie doesn't see the accessdev database by default, so to checkout the suite run the command
+```
+svn checkout -q svn+ssh://accessdev.nci.org.au/home/access-svn/roses_au_svn/a/a/3/9/8/trunk@HEAD $HOME/roses/au-aa398
+```
+Then
+```
+cd roses/au-aa389
+rose suite-run
+```
+
+The UM rose-stem tests provide a more complete test. To run this
+```
+fcm co fcm:um.xm/trunk
+cd trunk
+rose stem  -S SITE=\'nci\' -S PREBUILDS=false -S UMDIR=\'/projects/access/umdir\' --group=developer
+```
