@@ -117,3 +117,5 @@ fcm co fcm:um.xm/trunk
 cd trunk
 rose stem  -S SITE=\'nci\' -S PREBUILDS=false -S UMDIR=\'/projects/access/umdir\' --group=developer
 ```
+
+Note that failures in the rose-ana comparison tasks don't indicate a problem with the rose/cylc installation but rather that the model KGOs haven't been updated.
