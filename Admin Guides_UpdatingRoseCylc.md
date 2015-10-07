@@ -39,7 +39,7 @@ module load rose/2015.08.0
 module load fcm
 ```
 
-Note that no cylc module is required.
+Note that no cylc module is required. However `~access/bin/cylc` should be modified to load the appropriate version of rose (probably not necessary with the cylc conf set as above - **need to test this**)
 
 ### rose
 
@@ -108,6 +108,8 @@ Then
 cd roses/au-aa389
 rose suite-run
 ```
+
+After successful completion check that CYLC_VERSION is set correctly in `~/cylc-run/au-aa398/log/job/20000601T0000Z/model/01/job` and that `rose --version` has returned the correct version in `~/cylc-run/au-aa398/log/job/20000601T0000Z/model/01/job.out`.
 
 The UM rose-stem tests provide a more complete test. To run this
 ```
