@@ -119,3 +119,5 @@ rose stem  -S SITE=\'nci\' -S PREBUILDS=false -S UMDIR=\'/projects/access/umdir\
 ```
 
 Note that failures in the rose-ana comparison tasks don't indicate a problem with the rose/cylc installation but rather that the model KGOs haven't been updated.
+
+Also check rose-bush at https://accessdev-test.nci.org.au/rose-bush/
