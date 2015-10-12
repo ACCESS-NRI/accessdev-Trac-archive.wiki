@@ -38,6 +38,6 @@ The test configuration in the trunk uses intel-fc/15.0.1.133 and openmpi/1.8.5. 
 However tests with intel-mpi also work and give **identical** results. A branch with the alternate version of family.rc will be created after 10.3 is released.
 
 ## Automated testing
-Scott has set up automatic nightly and weekly runs of the appropriate task groups using Jenkins, https://test.climate-cms.org/jenkins/job/UM/ (login with NCI details)
+Scott has set up automatic nightly and weekly runs of the appropriate task groups using [Jenkins](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/Jenkins#).
 
 Results are also available via rosebush at https://accessdev.nci.org.au/rose-bush/suites/accesstester.
