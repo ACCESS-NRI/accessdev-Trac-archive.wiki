@@ -1,4 +1,4 @@
-# Updating rose and cylc
+= Updating rose, cylc and fcm=
 
 ## On raijin
 
@@ -72,6 +72,16 @@ Set the new version to the correct tag
 Create appropriate module in `~access/modules/rose`. 
 Note that new versions may be installed on raijin independent of accessdev, as long as the default rose module isn't changed.
 
+### fcm
+
+git checkout as above.
+
+On raijin create `VERSION/etc/fcm/keyword.cfg` by copying the previous version of this file. Note that some values in this are different to the file on accessdev because of the on disk mirrors.
+
+The accessdev keyword.cfg is created automatically by the puppet installation.
+
+Create appropriate module in `~access/modules/fcm`. 
+
 ## Puppet configuration for accessdev
 
 `hierdata/project.yaml` has
@@ -94,6 +104,11 @@ cylc::install_versions:
 ```
 
 Modify this to add the new versions and update defaults. Older versions should not be removed as there may be running suites depending on them.
+
+For fcm, just update the version (only one version is installed on accessdev because it's backwards compatible). E.g.
+```
+fcm::version: 2015.09.0
+```
 
 ## Testing
 
@@ -118,6 +133,6 @@ cd trunk
 rose stem  -S SITE=\'nci\' -S PREBUILDS=false -S UMDIR=\'/projects/access/umdir\' --group=developer
 ```
 
-Note that failures in the rose-ana comparison tasks don't indicate a problem with the rose/cylc installation but rather that the model KGOs haven't been updated.
+Note that any failures in the rose-ana comparison tasks don't indicate a problem with the rose/cylc installation but rather that the model KGOs haven't been updated.
 
 Also check rose-bush at https://accessdev-test.nci.org.au/rose-bush/
