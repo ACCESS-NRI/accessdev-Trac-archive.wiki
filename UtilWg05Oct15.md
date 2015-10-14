@@ -14,6 +14,17 @@
 ## 1. ACCESS project created under MOSRS/utils
   So we are free to put whatever we like under there, for anyone to see, and can then migrate upwards as each utility matures
 
+## STASH
+  - need utility to move from old STASH to Rose config
+     - this converter is almost running
+        - strip out unwanted STASH from rose-config file
+        - converts STASHC to rose-config file
+        - Next step: combine & test
+  - need utility to modify STASH
+     - editor to be created
+  - NCMWRF are also interested in ways to handle STASH according to TAG
+
+
 ----------------------------------------------------------------------------------------------------------------
 
   ## Tickets with keyword 'UtilsWG'
