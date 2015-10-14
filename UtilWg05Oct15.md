@@ -11,6 +11,9 @@
 
 # Minutes for 15th October 2015 
 
+## 1. ACCESS project created under MOSRS/utils
+  So we are free to put whatever we like under there, for anyone to see, and can then migrate upwards as each utility matures
+
 ----------------------------------------------------------------------------------------------------------------
 
   ## Tickets with keyword 'UtilsWG'
