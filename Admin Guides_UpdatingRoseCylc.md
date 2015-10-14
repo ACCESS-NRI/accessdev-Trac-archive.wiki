@@ -72,6 +72,13 @@ Set the new version to the correct tag
 Create appropriate module in `~access/modules/rose`. 
 Note that new versions may be installed on raijin independent of accessdev, as long as the default rose module isn't changed.
 
+Create VERSION/etc/rose.conf with
+```
+[rose-mpi-launch]
+launcher-list=mpirun
+launcher-preopts.mpirun=-n $NPROC
+```
+
 ### fcm
 
 git checkout as above.
