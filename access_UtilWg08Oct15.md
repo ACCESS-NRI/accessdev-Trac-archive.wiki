@@ -23,7 +23,10 @@
 
 ## STASH
   - need utility to move from old STASH to Rose config
-     - this converter is running
+     - this converter is almost running
+        - strip out unwanted STASH from rose-config file
+        - converts STASHC to rose-config file
+        - Next step: combine & test
   - need utility to modify STASH
      - editor to be created
   - NCMWRF are also interested in ways to handle STASH according to TAG
