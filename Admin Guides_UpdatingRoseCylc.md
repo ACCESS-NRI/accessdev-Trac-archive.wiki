@@ -39,7 +39,9 @@ module load rose/2015.08.0
 module load fcm
 ```
 
-Note that no cylc module is required. However `~access/bin/cylc` should be modified to load the appropriate version of rose (probably not necessary with the cylc conf set as above - **need to test this**)
+Note that no cylc module is required. However `~access/bin/cylc` should be modified to load the appropriate version of rose (probably not necessary with the cylc conf set as above - **need to test this**).
+
+See https://accessdev.nci.org.au/trac/ticket/199#comment:7 for some other minor changes required with cylc 6.7.0 and 6.7.1.
 
 ### rose
 
@@ -78,6 +80,7 @@ Create VERSION/etc/rose.conf with
 launcher-list=mpirun
 launcher-preopts.mpirun=-n $NPROC
 ```
+Note that the UK run scripts set NPROC, though PBS sets NCPUS. With openmp NPROC may be different to NCPUS.
 
 ### fcm
 
@@ -132,6 +135,8 @@ rose suite-run
 ```
 
 After successful completion check that CYLC_VERSION is set correctly in `~/cylc-run/au-aa398/log/job/20000601T0000Z/model/01/job` and that `rose --version` has returned the correct version in `~/cylc-run/au-aa398/log/job/20000601T0000Z/model/01/job.out`.
+
+Suite au-aa123 builds GCOM and runs a simple test. This tests whether the rose mpi-launch configuration is set correctly. Check that mpl_test has actually used the requested 2 processors.
 
 The UM rose-stem tests provide a more complete test. To run this
 ```
