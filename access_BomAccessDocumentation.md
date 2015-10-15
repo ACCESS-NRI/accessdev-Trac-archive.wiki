@@ -7,6 +7,7 @@
 ----
 
 # Up at NCI
+ * [JinLee 16/10/2015] [APS3 deterministic/ensemble global NWP suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/aps3_global#)
  * [PeterSteinle 09/1/2015] [accessdev wiki](https://accessdev.nci.org.au/trac/wiki) containing tickets for suite and system developments
 
  * [AsriSulaiman 20/8/2014 [wiki:UKD Model run using daily downloaded UKMO initial conditions]
