@@ -21,7 +21,7 @@ At 10.3 they will include (https://code.metoffice.gov.uk/trac/um/ticket/833)
  * nci_ukca_eg_strattrop
  * nci_n48_nd_noomp
  * nci_n48_nd_omp_ios_comp_check (compiler bounds checking)
- * nci_n48_eg_omp_noios:
+ * nci_n48_eg_omp_noios
  * nci_n48_eg_omp_ios
  * nci_n48_eg_noomp
  * nci_n512_eg (uses IOS)
@@ -29,7 +29,10 @@ At 10.3 they will include (https://code.metoffice.gov.uk/trac/um/ticket/833)
  * nci_global_to_lam_eg  (runs SEUKV from N512)
 
 ## Running the tests
-Check out the UM trunk or a branch and cd to the top level directory
+Check out the UM trunk or a branch and cd to the top level directory. Then
+```
+rose stem -S SITE=\'nci\' -S PREBUILDS=false -S UMDIR=\'/projects/access/umdir\' --group=developer
+```
 
 ## Compiler and MPI versions
 
