@@ -5,9 +5,9 @@ This ticket is to release the first version of the “netcdf satrad monitoring�
 
 For monitoring purpose, the package can provide:
 
-    1) an automatic email alert to notify severe warnings (e.g. missing observations, broken/noisy channels) which can cause wrong rejection of working channels;
-    2) a detailed summary of stats (mean/std/number) for each satellite and channel (e.g. ascii format);
-    3) for each satellite and channel (configurable):
-        a) coverage plots of OPS QC observations for each satellite and channel
-        b) archive of stats (“nc stats archive”, netcdf format)
+    1) an automatic email alert to notify severe warnings (e.g. missing observations, broken/noisy channels) which can cause wrong rejection of working channels; \\
+    2) a detailed summary of stats (mean/std/number) for each satellite and channel (e.g. ascii format); \\
+    3) for each satellite and channel (configurable): \\
+        a) coverage plots of OPS QC observations \\
+        b) archive of stats (“nc stats archive”, netcdf format) \\
         c) (from point b above) Time series plots of O-B stats (mean/std/number) for different configurable geographical domains (G, NH, T, SH) 
