@@ -1,0 +1,44 @@
+```
+#!div style="max-width: 800px; margin: 0 auto;color: red;"
+[[PageOutline]]
+# **Single Column Model (SCM) Experiments** 
+```
+```
+#!div style="max-width: 800px; margin: 0 auto;"
+[[PageOutline]]
+[{
+#!html
+<h1 style="color: blue; font-size: 90%">(Abhik Santra, Christian Jakob, Hongyan Zhu, Harry Hendon, Matthew Wheeler and Jing-Jia Luo)</h1>
+```
+
+In this section, Unified Model (UM) Single Column Model (SCM) is employed to understand the various physical processes, especially the model's convection. 
+
+UM SCM is an idealized setting, allows complete control over the large-scale and lower boundary (e.g. sea surface temperature, land-surface parameters) conditions. Other than these, various advective tendencies of heat and moisture fluxes are also specified during the simulation.
+
+All model runs are 15 days long (360 hours), starting from 9th of January,1993 at 16:56 local time. The model is run over the Western tropical pacific at 2^o^S, 156^o^E, based on TOGA-COARE observations. The model time-step used in all simulations is 12 minutes, while the boundary layer and convection schemes have sub-timestep of one third of this.
+
+**EXP 1: Reduction of Deep Convective Entrainment Coefficients**
+
+The deep convective entrainment coefficients, aekp14 and aekp34, are reduced to 10% of their respective default values. The idea behind this experiment is to enhance the cloud depth/amount by reducing the dry air entrainment in the column. It is believed that the precipitation processes would be relaxed by enhancing the cloud residence time in the atmosphere.
+
+__Results__
+
+# Acknowledgements
+
+```
+#!html
+<center>
+<a href="http://cawcr.gov.au"><img src="http://www.cawcr.gov.au/image/banner2.jpg" alt="CAWCR Logo" height=50></a>
+<a href="https://go8.edu.au"><img src="https://go8.edu.au/sites/default/files/images/institution/monash.png" alt="Monash Logo" height=50></a><br/>
+<a href="http://www.climatescience.org.au"><img src="http://www.climatescience.org.au/sites/all/themes/coeclean/images/coe/logo_coecss.jpg" alt="ARCCSS Logo" height=50></a>
+</center>
+</div>
+```# Attachments
+
+- [SCM.CloudAmount.DeepConvPrecip.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/SCMexperiments/SCM.CloudAmount.DeepConvPrecip.png)
+- [SCM.DeepConvPrecip.CBMassFlux0.5.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/SCMexperiments/SCM.DeepConvPrecip.CBMassFlux0.5.png)
+- [SCM.DeepConvPrecip.Entrain150p.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/SCMexperiments/SCM.DeepConvPrecip.Entrain150p.png)
+- [SCM.DeepConvPrecip.EntrainPow2.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/SCMexperiments/SCM.DeepConvPrecip.EntrainPow2.png)
+- [SCM.DeepConvPrecip.EntrainPow3.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/SCMexperiments/SCM.DeepConvPrecip.EntrainPow3.png)
+- [SCM.UpEntrain.EXP1.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/SCMexperiments/SCM.UpEntrain.EXP1.png)
+- [SCM.UpEntrain.EXP2.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/SCMexperiments/SCM.UpEntrain.EXP2.png)
