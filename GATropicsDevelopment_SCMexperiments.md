@@ -23,6 +23,9 @@ The deep convective entrainment coefficients, aekp14 and aekp34, are reduced to 
 
 __Results__
 
+The evolution of level-wise total cloud coverage (%) and the deep convective precipitation (mm hr^-1^) are shown
+[here](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/SCMexperiments/SCM.CloudAmount.DeepConvPrecip.png)
+ 
 # Acknowledgements
 
 ```
