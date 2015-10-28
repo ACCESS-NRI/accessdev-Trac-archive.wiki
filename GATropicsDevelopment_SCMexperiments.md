@@ -19,7 +19,7 @@ All model runs, default (CTRL) and experiments (EXP), are 15 days long (360 hour
 
 **EXP 1: Reduction of Deep Convective Entrainment Coefficients**
 
-The deep convective fractional entrainment coefficients, aekp14 and aekp34, are reduced to 10% of their respective default values. The idea behind this experiment is to enhance the cloud depth/amount by reducing the dry air entrainment in the column. The corresponding entrainment profile is shown [here](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/SCMexperiments/SCM.UpEntrain.EXP2.png). It is believed that the precipitation processes would be relaxed by enhancing the cloud residence time in the atmosphere.\\
+The deep convective fractional entrainment coefficients, aekp14 and aekp34, are reduced to 10% of their respective default values. The idea behind this experiment is to enhance the cloud depth/amount by reducing the dry air entrainment in the column. The corresponding entrainment profile is shown [here](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/SCMexperiments/SCM.UpEntrain.EXP1.png). It is believed that the precipitation processes would be relaxed by enhancing the cloud residence time in the atmosphere.\\
     *  __Results__\\
     The evolution of the deep convective precipitation (mm hr^-1^) at various periods are shown [here](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/SCMexperiments/SCM.CloudAmount.DeepConvPrecip.png).
 
