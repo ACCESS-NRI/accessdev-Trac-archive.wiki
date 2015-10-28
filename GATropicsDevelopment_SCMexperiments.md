@@ -27,7 +27,7 @@ The deep convective fractional entrainment coefficients, aekp14 and aekp34, are 
 
 **EXP 2: Alternative deep entrainment profile**
 
-The deep convective entrainment profile is expresses as 
+The deep convective entrainment profile is expressed as 
     *e = f,,dp,,3A,,E,,(p/p,,*,,)^ndp^1/p,,*,,*\\
 where ndp>=1.0. Values of ndp > 1.0 give profiles in which the entrainment rate decreases more rapidly with height.\\
 In this experiment, sensitivity of ndp on deep convective precipitation is examined.\\
