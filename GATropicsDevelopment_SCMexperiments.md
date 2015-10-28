@@ -33,7 +33,7 @@ where ndp>=1.0. Values of ndp > 1.0 give profiles in which the entrainment rate 
 In this experiment, sensitivity of ndp on deep convective precipitation is examined.\\
     *  __Results__\\
     The evolution of the deep convective precipitation (mm hr^-1^) for ndp # [2](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/SCMexperiments/SCM.DeepConvPrecip.EntrainPow2.png) and ndp [3](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/SCMexperiments/SCM.DeepConvPrecip.EntrainPow3.png) are compared to CTRL with ndp = 1.0. \\
-Precipitation intensity appears to be proportional to the values of ndp.
+  Precipitation intensity appears to be proportional to the values of ndp.
 
 **EXP 3: Reduction of Cloud Base Mass-flux**
 
