@@ -19,13 +19,20 @@ All model runs, default (CTRL) and experiments (EXP), are 15 days long (360 hour
 
 **EXP 1: Reduction of Deep Convective Entrainment Coefficients**
 
-The deep convective fractional entrainment coefficients, aekp14 and aekp34, are reduced to 10% of their respective default values. The idea behind this experiment is to enhance the cloud depth/amount by reducing the dry air entrainment in the column. The corresponding entrainment profile is shown [here](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/SCMexperiments/SCM.UpEntrain.EXP1.png). It is believed that the precipitation processes would be relaxed by enhancing the cloud residence time in the atmosphere.\\
+The deep convective fractional entrainment coefficients, aekp14 and aekp34, are reduced to 10% of their respective default values. The idea behind this experiment is to enhance the precipitation amount by reducing the dry air entrainment in the column. The corresponding entrainment profile is shown [here](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/SCMexperiments/SCM.UpEntrain.EXP1.png).\\
     *  __Results__\\
     The evolution of the deep convective precipitation (mm hr^-1^) at various periods are shown [here](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/SCMexperiments/SCM.CloudAmount.DeepConvPrecip.png).
 
-    Precipitation intensity is increased and it's too noisy. 
+    Precipitation intensity is increased and it's too noisy.
 
-**EXP 2: Alternative deep entrainment profile**
+**EXP 2: Increase of Deep Convective Entrainment Coefficients**
+
+In this experiment, aekp14 and aekp34 are increased by 1.5 times of their respective default values. It is noteworthy to mention that similar change was implemented in GA3.0 by Bush et al. (*Q. J. R. Meteorol. Soc., 141:311-326*. 2015) over the tropical regions of large precipitation bias.\\
+    *  __Results__\\
+ The evolution of the deep convective precipitation (mm hr^-1^) at various periods are shown [here](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/SCMexperiments/SCM.DeepConvPrecip.Entrain150p.png)\\
+ Precipitation intensity is reduced, however, it persists for longer duration. 
+
+**EXP 3: Alternative deep entrainment profile**
 
 The deep convective entrainment profile is expressed as 
     *e = f,,dp,,3A,,E,,(p/p,,*,,)^ndp^1/p,,*,,*\\
@@ -35,12 +42,13 @@ In this experiment, sensitivity of ndp on deep convective precipitation is exami
     The evolution of the deep convective precipitation (mm hr^-1^) for [ndp # 2](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/SCMexperiments/SCM.DeepConvPrecip.EntrainPow2.png) and  [ndp 3](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/SCMexperiments/SCM.DeepConvPrecip.EntrainPow3.png) are compared to CTRL with ndp = 1.0. \\
   Precipitation intensity appears to be proportional to the values of ndp.
 
-**EXP 3: Reduction of Cloud Base Mass-flux**
+**EXP 4: Reduction of Cloud Base Mass-flux**
 
 The deep convective cloud base mass-flux is reduced by increasing the CAPE time-scale. In this experiment, the CAPE time-scale is doubled to its default value to get half of the default cloud base mass-flux.\\
 *  __Results__\\
   The evolution of the deep convective precipitation (mm hr^-1^)  relative to CTRL is shown [here](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/SCMexperiments/SCM.DeepConvPrecip.CBMassFlux0.5.png)\\
-  Precipitation intensity decreases and it smoothly evolves in time.
+  
+Precipitation intensity decreases and it smoothly evolves in time.
 
 
 # Acknowledgements
