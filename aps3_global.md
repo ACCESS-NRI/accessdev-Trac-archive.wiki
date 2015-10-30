@@ -9,6 +9,26 @@ Following contains instructions on how set up the environment and run the suite.
 
 ### User environment
 
+### Rose and Cylc
+
+As the disk quota on $HOME is quite small you will find yourself running out of disk space for storing log and other files. You're advised to use /g/data (or /short). In order to use /g/data for Rose run directory following is recommended in $HOME/.metomi/rose.conf:
+
+```
+[rose-suite-run]
+root-dir=raijin*=/g/data/$PROJECT/$USER
+        =*=$HOME
+!!root-dir-share=raijin*=/short/$PROJECT/$USER
+!!root-dir-work=raijin*=/short/$PROJECT/$USER
+!!root-dir{share/cycle}=raijin*=/short/$PROJECT/$USER
+!!root-dir{share}=raijin*=/short/$PROJECT/$USER
+!!root-dir{work}=raijin*=/short/$PROJECT/$USER
+```
+
+This will create following symbolic link,
+
+$HOME/cylc-run/SUITE -> /short/$PROJECT/$USER/cylc-run/SUITE
+
+**Note** '!!' is to ignore the KEY=VALUE pairs which are set in Rose site config file.
 
 ### How to run suite
 
