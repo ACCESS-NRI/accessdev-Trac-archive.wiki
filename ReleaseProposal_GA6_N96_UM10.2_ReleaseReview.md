@@ -34,7 +34,9 @@ After you have done the review, please assign the ticket back to the release own
 
  * ` ` Location of output files on Raijin are listed
  * ` ` Model output size is accurate
+ * ` ` Output fields are listed
 
 == Performance
 
  * ` ` Resource requirements listed for a range of decompositions
+   * ` ` Optimal decomposition is the default
