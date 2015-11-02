@@ -1,3 +1,6 @@
+```
+#!div style="max-width: 800px; margin: 0 auto;"
+
 [[PageOutline]]
 
 = GA6 N96 UM10.2
@@ -28,7 +31,7 @@
  Run Instructions::
 
     On Accessdev:
-    ```
+    [{
     rosie checkout u-aa809
     cd ~/roses/u-aa908
     rose suite-run
@@ -77,3 +80,5 @@ Ancillary and initial condition data are sourced from TIDS, no local files are u
 |# NCPUs|# E-W|# N-S|# Walltime per Model Month|# SU per Model Month|# Memory|# Notes|
 | --- | --- | --- | --- | --- | --- | --- |
 | 128     |       |       | 1:00:00                    | 128                  |          | Default configuration |
+
+]}
