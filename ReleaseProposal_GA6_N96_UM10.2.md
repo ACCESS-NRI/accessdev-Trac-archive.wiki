@@ -13,6 +13,8 @@
     u-aa809
  Changelog:: 
     roses-u:log:a/a/8/0/9/trunk
+ Release Type::
+    Technical
 
  Description::
 
