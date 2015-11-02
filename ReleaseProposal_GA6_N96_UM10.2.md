@@ -98,4 +98,9 @@ Total 4 GB per model month
 | 128     | 16    | 8     | 1:00:00                    | 128                  | 10 GB    | Default configuration |
 | 128     | 8     | 16    | 1:00:00                    | 128                  | 10 GB    | atmos_pe test job |
 
+
+== How to Cite
+
+D.N. Walters et al., *"The Met Office Unified Model Global Atmosphere 6.0/6.1 and JULES Global Land 6.0/6.1 configurations"*, in preparation. 
+
 ]}
