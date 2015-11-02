@@ -8,9 +8,13 @@
 
 ** PROPOSAL, Not Current Practice **
 
+== Release Types
+
 **Technical Releases** are less strictly defined releases, and may reflect a work in progress shared among a small audience.
 
 **Final Releases** are fully tested configurations released to a wide audience, with an accompanying submitted paper (such as the ACCESS CMIP releases).
+
+== Release Workflow
 
 === 1. Create a Proposal ticket
 
@@ -61,8 +65,5 @@ Once the review has been successfully completed you can ask the RLG to approve y
  1. Add a link to your release documentation to wiki:Releases
  2. Notify the community of the release through the access_users mailing list
  3. Resolve the ticket as 'fixed'
-
-== Final Release
-
 
 ]}
