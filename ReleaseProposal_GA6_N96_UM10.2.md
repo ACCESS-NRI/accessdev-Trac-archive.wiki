@@ -79,6 +79,6 @@ Ancillary and initial condition data are sourced from TIDS, no local files are u
 
 |# NCPUs|# E-W|# N-S|# Walltime per Model Month|# SU per Model Month|# Memory|# Notes|
 | --- | --- | --- | --- | --- | --- | --- |
-| 128     |       |       | 1:00:00                    | 128                  |          | Default configuration |
+| 128     | 16    | 8     | 1:00:00                    | 128                  |          | Default configuration |
 
 ]}
