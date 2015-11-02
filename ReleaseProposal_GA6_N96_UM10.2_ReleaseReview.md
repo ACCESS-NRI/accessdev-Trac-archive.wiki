@@ -1,7 +1,7 @@
 = Release Review
 
  [Proposal](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/..#):: GA6 N96 UM10.2
- Reviewer:: Scott Wales
+ Reviewer:: ` `
  Result:: ` Pass / Fail `
 
 Please use a `X` to indicate approval
