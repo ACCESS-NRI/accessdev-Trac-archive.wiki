@@ -8,9 +8,9 @@
 
 ** PROPOSAL, Not Current Practice **
 
-== Technical Release
-
 **Technical Releases** are less strictly defined releases, and may reflect a work in progress shared among a small audience.
+
+**Final Releases** are fully tested configurations released to a wide audience, with an accompanying submitted paper (such as the ACCESS CMIP releases).
 
 === 1. Create a Proposal ticket
 
@@ -64,6 +64,5 @@ Once the review has been successfully completed you can ask the RLG to approve y
 
 == Final Release
 
-**Final Releases** are fully tested configurations released to a wide audience, with an accompanying submitted paper (such as the ACCESS CMIP releases).
 
 ]}
