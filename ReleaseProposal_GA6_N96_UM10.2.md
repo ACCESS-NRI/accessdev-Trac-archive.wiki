@@ -42,28 +42,28 @@
  Reviews::
   * [./ReleaseReview](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./ReleaseReview#)
 
-== Models
+== Model versions and resolutions
 
  Atmosphere::
-```
-UM 10.2 with Met Office branches
-N96 Global Resolution, 85 Levels
-```
 
-  Ocean::
-```
-N/A
-```
+   UM 10.2 with Met Office branches
 
-  Sea Ice::
-```
-N/A
-```
+   N96 Global Resolution, 85 Levels
 
-   Coupler::
-```
-N/A
-```
+ Ocean::
+    ```
+    N/A
+    ```
+
+ Sea Ice::
+    ```
+    N/A
+    ```
+
+ Coupler::
+    ```
+    N/A
+    ```
 
 == Input Data
 
@@ -71,14 +71,31 @@ Ancillary and initial condition data are sourced from TIDS, no local files are u
 
 == Output Data
 
-```
+Data is in raijin:~/cylc-run/u-aa809/share/data/History_Data
 
-```
+ * Dumps: 2.4 GB every 10 model days
+ * Processed (per model month)
+  * PA   1 GB
+  * PB  80 MB
+  * PC 500 MB
+  * PD 500 MB
+  * PE 700 MB
+  * PF  50 MB
+  * PG 150 MB
+  * PH  10 MB
+  * PI   1 MB
+  * PJ  40 MB
+  * PK  60 MB
+  * PM 800 MB
+ * Seasonal: 2 GB per model month
+
+Total 4 GB per model month
 
 == Performance
 
 |# NCPUs|# E-W|# N-S|# Walltime per Model Month|# SU per Model Month|# Memory|# Notes|
 | --- | --- | --- | --- | --- | --- | --- |
-| 128     | 16    | 8     | 1:00:00                    | 128                  |          | Default configuration |
+| 128     | 16    | 8     | 1:00:00                    | 128                  | 10 GB    | Default configuration |
+| 128     | 8     | 16    | 1:00:00                    | 128                  | 10 GB    | atmos_pe test |
 
 ]}
