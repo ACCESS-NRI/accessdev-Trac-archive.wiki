@@ -96,6 +96,6 @@ Total 4 GB per model month
 |# NCPUs|# E-W|# N-S|# Walltime per Model Month|# SU per Model Month|# Memory|# Notes|
 | --- | --- | --- | --- | --- | --- | --- |
 | 128     | 16    | 8     | 1:00:00                    | 128                  | 10 GB    | Default configuration |
-| 128     | 8     | 16    | 1:00:00                    | 128                  | 10 GB    | atmos_pe test |
+| 128     | 8     | 16    | 1:00:00                    | 128                  | 10 GB    | atmos_pe test job |
 
 ]}
