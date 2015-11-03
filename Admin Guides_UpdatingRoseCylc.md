@@ -130,7 +130,7 @@ svn checkout -q svn+ssh://accessdev.nci.org.au/home/access-svn/roses_au_svn/a/a/
 ```
 Then
 ```
-cd roses/au-aa389
+cd roses/au-aa398
 rose suite-run
 ```
 
