@@ -23,7 +23,7 @@ PeterS, Jin, Susan and Tan discussed progress on this today, and follow up discu
          - Passed on to David Davies, in the trunk
          - Originally BUFR decoder did not read the header, but delved straight in
          - Also included fix to alloe for CrIS data to be read
-   ## Insitu Obs=
+   ## Insitu Obs
        - UK BUFR tables are out of date and inconsistent with ECMWF
        - We should use ECMWF BUFR_TABLE_B
           - this can b managed by an environment variable
@@ -35,7 +35,7 @@ PeterS, Jin, Susan and Tan discussed progress on this today, and follow up discu
       - High rejection rate from sondes (Tan, maybe Tomasz?)
       - MTSATclr to be checked (Jin)
       - WindSAT to be checked (whoever of Tan, Jin, Susan is available first)
-      - Check Adam Maycock's ticket #61 for his progress on this.
+      - Check Adam Maycock's ticket61 for his progress on this.
       - Will need something to automatically check for changes in UK Element Files, so that we can update our Element Files if needed
          - **THIS NEEDS TO BE DONE AS PART OF STEP 1 (Single run of UK version)**
 
