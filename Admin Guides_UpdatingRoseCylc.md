@@ -49,7 +49,7 @@ Procedure for rose is basically the same
 
 ```
 % newgrp access.admin
-% cd ~access/apps/cylc
+% cd ~access/apps/rose
 ```
 Update the git repository:
 ```
