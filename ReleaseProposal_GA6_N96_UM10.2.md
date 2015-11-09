@@ -52,6 +52,12 @@
 
    N96 Global Resolution, 85 Levels
 
+ Land::
+
+   JULES 10.2 / GL 6.0
+
+   N96 Global Resolution, 4 Levels
+
  Ocean::
     ```
     N/A
