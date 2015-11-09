@@ -76,7 +76,7 @@ Ancillary and initial condition data are sourced from TIDS, no local files are u
 Data is in raijin:~/cylc-run/u-aa809/share/data/History_Data
 
  * Dumps: 2.4 GB every 10 model days
- * Processed (per model month)
+ * Processed: 4 GB per model month
   * PA   1 GB
   * PB  80 MB
   * PC 500 MB
@@ -90,8 +90,6 @@ Data is in raijin:~/cylc-run/u-aa809/share/data/History_Data
   * PK  60 MB
   * PM 800 MB
  * Seasonal: 2 GB per model month
-
-Total 4 GB per model month
 
 == Performance
 
