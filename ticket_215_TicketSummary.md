@@ -60,7 +60,7 @@ CMake is used to do the build so a new script, "config.nci-intel.sh" was created
 | CMAKE_C_FLAGS | added the compiler option, '-fpic' to produce position-independent .o files | during ODB API build at the linking step one or more of ODB API dynamic libraries are linked to "libodb.a" ODB library. This means the object files in "libodb.a" must be position independent |
 | CMAKE_CXX_COMPILER | our Intel C++ compiler is icpc | |
 | CMAKE_Fortran_COMPILER | our Intel Fortran compiler is ifort | |
-| CMAKE_Fortran_FLAGS | '-dynamic' and '-fpp' are removed as this is not a valid Intel Fortran compiler option; added '-fpic'; the others are retained following the recommendation in README file | |
+| CMAKE_Fortran_FLAGS | '-dynamic' and '-fpp' are removed as these are not valid Intel Fortran compiler options; added '-fpic'; the others are retained following the recommendation in README file | |
 | NETCDF_PATH | the path to our NetCDF library is different | |
 | ODB_API_PATH | the path to our ODB API library is different | |
 
