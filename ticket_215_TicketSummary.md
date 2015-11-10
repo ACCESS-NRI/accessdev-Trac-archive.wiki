@@ -49,7 +49,7 @@ Note on serial and parallel IO in ODB:
 
 This builds the Fortran interface (library and Fortran module files) and various scripts like odbdup, odbless, odbsql for command line usage.
 
-A new script, "config.nci-intel.sh" was created based on a sample script, "config.intel.sh" which was supplied by ECMWF. Using the instructions in "README" following changes were needed to come up with a config script that builds ODB for Raijin:
+CMake is used to do the build so a new script, "config.nci-intel.sh" was created based on a sample script, "config.intel.sh" which was supplied by ECMWF. Using the instructions in "README" following changes were needed to come up with a config script that builds ODB for Raijin:
 
 | Modification | Reason for modification | Additional remark |
 | --- | --- | --- |
