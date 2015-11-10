@@ -38,8 +38,8 @@ module load netcdf/4.3.0
 Note on serial and parallel IO in ODB:
 
    1. ODB IO is parallel - i.e. IO is carried out using MPI. This means ODB source files make MPI calls such as mpi_init(), etc.
-   2. However ODB tools and ODB executabels themselves are non-MPI: i.e. serial and uses the library "libmpi_serial.a"
-   3. OPS on the other hand use MPI: i.e. the Fortran90 application which interfaces to the ODB library makes use of MPI for parallel data query. The reason why this is possible even though ODB library is built with serial IO is that during the OPS build ODB is built from source files at the same time. this is done using MPI compiler wrappers such as "mpicc" and "mpif90" (or "mpifort")
+   2. However ODB tools and ODB executabels themselves are non-MPI: i.e. serial and use the library "libmpi_serial.a"
+   3. OPS on the other hand use MPI: i.e. the Fortran90 application which interfaces to the ODB library makes use of MPI for parallel data query. The reason why this is possible even though ODB library is built with serial IO is that during the OPS build ODB is built from source files at the same time. This is done using MPI compiler wrappers such as "mpicc" and "mpif90" (or "mpifort")
    4. the ODB build does not require MPI compiler wrappers such as "mpicc" and "mpif90" (or "mpifort") since ODB has its own MPI subroutines which are stubs to MPI calls (????)
    5. ???? need clearer explanation (see Xavi's and David's emails)
 
