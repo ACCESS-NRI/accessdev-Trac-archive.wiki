@@ -22,6 +22,7 @@
   * Job editor
  * Set job site to `nci_raijin`
   * Disable post-processing
+  * Set decomposition
 
 == 4. Submit the job
 
