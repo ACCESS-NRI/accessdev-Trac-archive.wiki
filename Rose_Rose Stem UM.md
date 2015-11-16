@@ -15,7 +15,7 @@ At 10.2 the tests included (see `rose-stem/site/nci/graph-standard.rc`)
  * nci_n512_eg_ios
  * nci_scm_togacoare_ga6
 
-At 10.3 they will include (https://code.metoffice.gov.uk/trac/um/ticket/833)
+At 10.3 they include (https://code.metoffice.gov.uk/trac/um/ticket/833)
  * nci_n96_amip_eg
  * nci_n96_amip_eg_drhook
  * nci_ukca_eg_strattrop
@@ -28,10 +28,12 @@ At 10.3 they will include (https://code.metoffice.gov.uk/trac/um/ticket/833)
  * nci_scm_togacoare_ga6
  * nci_global_to_lam_eg  (runs SEUKV from N512)
 
+Note that nci_ukca_eg_strattrop doesn't work in the 10.3 trunk (see https://code.metoffice.gov.uk/trac/um/ticket/1186).
+
 ## Running the tests
 Check out the UM trunk or a branch and cd to the top level directory. Then
 ```
-rose stem -S SITE=\'nci\' -S PREBUILDS=false -S UMDIR=\'/projects/access/umdir\' --group=developer
+rose stem -S PREBUILDS=false --group=developer
 ```
 
 ## Compiler and MPI versions
