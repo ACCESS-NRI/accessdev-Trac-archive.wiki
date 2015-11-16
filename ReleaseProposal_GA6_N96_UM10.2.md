@@ -18,6 +18,8 @@
 
  Description::
 
+    *Describe the configuration, who created it and who would find it useful*
+
     The Met Office's official GA6 release for atmosphere-only N96 resolution at UM10.2, modified to run on 
     Raijin by ARCCSS CMS. 
 
@@ -32,6 +34,8 @@
 
  Run Instructions::
 
+    *Describe how to run the model at NCI*
+
     On Accessdev:
     [{
     rosie checkout u-aa809
@@ -45,6 +49,8 @@
   * [./ReleaseReview](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./ReleaseReview#)
 
 == Model versions and resolutions
+
+ *Describe the component model versions used and their configurations*
 
  Atmosphere::
 
@@ -75,9 +81,13 @@
 
 == Input Data
 
+  *Where are the input files used by the model, and are they accessible to all ACCESS users?*
+
 Ancillary and initial condition data are sourced from TIDS, no local files are used
 
 == Output Data
+
+  *Where does the model put its output, and how much does it generate?*
 
 Data is in raijin:~/cylc-run/u-aa809/share/data/History_Data
 
@@ -99,9 +109,13 @@ Data is in raijin:~/cylc-run/u-aa809/share/data/History_Data
 
 == Instructions for Testing
 
+  *How should this model be modified for testing? Tests should require minimal resources but still show the model's full behaviour - e.g. how do you reduce the run length to 2 cycles*
+
 Set the value of `RUN_LENGTH` in file `rose_suite.conf` to `P2M` to run for two Cylc cycles (in the GUI go to 'suite conf' => 'Initialisation and Cycling' : 'Total Run Length')
 
 == Performance
+
+  *How does the model perform on the NCI systems? Units should be modified as appropriate, e.g. per model hour for NWP runs*
 
 |# NCPUs|# E-W|# N-S|# Walltime per Model Month|# SU per Model Month|# Memory|# Notes|
 | --- | --- | --- | --- | --- | --- | --- |
@@ -110,6 +124,8 @@ Set the value of `RUN_LENGTH` in file `rose_suite.conf` to `P2M` to run for two 
 
 
 == How to Cite
+
+  *How should users of the configuration cite this work?*
 
 D.N. Walters et al., *"The Met Office Unified Model Global Atmosphere 6.0/6.1 and JULES Global Land 6.0/6.1 configurations"*, in preparation. 
 
