@@ -97,6 +97,10 @@ Data is in raijin:~/cylc-run/u-aa809/share/data/History_Data
   * PM 800 MB
  * Seasonal: 2 GB per model month
 
+== Instructions for Testing
+
+Set the value of `RUN_LENGTH` in file `rose_suite.conf` to `P2M` to run for two Cylc cycles (in the GUI go to 'suite conf' => 'Initialisation and Cycling' : 'Total Run Length')
+
 == Performance
 
 |# NCPUs|# E-W|# N-S|# Walltime per Model Month|# SU per Model Month|# Memory|# Notes|
