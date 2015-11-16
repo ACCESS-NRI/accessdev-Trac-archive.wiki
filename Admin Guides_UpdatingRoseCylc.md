@@ -142,7 +142,7 @@ The UM rose-stem tests provide a more complete test. To run this
 ```
 fcm co fcm:um.xm/trunk
 cd trunk
-rose stem  -S SITE=\'nci\' -S PREBUILDS=false -S UMDIR=\'/projects/access/umdir\' --group=developer
+rose stem -S PREBUILDS=false --group=developer
 ```
 
 Note that any failures in the rose-ana comparison tasks don't indicate a problem with the rose/cylc installation but rather that the model KGOs haven't been updated.
