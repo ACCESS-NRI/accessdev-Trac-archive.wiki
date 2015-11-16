@@ -91,6 +91,7 @@ module load $PACKAGE
 * magics++
 * magics2
 * mars
+* [mdssdiff](https://github.com/coecms/mdssdiff) -- compare directory on MDSS and local filesystem
 * metview
 * mysql
 * mysql5.1
@@ -110,4 +111,3 @@ module load $PACKAGE
 * verify
 * xxdiff
 * zlib
-
