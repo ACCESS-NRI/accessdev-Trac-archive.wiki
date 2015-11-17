@@ -43,6 +43,18 @@ e.g.
 rose stem -vv --task=process_atms_glb:ops_x86_64_ifort_opt_mirror --define-suite=DEP_TASKS_COMPILE=false
 ```
 
+#### Q: How do I have a look at a processed suite definition which was produced using 'meto' as the value of SITE
+**A** Sometimes during the development of rose-stem suites and tasks for our site it's useful to examine processed rose-stem suite definitions ('suite.rc.processed') which are produced as if 'meto' was used for SITE.
+
+Use following rose-stem arguments:
+
+```
+
+rose stem --group=ops_createbufrdirodb_kma_iasi_global: -S SITE='"meto"' -- --hold
+
+```
+
+This runs the group/task, "ops_createbufrdirodb_kma_iasi_global" using a default configuration. SITE is 'meto'.
 
 ## Issues
 
