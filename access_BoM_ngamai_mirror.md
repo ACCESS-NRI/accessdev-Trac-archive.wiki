@@ -141,11 +141,19 @@ Availability is from within BoM network only.
 # Useful Links
 
  * Copy of this page on ngamai -> ​http://ngamai04.bom.gov.au:8011/APS1/wiki/RepositoryMirror  (Accessible from BoM network only)
+
  * Met Office Science Repository Service MOSRS (Shared Repository) -> https://code.metoffice.gov.uk  ( MOSRS userid & pw required)
+
+ * Scott's page on MOSRS repository mirror available from accessdev : https://accessdev.nci.org.au/trac/wiki/Admin%20Guides/Shared%20Repository%20Mirror
+
  * access-svn trac projects -> https://access-svn.nci.org.au/trac/ ( Useful for repository & source browsing,  NCI userid & pw required )
+
  * access-svn repository list  - > https://access-svn.nci.org.au/svn/ (Not as useful as trac source browser above)
+
  * ACCESS wiki documentation page -> https://accessdev.nci.org.au/trac/wiki/access/access-svn
+
  * APS2 Build Documentation -> https://accessdev.nci.org.au/trac/wiki/access/APS2_Build_Documentation
+
  * APS1 Build Documentation -> https://accessdev.nci.org.au/trac/wiki/access/APS1_Build_Documentation
 
 
