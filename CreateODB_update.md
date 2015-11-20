@@ -1,25 +1,26 @@
 [[PageOutline]]
 
-= Problem Summary
+= Problem Summary 
 
 == OPS bufr decode throw away the rest obs in the bufr file if a bad obs is found.
 
-|ObsType |	No. Obs in Bufr File	No. Obs in ODB |
-| --- | --- |
-AIRS	88515	8750
-IASI	16200	2490
-ATOVS	810208	57232
-ATMS	86400	71392
-GPSRO	586	217
+|ObsType | Bufr   | ODB |
+| --- | --- | --- |
+|         |        |  |
+| AIRS    | 88515  | 8750 |
+| IASI    | 16200  | 2490 |
+| ATOVS   | 810208 | 57232 |
+| ATMS    | 86400  | 71392 |
+| GPSRO   | 586    | 217 |
 
-Note:  These types appear to work correctly in OPS otherwise (See detail below)
+Notes:  
 
-2.	Obs Types are being disabled: CrIS,WindSat,MTsatClear
+ * These types appear to work correctly in OPS otherwise (See detail below).
+ * Obs Types are being disabled: CrIS,WindSat,MTsatClear.
+ * Aircraft (ASDAR) appears to have higher rejection rate, maybe something is wrong with ODB.  
+ * AMV is still to be checked.
 
-3.	Aircraft (ASDAR) appears to have higher rejection rate, maybe something is wrong with ODB.
-AMV is still to be checked.
-
-Details:
+== Details:
 
 ```
 1.	Aircraft : I do not think the difference in obs number is due to createodb. Need to look at bufr source.
