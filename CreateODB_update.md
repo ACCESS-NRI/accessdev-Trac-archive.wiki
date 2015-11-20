@@ -22,11 +22,16 @@ Notes:
 
 == Details:
 
-```
-1.	Aircraft : I do not think the difference in obs number is due to createodb. Need to look at bufr source.
-However asdar in APS3 the rejection rate is higher.
 
+=== 1. Aircraft
+
+ * I do not think the difference in obs number is due to createodb. 
+ * Need to look at bufr source.
+ * However asdar in APS3 the rejection rate is higher.
+
+```
 APS2:
+
      Total number of AIREPS           =     3196
      Total number of AMDARS           =   218274
      --------------------------------------------------------------------
@@ -97,9 +102,11 @@ ASDAR         221935 observations
  --------------------------------------------------------------------
  Total Varobs Aircraft obs        =    23393
  --------------------------------------------------------------------
+```
 
-2.  Sonde
-        
+=== 2. Sonde
+
+```        
 APS2: 
      Total number of TEMP             =      638
      Total number of PILOT            =      255
@@ -169,10 +176,13 @@ v             4463    2501      12 (  0.5%)       4 (  0.2%)       4 (  0.2%)   
 --------------------------------------------------------------------
 Total Varobs Sonde obs           =     1171
 --------------------------------------------------------------------
+```
 
+=== 3. AIRS  
 
+ * Need to know why there is such a big difference in obs number? Again, maybe due to how bufr is constructed.
 
-3. AIRS  === Need to know why there is such a big difference in obs number? Again, maybe due to how bufr is constructed.
+```
 APS2: Total number of AIRSWF           =    88482
     Ops_QcStats
      2015  4 28  0  AIRS              88482 obs 
@@ -208,8 +218,11 @@ AIRS            8750 observations
  --------------------------------------------------------------------
  Total Varobs AIRS obs            =     1273
  --------------------------------------------------------------------
+```
 
-4. GPSRO
+=== 4. GPSRO
+
+```
 APS2: Total ODB GPSRO obs              =      586
     GPSRO            586 observations
                       91 had prior reject of whole report and are not included below.
@@ -238,9 +251,11 @@ GPSRO            217 observations
  --------------------------------------------------------------------
  Total Varobs GPSRO obs           =       73
  --------------------------------------------------------------------
+```
 
-5. scat wind
+=== 5. scat wind
 
+```
 APS2: Total number of ASCAT            =   241920
     Ops_QcStats
      2015  4 28  0  Scatwind         241920 obs 
@@ -276,8 +291,11 @@ SCAT          241920 observations
  --------------------------------------------------------------------
  Total Varobs Scatwind obs        =    11825
  --------------------------------------------------------------------
+```
 
-6. CrIS
+=== 6. CrIS
+
+```
 APS2:  Total ODB CrIS obs               =    78810
 
     Ops_QcStats
@@ -298,9 +316,11 @@ APS2:  Total ODB CrIS obs               =    78810
      --------------------------------------------------------------------
      
 APS3: disabled in create ODB
+```
 
-7. ATMS
+=== 7. ATMS
 
+```
 APS2: Total ODB ATMS obs               =    85440
     Ops_QcStats
      2015  4 28  0  ATMS              85440 obs 
@@ -336,9 +356,11 @@ ATMS           71392 observations
  --------------------------------------------------------------------
  Total Varobs ATMS obs            =    14377
  --------------------------------------------------------------------
+```
 
-8. MtSatClear
+=== 8. MtSatClear
 
+```
 APS2: Total ODB MTSATClear obs         =    21204
 
     Ops_QcStats
