@@ -2,8 +2,6 @@
 
 Date: 2015-11-24
 
-Location: 
-
 == Development Overview
 
 * [UM](https://code.metoffice.gov.uk/trac/um/roadmap): 10.2 Released, 10.3 Deadline 16th October
