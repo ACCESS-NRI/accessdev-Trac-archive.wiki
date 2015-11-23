@@ -11,6 +11,9 @@ Date: 2015-11-24
 == Special Items
 
  * Rose & Cylc training
+   * Working group to organise - Martin, Scott, Mike & Modelling systems
+   * Get someone from Met Office or Hilary?
+   * Present proposal at RLG meeting 14/12
 
 == ACCESS TI Tickets
 
