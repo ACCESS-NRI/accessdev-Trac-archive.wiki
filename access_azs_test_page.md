@@ -33,6 +33,10 @@
 
  * NWP WG (APS) trac main page - http://ngamai04.bom.gov.au:8011/APS1  (ngamai)
 
+ * access_ge (APS2) Portal  http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G
+
+ * access_ge running log http://ngamai04.bom.gov.au:8011/APS1/wiki/ACCESS_GE2G2_RunningLog
+
  * [APS2ImplementationProject APS2 Implementation Project Planning and Documentation](http://ngamai.bom.gov.au:8011/APS1/wiki/APS2ImplementationProject) Gary's APS2 Implementation Project Planning and Documentation (ngamai APS1 trac wiki)
 
  * Access svn tracs https://access-svn.nci.org.au/trac/
