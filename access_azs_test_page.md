@@ -28,16 +28,24 @@
 
 # ACCESS PORTALS 
 
- * **Main ACCESS doc page** ( accessdev trac ) - https://accessdev.nci.org.au/trac/wiki/access                 
+* **APS3 Portal ** ( ngamai trac ) http://ngamai04.bom.gov.au:8011/APS1/wiki/*                                             
+
+   * APS3 Working Groups
+      * APS3 Suites portal   http://ngamai04.bom.gov.au:8011/APS1/wiki/APS3         
+      * APS3 Executables portal  http://ngamai04.bom.gov.au:8011/APS1/wiki/APSExeWG 
+      * APS3 Utilities portal  http://ngamai04.bom.gov.au:8011/APS1/wiki/APS3
 
 
- * **accessdev trac main page**  - https://accessdev.nci.org.au/trac/                                                              
+ * **Main ACCESS doc page** ( accessdev trac ) - https://accessdev.nci.org.au/trac/wiki/access                   
 
 
- * **NWP WG (APS) trac main page** - http://ngamai04.bom.gov.au:8011/APS1  (ngamai)                             
+ * **accessdev trac main page**  - https://accessdev.nci.org.au/trac/                                                               
 
 
- * **access_ge (APS2) Portal**  http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G                     
+ * **NWP WG (APS) trac main page** - http://ngamai04.bom.gov.au:8011/APS1  (ngamai)                              
+
+
+ * **access_ge (APS2) Portal**  http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G                      
 
 
  * **access_ge running log** http://ngamai04.bom.gov.au:8011/APS1/wiki/ACCESS_GE2G2_RunningLog    
