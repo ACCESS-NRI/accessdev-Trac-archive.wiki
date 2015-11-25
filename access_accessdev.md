@@ -64,7 +64,7 @@ Latest: !#2 [June 2014](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wik
 ```
 #!html
 <center>
-<a href="http://cawcr.gov.au"><img src="http://www.cawcr.gov.au/image/banner2.jpg" alt="CAWCR Logo" height=50></a><br/>
+<a href="http://cawcr.gov.au"><img src="http://cawcr.csiro.au/wp-content/uploads/2015/08/CAWCR-logos-e1440147415279.png" alt="CAWCR Logo" height=50></a><br/>
 <a href="http://www.climatescience.org.au"><img src="http://www.climatescience.org.au/sites/all/themes/coeclean/images/coe/logo_coecss.jpg" alt="ARCCSS Logo" height=50></a>
 <a href="http://nci.org.au"><img src="http://nci.org.au/wp-content/themes/nci/img/img-logo-large.png" alt="NCI Logo" height=50></a>
 </center>
