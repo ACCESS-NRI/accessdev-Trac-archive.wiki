@@ -56,7 +56,7 @@ Precipitation intensity decreases and it smoothly evolves in time.
 ```
 #!html
 <center>
-<a href="http://cawcr.gov.au"><img src="http://www.cawcr.gov.au/image/banner2.jpg" alt="CAWCR Logo" height=50></a>
+<a href="http://cawcr.gov.au"><img src="http://cawcr.csiro.au/wp-content/uploads/2015/08/CAWCR-logos-e1440147415279.png" alt="CAWCR Logo" height=50></a>
 <a href="https://go8.edu.au"><img src="https://go8.edu.au/sites/default/files/images/institution/monash.png" alt="Monash Logo" height=50></a><br/>
 <a href="http://www.climatescience.org.au"><img src="http://www.climatescience.org.au/sites/all/themes/coeclean/images/coe/logo_coecss.jpg" alt="ARCCSS Logo" height=50></a>
 </center>
