@@ -1,7 +1,7 @@
 ----
 ```
 #!html
-<h1 style="text-align: center; color: blue"> Installing and Configuring UMUI on Accessdev Wiki Page </h1>
+<h1 style="text-align: center; color: blue"> Installing and Configuring UMUI on Accessdev </h1>
 ```
 ----
 [[PageOutline]]
@@ -79,6 +79,10 @@ umui/templates/ghui_config/link:   This file specifies other UMUI's servers, bes
 umui/templates/ghui_config/umuix.def:  This file control the Unified Model's version.
 
 umui/templates/ghui_config/user: This file grant privilege to specific users, mainly for administrative purposes.
+
+## Multiple databases
+
+See [UMUI Move'](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/'Development/Collab#) for information on setting up multiple databases (as used for the transfer of the accesscollab and cherax UMUI DBs).
 
 
 
