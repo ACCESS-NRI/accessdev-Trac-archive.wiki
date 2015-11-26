@@ -24,6 +24,12 @@
 
    TBD
 
+### Known Bugs
+  * Name translation errors
+     * accumulated precip is identified as accum_prcp_rate_pa which propagates through the rate calculations
+     * maximum screen temperature is identified as temp_scrn
+
+
 ### To Do List
 
   * Energy integral calculation for model monitoring purposes.
