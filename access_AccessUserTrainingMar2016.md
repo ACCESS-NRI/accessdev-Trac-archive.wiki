@@ -14,7 +14,7 @@ This is the wiki page for the next ACCESS User Training Workshop.  It is being b
 
 ## Imaginary list of participants
 
-Announcement notices for the training course will be sent out when further details are settled, including registration.  The following list will be used to record registrations; presently it has names of people who heard about the course and have asked to be on the list.
+Announcement notices, including registration,for the training course will be sent out to all ACCESS users and related organisations when further details are settled.  The following list will be used to record registrations; presently it has names of people who heard about the course and have asked to be on the list.
 
 [AccessUserTrainingMar2016Participants](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Participants#)
 
@@ -27,8 +27,9 @@ Level 6 Conference Rooms
 
 Bureau of Meteorology, 700 Collins St, Melbourne
 
-Tuesday-Wednesday 22-23 March 2016
+Tuesday-Wednesday 22-23 March 2016 '''(provisional date; still to be confirmed)
 
+''To be done ...
 
 ## Information for participants
 
@@ -36,7 +37,7 @@ The workshop will involve presentations and demonstrations; some of these may in
 
 ## Note for presenters
 
-Presenters are requested to attach their presentations etc before the workshop, with file names like Surname_Topic.suffix, and add them as links in the table above.  
+Presenters are requested to attach presentations before the workshop, with file names like Surname_Topic.suffix, and add them as links in the table above.  Similar request applies for link materials.
 
 ## Links
 
