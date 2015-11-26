@@ -14,7 +14,11 @@ This is the main landing page for all general users and developers of the Austra
 
  * [Reporting problems and asking for help](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/ReportingProblems#)
 
+= Training
 
+ * [Program and materials for Mar 2016 ACCESS User Training](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016#) **DRAFTING VERSION ONLY: NOT READY FOR VIEWING**
+ * [Program and materials for 14 Oct 2014 ACCESS User Training](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTraining14Oct2014#)
+ * [Program and materials for 26 Mar 2014 ACCESS User Training](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTraining26Mar2014#)
  
 # accessdev, access-svn and Met Office shared repository
 
