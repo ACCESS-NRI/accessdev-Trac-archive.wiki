@@ -58,3 +58,13 @@ With newer versions of openmpi, the mpirun wrapper script interferes with launch
 ```
 
 This means that you lose mpirun's capability of choosing the correct version so you must make sure that the runtime job loads the exact same version of openmpi as the build job.
+
+## Intel MPI
+
+With Intel MPI use 
+```
+ROSE_LAUNCHER_PREOPTS="-tv"
+ROSE_LAUNCHER = mpirun
+```
+
+Other settings as for OpenMPI.
