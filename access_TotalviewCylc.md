@@ -50,3 +50,11 @@ There is one unfortunate complication from the way rose implements the ulimit op
    ROSE_LAUNCHER_ULIMIT_OPTS = -s unlimited
 ```
 to pass a `ulimit -s unlimited` setting to the job. The way this is implemented interferes with launching the debugger. Instead, remove this option and add `ulimit -s unlimited` to `raijin:$HOME/.bashrc`.
+
+With newer versions of openmpi, the mpirun wrapper script interferes with launching the debugger. The work-around is to use
+```
+[[environment]]]
+   ROSE_LAUNCHER = mpiexec
+```
+
+This means that you lose mpirun's capability of choosing the correct version so you must make sure that the runtime job loads the exact same version of openmpi as the build job.
