@@ -5,48 +5,54 @@
 
 [[PageOutline]]
 
+MichaelNaughton 30-Nov-2015: This is just an informal list until proper registrations occur closer to the event 
+
 ## Imaginary list of participants
 
 == Confirmed
 
 |    | **Name**           | **Organisation**    |
 | --- | --- | --- |
-|    | Martin Dix           | CSIRO                |
-|    | Michael Naughton     | Bureau R&D               |
-|    | Scott Wales          | ARCCSS, University of Melbourne  |
-|    | Robin Bowen          | Bureau R&D  |
-|  5 | Yi Xiao              | Bureau R&D              |
+|    | Martin Dix           | CSIRO (Organising Committee)                |
+|    | Michael Naughton     | Bureau R&D (Organising Committee)               |
+|    | Scott Wales          | ARCCSS, University of Melbourne (Organising Committee)  |
+|    | Robin Bowen          | Bureau R&D (Organising Committee) |
+|    | Yi Xiao              | Bureau R&D (Organising Committee)  |
+|    | Oscar Alves          | Bureau R&D (Organising Committee)      |
+|    | Ben Evans            | NCI (Organising Committee)  |
+|  8 | Joao Teixeira        | UK Met Office (Organising Committee) |
+|    | |                    |
 |    | Jim Fraser           | Bureau BNOC    |
 |    | Joan Fernon          | Bureau BNOC    |
 |    | Ivor Blockley        | Bureau BNOC    |
 |    | Aihong Zhong         | Bureau BNOC    |
-| 10 | Lixin Qi             | Bureau BNOC    |
+|  5 | Lixin Qi             | Bureau BNOC    |
 |    | Andy Taylor          | Bureau BNOC    |
 |    | Xinmei Huang         | Bureau BNOC    |
 |    | Shuhua Li            | Bureau BNOC    |
 |    | Tennessee Leeuwenburg | Bureau ISS    |
-| 15 | Ping Robinson        | Bureau ISS    |
+| 10 | Ping Robinson        | Bureau ISS    |
 |    | Chris Down           | Bureau ISS    |
 |    | Tom Coleman          | Bureau ISS    |
 |    | Tony Hirst           | CSIRO              |
 |    | Marcus Thatcher      | CSIRO              |
-| 20 | Matt Woodhouse       | CSIRO              |
+| 15 | Matt Woodhouse       | CSIRO              |
 |    | Charmaine Franklin   | CSIRO              |
 |    | Say Teong Ng         | CSIRO              |
 |    | Peter Vohralik       | CSIRO              |
 |    | Hailin Yan           | CSIRO              |
-| 25 | Julie Noonan         | CSIRO              |
+| 20 | Julie Noonan         | CSIRO              |
 |    | Peter Dobrohotoff    | CSIRO              |
 |    | Tilo Ziehn           | CSIRO              |
-| 28 | Lauren Stevens       | CSIRO              |
+| 23 | Lauren Stevens       | CSIRO              |
 
 == Expressions of interest
 
-|    | Joao Teixeira        | UK Met Office |
-| --- | --- | --- |
+
 |    | Charles Sanders      | Bureau BNOC       |
+| --- | --- | --- |
 |    | Xiaoxi Wu            | Bureau BNOC      |
-|  4 | Alan Wain            | Bureau BNOC          |
+|  3 | Alan Wain            | Bureau BNOC          |
 
 ## Participating by Video-Conf
 
