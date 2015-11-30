@@ -7,8 +7,8 @@
       * ALL output times
       * ALL models
   * Save results in common format 
-  * Structure so specific directory/file structure is at upper levels so that the underlying processes are as general as possible.
-  * Develop tools to interrogate the data for various purposes
+  * Structure software so specific directory/file structure is at upper levels so that the underlying processes are as general as possible.
+  * Develop tools to interrogate the collected data for various purposes
       * Quantify model health (e.g. do the statistics stray from expected ranges)
       * Evaluate the differences between models
           - for model upgrades
@@ -42,13 +42,14 @@
  
 # File Locations
 
-Collections:
+**Collections:**
 
-   Root directories:
-        NCI: raijin:/g/data1/dp9/ljr548/SMOCS
+   __Root directories:__
+        NCI: raijin:/g/data1/dp9/ljr548/SMOCS 
+
         flurry:/g/ns/cw/access/climate-data-1/SMOCS
 
-Underlying structure:
+   __Underlying structure:__
 
         modelID/Year/Month/modelID_YYYYMMDDHH.json
 
