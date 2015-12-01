@@ -6,7 +6,7 @@
 
 == DRAFTING STAGE ONLY -- NOT READY FOR VIEWING
 
-**Organising Committee:** MartinDix, MichaelNaughton, ScottWales, RobinBowen, YiXiao
+**Organising Committee:** MartinDix, MichaelNaughton, ScottWales, RobinBowen, YiXiao, OscarAlves, BenEvans
 
 # Running the ACCESS model for research and operations
 
@@ -41,6 +41,6 @@ Presenters are requested to attach presentations before the workshop, with file 
 
 ## Links
 
- * [ACCESS wiki home page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Home#)# Attachments
+ * [ACCESS wiki home page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)# Attachments
 
 - [Joao_Mike_MCG_Richmond_Carlton_24Mar2016.jpg](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016/Joao_Mike_MCG_Richmond_Carlton_24Mar2016.jpg)
