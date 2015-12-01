@@ -59,4 +59,5 @@ MichaelNaughton 30-Nov-2015: This is just an informal list until proper registra
 
 == Links
 
- * [ACCESS wiki home page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Home#)
+ * [ACCESS wiki home page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
+ * [March 2016 ACCESS User Training Course home page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016#)
