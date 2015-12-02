@@ -15,8 +15,8 @@
 
 
 # Documentation
-   - [Instruction on ACCESS Utility Documentation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UtilWgDocInstruction#)
-   - [ACCESS Utility Documentation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UtilWgDocs#)
+   - [Instruction on ACCESS Utility Documentation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UtilsWG/UtilWgDocInstruction#)
+   - [ACCESS Utility Documentation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UtilsWGUtilWgDocs#)
 
 
 
