@@ -15,9 +15,7 @@
 | **Observations** | *bufrextract*  | | | |
 | **Observations** | *bfr_cf_odb*  | | | |
 | **Observations** | *ODBmigrator *  | | | |
-
 | **Grids** | *SMOCS Data Collection * | | | |
-| --- | --- | --- | --- | --- |
 | **Grids** | *SMOCS Data Visualization* | | | |
 | **Grids** | *grib_subset* | | | |
 | **Grids** | *access_regrid* | | | |
@@ -30,14 +28,10 @@
 | **Grids** | *mars.sh * | | | |
 | **Grids** | *pretty_stash* | | | |
 | **Grids** | *stashc_to_rose* | | | |
-
 | **Displays** | *NWP plotting* | | | |
-| --- | --- | --- | --- | --- |
 | **Displays** | *plot_ll.py* | | | |
 | **Displays** | *web_display* | | | |
-
 | **Verification** | *Verify* | | | |
-| --- | --- | --- | --- | --- |
 | **Verification** | *obs_py* | | | |
 | **Verification** | *fss* | | | |
 | **Verification** | *Rainval* | | | |
