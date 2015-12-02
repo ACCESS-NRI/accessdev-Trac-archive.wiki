@@ -3,7 +3,7 @@
 
 | **Class** | **Application**  | **User Manual** | **Deployment Guide** | **Development Reference** |  |
 | --- | --- | --- | --- | --- | --- |
-| 'Observations' | | | | |
+| *Observations* | | | | |
 | 'Grids' | | | | |
 | 'Displays' | | | | |
 | 'Verification' | | | | |
