@@ -28,11 +28,11 @@
 | **Grids** | *mars.sh * | | | |
 | **Grids** | *pretty_stash* | | | |
 | **Grids** | *stashc_to_rose* | | | |
-| **Displays** | *NWP plotting* | | | |
+| **Displays** | *NWP plotting* | [User Maunual](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UtilsWG/UtilWgDocs/NWP_Plotting#) | | |
 | **Displays** | *plot_ll.py* | | | |
 | **Displays** | *web_display* | | | |
 | **Verification** | *Verify* | | | |
 | **Verification** | *obs_py* | | | |
 | **Verification** | *fss* | | | |
-| **Verification** | *Rainval* | | | |
+| **Verification** | *Rainval* | [User Maunual](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UtilsWG/UtilWgDocs/Rainval#) | | |
 | **Verification** | *Rainval2.py* | | | |
