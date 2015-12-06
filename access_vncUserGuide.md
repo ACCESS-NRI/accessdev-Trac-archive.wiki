@@ -76,5 +76,8 @@ where :N  is the display shown when running
 vncserver -list
 ```
 
+## Notes
+Minmised windows seem to vanish but you can use the middle mouse button to see a list.
+
 ## Problems
 Cut/paste work as normal within the VNC session but not to and from external programs.
