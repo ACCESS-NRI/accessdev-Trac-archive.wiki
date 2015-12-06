@@ -19,4 +19,4 @@
  * enforcing the consistent time-step naming for all models
  * sensible naming for pp files instead of pa, pb, pc, pd etc.
 6. Tennessee is meeting Met Office people; it is probably a long term plan to use IRIS for pp file manipulation
-7. bufr_split: to be added to mater table (assigned to Tan likely)
+7. bufr_split: to be added to master table (assigned to Tan likely)
