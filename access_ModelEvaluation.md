@@ -9,6 +9,7 @@
 |Number|Date| Link to programme and presentations |
 | --- | --- | --- |
 |17| 19 May 2015 |[MEWS 17 - May 2015 ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ModelEvaluation/MEWS17#)|
+|18| 18 November 2015 |Joint ARCCSS: Model Errors, Development and Evaluation Workshop and [MEWS18 ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ModelEvaluation/MEWS18#) |
 # Attachments
 
 - [PROGRAMME.html](https://accessdev.nci.org.au/trac/attachment/access/ModelEvaluation/PROGRAMME.html)
