@@ -59,3 +59,5 @@
 ## Model Comparisons
 
 [ACCESS-G  APS1 vs 00pl](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/SMOCS/g-aps1-00pl#)
+
+[ACCESS-R  APS1 vs r2t6](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/SMOCS/r-aps1-r2t6#)
