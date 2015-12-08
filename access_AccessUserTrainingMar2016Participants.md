@@ -45,7 +45,8 @@ MichaelNaughton 30-Nov-2015: This is just an informal list until proper registra
 |    | Peter Dobrohotoff    | CSIRO              |
 |    | Tilo Ziehn           | CSIRO              |
 |    | Lauren Stevens       | CSIRO   |
-| 24 | Arnold Sullivan      | CSIRO              |
+|    | Arnold Sullivan      | CSIRO    |
+| 25 | Rachel Law           | CSIRO             |
 
 == Expressions of interest
 
