@@ -34,7 +34,7 @@ MichaelNaughton 30-Nov-2015: This is just an informal list until proper registra
 | 10 | Ping Robinson        | Bureau ISS    |
 |    | Chris Down           | Bureau ISS    |
 |    | Tom Coleman          | Bureau ISS    |
-|    | Tony Hirst           | CSIRO              |
+|    | Jhan Srbinovsky      | CSIRO              |
 |    | Marcus Thatcher      | CSIRO              |
 | 15 | Matt Woodhouse       | CSIRO              |
 |    | Charmaine Franklin   | CSIRO              |
