@@ -12,8 +12,10 @@
 [Bureau (ngamai) utilities portal ](http://ngamai04.bom.gov.au:8011/APS1/wiki/APSUtilsWG)
 
 # Minutes for 10th December 2015 
-People: Mike, Robin, Chris, Tomasz, Susan, Milton, Wenming
-Apologies: Lawrie
+**People**: Mike, Robin, Chris, Tomasz, Susan, Milton, Wenming
+
+
+**Apologies**: Lawrie
 
 
 
