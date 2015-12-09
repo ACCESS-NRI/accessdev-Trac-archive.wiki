@@ -19,7 +19,7 @@ Apologies: Lawrie
 
 
 
-It is discussed in the meeting teh structure of the folder which contains all sample data for Utils.
+It is discussed in the meeting the structure of the folder which contains all sample data for Utils.
 
 The discussion is summarised at http://ngamai04:8011/APS1/wiki/SampleDataOfUtilities_Discussion.
 
