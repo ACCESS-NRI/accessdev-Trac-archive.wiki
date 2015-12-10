@@ -62,8 +62,8 @@ The following dataset are used to evaluate the performance of the model and to i
 
 7) __Seasonal Mean Temperature Profile __
 
-[DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/TK.Mean.Obs.Model.Bias.DJF.png)
-[JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/TK.Mean.Obs.Model.Bias.JJA.png)
+[DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/TK.Mean.Obs.Models.Bias.DJF.png)
+[JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/TK.Mean.Obs.Models.Bias.JJA.png)
 
 8) __Seasonal Mean Specific Humidity Profile __
 
