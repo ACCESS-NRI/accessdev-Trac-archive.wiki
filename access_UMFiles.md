@@ -23,6 +23,12 @@ All files are in `raijin:~access/apps/pythonlib/umfile_utils` and in the svn rep
 
 ## Utilities
 
+### Editing land sea mask
+
+mask_edit.py is a GUI editor for land-sea masks, allowing flipping selected points from land to sea or vice-versa. Creates a list of changes that can be used by the CAP.
+
+For more details see LandSeaMaskEdit
+
 ### Getting the number of land points from a mask file
 ```
 python count_land.py maskfile
