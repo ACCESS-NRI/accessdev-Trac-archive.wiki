@@ -86,13 +86,16 @@ This builds additional tools such as odbsql, odbless, etc. Similar changes as "1
 | ECLIB_INCLUDE_DIR | include files for eclib | |
 | ODB_API_TOOLS | to produce extra ODB tools |  to build ODB plotting tools such as odbviewer, odbxyplot, etc. you need to build ODB with Magics/Magics++ libraries |
 
-**N.B.** Config script for producing extra tools doesn't seem quite right:
+**Note 1.** Config script for producing extra tools doesn't seem quite right:
    * During a linking step the linker doesn't seem to find libOdb.a which is under ODB API library (linker option of '-lOdb')
    * A workaround was that before the 'make' command I manually did 'module load odbapi/3.0' to make LD_RUN_PATH environment variable available to the linker
    * Damian Agius suggested that all compile-time environment be set up using modulefiles rather than hard-wiring paths using the -D options of CMake. The advantage of Damian's suggestion is that correct libraries will be linked
    * He cited an example where a linker incorrectedly linked system NetCDF library instead of \apps NetCDF library because modulefile for NetCDF was not loaded properly
    * Perhaps the config script should be changed to contain minimum set of -D CMake options.
 
+**Note 2.** There is a bug in this version of the script "odbsql":
+   * if the path name of ODB is too long then odbsql query fails. This was fixed by manually applying the change suggested by ECMWF.
+  
 ### CMake and its use during ODB build
 
 #### CMake
