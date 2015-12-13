@@ -10,7 +10,7 @@ Histograms of heights for various regions commonly show periodic spikes, suggest
 
 Hilton et al 1983; Comparison of digital elevation models over Australia and external validation using ERS-1                satellite radar altimetry, Aust. J. Earth Sciences, 50, 157-168, http://www.cage.curtin.edu.au/~will/j.1440-0952.2003.00982.x.pdf, compared 5 global datasets and the Australian 9 second resolution dataset from GA (https://www.ga.gov.au/products/servlet/controller?event=GEOCAT_DETAILS&catno=66006)
 
-The AUSLIG spot height database could not be used in the open access version of the GLOBE data for licencing reasons so the Australian data is largely from 1:10^6 scale maps converted to raster grids. This degraded version is what we have from the Met Office.
+The AUSLIG spot height database could not be used in the open access version of the GLOBE data for licencing reasons so the Australian data is largely from 1:10^6^ scale maps converted to raster grids. This degraded version is what we have from the Met Office.
 
 There are a large number of odd features in the GLOBE30 data. E.g. the highest value over Australia is 2431 m, c.f. 2228 in the 9 sec data (matching the actual spot height). There are also some bizarrely deep valleys in this region.
 
