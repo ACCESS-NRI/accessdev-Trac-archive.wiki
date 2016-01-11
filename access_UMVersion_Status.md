@@ -7,6 +7,39 @@ See also our page on the MOSRS wiki https://code.metoffice.gov.uk/trac/um/wiki/S
 
 
 
+## vn10.3
+
+NCI rose stem now includes extra tests
+
+ * nci_n96_amip_eg_drhook
+ * nci_createbc_calcs
+ * nci_ukca_eg_strattop
+ * nci_global_to_lam_eg
+ * nci_n48_nd_omp_ios_comp_check
+
+All tested with intel-fc/15.0.1.133 and openmpi/1.8.5. Intel MPI also works.
+
+## vn10.2
+
+Our rose stem setup now uses intel-fc/15.0.1.133 and openmpi/1.8.5. With the current default version of rose on accessdev no longer need the SITE and UMDIR arguments, so simply
+```
+rose stem -S PREBUILDS=false  --group=nci_n48_noomp
+```
+
+Available groups are
+ * nci_n96_amip_eg
+ * nci_n48_nd_noomp
+ * nci_n48_eg_noomp
+ * nci_n48_eg_omp_noios
+ * nci_n48_eg_omp_ios
+ * nci_n512_eg
+ * nci_n512_eg_ios
+ * nci_scm_togacoare_ga6
+
+Using `--group=nci` will run them all.
+
+There are GCOM 5.2 modules built with openmpi/1.8.5 and 1.10.0 as well as with intel-mpi/5.0.3.048.
+
 ## vn10.1
 
 GCOM 5.1 built from the shared repository using Intel 14.2.144 and openmpi/1.6.5. Installed as module.
