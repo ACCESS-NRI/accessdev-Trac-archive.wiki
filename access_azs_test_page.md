@@ -28,7 +28,7 @@
 
 # ACCESS PORTALS 
 
-* **APS3 Portal ** ( ngamai trac ) http://ngamai04.bom.gov.au:8011/APS1/wiki/*                                             
+* **APS3 Portal ** ( ngamai trac ) http://ngamai04.bom.gov.au:8011/APS1/wiki/                                             
 
    * APS3 Working Groups
       * APS3 Suites portal   http://ngamai04.bom.gov.au:8011/APS1/wiki/APS3         
