@@ -20,3 +20,9 @@
 
 
 
+
+ - Module: utils to be delivered in seperate modules; some small utils will be grouped together in one module;  
+ - Sample data to be temporarily put on /short/dp9; final destination to be on /g/data/access or /projects/access
+ - Assigning the owner of the utils; (http://ngamai04:8011/APS1/wiki/ListOfUtilities has been updated to reflect the decsion)
+ - Milton to chase the git-annex on versioning Sample data
+ - Tan, Xiao and Peter to meet and discuss the specifications & Requirements of Archiving Utils
