@@ -47,7 +47,7 @@ Some extra options are
 
 ## User Specific Grids
 
-The following example shows hot to generate ancillaries on a user specified (non-standard) grid
+The following example shows how to generate ancillaries on a user specified (non-standard) grid
 ```
 module use ~access/modules
 module load cap/8.3
