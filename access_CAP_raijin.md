@@ -52,7 +52,7 @@ The following example shows how to generate ancillaries on a user specified (non
 module use ~access/modules
 module load cap/8.3
 export DATASETS="mask vegfrac"
-export MASKOPTS="-m4 -k1 -l -3"
+export MASKOPTS="-m4 -k1 -3"
 export VEGFOPTS="-g5 -h -p1.1 -qmodis4 -3 -A1 -B1 -CHWSD -DVG" # option -5 needs orography ancil
 AncilScr_top -model msas -grid `pwd`/grid_msas.txt -output  `pwd`/cap
 ```
