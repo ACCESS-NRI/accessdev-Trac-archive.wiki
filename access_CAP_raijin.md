@@ -45,6 +45,29 @@ Some extra options are
  * **-A directory**  specify output directory
  * **-v** for verbose output
 
+## User Specific Grids
+
+The following example shows hot to generate ancillaries on a user specified (non-standard) grid
+```
+module use ~access/modules
+module load cap/8.3
+export DATASETS="mask vegfrac"
+export MASKOPTS="-m4 -k1 -l -3"
+export VEGFOPTS="-g5 -h -p1.1 -qmodis4 -3 -A1 -B1 -CHWSD -DVG" # option -5 needs orography ancil
+AncilScr_top -model msas -grid `pwd`/grid_msas.txt -output  `pwd`/cap
+```
+
+The grid_msas.txt file defines the grid 
+```
+&GRID
+ POINTS_LAMBDA_TARG=984,POINTS_PHI_TARG=792,
+ LAMBDA_ORIGIN_TARG=113.000,PHI_ORIGIN_TARG=-43.9583,
+ DELTA_LAMBDA_TARG=0.0416664,DELTA_PHI_TARG=0.0416663,
+ PHI_POLE=90.0,LAMBDA_POLE=0.0,ROTATED=T,
+ GLOBAL=F
+/
+``` 
+
 ## Typical time and memory requirements
 
 ### N96
