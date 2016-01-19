@@ -28,31 +28,26 @@
 
 # ACCESS PORTALS 
 
-* **APS3 Portal ** ( ngamai trac ) http://ngamai04.bom.gov.au:8011/APS1/wiki/                                             
+* **APS3 Portal ** ( ngamai trac )  http://ngamai04.bom.gov.au:8011/APS1/wiki/APS3                  
 
    * APS3 Working Groups
-      * APS3 Suites portal   http://ngamai04.bom.gov.au:8011/APS1/wiki/APS3         
-      * APS3 Executables portal  http://ngamai04.bom.gov.au:8011/APS1/wiki/APSExeWG 
-      * APS3 Utilities portal  http://ngamai04.bom.gov.au:8011/APS1/wiki/APS3
+      * [SuiteWG] APS3 Suites portal    http://ngamai04.bom.gov.au:8011/APS1/wiki/APSSuiteWG         
+      * [ExeWG] APS3 Executables WG portal  http://ngamai04.bom.gov.au:8011/APS1/wiki/APSExeWG 
+      * [UtiWG] APS3 Utilities portal  http://ngamai04.bom.gov.au:8011/APS1/wiki/APSUtilsWG
+
+ * **access_ge ge22 running log** http://ngamai04.bom.gov.au:8011/APS1/wiki/ACCESS_GE2G2_RunningLog        
 
 
- * **Main ACCESS doc page** ( accessdev trac ) - https://accessdev.nci.org.au/trac/wiki/access                   
+ * **Main ACCESS doc page** ( accessdev trac ) - https://accessdev.nci.org.au/trac/wiki/access        
 
 
- * **accessdev trac main page**  - https://accessdev.nci.org.au/trac/                                                               
+ * **accessdev trac main page**  - https://accessdev.nci.org.au/trac/                                 
 
 
- * **NWP WG (APS) trac main page** - http://ngamai04.bom.gov.au:8011/APS1  (ngamai)                              
+ * **[NWPWG] NWP WG (APS) trac main page** - http://ngamai04.bom.gov.au:8011/APS1  (ngamai)           
 
 
- * **access_ge (APS2) Portal**  http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G                      
-
-
- * **access_ge running log** http://ngamai04.bom.gov.au:8011/APS1/wiki/ACCESS_GE2G2_RunningLog    
-
-
- * **Executables WG portal** http://ngamai04.bom.gov.au:8011/APS1/wiki/APSExeWG                                 
-
+ * **access_ge (APS2) Portal**  http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G               
 
 
  * [APS2ImplementationProject APS2 Implementation Project Planning and Documentation](http://ngamai.bom.gov.au:8011/APS1/wiki/APS2ImplementationProject) Gary's APS2 Implementation Project Planning and Documentation (ngamai APS1 trac wiki)
