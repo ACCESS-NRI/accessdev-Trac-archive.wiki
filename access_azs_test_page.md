@@ -1,4 +1,3 @@
-
 ----
 ```
 #!html
@@ -24,7 +23,6 @@
 
 
 ----
-
 
 # ACCESS PORTALS 
 
@@ -55,16 +53,61 @@
  * Access svn tracs https://access-svn.nci.org.au/trac/
 
  * **Google** http://www.google.com/
------
+
+
+
+
+
+
+
+
+
+# Wiki Formatting Notes
+```
+#!div class="important" 
+ "*******" predefined class ( #!div class="important") "******"
+```
+``` 
+#!html
+<br><p style="text-align: left; color: green">
+****************************************************************************
+```
 ```
 #!html
-<p style="text-align: center; color: green">Testing wikihtml paragraph
-<br>
+<p style="text-align: left; color: green">
+****************************************************************************<br>
+****************************************************************************<br>
+****************************************************************************<br>
+Testing wikihtml paragraph
+```
+```
+#!html
+<p style="text-align: center; color: green">
 More lines
 <p style="text-align: left; color: blue">  etc etc
 <br>
-=====================
 ```
+```
+#!div style="border: 1pt dotted; margin: 1em"
+**wikipage** is another predefined class that will 
+be used when no class is specified.
+```
+```
+#!div class="important" 
+ ===
+```
+```
+#!htmlcomment
+=================================================================
+Comment Block.
+ - Can contain <tags> and &entities; that will not be escaped in the output.
+=================================================================
+=================================================================
+```
+
+
+
+
 -----
 
 
@@ -73,7 +116,6 @@ More lines
  * [GE2G2 Handover Document ](http://ngamai04.bom.gov.au:8011/APS1/wiki/ACCESS_GE2G2_HandOver_Document)
    * Full URL ( http://ngamai04.bom.gov.au:8011/APS1/wiki/ACCESS_GE2G2_HandOver_Document )
 -----
-
 
 ### Warm start of access_gep
 ```
