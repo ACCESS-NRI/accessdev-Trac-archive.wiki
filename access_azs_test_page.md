@@ -56,6 +56,16 @@
 
  * **Google** http://www.google.com/
 -----
+```
+#!html
+<p style="text-align: center; color: green">Testing wikihtml paragraph
+<br>
+More lines
+<p style="text-align: left; color: blue">  etc etc
+<br>
+=====================
+```
+-----
 
 
 # ACCESS GE HandOver Documentation
