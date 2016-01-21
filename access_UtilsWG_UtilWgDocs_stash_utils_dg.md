@@ -14,12 +14,35 @@ Note: We understand that the following procedures are not standard practice to d
 All these procedures will be updated to follow the agreed common guidelines in the future and this doc will be updated accordingly.
 
 - Prepare the location for `stash_utils`
- 
+go to `raijin`,
+```
+cd /projects/access/apps/
+mkdir -p stash_utils
+cd stash_utils
+mkdir -p 0.0.9
+cd 0.0.9
+mkdir -p python
+``` 
+
 - Deploy the scripts and codes
+At the `raijin:/projects/access/apps/stash_utils/0.0.9/python`
+```
+cp -r /home/548/ljr548/python/STASHmasterDB .
+cp -r /home/548/ljr548/python/STASHutils .
+cp /home/548/ljr548/python/pretty_stash.py .
+```
+Note: All of these scripts and codes will be put into SVN and the steps will be updated to check out from the svn repository.
 
 - Deploy `prettytables`
-
-
+At `raijin:$HOME`,
+```
+~ljr548/anaconda2/bin/pip install prettytable --user
+```
+Then `prettytable` is installed at `raijin:$HOME/.local`, copy the `prettytable` to `stash_utils`,
+```
+cp -r $HOME/.local/lib/python2.7/site-packages /projects/access/apps/stash_utils/0.0.9/python
+```
+Note: We need to discuss how to install `prettytable` for general uses.
 
 ### 2. Creation of stash_utils module at /projects/access/modules/stash_utils
 At `raijin:/projects/access/modules/`,
