@@ -10,6 +10,15 @@
 
 ### 1. Installation of stash_utils at /projects/access/apps/
 
+Note: We understand that the following procedures are not standard practice to deploy utilities. Those procedures are illustrated here to record how we deliver the `stash_utils` at the first time.
+All these procedures will be updated to follow the agreed common guidelines in the future and this doc will be updated accordingly.
+
+- Prepare the location for `stash_utils`
+ 
+- Deploy the scripts and codes
+
+- Deploy `prettytables`
+
 
 
 ### 2. Creation of stash_utils module at /projects/access/modules/stash_utils
