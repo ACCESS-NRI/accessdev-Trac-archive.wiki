@@ -2,7 +2,7 @@
 # STASH_UTILS Deployment Guide
 
 
- Larie Rikus, Wenming Lu
+ Lawrie Rikus, Wenming Lu
 
  21 Jan 2016
  
@@ -33,7 +33,7 @@ cp /home/548/ljr548/python/pretty_stash.py .
 ```
 Note: All of these scripts and codes will be put into SVN and the steps will be updated to check out from the svn repository.
 
-- Deploy `prettytables`
+- Deploy the lib `prettytable`
 At `raijin:$HOME`,
 ```
 ~ljr548/anaconda2/bin/pip install prettytable --user
