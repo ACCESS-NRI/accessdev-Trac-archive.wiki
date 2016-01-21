@@ -13,7 +13,39 @@
 
 
 ### 2. Creation of stash_utils module at /projects/access/modules/stash_utils
+At `raijin:/projects/access/modules/`,
+```
+mkdir stash_utils
+cd stash_utils
+touch 0.0.9
+```
 
+And update the module file `0.0.9` as,
+```
+#%Module
+source /opt/Modules/extensions/extensions.tcl
+
+set name "stash_utils"
+set version "0.0.9"
+set install-contact "Wenming Lu <l.wenming@bom.gov.au>"
+set install-date    "21-01-16"
+set help "stash utils"
+set url https://access-svn.nci.org.au/svn/utils/trunk
+
+set prefix "/projects/access/apps/$name/$version"
+
+prepend-path PATH $prefix/bin
+prepend-path PATH $prefix/python
+
+# Add line break after docommon to avoid warnings from module switch
+
+prepend-path PYTHONPATH /projects/access/apps/stash_utils/0.0.9/python/STASHutils/:/projects/access/apps/stash_utils/0.0.9/python/site-packages
+
+
+source /projects/access/modules/common
+```
+
+Note: This module file should be in SVN repository (to be discussed!)
 
 ### 3. Test of the installation
 Open a `raijin` xterm and,
@@ -21,6 +53,7 @@ Open a `raijin` xterm and,
 module load stash_utils/0.0.9
 pretty_stash.py
 ```
+
 You should see the output as follows,
 ```
 Usage: pretty_stash.py [options] arg1
