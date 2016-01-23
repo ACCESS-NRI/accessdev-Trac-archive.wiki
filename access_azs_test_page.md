@@ -11,7 +11,6 @@
 
 
 
-
 #   AZS TEST PAGE
 
 
@@ -22,8 +21,11 @@
 
 
 
-----
 
+
+
+
+----
 # ACCESS PORTALS 
 
 * **APS3 Portal ** ( ngamai trac ) 
@@ -78,10 +80,7 @@
 
 
 
-
-
-
-
+-----
 # Wiki Formatting Notes
 ```
 #!div class="important" 
@@ -124,8 +123,6 @@ Comment Block.
 =================================================================
 =================================================================
 ```
-
-
 
 
 -----
@@ -182,8 +179,8 @@ Comment Block.
 
 
 
------
 
+-----
 # SVN Mirror repositories
 
 
@@ -205,11 +202,8 @@ Comment Block.
 
 
 
+
 ----
-
-
-
-
 ## APS2 build scripts and svn repositories:
 ```
   
@@ -221,7 +215,7 @@ Build scripts:   ngamai:access/nwpdir/share/APS/scripts/build_scripts
 
 
 
-
+-----
 == UKMO Shared Repository and repositories at access-svn==
 
  * FAQ/Getting Started https://code.metoffice.gov.uk/trac/home/wiki/FAQ
@@ -251,6 +245,7 @@ Repository mirrors to be added to current list:
 
 
 
+-----
 ## APS Build Documentation Links
 
   * APS2_Build_Documentation Page (nci) - https://accessdev.nci.org.au/trac/wiki/access/APS2_Build_Documentation  
@@ -305,7 +300,7 @@ Repository mirrors to be added to current list:
 
 
 
-
+-----
 # .
 
 # MISC NOTES
