@@ -37,6 +37,13 @@
       * **[UtiWG]** APS3 Utilities portal  http://ngamai04.bom.gov.au:8011/APS1/wiki/APSUtilsWG                    
 
 
+ *  **xtra links**
+   *  Ticket 237 APS3 G & GE -- -- https://accessdev.nci.org.au/trac/ticket/237
+   *  APS3 Global Suite Development Main Page -- --  http://ngamai04.bom.gov.au:8011/APS1/wiki/aps3_suite_dev_g
+
+  * **[NWPWG]** NWP WG (APS) main page - ngamai trac
+    * http://ngamai04.bom.gov.au:8011/APS1                                                                 
+
 
 
  * **access_ge ge22 running log**
@@ -54,11 +61,6 @@
 
 
 
- * **[NWPWG]** NWP WG (APS) main page - ngamai trac
-   * http://ngamai04.bom.gov.au:8011/APS1                                                                 
-
-
- 
  * **access_ge (APS2) Portal** - ngamai trac
    * http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G                              
 
