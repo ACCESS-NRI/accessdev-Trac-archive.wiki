@@ -32,9 +32,9 @@
  --->http://ngamai04.bom.gov.au:8011/APS1/wiki/APS3                   
 
    * APS3 Working Groups
-      * [SuiteWG] APS3 Suites portal    http://ngamai04.bom.gov.au:8011/APS1/wiki/APSSuiteWG         
-      * [ExeWG] APS3 Executables WG portal  http://ngamai04.bom.gov.au:8011/APS1/wiki/APSExeWG 
-      * [UtiWG] APS3 Utilities portal  http://ngamai04.bom.gov.au:8011/APS1/wiki/APSUtilsWG                    
+      * **[SuiteWG]** APS3 Suites portal    http://ngamai04.bom.gov.au:8011/APS1/wiki/APSSuiteWG         
+      * **[ExeWG]** APS3 Executables WG portal  http://ngamai04.bom.gov.au:8011/APS1/wiki/APSExeWG 
+      * **[UtiWG]** APS3 Utilities portal  http://ngamai04.bom.gov.au:8011/APS1/wiki/APSUtilsWG                    
 
 
 
@@ -54,7 +54,7 @@
 
 
 
- * **[NWPWG] NWP WG (APS) main page - ngamai trac**
+ * **[NWPWG]** NWP WG (APS) main page - ngamai trac
    * http://ngamai04.bom.gov.au:8011/APS1                                                                 
 
 
