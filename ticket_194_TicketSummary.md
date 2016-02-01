@@ -1,6 +1,6 @@
 **Procedure for running OPS using the Totalview debugger**
 
-* First I built OPS using compiler and linker flags that enable the geneation of full debugging information in object files: 
+* First I built OPS using compiler and linker flags that enable the generation of full debugging information in object files: 
 
 
    https://access-svn.nci.org.au/svn/ops/branches/dev/jtl548/r2688_ops30.0.0_debug
