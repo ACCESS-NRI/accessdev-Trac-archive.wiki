@@ -337,6 +337,22 @@ pxs working practice page:
 
 
 
+### Useful email address
+```
+At Bureau
+  ACCESS issues - access@bom.gov.au 
+  Modules - appsadmin@bom.gov.au 
+  Flurry - flurryhelp@bom.gov.au 
+  Ngamai - ngamaihelp@bom.gov.au 
+  Twister - css-servicedesk@bom.gov.au        put "Twister:" in the subject
+  SAM/Disk Storage - lsdss@bom.gov.au 
+  MDT PCs - CSS-ServiceDesk@bom.gov.au 
+  Networking - css-servicedesk@bom.gov.au     put "Networking:" in the subject
+
+At NCI
+  Bureau staff - bom_help@nf.nci.org.au 
+  ACCESS issues - access_help@nf.nci.org.au
+```
 
 
 
