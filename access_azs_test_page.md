@@ -222,6 +222,8 @@ Build scripts:   ngamai:access/nwpdir/share/APS/scripts/build_scripts
 -----
 == UKMO Shared Repository and repositories at access-svn==
 
+ * UKMO share repositories trac systems https://code.metoffice.gov.uk/trac/home
+
  * FAQ/Getting Started https://code.metoffice.gov.uk/trac/home/wiki/FAQ
    *  How to cache your password https://code.metoffice.gov.uk/trac/home/wiki/AuthenticationCaching Authentication Caching
 
