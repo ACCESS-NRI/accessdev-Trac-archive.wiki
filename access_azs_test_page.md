@@ -24,7 +24,15 @@
 
 
 
+```
+#!htmlcomment
+============================================================
+                                         Comment Block.
+ - Can contain <tags> and &entities; that will not be escaped in the output.
 
+            ############    000 AZS's TEST PAGE    ############
+============================================================
+```
 ----
 # ACCESS PORTALS 
 
@@ -82,12 +90,18 @@
 
 
 
------
-# Wiki Formatting Notes
+
+```
+#!htmlcomment
+======================================================######       ############   002 WIKI FORMAT NOTES    ############======================================================
+```
 ```
 #!div class="important" 
  "*******" predefined class ( #!div class="important") "******"
 ```
+-----
+# Wiki Formatting Notes
+
 ``` 
 #!html
 <br><p style="text-align: left; color: green">
@@ -113,28 +127,30 @@ More lines
 **wikipage** is another predefined class that will 
 be used when no class is specified.
 ```
-
-```
-#!htmlcomment
-============================================================
-Comment Block.
- - Can contain <tags> and &entities; that will not be escaped in the output.
-============================================================
-============================================================
-```
  * wikiHtml  help page https://accessdev.nci.org.au/trac/wiki/WikiHtml
 
 
+
+
+
+
+
+```
+#!htmlcomment
+======================================================######              ############    003 HAND-OVER DOC    ############======================================================
+```
 ```
 #!div class="important" 
- ====================================================
+===============================================
 ```
-
 
 # ACCESS GE HandOver Documentation
 
  * [GE2G2 Handover Document ](http://ngamai04.bom.gov.au:8011/APS1/wiki/ACCESS_GE2G2_HandOver_Document)
-   * Full URL ( http://ngamai04.bom.gov.au:8011/APS1/wiki/ACCESS_GE2G2_HandOver_Document )
+
+**Full URL:** 
+
+http://ngamai04.bom.gov.au:8011/APS1/wiki/ACCESS_GE2G2_HandOver_Document 
 -----
 
 ### Warm start of access_gep
@@ -170,9 +186,19 @@ Comment Block.
 
 
 
+
+
+
+
+
+
+```
+#!htmlcomment
+======================================================######              ############   004 GE LINKS   ############======================================================
+```
 ```
 #!div class="important" 
- ==================================================## ``` ACCESS GE links ==
+==============================================## ``` ACCESS GE links ==
 
   * [APS2 ACCESS_GE Portal](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G) == APS2_Agreps_G (ngamai)
     * [AGREPS Suite Documentation Page](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Suites_Documentation) (ngamai)
@@ -183,9 +209,17 @@ Comment Block.
 
 
 
+
+
+
+
+```
+#!htmlcomment
+======================================================######              ############   005 SVN / FCW  ############======================================================
+```
 ```
 #!div class="important" 
- ===================================================# ``` SVN Mirror repositories =
+===============================================# ``` SVN Mirror repositories =
 
 
 
@@ -196,7 +230,7 @@ Comment Block.
 
 
 
-### TODO
+## TODO
   * utils
   * nwp
   * gcom
@@ -219,9 +253,11 @@ Build scripts:   ngamai:access/nwpdir/share/APS/scripts/build_scripts
 
 
 
+
+
 ```
 #!div class="important" 
- ==================================================## ``` UKMO Shared Repository and repositories at access-svn==
+==============================================## ``` UKMO Shared Repository and repositories at access-svn==
 
  * UKMO share repositories trac systems https://code.metoffice.gov.uk/trac/home
 
@@ -252,9 +288,67 @@ Repository mirrors to be added to current list:
 
 
 
+
+
+```
+#!htmlcomment
+======================================================######              ############  006 ACCESS CRON JOBS/UTILS   ############======================================================
+```
+
+
+
+
+# crontable for "access" user on ngamai04
+   For further information on what the cron script does and how, please look at the script source, and in-build documentation.
+  
+```
+access@ngamai04>  crontab -l
+# ---------------------------------------------------------------------------------
+# Automatic Startup of Operational Servers...
+# ---------------------------------------------------------------------------------
+*/10 * * * * /access/ui/ghui3.0/bin/auto_check  umui  PRIMARY > /dev/null
+*/10 * * * * /access/ui/ghui3.0/bin/auto_check  opsui PRIMARY > /dev/null
+*/10 * * * * /access/ui/ghui3.0/bin/auto_check  varui PRIMARY > /dev/null
+*/10 * * * * /access/ui/ghui3.0/bin/auto_check  scsui PRIMARY > /dev/null
+#
+# ---------------------------------------------------------------------------------
+# Synchronise um and ops svn repository.
+# ---------------------------------------------------------------------------------
+*/15  * * * * /access/svnrep/beans/svnsync_um_rep.csh
+*/15  * * * * /access/svnrep/beans/svnsync_ops_rep.csh
+*/15  * * * * /access/svnrep/beans/svnsync_au-jules-surf-var.csh
+#
+# ---------------------------------------------------------------------------------
+# svnsync ukmo um shared repository.
+# ---------------------------------------------------------------------------------
+*/55  * * * * /access/svnrep/beans/svnsync_umx_julesx_gcomx_rosesx 
+
+# ---------------------------------------------------------------------------------
+# Ensure svnd and tracd is alive.
+# ---------------------------------------------------------------------------------
+*/10  * * * * /access/svnrep/beans/access_svnd_monitor
+*/10  * * * * /access/tracdb/beans/access_tracd_monitor
+
+# ---------------------------------------------------------------------------------
+```
+
+
+
+
+
+
+
+
+
+
+
 ```
 #!div class="important" 
- =======================================================## ``` APS Build Documentation Links ==
+================================================
+```
+```
+#!htmlcomment
+======================================================######              ############   007 BUILD DOCS   ############=====================================================# ``` APS Build Documentation Links =
 
   * APS2_Build_Documentation Page (nci) - https://accessdev.nci.org.au/trac/wiki/access/APS2_Build_Documentation  
    * OLD Access_NWP_Build_Documentation (nci) https://accessdev.nci.org.au/trac/wiki/access/Access_NWP_Build_Procedures 
@@ -281,7 +375,11 @@ Repository mirrors to be added to current list:
 
 ```
 #!div class="important" 
- ===================================================# ``` Miscellaneous/Useful Links = 
+===============================================
+```
+```
+#!htmlcomment
+======================================================######              ############   008 MISC URLs   ############=====================================================# ``` Miscellaneous/Useful Links = 
 
  * [ACCESS TRAC WIKI MAIN PAGE (nci)](https://accessdev.nci.org.au/trac/wiki/access)
 
@@ -310,7 +408,7 @@ Repository mirrors to be added to current list:
 
 ```
 #!div class="important" 
- ===================================================# ``` MISC NOTES =
+===============================================# ``` MISC NOTES =
 ```
 
    ls -lF /g/sc/fs2/home_bkp/azs/sms_ge2/suites/access_gep/smsfiles
@@ -320,7 +418,7 @@ Repository mirrors to be added to current list:
 
 ```
 #!div class="important" 
- ====================================================
+================================================
 ```
 
 
@@ -345,7 +443,11 @@ pxs working practice page:
 
 ```
 #!div class="important" 
- ===================================================### ``` Useful email address ===
+==================================================
+```
+```
+#!htmlcomment
+======================================================######              ############   009 EMAIL ADDRESS   ############====================================================## ``` Useful email address ==
 ```
 At Bureau
   ACCESS issues - access@bom.gov.au 
@@ -367,7 +469,11 @@ At NCI
 
 ```
 #!div class="important" 
- =================================================### ``` OLD LINKS ===
+ ================================================
+```
+```
+#!htmlcomment
+======================================================######              ############   010 OLD URLs  ############====================================================## ``` OLD LINKS ==
 
   * [APS2_Agreps_G_Handover_Documentation](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Handover_Documentation) (ngamai)
 
@@ -385,5 +491,13 @@ At NCI
 
 
 
-
 -----
+# -----end-words-----
+```
+#!htmlcomment
+============================================================
+             ############   END-OF-TEXT   ############
+             ############   END-OF-TEXT   ############
+             ############   END-OF-TEXT   ############
+============================================================
+```
