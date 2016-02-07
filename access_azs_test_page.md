@@ -191,7 +191,6 @@ http://ngamai04.bom.gov.au:8011/APS1/wiki/ACCESS_GE2G2_HandOver_Document
 
 
 
-
 ```
 #!htmlcomment
 ======================================================######              ############   004 GE LINKS   ############======================================================
@@ -230,7 +229,7 @@ http://ngamai04.bom.gov.au:8011/APS1/wiki/ACCESS_GE2G2_HandOver_Document
 
 
 
-## TODO
+## SVNs TODOs
   * utils
   * nwp
   * gcom
@@ -298,7 +297,7 @@ Repository mirrors to be added to current list:
 ```
 #!div class="important" 
 ===============================================# ``` CRON JOBS =
-   For further information on what the cron script does and how, please look at the script source, and in-build documentation. 
+   For further information on what the cron script does and how, please look at the script sources which have been internaly documented. 
 
  ## crontable for "access" user  @ngamai04
 ```
