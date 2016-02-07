@@ -290,17 +290,17 @@ Repository mirrors to be added to current list:
 
 
 
+
 ```
 #!htmlcomment
 ======================================================######              ############  006 ACCESS CRON JOBS/UTILS   ############======================================================
 ```
+```
+#!div class="important" 
+===============================================# ``` CRON JOBS =
+   For further information on what the cron script does and how, please look at the script source, and in-build documentation. 
 
-
-
-
-# crontable for "access" user on ngamai04
-   For further information on what the cron script does and how, please look at the script source, and in-build documentation.
-  
+ ## crontable for "access" user  @ngamai04
 ```
 access@ngamai04>  crontab -l
 # ---------------------------------------------------------------------------------
@@ -330,6 +330,27 @@ access@ngamai04>  crontab -l
 */10  * * * * /access/tracdb/beans/access_tracd_monitor
 
 # ---------------------------------------------------------------------------------
+```
+
+
+
+ ## azs daily download cron job on ngamaidm04 
+```
+azs@ngamaidm04 1092>  crontab -l
+# ------------------------------------------------------------------------------
+# Minute   Hour   Day of Month       Month          Day of Week        Command    
+# (0-59)  (0-23)     (1-31)    (1-12 or Jan-Dec)  (0-6 or Sun-Sat)                
+# ------------------------------------------------------------------------------
+#
+# azs ngamaidm04 cron
+#
+# 1) ~azs/beans/ukd/ukdaily_dm.csh 
+#    [5 7 * * * ] 7GMT == 6pm AEDT - - job runs at 6:05pm, once a day   
+#
+# Change in daylight savings needs manual adjustments. 
+#
+# ------------------------------------------------------------------------------
+5 7 * * * ~azs/beans/ukd/ukdaily_dm.csh
 ```
 
 
