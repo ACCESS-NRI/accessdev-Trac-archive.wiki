@@ -34,7 +34,7 @@ Given the wide range of possible contents and audience that it may cover, this t
  * What is Rose/Cylc
   - Rose/Cylc as a group of utilities and specifications aiming to provide a common way to manage the development and running of any scientific application
   - Components of a Rose suite – introduction to Rose Suite design using UM as example
-  - Managing a Rose suite
+ - Managing a Rose suite
    * Using rosie to create and copy suites – Creating a suite that will be used along the training
    * Editing a Rose application – rose edit
     - See where the changes are applied (rose conf. files) and where changes are made to the UM namelists
