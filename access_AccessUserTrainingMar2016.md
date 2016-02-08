@@ -21,7 +21,7 @@ The course is aimed at current, new and prospective ACCESS users, to equip peopl
 
 **Advanced Course (Wed-Thu):**  Building Rose applications from scratch; Coupled Climate and Regional NWP suites.
 
-The course will involve both presentations and practical sessions; both on-site and video-conference facilities for remote participation will be available.  It is planned to record the sessions and make them available online, if this can be accomplished.  Course materials and information will be disseminated through the course page on the ACCESS wiki:  https://accessdev.nci.org.au/trac/wiki/access/AccessUserTrainingMar2016
+The course will involve both presentations and practical sessions; both on-site and video-conference facilities for remote participation will be available.  It is planned to record the sessions and make them available online, if this can be accomplished.  
 
 The course is supported by the UM Consortium Strategic Infrastructure Fund, and the ACCESS partners (Bureau of Meteorology, CSIRO, ARC Centre for Climate Systems Science).  There is no registration fee for the course.
 
@@ -31,7 +31,7 @@ Attendance will be limited to 120 participants on site for the presentations, wi
 
 == Registration
 
-Registration is required for attending the course, by email to v.jemmeson@bom.gov.au.  The closing date for registrations is **Wednesday 24 February.**  
+Registration is required for attending the course, by email to **v.jemmeson at bom.gov.au.**  The closing date for registrations is **Wednesday 24 February.**  
 
 In your email, can you please include the following:
 
@@ -45,6 +45,8 @@ Registrations will be confirmed in the first week of March, along with the full 
 ## Provisional program and links to materials
 
 ''To be done ...
+
+wiki:AccessUserTrainingMar2016Program
 
 ## Note for presenters
 
