@@ -1,12 +1,23 @@
 [[PageOutline]]
-# UM Training= Objectives 
+= ACCESS User Training Course Program
+
+== Presenters
+
+Joao Teixeira, UK Met Office, External Collaboration Team; plus staff from the ACCESS partner organisations
+
+== Objectives 
+
 •	Introduction to Rose/Cylc 
 •	Configuring and running the UM with Rose
 •	Data visualization
+
 == Target Audience
+
 •	New UM users with little to no knowledge of the model
 •	Users who used the model using UMUI
+
 == Training Proposal
+
 Given the wide range of possible contents and audience that it may cover, this training can be divided in two parts in which the required knowledge of the UM and Rose/Cylc systems progress.
 •	Introduction: Introduction to the UM atmosphere only configuration, based on Rose/Cylc, configuring and running a simple UM rose suite –practical using a simple UM atmosphere only suite. Appling changes to the UM code, UM science configuration and output diagnostics.
 •	Extra suggestions: Other topics that can be covered depending on the users need – suggestions follow
@@ -97,6 +108,12 @@ Given the wide range of possible contents and audience that it may cover, this t
   - Cube statistics
   - Plotting
   - Saving cube data
+
+## Links
+
+ * [ACCESS wiki home page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
+ * [ACCESS User Training Mar 2016 main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016#)
+
 # Attachments
 
 - [01-IntroRose.pptx](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016Program/01-IntroRose.pptx)
