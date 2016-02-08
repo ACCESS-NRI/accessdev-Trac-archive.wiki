@@ -1,43 +1,58 @@
-
-
-= ACCESS User Training Workshop -- 22-23 March 2016
+= ACCESS User Training Course 21-24 March 2016
 
 [[PageOutline]]
 
-== DRAFTING STAGE ONLY -- NOT READY FOR VIEWING
 
-**Organising Committee:** MartinDix, MichaelNaughton, ScottWales, RobinBowen, YiXiao, OscarAlves, BenEvans
 
-# Running the ACCESS model for research and operations
+**Running the ACCESS model for research and operations**
+
 
 This is the wiki page for the next ACCESS User Training Workshop.  It is being built up in preparation for the workshop.  It is expected that all the main workshop presentations and materials will be available here when the workshop is run.  Until then, all the material and presentations are subject to change.
 
-## Imaginary list of participants
+== Course plan
 
-Announcement notices, including registration,for the training course will be sent out to all ACCESS users and related organisations when further details are settled.  The following list will be used to record registrations; presently it has names of people who heard about the course and have asked to be on the list.
+The course is aimed at current, new and prospective ACCESS users, to equip people for working with the new Rose-Cylc based ACCESS weather and climate systems.  
 
-[AccessUserTrainingMar2016Participants](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Participants#)
+**Presenters:** Joao Teixeira, UK Met Office, External Collaboration Team; plus staff from the ACCESS partner organisations.
 
-----
-----
+**Venue:** Bureau of Meteorology Conference Rooms, 700 Collins Street, Docklands.
 
-## Program and links to materials
+**Introductory Course (Mon-Tue):**  Rose, Cylc and GA6 UM global model suite.
 
-Level 6 Conference Rooms
+**Advanced Course (Wed-Thu):**  Building Rose applications from scratch; Coupled Climate and Regional NWP suites.
 
-Bureau of Meteorology, 700 Collins St, Melbourne
+The course will involve both presentations and practical sessions; both on-site and video-conference facilities for remote participation will be available.  It is planned to record the sessions and make them available online, if this can be accomplished.  Course materials and information will be disseminated through the course page on the ACCESS wiki:  https://accessdev.nci.org.au/trac/wiki/access/AccessUserTrainingMar2016
 
-Tuesday-Wednesday 22-23 March 2016 '''(provisional date; still to be confirmed)
+The course is supported by the UM Consortium Strategic Infrastructure Fund, and the ACCESS partners (Bureau of Meteorology, CSIRO, ARC Centre for Climate Systems Science).  There is no registration fee for the course.
+
+Those participants planning to do the practical exercises on-site will need to bring their own laptops, and will need to be registered ACCESS users with NCI accounts on accessdev and raijin.  Bureau guest wi-fi facilities will be provided for connecting with NCI facilities.  Some Bureau laptops will be available for Bureau staff, as required.
+
+Attendance will be limited to 120 participants on site for the presentations, with table space in the Conference Rooms for 65 for the practical sessions.  Since Head Office Bureau staff have access to their office machines, preference will be given for 60 places for non-Bureau participants for the practical sessions.
+
+== Registration
+
+Registration is required for attending the course, by email to v.jemmeson@bom.gov.au.  The closing date for registrations is **Wednesday 24 February.**  
+
+In your email, can you please include the following:
+
+1.  Name
+2.  Institution
+3.  Will you be attending in person, or remotely?
+4.  For Bureau staff:  Will you require a Bureau laptop for the practical sessions? (if there is enough table room to accommodate Bureau staff in the Conference Room)
+
+Registrations will be confirmed in the first week of March, along with the full training programme, and any other course instructions.
+
+## Provisional program and links to materials
 
 ''To be done ...
-
-## Information for participants
-
-The workshop will involve presentations and demonstrations; some of these may involve hands-on exercises.  Participants may bring laptops, but this is optional.  Wireless network access should be available.  Participants who connect to NCI accessdev and raijin machines may be able to try some test runs for themselves during the workshop.
 
 ## Note for presenters
 
 Presenters are requested to attach presentations before the workshop, with file names like Surname_Topic.suffix, and add them as links in the table above.  Similar request applies for link materials.
+
+== Organising Committee
+
+Michael Naughton, Martin Dix, Scott Wales, Joao Teixeira, Robin Bowen, Val Jemmeson, Yi Xiao, Wenming Lu, Oscar Alves, Ben Evans
 
 ## Links
 
