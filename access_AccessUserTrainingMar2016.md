@@ -46,7 +46,7 @@ Registrations will be confirmed in the first week of March, along with the full 
 
 ''To be done ...
 
-wiki:AccessUserTrainingMar2016Program
+[AccessUserTrainingMar2016Program](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Program#)
 
 ## Note for presenters
 
