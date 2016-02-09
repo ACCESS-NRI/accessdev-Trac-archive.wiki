@@ -1,5 +1,5 @@
 [[PageOutline]]
-= ACCESS User Training Course Programme
+= ACCESS User Training Course Outline
 
 == Presenters
 
