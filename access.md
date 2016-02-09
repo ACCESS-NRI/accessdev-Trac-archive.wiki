@@ -16,7 +16,7 @@ This is the main landing page for all general users and developers of the Austra
 
 = Training
 
- * [Program and materials for 21-24 Mar 2016 ACCESS User Training Course](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserTrainingMar2016#) **!** NEW  !****
+ * [Program and materials for 21-24 Mar 2016 ACCESS User Training Course](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserTrainingMar2016#) **!** NEW -- DON'T MISS THIS! !****
 
  * [Program and materials for 14 Oct 2014 ACCESS User Training](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserTraining14Oct2014#)
  * [Program and materials for 26 Mar 2014 ACCESS User Training](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserTraining26Mar2014#)
