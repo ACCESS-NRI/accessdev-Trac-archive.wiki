@@ -44,11 +44,7 @@ Registrations will be confirmed in the first week of March, along with the full 
 
 ## Provisional program and links to materials
 
-[AccessUserTrainingMar2016Program](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Program#)
-
-## Note for presenters
-
-Presenters are requested to attach presentations before the workshop, with file names like Surname_Topic.suffix, and add them as links in the table above.  Similar request applies for link materials.
+[AccessUserTrainingMar2016Program](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Program#) -- draft list, still subject to change
 
 == Organising Committee
 
