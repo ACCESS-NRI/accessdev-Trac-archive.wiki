@@ -1,6 +1,10 @@
 [[PageOutline]]
 = ACCESS User Training Course Outline
 
+This wiki page outlines material to be covered in the upcoming 21-24 March 2016 ACCESS User Training course.  A full programme will be available closer to the time; this is just an outline of what will be included, and is subject to change.  
+
+The main course wiki page [AccessUserTrainingMar2016](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016#) contains full course announcement and registration information.
+
 == Presenters
 
 Joao Teixeira, UK Met Office, External Collaboration Team; plus staff from the ACCESS partner organisations
