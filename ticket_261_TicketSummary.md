@@ -50,15 +50,22 @@ Two suites are used: a control (au-aa427) and a trial run without IASI observati
 
 ### Preparation of configuration
 
-* rose-suite.conf - to change CONF_START and CONF_STOP
+#### rose-suite.conf
 
-* set_ops_screen_stationlist.ksh
+Change CONF_START and CONF_STOP
 
-* set_ops_stationlist.ksh
 
-* set_ops_bias_files.ksh
+#### set_ops_stationlist.ksh
 
-* set_ops_control_files.ksh
+_ **ToDo** Use stationlist file from au-aa094 as a starting point. You may need to copy stationlist files from Jasmin mirror to ~access/da as the files may need modification _
+
+#### set_ops_screen_stationlist.ksh
+
+
+#### set_ops_control_files.ksh
+
+
+#### set_ops_bias_files.ksh
 
 ### ODB and OPS versions
 
