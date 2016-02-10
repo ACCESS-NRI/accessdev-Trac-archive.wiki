@@ -1,6 +1,6 @@
 ## Experimental setup
 
-The suite is based on APS2 ACCESS-G Rose suite, au-aa??
+The suite is based on APS2 ACCESS-G Rose suite, au-aa068 at [1316].
 
 * Resolution: N512L70 
 
@@ -60,6 +60,7 @@ The suite is based on APS2 ACCESS-G Rose suite, au-aa??
 
 * suite.rc
 
-### ODB
+### ODB and OPS versions
 
-???? Need to check whether ODB_VERSION I used for au-aa094 is still working ????
+ODB_VERSION is odb30.0.2
+OPS version is 30.0.0
