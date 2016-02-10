@@ -1,5 +1,6 @@
 ## Experimental setup
 
+### Overview
 The suite is based on APS2 ACCESS-G Rose suite, au-aa068 at [1316].
 
 * Resolution: N512L70 
@@ -17,7 +18,7 @@ The suite is based on APS2 ACCESS-G Rose suite, au-aa068 at [1316].
   | as | AMDAR's, AIREP's, TEMP, WIND, wind profilers |
   | atovs | NOAA18, NOAA19, MetOp-A, MetOp-B |
   | airs | Aqua |
-  | iasi | MetOp-A |
+  | iasi | MetOp-A and MetOp-B |
   | cris | Suomi-NPP |
   | atms | Suomi-NPP |
   | mtsatcsr | MTSAT-2 |
@@ -66,3 +67,21 @@ OPS version is 30.0.0
 ### Preparing Bufr files
 
 Bufr files copied: 20150718 00Z till 20151031 18Z
+
+### Archiving
+
+* Model forecast files are archived to ????
+
+* SatRad writefiles are archived to ????
+
+### Luke-warm start
+
+* start dump (iau-start-dump) from 20150717 12Z
+
+* analysis increment (an_inc) from 20150717 18Z
+
+* soil moisture (an_smc) from 20150717 18Z
+
+* bgerr (bgerr.new) from 20150717 18Z
+
+* all the warm-running files are from pre-operational APS2 ACCESS-G, saneg.
