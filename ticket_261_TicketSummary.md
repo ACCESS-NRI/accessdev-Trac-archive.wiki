@@ -56,10 +56,6 @@ The suite is based on APS2 ACCESS-G Rose suite, au-aa068 at [1316].
 
 * set_ops_control_files.ksh
 
-* envfile - 
-
-* suite.rc
-
 ### ODB and OPS versions
 
 ODB_VERSION is odb30.0.2
