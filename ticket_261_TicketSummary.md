@@ -1,12 +1,14 @@
 ## Experimental setup
 
-The suite is based on APS2 ACCESS-G suite,
+The suite is based on APS2 ACCESS-G Rose suite, au-aa??
 
-Resolution: N512L70 
+* Resolution: N512L70 
 
-4DVAR resoltuion: N????/N???? 
 
-Observation
+* 4DVAR resoltuion: N????/N???? 
+
+
+* Observation types used,
 
   | **obsgroup** | **platform** |
 | --- | --- |
@@ -28,9 +30,16 @@ Observation
 
   Note 1. 
 
-Period: 1st August 2015 untill 31st, October, 2015
+* Experimant period: 1st August 2015 untill 31st, October, 2015
 
-Forecast lengths: 12-hour steps up to 5 days
-Analysis frequency: 00Z and 12Z
-Fields to output: T, q, u, v, Z, MSLP
-Levels: 1000, 950, 900, 850, 800, 700, 600, 500, 400, 300, 250, 200, 150, 100, 70, 50, 30, 20, 10, 7, 5, 3, 2, 1 hPa
+* Forecast lengths: 12-hour steps up to 5 days
+
+* Analysis frequency: 00Z and 12Z
+
+* Fields to output: T, q, u, v, Z, MSLP
+
+* Levels: 1000, 950, 900, 850, 800, 700, 600, 500, 400, 300, 250, 200, 150, 100, 70, 50, 30, 20, 10, 7, 5, 3, 2, 1 hPa
+
+* Aditional statistics:
+  1. ???? need to turn on SatRad NetCDF writefiles for o-b statistics
+  2. ???? need to turn on o-a statistics from VAR
