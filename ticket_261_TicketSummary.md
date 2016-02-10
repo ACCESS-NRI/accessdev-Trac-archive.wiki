@@ -30,7 +30,9 @@ The suite is based on APS2 ACCESS-G Rose suite, au-aa068 at [1316].
 
   Note 1. 
 
-* Experimant period: 1st August 2015 untill 31st, October, 2015
+* Experiment period: 00Z 1 August 2015 until 18Z 31 October 2015
+
+* Spin-up period: 00Z 18 July 2015 until 18Z 31 July 2015
 
 * Forecast lengths: 12-hour steps up to 5 days
 
@@ -46,7 +48,7 @@ The suite is based on APS2 ACCESS-G Rose suite, au-aa068 at [1316].
 
 ### Preparation of configuration
 
-* rose-suite.conf - to changg CONF_START and CONF_STOP
+* rose-suite.conf - to change CONF_START and CONF_STOP
 
 * set_ops_screen_stationlist.ksh
 
@@ -60,3 +62,7 @@ The suite is based on APS2 ACCESS-G Rose suite, au-aa068 at [1316].
 
 ODB_VERSION is odb30.0.2
 OPS version is 30.0.0
+
+### Preparing Bufr files
+
+Bufr files copied: 20150718 00Z till 20151031 18Z
