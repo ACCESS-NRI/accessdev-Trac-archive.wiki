@@ -43,3 +43,23 @@ The suite is based on APS2 ACCESS-G Rose suite, au-aa??
 * Aditional statistics:
   1. ???? need to turn on SatRad NetCDF writefiles for o-b statistics
   2. ???? need to turn on o-a statistics from VAR
+
+### Preparation of configuration
+
+* rose-suite.conf - to changg CONF_START and CONF_STOP
+
+* set_ops_screen_stationlist.ksh
+
+* set_ops_stationlist.ksh
+
+* set_ops_bias_files.ksh
+
+* set_ops_control_files.ksh
+
+* envfile - 
+
+* suite.rc
+
+### ODB
+
+???? Need to check whether ODB_VERSION I used for au-aa094 is still working ????
