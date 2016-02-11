@@ -209,7 +209,7 @@ http://ngamai04.bom.gov.au:8011/APS1/wiki/ACCESS_GE2G2_HandOver_Document
 
     * [Daily Running Log](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Daily_Running_Log)
 
-
+ * SWG Meeting notes:  http://ngamai04:8011/APS1/wiki/SWGNotes_20160205
 
 
 
