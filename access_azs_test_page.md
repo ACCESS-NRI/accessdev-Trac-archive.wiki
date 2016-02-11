@@ -1,8 +1,8 @@
 ----
 ```
 #!html
-<h1 style="text-align: left; color: blue">AZS TEST</h1>
-<h1 style="text-align: left; color: blue">   ---------------</h1>
+<h1 style="text-align: left; color: blue">azwiki AZS TEST</h1>
+<h1 style="text-align: left; color: blue">   ------------------------</h1>
 <font face="verdana" color="green">
 ```
 [[PageOutline]]
@@ -11,7 +11,7 @@
 
 
 
-#   AZS TEST PAGE
+# ---- AZS TEST PAGE ---
 
 
 
@@ -30,6 +30,10 @@
                                          Comment Block.
  - Can contain <tags> and &entities; that will not be escaped in the output.
 
+            ############    000 AZS's TEST PAGE    ############
+            ############    000 AZS's TEST PAGE    ############
+            ############    000 AZS's TEST PAGE    ############
+            ############    000 AZS's TEST PAGE    ############
             ############    000 AZS's TEST PAGE    ############
 ============================================================
 ```
@@ -435,6 +439,32 @@ azs@ngamaidm04 1092>  crontab -l
    ls -lF /g/sc/fs1/home/azs/sms_ge2/suites/access_gep/smsfiles
 
 ```
+```
+NOTES from cray course Tue-Fri 9-12/2/2016
+
+  module load perftools
+  ftn -o samp264  samp264.f
+
+  pat_build  samp264
+
+  cp  samp264.tqm   samp264.tqm_pat
+  vi samp264.tqm_pat
+  qsub  samp264.tqm_pat
+
+
+  pat_report  samp264+pat+28987-210s.xf
+  
+  pat_report  samp264+pat+28987-210s.xf > out.txt
+
+  pat_build -O  samp264+pat+30494-214s.apa
+
+  app2 samp264+apa+36882-210t.xf
+
+  
+```
+
+
+
 
 ```
 #!div class="important" 
