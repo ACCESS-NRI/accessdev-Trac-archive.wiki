@@ -67,6 +67,22 @@ _ **ToDo** Use stationlist file from au-aa094 as a starting point. You may need 
 
 #### set_ops_bias_files.ksh
 
+#### Summary of versions of various OPS control files to be used=
+
+| OPS controlfile type | 20150717 18Z - 20151031 18Z | ???? - ???? |
+| --- | --- | --- |
+| | | |
+| Stationlist | | |
+| Screen stationlist | | |
+| | | |
+| SatRad coeffs | | |
+| RTTOV7 coeffs | | |
+| MetDB Elements | | |
+| Scatwind coeffs | | |
+| Satwind coeffs | | |
+| Sonde coeffs | | |
+| GPSRO coeffs | | |
+
 ### ODB and OPS versions
 
 ODB_VERSION is odb30.0.2
