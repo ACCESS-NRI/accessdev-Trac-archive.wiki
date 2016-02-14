@@ -7,7 +7,7 @@ Two suites are used: a control (au-aa427) and a trial run without IASI observati
 * Resolution: N512L70 
 
 
-* PFM resoltuion: N108/N216 
+* PFM resolutions: N108/N216 
 
 
 * Observation types used,
