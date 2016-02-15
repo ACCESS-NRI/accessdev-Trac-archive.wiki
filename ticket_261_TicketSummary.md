@@ -69,10 +69,10 @@ _ **ToDo** Use stationlist file from au-aa094 as a starting point. You may need 
 
 #### Summary of versions of various OPS control files to be used=
 
-| OPS controlfile type | 20150717 18Z - 20151031 18Z | ???? - ???? |
-| --- | --- | --- |
+| OPS controlfile type | 20150717 18Z - 20150720 18Z | 2015072 - 20151031 18Z | ???? - ???? |
+| --- | --- | --- | --- |
 | | | |
-| Stationlist | | |
+| Stationlist | v397 | |
 | Screen stationlist | | |
 | | | |
 | SatRad coeffs | | |
