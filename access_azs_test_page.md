@@ -24,6 +24,9 @@
 
 
 
+
+
+
 ```
 #!htmlcomment
 ============================================================
@@ -38,6 +41,13 @@
 ============================================================
 ```
 ----
+
+```
+#!div class="important" 
+===============###### ACCESS PORTALS==============
+```
+
+
 # ACCESS PORTALS 
 
 * **APS3 Portal ** ( ngamai trac ) 
@@ -105,7 +115,7 @@
 ```
 ```
 #!div class="important" 
- "*******" predefined class ( #!div class="important") "******"
+ ======###### TRAC WIKI FORMATTING NOTES=====
 ```
 -----
 # Wiki Formatting Notes
@@ -149,7 +159,7 @@ be used when no class is specified.
 ```
 ```
 #!div class="important" 
-===============================================
+========###### GE2G2 HANDOVER DOCUMENTATION=========
 ```
 
 # ACCESS GE HandOver Documentation
@@ -205,7 +215,7 @@ http://ngamai04.bom.gov.au:8011/APS1/wiki/ACCESS_GE2G2_HandOver_Document
 ```
 ```
 #!div class="important" 
-==============================================## ``` ACCESS GE links ==
+===============###### GE LINKS==================## ``` ACCESS GE links ==
 
   * [APS2 ACCESS_GE Portal](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G) == APS2_Agreps_G (ngamai)
     * [AGREPS Suite Documentation Page](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Suites_Documentation) (ngamai)
@@ -226,7 +236,7 @@ http://ngamai04.bom.gov.au:8011/APS1/wiki/ACCESS_GE2G2_HandOver_Document
 ```
 ```
 #!div class="important" 
-===============================================# ``` SVN Mirror repositories =
+==========###### SVN REPOSITORIES AND MIRRORS========# ``` SVN Mirror repositories =
 
 
 
@@ -264,7 +274,7 @@ Build scripts:   ngamai:access/nwpdir/share/APS/scripts/build_scripts
 
 ```
 #!div class="important" 
-==============================================## ``` UKMO Shared Repository and repositories at access-svn==
+=======###### MOSRS: UKMO SHARED REPOSITORIES======## ``` UKMO Shared Repository and repositories at access-svn==
 
  * UKMO share repositories trac systems https://code.metoffice.gov.uk/trac/home
 
@@ -304,7 +314,7 @@ Repository mirrors to be added to current list:
 ```
 ```
 #!div class="important" 
-===============================================# ``` CRON JOBS =
+==###### MISCELLANEOUS ACCESS APPLICATIONS AND UTILS==# ``` CRON JOBS =
    For further information on what the cron script does and how, please look at the script sources which have been internaly documented. 
 
  ## crontable for "access" user  @ngamai04
@@ -367,12 +377,9 @@ azs@ngamaidm04 1092>  crontab -l
 
 
 
-
-
-
 ```
 #!div class="important" 
-================================================
+=============###### EXE WG , BUILD DOCS===============
 ```
 ```
 #!htmlcomment
@@ -403,7 +410,7 @@ azs@ngamaidm04 1092>  crontab -l
 
 ```
 #!div class="important" 
-===============================================
+=============###### USEFUL URLs=================
 ```
 ```
 #!htmlcomment
@@ -436,7 +443,7 @@ azs@ngamaidm04 1092>  crontab -l
 
 ```
 #!div class="important" 
-===============================================# ``` MISC NOTES =
+==============###### MISC NOTES================# ``` MISC NOTES =
 ```
 
    ls -lF /g/sc/fs2/home_bkp/azs/sms_ge2/suites/access_gep/smsfiles
@@ -472,7 +479,7 @@ NOTES from cray course Tue-Fri 9-12/2/2016
 
 ```
 #!div class="important" 
-================================================
+===============###### MISC JOTS================
 ```
 
 
@@ -497,7 +504,7 @@ pxs working practice page:
 
 ```
 #!div class="important" 
-==================================================
+===============###### EMAIL ADDRESSES================
 ```
 ```
 #!htmlcomment
@@ -523,7 +530,7 @@ At NCI
 
 ```
 #!div class="important" 
- ================================================
+ =========###### OLD URL/LINKS==========
 ```
 ```
 #!htmlcomment
