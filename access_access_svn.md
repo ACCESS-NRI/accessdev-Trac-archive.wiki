@@ -36,7 +36,7 @@ Current repos and administration information are listed in the table below.  Not
 | access-svn:cmip5 | [LINK](https://access-svn.nci.org.au/trac/cmip5/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
 | access-svn:GCOM | [LINK](https://access-svn.nci.org.au/trac/GCOM/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
 | access-svn:ghui | [LINK](https://access-svn.nci.org.au/trac/ghui/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
-| access-svn:jules | Jhan Srbinovsky, Claire Carouge, Robin Bowen, Ashley Sulaiman | xx |
+| access-svn:jules | Jhan Srbinovsky, Claire Carouge, Robin Bowen, Ashley Sulaiman, Scott Wales | xx |
 | matm | Hailin Yan| xx |
 | access-svn:mom4 | [LINK](https://access-svn.nci.org.au/trac/mom4/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
 | mom4_Dec_2007 | | xx |
