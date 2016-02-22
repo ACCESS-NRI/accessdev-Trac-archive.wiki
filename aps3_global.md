@@ -32,6 +32,16 @@ $HOME/cylc-run/SUITE -> /short/$PROJECT/$USER/cylc-run/SUITE
 
 ## How to run suite
 
+### Preparation
+
+Before running a long trial it's important to configure the suite the way you intend it. Else you'll find you wasted valuable compute time and resources. Following is a checklist,
+
+| Checklist | Details |
+| --- | --- |
+| | |
+| Switch off observations types which we don't have | |
+| Make sure you are archiving all the files needed - both for deterministic and ensemble cycles | Check the deterministic archive app, 'gl_archive' and ensemble archive app, 'engl_archive'. Make sure you go through all the optional apps |
+| Check OPS control files and their versions | ???? |
 
 ## Trouble shooting guide
 
