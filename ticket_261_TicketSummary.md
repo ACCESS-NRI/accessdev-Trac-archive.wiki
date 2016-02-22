@@ -83,6 +83,59 @@ _ **ToDo** Use stationlist file from au-aa094 as a starting point. You may need 
 | Sonde coeffs | | |
 | GPSRO coeffs | | |
 
+Stationlist:
+
+| Time period | version used |
+| --- | --- |
+| 20150717 18Z - 20150720 18Z | v396 |
+| 20150721 00Z - 20150810 18Z | v397 |
+| 20150811 00Z - 20150914 18Z | v398 |
+| 20150915 00Z - 20151019 18Z | v400 |
+| 20151020 00Z - 20151031 18Z | v401 |
+
+Screen stationlist:
+
+| Time period | version used |
+| --- | --- |
+| 20150717 18Z - 20151031 18Z | v125 ???? |
+
+SatRad coeffs:
+
+| Time period | version used |
+| --- | --- |
+| | |
+
+RTTOV7 coeffs:
+
+| Time period | version used |
+| --- | --- |
+
+MetDB Elements:
+
+| Time period | version used |
+| --- | --- |
+
+Scatwind coeffs:
+
+| Time period | version used |
+| --- | --- |
+
+Satwind coeffs:
+
+| Time period | version used |
+| --- | --- |
+
+Sonde coeffs:
+
+| Time period | version used |
+| --- | --- |
+
+GPSRO coeffs:
+
+| Time period | version used |
+| --- | --- |
+
+
 ### ODB and OPS versions
 
 ODB_VERSION is odb30.0.2
