@@ -4,12 +4,12 @@ APS3 global suite is being developed collaboratively by scientists and IT suppor
 
 Following contains instructions on how set up the environment and run the suite.
 
-### Brief description of the suite
+## Brief description of the suite
 
 
-### User environment
+## User environment
 
-### Rose and Cylc
+## Rose and Cylc
 
 As the disk quota on $HOME is quite small you will find yourself running out of disk space for storing log and other files. You're advised to use /g/data (or /short). In order to use /g/data for Rose run directory following is recommended in $HOME/.metomi/rose.conf:
 
@@ -30,14 +30,14 @@ $HOME/cylc-run/SUITE -> /short/$PROJECT/$USER/cylc-run/SUITE
 
 **Note** '!!' is to ignore the KEY=VALUE pairs which are set in Rose site config file.
 
-### How to run suite
+## How to run suite
 
 
-### Trouble shooting guide
+## Trouble shooting guide
 
 
-#### Problems arising from startup script
+### Problems arising from startup script
 
 Some of the settings in your startup scripts can interfere with the running of the suite. This occurs when tasks are submitted to PBS. PBS automatically executes user's startup script.
 
-#### For csh users
+### For csh users
