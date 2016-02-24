@@ -1,11 +1,7 @@
 [[PageOutline]]
-= ACCESS User Training Course Program
+= ACCESS User Training Course Program 21-24 March 2016
 
-Level 6 Conference Rooms
-
-Bureau of Meteorology, 700 Collins St, Melbourne
-
-Monday Tuesday 14 October 2014
+'''IN DEVELOPMENT -- NOT READY FOR VIEWING YET
 
 **Presenters:** Joao Teixeira, UK Met Office, External Collaboration Team; plus staff from the ACCESS partner organisations.
 
@@ -24,7 +20,7 @@ Links here currently just point to sections in the [course outline](https://gith
 |  *9:00* | | *Arrival and pre-workshop setup* |
 | --- | --- | --- |
 |  9:30 | Michael Naughton  | Welcome and Introduction |
-|  9:35 | Martin Dix        | Introduction to ACCESS  |
+|  9:35 | Martin Dix        | Introduction to ACCESS User Facilities  |
 | 10:00 | Joao Teixeira     | [Introduction to Rose and Cylc (1)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#introductionto-rose-cylc)  |
 | *10:50* | *Morning Tea*  |
 | 11:10 | Joao Teixeira     | [Introduction to Rose and Cylc (2)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#introductionto-rose-cylc) |
@@ -59,7 +55,7 @@ Links here currently just point to sections in the [course outline](https://gith
 | *12:30* | *Lunch break*  |
 | 13:30 | Joao Teixeira     | [Using Iris for UM data visualisation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#pythondatavisualization) |
 | *14:50* | *Afternoon Tea* |
-| 15:10 | Joao Teixeira     | [Practical exercise with HadGEM-GC3 suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#had-gem-gc3-rose-suite) |
+| 15:10 | Joao Teixeira     | [Practical exercise with Iris data visualisation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#pythondatavisualization) |
 |  *16:30* | *Finish*    |
 
 === Thursday 24 March
