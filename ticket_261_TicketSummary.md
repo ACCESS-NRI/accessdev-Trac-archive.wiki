@@ -85,7 +85,7 @@ _ **ToDo** Use stationlist file from au-aa094 as a starting point. You may need 
 
 Stationlist:
 
-| Time period | version used |
+| Time period | Version |
 | --- | --- |
 | 20150717 18Z - 20150720 18Z | v396 |
 | 20150721 00Z - 20150810 18Z | v397 |
@@ -95,7 +95,7 @@ Stationlist:
 
 Screen stationlist:
 
-| Time period | version used |
+| Time period | Version |
 | --- | --- |
 | 20150717 18Z - 20150720 18Z | v126 |
 | 20150721 00Z - 20150810 18Z | v127 |
@@ -105,7 +105,7 @@ Screen stationlist:
 
 SatRad coeffs:
 
-| Time period | version used |
+| Time period | Version |
 | --- | --- |
 | 20150717 18Z - 20150820 18Z | v109 |
 | 20150821 00Z - 20150823 18Z | v110 |
@@ -116,7 +116,7 @@ SatRad coeffs:
 
 RTTOV7 coeffs:
 
-| Time period | version used |
+| Time period | Version |
 | --- | --- |
 | 20150717 18Z - 20150820 18Z | v40 |
 | 20150821 00Z - 20150823 18Z | v41 |
@@ -124,17 +124,12 @@ RTTOV7 coeffs:
 
 MetDB Elements:
 
-| Time period | version used |
+| Version | Note |
 | --- | --- |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
+| v101 | bom/common/aps2.[00] is derived from this |
+| v102 | Added MVIRIClear_ESACSR.elements, changes for GPSRO TPD |
+| v103 | Fix typo in ATMS elements file |
+| v106 | Corrected GPSRO elements for TPD |
 
 * There is a typo in ATMS_ATMS.elements - see v103/ATMS_ATMS.elements
 
@@ -142,57 +137,26 @@ Scatwind coeffs:
 
 | Time period | version used |
 | --- | --- |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
+| 20150717 18Z - 20150908 18Z | v24 |
+| 20150909 00Z - present | v25 |
 
 Satwind coeffs:
 
-| Time period | version used |
+| version used | note |
 | --- | --- |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
+| 20150717 18Z - 20151031 18Z | v19 |
 
 Sonde coeffs:
 
 | Time period | version used |
 | --- | --- |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
+| for a long time | v3 |
 
 GPSRO coeffs:
 
 | Time period | version used |
 | --- | --- |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
-| | |
+| latest version | v14 |
 
 ### ODB and OPS versions
 
