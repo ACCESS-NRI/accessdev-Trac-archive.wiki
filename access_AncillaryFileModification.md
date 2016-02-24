@@ -2,7 +2,7 @@
 
 ## Editing land sea masks
 
-~access/apps/pythonlib/mask_edit.py is a GUI editor for land sea masks. To use it on raijin
+~access/apps/pythonlib/umfile_utils/mask_edit.py is a GUI editor for land sea masks. To use it on raijin
 
 ```
 % module use ~access/modules
