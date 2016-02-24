@@ -97,44 +97,102 @@ Screen stationlist:
 
 | Time period | version used |
 | --- | --- |
-| 20150717 18Z - 20151031 18Z | v125 ???? |
+| 20150717 18Z - 20150720 18Z | v126 |
+| 20150721 00Z - 20150810 18Z | v127 |
+| 20150811 00Z - 20150914 18Z | v128 |
+| 20150915 00Z - 20151019 18Z | v129 |
+| 20151020 00Z - 20151031 18Z | v130 |
 
 SatRad coeffs:
 
 | Time period | version used |
 | --- | --- |
-| | |
+| 20150717 18Z - 20150820 18Z | v109 |
+| 20150821 00Z - 20150823 18Z | v110 |
+| 20150824 00Z - 20150921 18Z | v111 |
+| 20150922 00Z - 20151004 18Z | v112 |
+| 20151005 00Z - 20151020 18Z | v113 |
+| 20151021 00Z - 20151031 18Z | v114 |
 
 RTTOV7 coeffs:
 
 | Time period | version used |
 | --- | --- |
+| 20150717 18Z - 20150820 18Z | v40 |
+| 20150821 00Z - 20150823 18Z | v41 |
+| 20150824 00Z - 20151031 18Z | v42 |
 
 MetDB Elements:
 
 | Time period | version used |
 | --- | --- |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+
+* There is a typo in ATMS_ATMS.elements - see v103/ATMS_ATMS.elements
 
 Scatwind coeffs:
 
 | Time period | version used |
 | --- | --- |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
 
 Satwind coeffs:
 
 | Time period | version used |
 | --- | --- |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
 
 Sonde coeffs:
 
 | Time period | version used |
 | --- | --- |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
 
 GPSRO coeffs:
 
 | Time period | version used |
 | --- | --- |
-
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
+| | |
 
 ### ODB and OPS versions
 
