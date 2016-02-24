@@ -45,7 +45,7 @@ Registrations will be confirmed in the first week of March, along with the full 
 ## Provisional program and links to materials
 
  * [AccessUserTrainingMar2016Outline](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#) -- draft course outline, still subject to change
- * [AccessUserTrainingMar2016Program](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Program#) -- **25-Feb: draft course program, not ready to look at yet**
+ * [AccessUserTrainingMar2016Program](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Program#) -- **25-Feb: draft course program in preparation, not ready to look at yet**
 
 == Organising Committee
 
