@@ -32,6 +32,9 @@ https://accessdev.nci.org.au/trac/wiki/access/CentralAncillaryProgram
 
 HighResolutionAustralianOrography
 
+Smoothing of ACCESS-R orography over PNG to avoid crashes
+http://ngamai04.bom.gov.au:8011/APS1/wiki/R12Orog
+
 =## Mask issues
 
 Missing Fiji and Australian orography https://accessdev.nci.org.au/trac/ticket/165, http://ngamai04.bom.gov.au:8011/APS1/wiki/MissingFiji
