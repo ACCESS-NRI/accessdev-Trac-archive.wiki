@@ -35,21 +35,23 @@ Links here currently just point to sections in the [course outline](https://gith
 
 |  *9:00* | | *Prac and tutorial time* |
 | --- | --- | --- |
-| 09:30 | Joao Teixeira     | [Rose suite design for any application](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#rosesuitedesignforanygivensimplepieceofcode-pure-rose-cylcno-um)  |
+| 09:30 | Martin Dix | Introduction to ACCESS climate modelling |
+| 09:45 | Joao Teixeira     | [HadGEM-GC3 Rose Suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#had-gem-gc3-rose-suite)  |
 | *10:50* | *Morning Tea*  |
-| 11:10 | Joao Teixeira     | [Practical exercise with simple Rose suite design](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#rosesuitedesignforanygivensimplepieceofcode-pure-rose-cylcno-um)  |
+| 11:10 | Joao Teixeira     | [Practical exercise with HadGEM-GC3 suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#had-gem-gc3-rose-suite) |
 | *12:30* | *Lunch break*  |
-| 13:30 | Joao Teixeira     | [HadGEM-GC3 Rose Suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#had-gem-gc3-rose-suite) |
+| 13:30 | Joao Teixeira     | [Rose suite design for any application](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#rosesuitedesignforanygivensimplepieceofcode-pure-rose-cylcno-um) |
 | *14:50* | *Afternoon Tea* |
-| 15:10 | Joao Teixeira     | [Practical exercise with HadGEM-GC3 suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#had-gem-gc3-rose-suite) |
-|  *16:30* | *Finish*    |
+| 15:10 | Joao Teixeira     |  |
+|  *16:30* | *Finish*    | [Practical exercise with simple Rose suite design](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#rosesuitedesignforanygivensimplepieceofcode-pure-rose-cylcno-um)  |
 
 
 === Wednesday 23 March
 
 |  *9:00* | | *Prac and tutorial time* |
 | --- | --- | --- |
-| 09:30 | Joao Teixeira     | [Rose nested suite ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#umrose-nested-suite)  |
+| 09:30 | Michael Naughton | Introduction to ACCESS NWP |
+| 09:45 | Joao Teixeira     | [Rose nested suite ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#umrose-nested-suite)  |
 | *10:50* | *Morning Tea*  |
 | 11:10 | Joao Teixeira     | [Practical exercise with Rose nested suite ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#umrose-nested-suite) |
 | *12:30* | *Lunch break*  |
@@ -62,7 +64,7 @@ Links here currently just point to sections in the [course outline](https://gith
 
 |  *9:00* | | *Prac and tutorial time* |
 | --- | --- | --- |
-| 09:30 | Joao Teixeira     | To be added  |
+| 09:30 |       | Code development processes, rose stem  |
 | *10:50* | *Morning Tea*  |
 | 11:10 | Joao Teixeira     | To be added |
 | *12:30* | *Lunch break*  |
@@ -71,11 +73,22 @@ Links here currently just point to sections in the [course outline](https://gith
 | 15:10 | Joao Teixeira     | To be added |
 |  *16:30* | *Finish*    |
 
+Other possibilities for Thursday
+
+ * Createbc (Someone was keen on this and Joao said he could cover it)
+ * Suites for ancillary files (Dix) - Possibly covered in the nested suite?
+
+Things to mention
+ * SCM suite
+
 ## Links
 
  * [ACCESS wiki home page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
  * [ACCESS User Training Mar 2016 main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016#)
 
+
+
+ 
 # Attachments
 
 - [01-IntroRose.pptx](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016Program/01-IntroRose.pptx)
