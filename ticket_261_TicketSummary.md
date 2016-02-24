@@ -126,7 +126,7 @@ MetDB Elements:
 
 | Version | Note |
 | --- | --- |
-| v101 | bom/common/aps2.[00] is derived from this |
+| v101 | bom/common/aps2.![00] is derived from this |
 | v102 | Added MVIRIClear_ESACSR.elements, changes for GPSRO TPD |
 | v103 | Fix typo in ATMS elements file |
 | v106 | Corrected GPSRO elements for TPD |
