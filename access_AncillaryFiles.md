@@ -2,7 +2,13 @@
 
 Index page for various information on ancillary files
 
- ## Ancillary generation code 
+## Ancillary files on raijin
+
+Rose stem suites expect ancillary files to be in `$UMDIR/ancil/atmos/` = `/projects/access/umdir/ancil/atmos`. Subdirectories for various resolutions are links to `/g/data/access/TIDS/UM/ancil/atmos` which is rsynced from Jasmin (see #172). Extra resolutions added as required.
+
+Proposed ancillary file directory rationalization on raijin #234
+
+## Ancillary generation code 
 
 Code repository, trac, documentation etc https://code.metoffice.gov.uk/trac/ancil
 
@@ -37,13 +43,9 @@ http://ngamai04.bom.gov.au:8011/APS1/wiki/R12Orog
 
 =## Mask issues
 
-Missing Fiji and Australian orography https://accessdev.nci.org.au/trac/ticket/165, http://ngamai04.bom.gov.au:8011/APS1/wiki/MissingFiji
+Missing Fiji and Australian orography #165, http://ngamai04.bom.gov.au:8011/APS1/wiki/MissingFiji
 
-APS city masks not matching AWS locations https://accessdev.nci.org.au/trac/ticket/258
-
-### Other
-
-Ancillary file directory rationalization on raijin https://accessdev.nci.org.au/trac/ticket/234
+APS city masks not matching AWS locations #258
 
 ## Various python utilities
 
