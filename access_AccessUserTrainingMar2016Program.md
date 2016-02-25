@@ -15,7 +15,7 @@
 
 Links here currently just point to sections in the [course outline](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#).  These will be updated to presentations and practical exercises materials before the course.
 
-=== Monday 21 March
+=== Monday 21 March -- ACCESS, Rose-Cylc and UM
 
 |  *9:00* | | *Arrival and pre-workshop setup* |
 | --- | --- | --- |
@@ -31,7 +31,7 @@ Links here currently just point to sections in the [course outline](https://gith
 | 15:10 | Joao Teixeira     | [Practical exercise with UM suite (1)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#the-umrosesuite) |
 |  *16:30* | *Finish*    |
 
-=== Tuesday 22 March
+=== Tuesday 22 March -- Seasonal Forecasting and Climate Modelling
 
 |  *9:00* | | *Prac and tutorial time* |
 | --- | --- | --- |
@@ -47,7 +47,7 @@ Links here currently just point to sections in the [course outline](https://gith
 |  *16:30* | *Finish*    |  |
 | --- | --- | --- |
 
-=== Wednesday 23 March
+=== Wednesday 23 March -- Numerical Weather Prediction and High Resolution Modelling
 
 |  *9:00* | | *Prac and tutorial time* |
 | --- | --- | --- |
@@ -61,7 +61,7 @@ Links here currently just point to sections in the [course outline](https://gith
 | 15:10 | TBD               | NWP verificiation |
 |  *16:30* | *Finish*    |
 
-=== Thursday 24 March
+=== Thursday 24 March -- Development tools and work practices
 
 |  *9:00* | | *Prac and tutorial time* |
 | --- | --- | --- |
