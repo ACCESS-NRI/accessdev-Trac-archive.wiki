@@ -20,7 +20,7 @@ Links here currently just point to sections in the [course outline](https://gith
 |  *9:00* | | *Arrival and pre-workshop setup* |
 | --- | --- | --- |
 |  9:30 | Michael Naughton  | Welcome and Introduction |
-|  9:35 | Martin Dix        | Introduction to ACCESS User Facilities  |
+|  9:35 | Martin Dix        | [Introduction to ACCESS User Facilities](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#introductionto-accessenvironmentat-nci) |
 | 10:00 | Joao Teixeira     | [Introduction to Rose and Cylc (1)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#introductionto-rose-cylc)  |
 | *10:50* | *Morning Tea*  |
 | 11:10 | Joao Teixeira     | [Introduction to Rose and Cylc (2)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#introductionto-rose-cylc) |
