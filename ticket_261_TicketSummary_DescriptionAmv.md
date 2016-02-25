@@ -23,9 +23,9 @@ The numbers refer to originating centres. Here's a description of what Bufr file
  Note also that the expected error values are converted to QI values to allow OPS to process them as if they are JMA-supplied winds. 
 
  Q. Is Himawari-8 given the satellite ID of 173 in the Bufr file? |
-| amv254 | EUMETSAT Operation Centre | contains METEOSAT First Generation | |
-| amv254msg | EUMETSAT Operation Centre | contains METEOSAT Second Generation | |
-| amv34 | JMA | MTSAT-1R, MTSAT-2 and Himawari-8 | |
+| amv254 | EUMETSAT Operation Centre | METEOSAT First Generation: METEOSAT-7 | |
+| amv254msg | EUMETSAT Operation Centre | METEOSAT Second Generation: METEOSAT-8, -9, -10 | |
+| amv34 | JMA | MTSAT-2 (and Himawari-8????) | |
 
 Note 1. AMV's from Himawari-8 were not assimilated for the trial period (Q. even JMA-generated AMS's?)
 
