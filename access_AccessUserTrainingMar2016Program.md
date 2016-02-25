@@ -74,7 +74,7 @@ Links here currently just point to sections in the [course outline](https://gith
 | *10:50* | *Morning Tea*  |
 | 11:10 | Joao Teixeira     | [Practical exercise with simple Rose suite design](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#rosesuitedesignforanygivensimplepieceofcode-pure-rose-cylcno-um)  |
 | *12:30* | *Lunch break* |
-| 13:30 | Joao Teixeira     | Code development working practices, rose stem  |
+| 13:30 | Joao Teixeira     | Code development working practices, rose stem, local testing  |
 | *14:50* | *Afternoon Tea* |
 | 15:10 | Joao Teixeira     | To be added  |
 |  *16:30* | *Finish*    |
@@ -83,6 +83,12 @@ Other possibilities for Thursday
 
  * Suites for ancillary files (Dix) - Possibly covered in the nested suite?
  * STASH 
+ * Tour through various useful sites
+   - Local wiki
+   - MOSRS wiki
+   - Collab wiki
+   - MOSRS tickets
+   - Rose and cylc on github
 
 Things to mention
  * SCM suite
