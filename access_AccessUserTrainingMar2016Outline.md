@@ -113,6 +113,16 @@ Given the wide range of possible contents and audience that it may cover, this t
   - Plotting
   - Saving cube data
 
+
+### Introduction to ACCESS environment at NCI
+  - access group
+  - accessdev - role as rose-cylc control server, accessdev management
+  - raijin, shared data in ~access, ~access/apps, RDSI
+  - Documentation and help, access wiki, access_help
+  - MOSRS shared code and suite repositories
+  - Old stuff: local repositories, UMUI
+  - Pointers to more NCI facilities, training etc info
+
 ## Links
 
  * [ACCESS wiki home page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
