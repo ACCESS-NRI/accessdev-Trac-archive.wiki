@@ -1,4 +1,4 @@
-## Description of how AMV's are generated and assimilated
+## AMV Bufr files and OPS processing of AMV's
 
 ### AMV Bufr files
 
