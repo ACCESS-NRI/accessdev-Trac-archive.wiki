@@ -51,7 +51,7 @@ Links here currently just point to sections in the [course outline](https://gith
 
 |  *9:00* | | *Prac and tutorial time* |
 | --- | --- | --- |
-| 09:30 | Michael Naughton | Introduction to ACCESS NWP |
+| 09:30 | Michael Naughton | [attachment:Naughton_BoM_ACCESS_CSIRO_eResearch_Conf_Mar2016.pptx Introduction to ACCESS NWP] |
 | 09:45 | Joao Teixeira     | [Rose nested suite ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#umrose-nested-suite)  |
 | *10:50* | *Morning Tea*  |
 | 11:10 | Joao Teixeira     | [Practical exercise with Rose nested suite ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#umrose-nested-suite) |
