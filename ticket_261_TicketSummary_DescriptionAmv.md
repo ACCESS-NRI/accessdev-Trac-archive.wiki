@@ -24,7 +24,7 @@ The numbers refer to originating centres. Here's a description of what Bufr file
 
  Q. Is Himawari-8 given the satellite ID of 173 in the Bufr file? |
 | amv254 | EUMETSAT Operation Centre | contains METEOSAT First Generation | |
-| amv254msg | EUMETSAT Operation Centre | contains METEOSAT Second Generation) | |
+| amv254msg | EUMETSAT Operation Centre | contains METEOSAT Second Generation | |
 | amv34 | JMA | MTSAT-1R, MTSAT-2 and Himawari-8 | |
 
 Note 1. AMV's from Himawari-8 were not assimilated for the trial period (Q. even JMA-generated AMS's?)
