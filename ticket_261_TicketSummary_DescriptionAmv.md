@@ -2,7 +2,7 @@
 
 ### AMV Bufr files
 
-There are 4 Bufr files which contain AMV's: e.g. for the assimilation basetime of 20150901 00Z,
+For each assimilation cycle there are 4 separate Bufr files which contain AMV's: e.g. for the assimilation basetime of 20150901 00Z,
 
    amv160.2015083121.bufr 
 
@@ -13,7 +13,7 @@ There are 4 Bufr files which contain AMV's: e.g. for the assimilation basetime o
    amv34.2015083121.bufr 
 
 
-The numbers refer to originating centres. So,
+The numbers refer to originating centres. Here's a description of what Bufr files contain:
 
 | **Bufr file** | **originating centre** | **satellite platforms** | **notes** |
 | --- | --- | --- | --- |
@@ -29,13 +29,12 @@ The numbers refer to originating centres. So,
 
 ### How Ops_ExtractAndProcess processes AMV's
 
-In the OPS code in the trunk, the locally derived  AMV's which have originating centre of ??? are assigned the same M.O.T. as JMA-supplied AMV's. In Ops_Satwind_SetObsType.f90,
+In the OPS code in the trunk, the locally derived  AMV's which have originating centre of ??? are assigned the same M.O.T. as JMA-supplied AMV's. This sleight of hand is done in Ops_Satwind_SetObsType.f90,
 
 ```
  CASE (OrigCtr_JMA, OrigCtr_BOM)
    Obs % ObsType(iob) = ObsTYPEJmawinds
 ```
-
 
 ### ToDo
 
