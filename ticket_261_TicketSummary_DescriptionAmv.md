@@ -18,7 +18,7 @@ The numbers refer to originating centres. Here's a description of what Bufr file
 | **Bufr file** | **originating centre** | **satellite platforms** | **notes** |
 | --- | --- | --- | --- |
 | | | | |
-| amv160 | NESDIS | GOES-E, GOES-W, Aqua/MODIS, locally generated AMV's from MTSAT-1R, MTSAT-2 and Himawari-8 | The originating centre for the loally generated AMV's from MTSAT-1R, MTSAT-2 and Himawari-8 is ???. 
+| amv160 | NESDIS | GOES-E, GOES-W, Aqua/MODIS, locally generated AMV's from MTSAT-2 | The originating centre for the loally generated AMV's from MTSAT-1R, MTSAT-2 and Himawari-8 is ???. 
 
  Note also that the expected error values are converted to QI values to allow OPS to process them as if they are JMA-supplied winds. 
 
@@ -26,6 +26,8 @@ The numbers refer to originating centres. Here's a description of what Bufr file
 | amv254 | EUMETSAT Operation Centre | contains METEOSAT First Generation | |
 | amv254msg | EUMETSAT Operation Centre | contains METEOSAT Second Generation) | |
 | amv34 | JMA | MTSAT-1R, MTSAT-2 and Himawari-8 | |
+
+Note 1. AMV's from Himawari-8 were not assimilated for the trial period (Q. even JMA-generated AMS's?)
 
 ### How Ops_ExtractAndProcess processes AMV's
 
