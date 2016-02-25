@@ -52,6 +52,8 @@ Two suites are used: a control (au-aa427) and a trial run without IASI observati
 
 ### Preparing configuration
 
+Following summarises OPS control file versions used by UKMO (from collab wiki).
+
 #### Stationlist
 
 | Time period | Version |
