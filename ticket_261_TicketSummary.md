@@ -48,12 +48,91 @@ Two suites are used: a control (au-aa427) and a trial run without IASI observati
   1. ???? need to turn on SatRad NetCDF writefiles for o-b statistics
   2. ???? need to turn on o-a statistics from VAR
 
-### Preparation of configuration
+### Preparing configuration
+
+#### Stationlist
+
+| Time period | Version |
+| --- | --- |
+| 20150717 18Z - 20150720 18Z | v396 |
+| 20150721 00Z - 20150810 18Z | v397 |
+| 20150811 00Z - 20150914 18Z | v398 |
+| 20150915 00Z - 20151019 18Z | v400 |
+| 20151020 00Z - 20151031 18Z | v401 |
+
+Used the latest version, v408. Some of the changes are,
+
+MTSATClear_stlist.nl - since the names, 'DayStart' and 'DayEnd' are not valid in OPS30.0.0 I commented out the lines; Q. What would be the effect????
+
+
+#### Screen stationlist
+
+| Time period | Version |
+| --- | --- |
+| 20150717 18Z - 20150720 18Z | v126 |
+| 20150721 00Z - 20150810 18Z | v127 |
+| 20150811 00Z - 20150914 18Z | v128 |
+| 20150915 00Z - 20151019 18Z | v129 |
+| 20151020 00Z - 20151031 18Z | v130 |
+
+#### SatRad coeffs
+
+| Time period | Version |
+| --- | --- |
+| 20150717 18Z - 20150820 18Z | v109 |
+| 20150821 00Z - 20150823 18Z | v110 |
+| 20150824 00Z - 20150921 18Z | v111 |
+| 20150922 00Z - 20151004 18Z | v112 |
+| 20151005 00Z - 20151020 18Z | v113 |
+| 20151021 00Z - 20151031 18Z | v114 |
+
+#### RTTOV7 coeffs
+
+| Time period | Version |
+| --- | --- |
+| 20150717 18Z - 20150820 18Z | v40 |
+| 20150821 00Z - 20150823 18Z | v41 |
+| 20150824 00Z - 20151031 18Z | v42 |
+
+#### MetDB Elements
+
+| Version | Note |
+| --- | --- |
+| v101 | bom/common/aps2.![00] is derived from this |
+| v102 | Added MVIRIClear_ESACSR.elements, changes for GPSRO TPD |
+| v103 | Fix typo in ATMS elements file |
+| v106 | Corrected GPSRO elements for TPD |
+
+* There is a typo in ATMS_ATMS.elements - see v103/ATMS_ATMS.elements
+
+#### Scatwind coeffs
+
+| Time period | version used |
+| --- | --- |
+| 20150717 18Z - 20150908 18Z | v24 |
+| 20150909 00Z - present | v25 |
+
+#### Satwind coeffs
+
+| version used | note |
+| --- | --- |
+| 20150717 18Z - 20151031 18Z | v19 |
+
+#### Sonde coeffs
+
+| Time period | version used |
+| --- | --- |
+| for a long time | v3 |
+
+#### GPSRO coeffs
+
+| Time period | version used |
+| --- | --- |
+| latest version | v14 |
 
 #### rose-suite.conf
 
 Change CONF_START and CONF_STOP
-
 
 #### set_ops_stationlist.ksh
 
@@ -82,86 +161,6 @@ _ **ToDo** Use stationlist file from au-aa094 as a starting point. You may need 
 | Satwind coeffs | | |
 | Sonde coeffs | | |
 | GPSRO coeffs | | |
-
-Stationlist:
-
-| Time period | Version |
-| --- | --- |
-| 20150717 18Z - 20150720 18Z | v396 |
-| 20150721 00Z - 20150810 18Z | v397 |
-| 20150811 00Z - 20150914 18Z | v398 |
-| 20150915 00Z - 20151019 18Z | v400 |
-| 20151020 00Z - 20151031 18Z | v401 |
-
-Used the latest version, v408. Some of the changes are,
-
-MTSATClear_stlist.nl - since the names, 'DayStart' and 'DayEnd' are not valid in OPS30.0.0 I commented out the lines; Q. What would be the effect????
-
-
-Screen stationlist:
-
-| Time period | Version |
-| --- | --- |
-| 20150717 18Z - 20150720 18Z | v126 |
-| 20150721 00Z - 20150810 18Z | v127 |
-| 20150811 00Z - 20150914 18Z | v128 |
-| 20150915 00Z - 20151019 18Z | v129 |
-| 20151020 00Z - 20151031 18Z | v130 |
-
-SatRad coeffs:
-
-| Time period | Version |
-| --- | --- |
-| 20150717 18Z - 20150820 18Z | v109 |
-| 20150821 00Z - 20150823 18Z | v110 |
-| 20150824 00Z - 20150921 18Z | v111 |
-| 20150922 00Z - 20151004 18Z | v112 |
-| 20151005 00Z - 20151020 18Z | v113 |
-| 20151021 00Z - 20151031 18Z | v114 |
-
-RTTOV7 coeffs:
-
-| Time period | Version |
-| --- | --- |
-| 20150717 18Z - 20150820 18Z | v40 |
-| 20150821 00Z - 20150823 18Z | v41 |
-| 20150824 00Z - 20151031 18Z | v42 |
-
-MetDB Elements:
-
-| Version | Note |
-| --- | --- |
-| v101 | bom/common/aps2.![00] is derived from this |
-| v102 | Added MVIRIClear_ESACSR.elements, changes for GPSRO TPD |
-| v103 | Fix typo in ATMS elements file |
-| v106 | Corrected GPSRO elements for TPD |
-
-* There is a typo in ATMS_ATMS.elements - see v103/ATMS_ATMS.elements
-
-Scatwind coeffs:
-
-| Time period | version used |
-| --- | --- |
-| 20150717 18Z - 20150908 18Z | v24 |
-| 20150909 00Z - present | v25 |
-
-Satwind coeffs:
-
-| version used | note |
-| --- | --- |
-| 20150717 18Z - 20151031 18Z | v19 |
-
-Sonde coeffs:
-
-| Time period | version used |
-| --- | --- |
-| for a long time | v3 |
-
-GPSRO coeffs:
-
-| Time period | version used |
-| --- | --- |
-| latest version | v14 |
 
 ### ODB and OPS versions
 
