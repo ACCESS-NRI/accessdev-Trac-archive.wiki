@@ -23,9 +23,9 @@ Two suites are used: a control (au-aa427) and a trial run without IASI observati
   | cris | Suomi-NPP | |
   | atms | Suomi-NPP | |
   | mtsatcsr | MTSAT-2 | |
-  | amv | GOES-E, GOES-W, Aqua/MODIS, MTSAT-1R/MTSAT-2/Himawari-8, METEOSAT-7, METEOSAT-8, METEOSAT-9, METEOSAT-10 | ???? need to duble-check ???? 
+  | amv | GOES-E, GOES-W, Aqua/MODIS, MTSAT-2, METEOSAT-7, METEOSAT-8, METEOSAT-9, METEOSAT-10 | ???? need to duble-check ???? 
 
- [For more details see here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki//ticket/261/TicketSummary/DescriptionAmv#) |
+ For more details see [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki//ticket/261/TicketSummary/DescriptionAmv#) |
   | surface | SYNOP, METAR, ???? | |
   | gpsro | GRACE-A, COSMIC-1, -2, -3, -4, -5, -6, C/NOFS, GRAS-A, GRAS-B | |
   | scat | ASCAT | |
