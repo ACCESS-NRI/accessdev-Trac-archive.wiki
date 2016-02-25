@@ -17,9 +17,9 @@ Two suites are used: a control (au-aa427) and a trial run without IASI observati
   | | |
   | screen | METAR (?), SYNOP |
   | as | AMDAR's, AIREP's, TEMP, WIND, wind profilers |
-  | atovs | NOAA18, NOAA19, MetOp-A, MetOp-B |
+  | atovs | NOAA-15 (check????), NOAA18, NOAA19, MetOp-A, MetOp-B |
   | airs | Aqua |
-  | iasi | MetOp-A and MetOp-B |
+  | iasi | MetOp-A and MetOp-B (check????) |
   | cris | Suomi-NPP |
   | atms | Suomi-NPP |
   | mtsatcsr | MTSAT-2 |
@@ -92,6 +92,11 @@ Stationlist:
 | 20150811 00Z - 20150914 18Z | v398 |
 | 20150915 00Z - 20151019 18Z | v400 |
 | 20151020 00Z - 20151031 18Z | v401 |
+
+Used the latest version, v408. Some of the changes are,
+
+MTSATClear_stlist.nl - since the names, 'DayStart' and 'DayEnd' are not valid in OPS30.0.0 I commented out the lines; Q. What would be the effect????
+
 
 Screen stationlist:
 
