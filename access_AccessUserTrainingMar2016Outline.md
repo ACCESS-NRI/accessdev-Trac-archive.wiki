@@ -119,8 +119,9 @@ Given the wide range of possible contents and audience that it may cover, this t
   - accessdev - role as rose-cylc control server, accessdev management
   - raijin, shared data in ~access, ~access/apps, RDSI
   - NeCTAR, CWSLab
-  - Documentation and help, access wiki, access_help
+  - Documentation and help, access wiki, access_help, local trac tickets
   - MOSRS shared code and suite repositories
+  - Other MetO resources, Collab wiki, training materials
   - Old stuff: local repositories, UMUI
   - Pointers to more NCI facilities, training etc info
 
