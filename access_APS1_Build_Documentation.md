@@ -7,7 +7,7 @@
 
 ```
 #!html
-<h2  style="text-align: center; color: red">  LEGACY: THIS PAGE NO LONGER ACTIVELY MAINTAINED </h1>
+<h2  style="text-align: center; color: red">  LEGACY: THIS PAGE IS NO LONGER ACTIVELY MAINTAINED </h1>
 ```
 ----
 [[PageOutline]]
