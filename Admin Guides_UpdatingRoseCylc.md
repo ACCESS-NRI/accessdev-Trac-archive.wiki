@@ -147,4 +147,9 @@ rose stem -S PREBUILDS=false --group=developer
 
 Note that any failures in the rose-ana comparison tasks don't indicate a problem with the rose/cylc installation but rather that the model KGOs haven't been updated.
 
-Also check rose-bush at https://accessdev-test.nci.org.au/rose-bush/. Check that you can seed job.out from a suite.
+Also check rose-bush at https://accessdev-test.nci.org.au/rose-bush/. Check that you can see job.out from a suite.
+
+Also check that the previous versions of rose and cylc still work by running a suite with something like
+```
+CYLC_VERSION=6.4.1 ROSE_VERSION=2015.04.1 rose suite-run
+```
