@@ -41,6 +41,6 @@ In the OPS code in the trunk, the locally derived  AMV's which have originating 
 ### ToDo
 
 1. The processing of locally generated AMV's should be done properly.
-   a. Currently locally derived AMV's are assigned the same M.O.T. as JMA-supplied AMV's (see under **How Ops_ExtractAndProcess processes AMV's**).
+   a. Currently locally derived AMV's are assigned the same M.O.T. as JMA-supplied AMV's (see under **How Ops_ExtractAndProcess processes AMV's**) (This may not be the case - it's possible locally derived AMV's are given M.O.T. of GOESBUFRIR (01) (22501)???? See ngamai03:/g/sc/ophome/ashare/APS2/OPS/control/StationLists/ATMOS/gl/v406/Satwind_stlist.nl, under 'LOCAL WINDS').
    b. UKMO agreed that Bureau can use M.O.T. of 235?? to assign to locally generated AMV's. We should use this and modify OPS code so that Ops_ExtractAndProcess processes the locally generated AMV's differently to JMA-supplied AMV's.
    c. The code change then should be put in the MOSRS OPS trunk.
