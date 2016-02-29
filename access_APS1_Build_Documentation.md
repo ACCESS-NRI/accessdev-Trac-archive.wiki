@@ -247,13 +247,87 @@ panel or in the case of 1b) the working copy location should be specified under 
 
 
 ----
-
-
-# NMOC Operational ACCESS-C Executable on ngamai
+```
+#!div class="important" 
+===============###### UPDATED 1st March 2016=============# ``` NMOC Operational ACCESS-C Executable on ngamai =
  * [azs, 21/10/2013] For now, refer to Wenming's wiki:AccessCBuild; detailed one, https://trac.nci.org.au/trac/access/attachment/wiki/Access_NWP_Build_Procedures/Building%20APS1%20ACCESS-C%20Executable.docx
   * Improved version to be done later.
+* [azs, 1st March 2016] Above link to document no longer current.
+   * Updated link to Building APS1 ACCESS-C Executable.docx   
+     * https://accessdev.nci.org.au/trac/attachment/wiki/access/APS1_Build_Documentation/Building%20APS1%20ACCESS-C%20Executable.docx
 
+ * Following is recent discussion on ACCESS-C1 build:
+```
 
+From: Robin Bowen <R.Bowen@bom.gov.au>
+Date: Monday, 29 February 2016 at 4:02 PM
+To: Asri Sulaiman <A.Sulaiman@bom.gov.au>
+Cc: Robin Bowen <R.Bowen@bom.gov.au>, Yi Xiao <Y.Xiao@bom.gov.au>, Wenming Lu <L.Wenming@bom.gov.au>, Peter Steinle <P.Steinle@bom.gov.au>, Gary Dietachmayer <G.Dietachmayer@bom.gov.au>
+Subject: FW: APS2 C1 checking updates [SEC=UNCLASSIFIED]
+
+hi Ashley
+ 
+Xiao noted that this work needs to be tracked in the Exes WG.
+Can you do so please.
+ 
+Background to all this is R&D has been requested to provide build process
+for C1 exes for porting to Australis.
+It seems likely the port to Australis of ACCESS-C will be the APS1 version
+first then the APS2 version later.
+ 
+Wenming will be working to reproduce the build of C1 exes this week.
+ 
+cheers
+
+Robin
+ 
+
+--
+Robin M. Bowen    http://www.bom.gov.au
+ email:R.Bowen@bom.gov.au ------        __@       __@       __@      __@
+ phone :(61 3) 9669 4412         -----       _`\<,_     _`\<,_     _`\<,_
+_`\<,_
+ fax   :(61 3) 9669 4660  ---                  (*)/  (*)   (*) \  (*)   (*)/
+(*)   (*) \ (*)
+Senior Information Technology Officer,
+Australian Bureau of Meteorology, Research & Development Branch,.
+Collaboration for Australian Weather and Climate Research (CAWCR) with
+CSIRO.
+GPO BOX 1289, Melbourne, Victoria 3001, Australia
+ 
+=================================================================================
+
+From: Wenming  Lu
+Sent: Monday, 22 February 2016 3:34 PM
+To: Robin Bowen; Gary Dietachmayer
+Cc: Yi Xiao; Peter Steinle
+Subject: APS2 C1 checking updates [SEC=UNCLASSIFIED]
+ 
+Hi Robin and all,
+ 
+I have checked that
+ 
+1. The APS1 City standard experiment in CWSlab provides the cylc suite and
+building for UM and RECON binary.
+However, the suite is not up-to-date as the operational ones. I did test one
+SY run and it worked fine in R1.
+ 
+2. There is an access_c suite on ngamai which should be very close to the
+operational one. During the transfer, I
+produced the SMS suite on ngamai and port to operation as ods and then Joan
+grabbed the suite.
+ 
+3. There is a UMUI job on ngamai laabc for building C1 and I have at
+/g/sc/data/lwenming/legacy/UM_OUTDIR/laabc
+all the files for manually build the executable. I also found out a doc for
+building C1 which is enclosed in the mail.
+ 
+If the plan is clear, then I will go ahead with what we need to do to make
+sure the C1 will work fine in both R1 and R2.
+ 
+=================================================================================
+
+```
 ----
 
 
