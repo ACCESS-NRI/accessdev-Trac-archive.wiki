@@ -27,57 +27,60 @@ Links here currently just point to sections in the [course outline](https://gith
 |  9:30 | Michael Naughton  | Welcome and Introduction |
 |  9:35 | Martin Dix        | [Introduction to ACCESS User Facilities](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#introductionto-accessenvironmentat-nci)   |
 | 10:00 | Joao Teixeira     | [Introduction to Rose and Cylc (1)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#introductionto-rose-cylc)  |
-| *10:50* | *Morning Tea*  |
+| **10:50** | **Morning Tea**  |
 | 11:10 | Joao Teixeira     | [Introduction to Rose and Cylc (2)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#introductionto-rose-cylc) |
 | 11:40 | Joao Teixeira     | [Introduction to UM (1)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#the-umrosesuite) |
-| *12:30* | *Lunch (provided)*  |
-| 13:30 | Joao Teixeira     | [Introduction to UM (2)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#the-umrosesuite) |
-|  *14:50* | *Afternoon Tea* |
+| **12:30** | **Lunch (provided)**  |
+| 13:30 | Kamal Puri     | ACCESS -- The Australian Community Climate and Earth System Simulator |
+| 13:50 | Joao Teixeira     | [Introduction to UM (2)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#the-umrosesuite) |
+|  **14:50** | **Afternoon Tea** |
 | 15:10 | Joao Teixeira     | [Practical exercise with UM suite (1)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#the-umrosesuite) |
-|  *16:30* | *Finish*    |
+|  **16:30** | **Finish**    |
 
 === Tuesday 22 March -- Seasonal Forecasting and Climate Modelling
 
-|  *9:00* | | *Prac and tutorial time* |
+|  **9:00** | | **Prac and tutorial time** |
 | --- | --- | --- |
-| 09:30 | Martin Dix | Introduction to ACCESS climate modelling |
+| 09:30 | Martin Dix / Tony Hirst | ACCESS Climate Modelling |
 | 09:45 | Joao Teixeira     | [HadGEM-GC3 Rose Suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#had-gem-gc3-rose-suite)  |
-| *10:50* | *Morning Tea*  |
+| **10:50** | **Morning Tea**  |
 | 11:10 | Joao Teixeira     | [Practical exercise with HadGEM-GC3 suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#had-gem-gc3-rose-suite) |
-| *12:30* | *Lunch break*  |
-| 13:30 | Joao Teixeira     | [Using Iris for UM data visualisation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#pythondatavisualization) |
-| *14:50* | *Afternoon Tea* |
+| **12:30** | **Lunch break**  |
+| 13:30 | Oscar Alves / Debbie Hudson | Bureau ACCESS-S Seasonal Forecasting  visualisation] |
+| 13:50 | Joao Teixeira     | [Using Iris for UM data visualisation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#pythondatavisualization) |
+| **14:50** | **Afternoon Tea** |
 | 15:10 | Joao Teixeira     | [Practical exercise with Iris data visualisation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#pythondatavisualization) |
-
-|  *16:30* | *Finish*    |  |
-| --- | --- | --- |
+|  **16:30** | **Finish**    |  |
 
 === Wednesday 23 March -- Numerical Weather Prediction and High Resolution Modelling
 
-|  *9:00* | | *Prac and tutorial time* |
+|  **9:00** | | **Prac and tutorial time** |
 | --- | --- | --- |
-| 09:30 | Michael Naughton | [attachment:Naughton_BoM_ACCESS_CSIRO_eResearch_Conf_Mar2016.pptx Introduction to ACCESS NWP] |
-| 09:45 | Joao Teixeira     | [Rose nested suite ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#umrose-nested-suite)  |
-| *10:50* | *Morning Tea*  |
-| 11:10 | Joao Teixeira     | [Practical exercise with Rose nested suite ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#umrose-nested-suite) |
-| *12:30* | *Lunch break* |
-| 13:30 | Joao Teixeira     | CreateBC and other NWP tools |
-| *14:50* | *Afternoon Tea* |
-| 15:10 | TBD               | NWP verificiation |
-|  *16:30* | *Finish*    |
+| 09:30 | Michael Naughton | [attachment:Naughton_BoM_ACCESS_CSIRO_eResearch_Conf_Mar2016.pptx ACCESS NWP] |
+| 09:45 | Joao Teixeira     | [Rose nesting suite ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#umrose-nested-suite)  |
+| **10:50** | **Morning Tea**  |
+| 11:10 | Joao Teixeira     | [Practical exercise with Rose nesting suite ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#umrose-nested-suite) |
+| **12:30** | **Lunch break** |
+| 13:30 | Peter Steinle     | [Report on Singapore Convective Scale Modelling Workshop](http://collab.metoffice.gov.uk/twiki/bin/view/Support/ConvectiveScaleWorkshop2016) |
+| 13:50 | Jeff Kepert / Will Thurston    | ACCESS Bushfire weather modelling |
+| 14:10 | Joao Teixeira     | CreateBC and other NWP tools |
+| **14:50** | **Afternoon Tea** |
+| 15:10 | Lawrie Rikus    | Generating synthetic satellite imagery from ACCESS NWP model forecasts  |
+| 15:30 | TBD               | NWP verificiation |
+|  **16:30** | **Finish**    |
 
 === Thursday 24 March -- Development tools and work practices
 
 |  *9:00* | | *Prac and tutorial time* |
 | --- | --- | --- |
 | 09:30 | Joao Teixeira     | [Rose suite design for any application](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#rosesuitedesignforanygivensimplepieceofcode-pure-rose-cylcno-um) |
-| *10:50* | *Morning Tea*  |
+| **10:50** | **Morning Tea**  |
 | 11:10 | Joao Teixeira     | [Practical exercise with simple Rose suite design](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#rosesuitedesignforanygivensimplepieceofcode-pure-rose-cylcno-um)  |
-| *12:30* | *Lunch break* |
+| **12:30** | *Lunch break*' |
 | 13:30 | Joao Teixeira     | Code development working practices, rose stem, local testing  |
-| *14:50* | *Afternoon Tea* |
+| **14:50** | **Afternoon Tea** |
 | 15:10 | Joao Teixeira     | To be added  |
-|  *16:30* | *Finish*    |
+| **16:30** | **Finish**    |
 
 Other possibilities for Thursday
 
