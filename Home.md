@@ -20,6 +20,8 @@ You may also want to look at setting up [VNC access](https://github.com/ACCESS-N
 
 ## ACCESS User Training Mar. 2016
 
+This course is aimed at current, new and prospective ACCESS users, to equip people for working with the new Rose-Cylc based ACCESS weather and climate systems.
+
  [Information and Registration](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserTrainingMar2016#)
 
  [Programme](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserTrainingMar2016Program#)
