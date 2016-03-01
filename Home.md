@@ -18,6 +18,12 @@ Once you've registered you'll want to log on to *accessdev* and set up [[Guides/
 
 You may also want to look at setting up [VNC access](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/vncUserGuide#) if you're not on a high-bandwidth connection, this can greatly improve the performance of the user interfaces (the UMUI in particular  suffers over a slow X11 connection).
 
+## ACCESS User Training Mar. 2016
+
+ [Information and Registration](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserTrainingMar2016#)
+
+ [Programme](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserTrainingMar2016Program#)
+
 ## ACCESS Wiki
 
  [ACCESS Model Documentation and Reference](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
