@@ -38,6 +38,12 @@ In the OPS code in the trunk, the locally derived  AMV's which have originating 
    Obs % ObsType(iob) = ObsTYPEJmawinds
 ```
 
+In the BNOC observation coverage plot,
+
+http://webnm.bom.gov.au/cgi-bin/nm/access/obs_coverage.pl
+
+For global the blue is GOES. There are some blue dots near Australian region which is our locally derived AMV's. These are surrounded by red dots which are JMA-produced AMV's
+
 ### ToDo
 
 1. The processing of locally generated AMV's should be done properly.
