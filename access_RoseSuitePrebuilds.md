@@ -3,46 +3,43 @@
 
 ## Creating prebuilds 
 
-See also section 10 of UMDP X4, https://code.metoffice.gov.uk/doc/um/vn10.1/papers/umdp_X04.pdf
+See also section 11 of UMDP X4, https://code.metoffice.gov.uk/doc/um/vn10.3/papers/umdp_X04.pdf
 
-Met Office rose stem suites set
+X4 recommends setting the prebuild to use the source code directly from the repository rather than from a working copy.
 
-{%- set PREBUILD_HPC_ROOT_DIR='/home/h01/frum/cylc-run/vn10.1_prebuilds/share' %}
-
-The PS36 Met Office suite app/fcm_make_um/rose-app.conf specifies a particular configuration
-```
-prebuild=/home/h01/frum/cylc-run/vn10.1_prebuilds/share/fcm_make_metohpc_um_high_omp
-```
-
-Task to create prebuilds for a number of configurations added to branch martindix/vn10.1_nci_rose_stem.
-
-X4 recommends setting the prebuild to use the source code directly from the repository 
-
-Run this as
+Recommended command is something like
 
 ```
- CYLC_VERSION=6.3.0 ROSE_VERSION=2015.02.0 rose stem  -S SITE=\'nci\' -S PREBUILDS=false -S UMDIR=\'/projects/access/umdir\'  --group=fcm_make --source=fcm:um.xm_tr@vn10.1 --name=vn10.1_prebuilds --config=/home/599/mrd599/vn10.1_nci_rose_stem/rose-stem
+ rose stem -S PREBUILDS=false --group=fcm_make --source=fcm:um.xm_tr@vn10.4 --name=vn10.4_prebuilds --config=/home/599/mrd599/um_vn10.4/rose-stem
 ```
+
+At the moment we don't have an fcm-make group in our rose-stem configuration so run the complete group=nci and just hold all the model reconfig and run tasks.
+
+To get the prebuilds in /g/data/access/prebuilds it's necessary to modify the fcm_make tasks in `rose-stem/site/nci/runtime.rc` and also the fcm_make_um app. E.g. in runtime.rc, define a new variable in each task
+```
+    [[fcm_make_nci_um_high_omp]]
+        [[[environment]]]
+	    NCI_PREBUILD_DIR=[PREBUILD_NCI_ROOT_DIR ]/fcm_make_nci_um_high_omp 
+
+    [[fcm_make2_nci_um_high_omp]]
+        [[[environment]]]
+            NCI_PREBUILD_DIR=[PREBUILD_NCI_ROOT_DIR ]/fcm_make_nci_um_high_omp 
+```
+
+Because we're running with PREBUILDS=false, the PREBUILD variable isn't defined so can't use that.
+
+In `app/fcm_make_um/rose_app.conf` add
+```
+dest-orig=$NCI_PREBUILD_DIR
+dest-cont=$NCI_PREBUILD_DIR
+```
+bfeore the `[env]` section.
 
 The resulting fcm-make.cfg file has
 ```
-extract.location{diff}[um] = fcm:um.xm_tr@vn10.1
+extract.location{diff}[um] = fcm:um.xm_tr@vn10.4
 ```
 rather than the specific directory a normal rose-stem build would have
 ```
-extract.location{diff}[um] = /home/599/mrd599/vn10.1_nci_rose_stem
-```
-
-Now on accessdev, copy directory `~/cylc-run/vn10.1_prebuilds/share/fcm_make_CONFIG` to `~access/prebuilds_non_svn/vn10.1_prebuilds`, where CONFIG is the particular build configuration. Note that directory `prebuilds_non_svn` is just temporary until #167 is resolved.
-
-On raijin, copy directory `~/cylc-run/vn10.1_prebuilds/share/fcm_make_CONFIG` to 
-`~access/prebuilds/vn10.1_prebuilds`
-
-Moving prebuilds is tricky, see https://github.com/metomi/fcm/issues/185
-
-## Using prebuilds
-
-Use 
-```
-PREBUILD_NCI_ROOT_DIR=/projects/access/cylc-run/vn10.1_prebuilds
+extract.location{diff}[um] = /home/599/mrd599/vn10.4_prebuilds
 ```
