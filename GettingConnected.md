@@ -8,9 +8,9 @@ https://my.nci.org.au/mancini
 
 http://nci.org.au/user-support/getting-help/raijin-user-guide/
 
-mailto:help@nf.nci.org.au
+!help@nf.nci.org.au
 
-mailto:access_help@nf.nci.org.au
+!access_help@nf.nci.org.au
 
 ### Compute Time Access
 
