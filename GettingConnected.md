@@ -1,3 +1,6 @@
+```
+#!div style="max-width: 1000px; margin: 0 auto;"
+[[PageOutline]]
 # Getting Connected to Accessdev
 
 ## NCI Account
@@ -38,6 +41,7 @@ wiki:Guides/SSH
 
 http://vdi.nci.org.au/help
 
-## Running a test suite# Attachments
+## Running a test suite
+```# Attachments
 
 - [rose-site.png](https://accessdev.nci.org.au/trac/attachment/GettingConnected/rose-site.png)
