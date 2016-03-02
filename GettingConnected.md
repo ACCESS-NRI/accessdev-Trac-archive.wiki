@@ -15,17 +15,27 @@ NCI provide support to users via an email helpdesk to assist with general issues
 
 ### ACCESS Group Membership
 
-https://my.nci.org.au/mancini/project/access/join
+As the ACCESS model contains licensed software we require users to register before using the model. To register [request to join the ACCESS group](https://my.nci.org.au/mancini/project/access/join) on NCI's account system. We may contact you to verify your use of the model is covered by the licence.
 
-## Met Office Account
+Joining the ACCESS group provides access to the Accessdev server, used to configure and run models, and to the model input and ancillary data which is stored on Raijin. The ACCESS group also has a variety of [climate-science related software](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Raijin Apps#) available, beyond Raijin's default modules.
 
-https://code.metoffice.gov.uk
+### Met Office Account
+
+To access the source code for the atmospheric component of ACCESS, the UK Met Office's Unified Model, as well as the database of model configurations, please ask `access_help@nf.nci.org.au` for an account on https://code.metoffice.gov.uk. This site is a shared development platform for all groups using the Unified Model, and provides access to ticketing systems where you can track [science](https://code.metoffice.gov.uk/trac/gmed/wiki) and [model code](https://code.metoffice.gov.uk/trac/um/wiki) changes.
+
+You are welcome to create new code branches in the shared environment once you have an account, however please read and follow the [working practices](https://code.metoffice.gov.uk/trac/um/wiki/working_practices) of the model when you do so.
+
+### CABLE Account
+
+To access the source code for CABLE, the land surface model used in ACCESS, you will need to [register](https://trac.nci.org.au/trac/cable/wiki/CableRegistration) with the CABLE group at NCI. For routine use you won't need to do this, there are pre-compiled versions of the model available in the ACCESS area on Raijin. You can find more information about CABLE at https://trac.nci.org.au/trac/cable.
+
+### MOM
+
+You can find information about the MOM ocean model, the ocean component of ACCESS, at http://mom-ocean.org. There is no need to register to access the model's source code.
 
 ## Required Software
 
 ### X11
-
-
 
 http://www.xquartz.org/
 
