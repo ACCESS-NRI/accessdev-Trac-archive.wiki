@@ -24,13 +24,21 @@ https://code.metoffice.gov.uk
 
 ## Required Software
 
+### X11
+
 http://www.xquartz.org/
 
 http://x.cygwin.com/
 
 ### SSH Agent
 
+wiki:Guides/SSH
+
 ### GPG Agent
+
+### VNC Access
+
+http://vdi.nci.org.au/help
 
 ## Running a test suite# Attachments
 
