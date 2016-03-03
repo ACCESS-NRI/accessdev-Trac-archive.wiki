@@ -117,6 +117,8 @@ This will bring up the Rose interface. You may see a few metadata errors, these 
 
 Set the site to 'NCI Raijin' in 'Suite Conf' => 'UM Hosts':
 
+![rose-site.png,center,width=80%](/GettingConnected/rose-site.png,center,width=80%)
+
 You can then press the 'play' button in the tool bar (or Tools->Run Suite in the menu) to start the model run.
 
 Model output will be placed on Raijin, output for each time period appears under `~/cylc-run/u-aa894/work`, and log files appear under `~/cylc-run/u-aa894/logs`
