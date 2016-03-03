@@ -53,8 +53,8 @@ If X11 is working you will get a window with a little clock in it, if it isn't y
 
 While we don't provide support for your workstation the following software enables X11 on Mac and Windows:
 
- * Mac: http://www.xquartz.org/ (This is included by default on some older versions of OSX)
- * Windows: http://x.cygwin.com/
+ * **Mac: http://www.xquartz.org/** (This is included by default on some older versions of OSX)
+ * **Windows: http://x.cygwin.com/**
 
 ### VNC Access
 
