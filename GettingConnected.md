@@ -122,6 +122,8 @@ Set the site to 'NCI Raijin' in 'Suite Conf' => 'UM Hosts':
 You can then press the 'play' button in the tool bar (or Tools->Run Suite in the menu) to start the model run.
 
 Model output will be placed on Raijin, output for each time period appears under `~/cylc-run/u-aa894/work`, and log files appear under `~/cylc-run/u-aa894/logs`
+
+For information on how to use Rose with the UM see the **[UM Training Website](https://code.metoffice.gov.uk/doc/um/vn10.3/um-training/index.html)**
 # Attachments
 
 - [rose-site.png](https://accessdev.nci.org.au/trac/attachment/GettingConnected/rose-site.png)
