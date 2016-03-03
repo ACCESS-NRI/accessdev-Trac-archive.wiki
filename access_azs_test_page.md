@@ -425,6 +425,12 @@ azs@ngamaidm04 1092>  crontab -l
 
  * [UM Source browser (old access-svn um repository)](https://access-svn.nci.org.au/trac/um/browser)
 
+ * CYLC User Guide http://cylc.github.io/cylc/html/single/cug-html.html
+ * ROSE User Guide http://metomi.github.io/rose/doc/rose.html
+  * Rose User Guide: Suites     http://metomi.github.io/rose/doc/rose-rug-suites-I.html
+ * The ROSE Nesting suite  ( Stuart Webster nesting suite - u-aa753 )
+   * http://collab.metoffice.gov.uk/twiki/bin/view/Support/ROSENestingSuite
+
  * [https://accessdev.nci.org.au/trac/wiki/access ](https://accessdev.nci.org.au/trac/wiki/access) access trac main page
  * [https://accessdev.nci.org.au/trac/](https://accessdev.nci.org.au/trac/) accessdev trac main page
  * [https://accessdev.nci.org.au/trac/wiki/access/accessdev](https://accessdev.nci.org.au/trac/wiki/access/accessdev) accessdev info (obsolete ? )
