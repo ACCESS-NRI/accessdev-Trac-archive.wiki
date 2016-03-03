@@ -1,7 +1,9 @@
 [[PageOutline]]
 = ACCESS User Training Course Program 21-24 March 2016
 
-= IN DEVELOPMENT -- NOT READY FOR VIEWING YET
+This page contains the program for the training course.  Further information is available from the main course page, at the link below.
+
+**DRAFT -- The main details below are final, but program details are still subject to change.**  
 
 **Presenters:** Joao Teixeira, UK Met Office, External Collaboration Team; plus staff from the ACCESS partner organisations.
 
