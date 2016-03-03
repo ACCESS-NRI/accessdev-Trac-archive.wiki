@@ -68,6 +68,16 @@ In order to create secure connections between Accessdev and Raijin you'll need t
 
 ### GPG Agent
 
+To securely store your Met Office password for the UM code and configuration browsers you need to set up a GPG agent on Accessdev. To set up your account to see the Rose database and UM source code run
+```
+mosrs-setup
+```
+
+Once you have run the setup program you can relog into Accessdev and run
+```
+mosrs-auth
+```
+to save your Met Office password for 12 hours. 
 
 ## Checking you Configuration
 
