@@ -14,9 +14,7 @@ It allows researchers to:
 
 To use Accessdev and the ACCESS model you first need to [create an account](https://my.nci.org.au/mancini/signup/) at NCI and [register for the ACCESS project](https://my.nci.org.au/mancini/project/access/join).
 
-Once you've registered you'll want to log on to *accessdev* and set up [[Guides/SSH|SSH agent access]] so that you don't have to enter your password each time you log on. There are two ways to run the model - the [UMUI system](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/umuiUserGuide#) and the new [Rose interface](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/RunningRoseAcessdev#). The one to use depends on the model version you're using - running ACCESS 1.x uses the UMUI while Rose is used for new development.
-
-You may also want to look at setting up [VNC access](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/vncUserGuide#) if you're not on a high-bandwidth connection, this can greatly improve the performance of the user interfaces (the UMUI in particular  suffers over a slow X11 connection).
+For information about how to get started running ACCESS jobs see our **[GettingConnected Getting Connected]** guide
 
 ## ACCESS User Training Mar. 2016
 
