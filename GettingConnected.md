@@ -37,13 +37,22 @@ You can find information about the MOM ocean model, the ocean component of ACCES
 
 ### X11
 
-http://www.xquartz.org/
+While Rose has a command-line interface available the best way to use it is via its graphical interface. To use this your computer will need X11 support. Linux computers come with this by default, for Windows and Mac computers you may need extra software.
 
-http://x.cygwin.com/
+You can check if X11 is working by running:
+[{
+ssh -X $USER@raijin.nci.org.au xclock
+```
+If X11 is working you will get a window with a little clock in it, if it isn't you'll get `Error: Can't open display`.
 
-### SSH Agent
+While we don't provide support for your workstation, the following software enables X11 on Mac and Windows:
 
-wiki:Guides/SSH
+ * Mac: http://www.xquartz.org/ (This is included by default on some versions of OSX)
+ * Windows: http://x.cygwin.com/
+
+### SSH & SSH Agent
+
+In order to create secure connections between Accessdev and Raijin you'll need to have a SSH agent running on your workstation. See our [SSH guide](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Guides/SSH#) for details on how to set this up.
 
 ### GPG Agent
 
@@ -51,7 +60,28 @@ wiki:Guides/SSH
 
 http://vdi.nci.org.au/help
 
+## Checking you Configuration
+
+```
+check-accessdev-setup
+```
+
+```
+[pass] X11 display connected
+[pass] SSH Agent is running on your workstation
+[pass] Cylc can connect to Accessdev in batch mode
+[pass] Cylc can connect to Raijin in batch mode
+[pass] Cylc can see Accessdev from Raijin
+[pass] Rose can access local suites
+[pass] FCM can access local code repository
+[----] Rose cannot access shared suites (not required)
+    * Use 'rosie go --prefix=au' to see only the local suite directory
+[----] FCM cannot access shared code repository (not required)
+Your default project on raijin is w35
+    * You can change this in your '~/.rashrc' file on Raijin
+```
+
 ## Running a test suite
-```# Attachments
+]}# Attachments
 
 - [rose-site.png](https://accessdev.nci.org.au/trac/attachment/GettingConnected/rose-site.png)
