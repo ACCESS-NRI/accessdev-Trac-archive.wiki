@@ -45,10 +45,14 @@ ssh -X $USER@raijin.nci.org.au xclock
 ```
 If X11 is working you will get a window with a little clock in it, if it isn't you'll get `Error: Can't open display`.
 
-While we don't provide support for your workstation, the following software enables X11 on Mac and Windows:
+While we don't provide support for your workstation the following software enables X11 on Mac and Windows:
 
- * Mac: http://www.xquartz.org/ (This is included by default on some versions of OSX)
+ * Mac: http://www.xquartz.org/ (This is included by default on some older versions of OSX)
  * Windows: http://x.cygwin.com/
+
+### VNC Access
+
+If you are on a high latency connection, for instance when connecting from overseas, X11 may become extremely slow. In this case you can try using [CWSLab](http://cwslab.nci.org.au)'s VNC desktops, which are more efficient on slow connections. Once connected to a virtual desktop you can then connect to Accessdev. http://vdi.nci.org.au/help
 
 ### SSH & SSH Agent
 
@@ -56,16 +60,15 @@ In order to create secure connections between Accessdev and Raijin you'll need t
 
 ### GPG Agent
 
-### VNC Access
-
-http://vdi.nci.org.au/help
 
 ## Checking you Configuration
 
+To check your configuration is working correctly, and that Rose will be able to submit model runs to the Raijin supercomputer, you can run the command:
 ```
 check-accessdev-setup
 ```
 
+This will perform a variety of checks, with suggestions on how to best fix any issues:
 ```
 [pass] X11 display connected
 [pass] SSH Agent is running on your workstation
@@ -82,6 +85,6 @@ Your default project on raijin is w35
 ```
 
 ## Running a test suite
-]}# Attachments
+# Attachments
 
 - [rose-site.png](https://accessdev.nci.org.au/trac/attachment/GettingConnected/rose-site.png)
