@@ -13,17 +13,23 @@ For information on how to use NCI's facilities, including how to log in, the dif
 
 NCI provide support to users via an email helpdesk to assist with general issues at `help@nf.nci.org.au`. The ACCESS community also has a specialist helpdesk at `access_help@nf.nci.org.au` for issues specific to the ACCESS model.
 
+ * **[Register at NCI](https://my.nci.org.au/mancini)**
+
 ### ACCESS Group Membership
 
 As the ACCESS model contains licensed software we require users to register before using the model. To register [request to join the ACCESS group](https://my.nci.org.au/mancini/project/access/join) on NCI's account system. We may contact you to verify your use of the model is covered by the licence.
 
 Joining the ACCESS group provides access to the Accessdev server, used to configure and run models, and to the model input and ancillary data which is stored on Raijin. The ACCESS group also has a variety of [climate-science related software](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Raijin Apps#) available, beyond Raijin's default modules.
 
+ * **[Request to join the ACCESS group](https://my.nci.org.au/mancini/project/access/join)**
+
 ### Met Office Account
 
 To access the source code for the atmospheric component of ACCESS, the UK Met Office's Unified Model, as well as the database of model configurations, please ask `access_help@nf.nci.org.au` for an account on https://code.metoffice.gov.uk. This site is a shared development platform for all groups using the Unified Model, and provides access to ticketing systems where you can track [science](https://code.metoffice.gov.uk/trac/gmed/wiki) and [model code](https://code.metoffice.gov.uk/trac/um/wiki) changes.
 
 You are welcome to create new code branches in the shared environment once you have an account, however please read and follow the [working practices](https://code.metoffice.gov.uk/trac/um/wiki/working_practices) of the model when you do so.
+
+ * **Request a Met Office Account from `access_help@nf.nci.org.au`**
 
 ### CABLE Account
 
@@ -58,6 +64,8 @@ If you are on a high latency connection, for instance when connecting from overs
 
 In order to create secure connections between Accessdev and Raijin you'll need to have a SSH agent running on your workstation. See our [SSH guide](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Guides/SSH#) for details on how to set this up.
 
+  * **[SSH guide](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Guides/SSH#)**
+
 ### GPG Agent
 
 
@@ -85,6 +93,23 @@ Your default project on raijin is w35
 ```
 
 ## Running a test suite
+
+You are now ready to run your first test suite. A good first model to run is a low-resolution climate model such as [u-aa894: GA6 N96](https://code.metoffice.gov.uk/trac/GA/wiki/GAJobs/u-aa894). To run this model (you will need a Met Office account):
+
+```
+# On Accessdev:
+rosie checkout u-aa894
+cd ~/roses/u-aa894
+rose edit
+```
+
+This will bring up the Rose interface. You may see a few metadata errors, these can safely be ignored.
+
+Set the site to 'NCI Raijin' in 'Suite Conf' => 'UM Hosts':
+
+You can then press the 'play' button in the tool bar (or Tools->Run Suite in the menu) to start the model run.
+
+Model output will be placed on Raijin, output for each time period appears under `~/cylc-run/u-aa894/work`, and log files appear under `~/cylc-run/u-aa894/logs`
 # Attachments
 
 - [rose-site.png](https://accessdev.nci.org.au/trac/attachment/GettingConnected/rose-site.png)
