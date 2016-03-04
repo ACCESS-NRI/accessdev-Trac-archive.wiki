@@ -29,6 +29,11 @@ Those participants planning to do the practical exercises on-site will need to b
 
 Attendance will be limited to 120 participants on site for the presentations, with table space in the Conference Rooms for 65 for the practical sessions.  Since Head Office Bureau staff have access to their office machines, preference will be given for 60 places for non-Bureau participants for the practical sessions.
 
+## Draft program and links to materials
+ 
+ * [AccessUserTrainingMar2016Program_xxx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Program_xxx#) -- **draft course program will be available Monday 7th March, subject to change**
+ * [AccessUserTrainingMar2016Outline](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#) -- draft course outline, still subject to change
+
 == Registration
 
 Registration is required for attending the course, by email to **v.jemmeson at bom.gov.au.**  The closing date for registrations is **Wednesday 24 February.**  
@@ -41,11 +46,6 @@ In your email, can you please include the following:
 4.  For Bureau staff:  Will you require a Bureau laptop for the practical sessions? (if there is enough table room to accommodate Bureau staff in the Conference Room)
 
 Registrations will be confirmed in the first week of March, along with the full training programme, and any other course instructions.
-
-## Provisional program and links to materials
-
- * [AccessUserTrainingMar2016Outline](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#) -- draft course outline, still subject to change
- * [AccessUserTrainingMar2016Program_xxx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Program_xxx#) -- **draft course program in preparation, not ready to look at yet**
 
 == Registered Participants
 
