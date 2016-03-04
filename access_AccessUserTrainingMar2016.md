@@ -47,9 +47,14 @@ Registrations will be confirmed in the first week of March, along with the full 
  * [AccessUserTrainingMar2016Outline](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#) -- draft course outline, still subject to change
  * [AccessUserTrainingMar2016Program_xxx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Program_xxx#) -- **draft course program in preparation, not ready to look at yet**
 
+== Registered Participants
+
+ * [AccessUserTrainingMar2016Participants](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Participants#)
+
 == Organising Committee
 
 Michael Naughton, Martin Dix, Scott Wales, Joao Teixeira, Robin Bowen, Val Jemmeson, Yi Xiao, Wenming Lu, Oscar Alves, Ben Evans
+
 
 ## Links
 
