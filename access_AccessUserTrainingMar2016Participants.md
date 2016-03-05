@@ -1,15 +1,11 @@
 
-= ACCESS User Training Workshop -- 22-23 March 2016
-
-== DRAFTING STAGE ONLY -- NOT READY FOR VIEWING
+= ACCESS User Training Workshop -- 21-24 March 2016
 
 [[PageOutline]]
 
-MichaelNaughton 30-Nov-2015: This is just an informal list until proper registrations occur closer to the event 
+== Registered participants
 
-## Imaginary list of participants
-
-== Confirmed
+*As at 5th March; some further confirmations still to be done*
 
  | Ackerley | Duncan | MonU | Duncan.Ackerley@Monash.edu.au |
 | --- | --- | --- | --- |
@@ -17,7 +13,7 @@ MichaelNaughton 30-Nov-2015: This is just an informal list until proper registra
  | Bermous | Ilia | Bom | i.bermous@bom.gov.au |
  | Bi | Dave | CSIRO | dave.bi@csiro.au |
  | Blockley | Ivor | BoMBNOC | i.blockley@bom.gov.au |
- | Bowen | Robin | B oM | r.bowen@bom.gov.au |
+ | Bowen | Robin | BoM | r.bowen@bom.gov.au |
  | Chung | Christine | BoM | c.chung@bom.gov.au |
  | Coleman | Tom | Bureau ISS | t.coleman@bom.gov.au |
  | Colman | Robin | BoM | r.colman@bom.gov.au |
