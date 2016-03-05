@@ -14,7 +14,7 @@
 
 
 
-## Access-C1 build script
+# Meeting notes from Friday 4th March 2016 ##= Access-C1 build script
 
  * Ilia have build access-C1 executable on ngamai and passed to Wenming
  * Simple script still to be done
@@ -43,7 +43,7 @@
 
 ## ACCESS-C2 INVESTIGATIONS
  * Lawrie and Milton looking at regridding of ACCESS-C2 output into ACCESS-C1 resolution for sending to downstream suites
-   * Problem with kinks due to interpolation when using Land/Sea Mask
+   * Problem with kinks due to interpolation when using Land / Sea Mask
 
 
 
