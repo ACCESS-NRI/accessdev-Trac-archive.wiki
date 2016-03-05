@@ -68,55 +68,74 @@ MichaelNaughton 30-Nov-2015: This is just an informal list until proper registra
  | Moise | Aurel | Bom | a.moise@bom.gov.au |
  | Morrow | Tim | BoM | T.Morrow@bom.gov.au |
  | Naughton | Michael | BoM | m.naughton@bom.gov.au |
-
-
-
-|    | **Name**           | **Organisation**    |
-| --- | --- | --- |
-|    | Martin Dix           | CSIRO (Organising Committee)                |
-|    | Michael Naughton     | Bureau R&D (Organising Committee)               |
-|    | Scott Wales          | ARCCSS, University of Melbourne (Organising Committee)  |
-|    | Robin Bowen          | Bureau R&D (Organising Committee) |
-|    | Yi Xiao              | Bureau R&D (Organising Committee)  |
-|    | Oscar Alves          | Bureau R&D (Organising Committee)      |
-|    | Ben Evans            | NCI (Organising Committee)  |
-|  8 | Joao Teixeira        | UK Met Office (Organising Committee) |
-|    | |                    |
-|    | Jim Fraser           | Bureau BNOC    |
-|    | Joan Fernon          | Bureau BNOC    |
-|    | Ivor Blockley        | Bureau BNOC    |
-|    | Aihong Zhong         | Bureau BNOC    |
-|  5 | Lixin Qi             | Bureau BNOC    |
-|    | Andy Taylor          | Bureau BNOC    |
-|    | Xinmei Huang         | Bureau BNOC    |
-|    | Shuhua Li            | Bureau BNOC    |
-|    | Tennessee Leeuwenburg | Bureau ISS    |
-| 10 | Ping Robinson        | Bureau ISS    |
-|    | Chris Down           | Bureau ISS    |
-|    | Tom Coleman          | Bureau ISS    |
-|    | Jhan Srbinovsky      | CSIRO              |
-|    | Marcus Thatcher      | CSIRO              |
-| 15 | Matt Woodhouse       | CSIRO              |
-|    | Charmaine Franklin   | CSIRO              |
-|    | Say Teong Ng         | CSIRO              |
-|    | Peter Vohralik       | CSIRO              |
-|    | Hailin Yan           | CSIRO              |
-| 20 | Julie Noonan         | CSIRO              |
-|    | Peter Dobrohotoff    | CSIRO              |
-|    | Tilo Ziehn           | CSIRO              |
-|    | Lauren Stevens       | CSIRO   |
-|    | Arnold Sullivan      | CSIRO    |
-| 25 | Rachel Law           | CSIRO             |
-
-== Expressions of interest
-
-
-|    | Charles Sanders      | Bureau BNOC       |
-| --- | --- | --- |
-|    | Xiaoxi Wu            | Bureau BNOC      |
-|  3 | Alan Wain            | Bureau BNOC          |
-
-## Participating by Video-Conf
+ | Ng | Benjamin | CSIRO | Benjamin.Ng@csiro.au |
+ | Ng | Say Teong | CSIRO | say.teong.Ng@csiro.au |
+ | Nguyen | Hanh | BoM | h.nguyen@bom.gov.au |
+ | Noonan | Julie | CSIRO | julie.noonan@csiro.au |
+ | Osbrough | Stacey | CSIRO | Stacey.Osbrough@csiro.au |
+ | Peace | Mika | BoM | m.peace@bom.gov.au |
+ | Petrelli | Paola | Utas | paola.petrelli@utas.edu.au |
+ | Puri | Kamal |  | k.puri@bom.gov.au |
+ | Purich | Ariaan | CSIRO | Ariaan.Purich@csiro.au |
+ | Qi | Lixin | BoMBNOC | l.qi@bom.gov.au |
+ | Rashid | Harun | CSIRO | harun.rashid@csiro.au |
+ | Rauniyar | Surendra | BoM | s.rauniyar@bom.gov.au |
+ | Reid | Phil | BoM | p.reid@bom.gov.au |
+ | Rennie | Susan | BoM | s.rennie@bom.gov.au |
+ | Richter | Harald | BoM | h.richter@bom.gov.au |
+ | Rikus | Lawrie | BoM | l.rikus@bom.gov.au |
+ | Roberts | Dale | ANU | ds.roberts@anu.edu.au |
+ | Robinson  | Ping | Bureau ISS | p.robinson@bom.gov.au |
+ | Roux | Belinda | BoM | B.Roux@Bom.gov.au |
+ | Sanders | Charles | BoMBNOC | c.sanders@bom.gov.au |
+ | Santoso | Agus | UNSW | a.santoso@unsw.edu.au |
+ | Santra | Abhik | MonU | abhik.santra@monash.edu.au |
+ | Schroeter | Benjamin | BoM | b.schroeter@bom.gov.au |
+ | Sims | Holly | BoM | h.sims@bom.gov.au |
+ | Smith | David | BoM | david.smith@bom.gov.au |
+ | Srbinovsky | Jhan | CSIRO | jhan.srbinovsky@csiro.au |
+ | Steinle | Peter | Bom | p.steinle@bom.gov.au |
+ | Stevens | Lauren | CSIRO | lauren.stephens@csiro.au |
+ | Sulaiman | Asri | BoM | a.sulaiman@bom.gov.au |
+ | Sullivan | Arnold | CSIRO | arnold.sullivan@csiro.au |
+ | Sun | Xudong | BoM | x.sun@bom.gov.au |
+ | Sur | Sharmila | U Melb | sharmila.sur@unimelb.ed.au |
+ | Taylor | Andy | BoMBNOC | a.taylor@bom.gov.au |
+ | Teixeira | Joao | UKMO | joao.teixeira@metoffice.gov.uk |
+ | Thatcher | Marcus | CSIRO | marcus.thatcher@csiro.au |
+ | Thurston | William | BoM | w.thurston@bom.gov.au |
+ | Tingwell | Chris | BoM | c.tingwell@bom.gov.au |
+ | Trenham | Claire | ANU | claire.trenham@anu.edu.au |
+ | Ukkola | Anna | UNSW | a.ukkola@unsw.edu.au |
+ | Varma | Vidya | NIWA | Vidya.Varma@niwa.co.nz |
+ | Vijayeta | Asha | Monash U | asha.vijayeta@monash.edu.au |
+ | Vohralik | Peter | CSIRO | peter.vohralik@csiro.au |
+ | Wain | Alan | BoM BNOC | a.wain@bom.gov.au |
+ | Wales | Scott | UMelb | scott.wales@unimelb.edu.au |
+ | Walsh | Kevin | UMelb | kevin.walsh@unimelb.edu.au |
+ | Wang | Guomin | BoM | g.wang@bom.gov.au |
+ | Wang | Xingbao | BoM | x.wang@bom.gov.au |
+ | Ward | Marshall | ANU | marshall.ward@anu.edu.au |
+ | Warren | Robin | MonUni | rob.warren@monash.edu.au |
+ | Wedd | Robin | BoM | r.wedd@bom.gov.au |
+ | Wheeler | Matthew | BoM | m.wheeler@bom.gov.au |
+ | Williams | Jonny | NIWA | Jonny.Williams@niwa.co.nz |
+ | Wilson | Louise | CSIRO | louise.wilson@csiro.au |
+ | Wolff | Holger | MonU | holger.wolff@monash.edu.au |
+ | Woodhouse | Matt | CSIRO | matt.woodhouse@csiro.au |
+ | Woods | Milton | BoM | m.woods@bom.gov.au |
+ | Wu | Xiaoxi | BoMBNOC | x.Wu@bom.gov.au |
+ | Xiao | Yi | BoM | y.Xiao@bom.gov.au |
+ | Xinmei | Huang | BoMBNOC | x.huang@bom.gov.au |
+ | Yan | Hailin | CSIRO | yan.halin@csiro.au |
+ | Yin | Yonghong | Bom | y.yin@bom.gov.au |
+ | Young | Griffith | BoM | g.young@bom.gov.au |
+ | Zhang | Huqiang(Hugh) | BoM | h.zhang@bom.gov.au |
+ | Zhao | Maggie | BoM | m.zhao@bom.gov.au |
+ | Zhong | Aihong  | BoMBNOC | a.zhong@bom.gov.au |
+ | Zhu | Hongyan | BoM | h.zhu@bom.gov.au |
+ | Zieger | Stefan | Bom | s.zieger@bom.gov.au |
+ | Ziehn | Tilo | CSIRO | tilo.ziehn@csiro.au |
 
 == Links
 
