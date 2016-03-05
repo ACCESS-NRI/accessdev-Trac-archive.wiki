@@ -21,7 +21,7 @@
  | Decker | Mark | UNSW | m.decker@unsw.edu.au |
  | Degorski | Peter | UMelb | peter.degorski@gmail.com |
  | Delage | Francois | BoM | f.delage@bom.gov.au |
- | Deo | Anil | MelUni | deoa@unimelb.edu.au |
+ | Deo | Anil | UMelb | deoa@unimelb.edu.au |
  | Dharssi | Imitiaz | BoM | i.dharssi@bom.gov.au |
  | Dittus | Andrea | UMelb | andrea.dittus@icloud.com |
  | Dix | Martin | CSIRO | martin.dix@csiro.au |
