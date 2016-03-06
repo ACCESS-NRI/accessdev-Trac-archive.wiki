@@ -47,9 +47,9 @@ While Rose has a command-line interface available the best way to use it is via 
 
 You can check if X11 is working by running:
 [{
-ssh -X $USER@raijin.nci.org.au xclock
+ssh -X abc123@raijin.nci.org.au xclock
 ```
-If X11 is working you will get a window with a little clock in it, if it isn't you'll get `Error: Can't open display`.
+replacing `abc123` with your NCI username. If X11 is working you will get a window with a little clock in it, if it isn't you'll get `Error: Can't open display`.
 
 While we don't provide support for your workstation the following software enables X11 on Mac and Windows:
 
@@ -119,7 +119,7 @@ Set the site to 'NCI Raijin' in 'Suite Conf' => 'UM Hosts':
 
 ![rose-site.png,center,width=80%](/GettingConnected/rose-site.png,center,width=80%)
 
-You can then press the 'play' button in the tool bar (or Tools->Run Suite in the menu) to start the model run.
+You should then save the site change, which will allow you to press the 'play' button in the tool bar (or Tools->Run Suite in the menu) to start the model run.
 
 Model output will be placed on Raijin, output for each time period appears under `~/cylc-run/u-aa894/work`, and log files appear under `~/cylc-run/u-aa894/logs`
 
