@@ -2,10 +2,7 @@
 
 [[PageOutline]]
 
-
-
 **Running the ACCESS model for research and operations**
-
 
 This is the wiki page for the next ACCESS User Training Workshop.  It is being built up in preparation for the workshop.  It is expected that all the main workshop presentations and materials will be available here when the workshop is run.  Until then, all the material and presentations are subject to change.
 
@@ -31,21 +28,21 @@ Attendance will be limited to 120 participants on site for the presentations, wi
 
 ## Draft program and links to materials
  
- * [AccessUserTrainingMar2016Program_xxx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Program_xxx#) -- **draft course program will be available Monday 7th March, subject to change**
- * [AccessUserTrainingMar2016Outline](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#) -- draft course outline, still subject to change
+ * [AccessUserTrainingMar2016Program](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Program#) -- Draft course program, subject to change
+ * [AccessUserTrainingMar2016Outline](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#) -- Draft course outline, still subject to change
 
 == Registration
 
-Registration is required for attending the course, by email to **v.jemmeson at bom.gov.au.**  The closing date for registrations is **Wednesday 24 February.**  
+Registration is required for attending the course.  Registrations closed on **Wednesday 24 February.**  To request late registration, please email v.jemmeson at bom.gov.au.   
 
-In your email, can you please include the following:
+In your email, please include the following:
 
 1.  Name
 2.  Institution
 3.  Will you be attending in person, or remotely?
 4.  For Bureau staff:  Will you require a Bureau laptop for the practical sessions? (if there is enough table room to accommodate Bureau staff in the Conference Room)
 
-Registrations will be confirmed in the first week of March, along with the full training programme, and any other course instructions.
+Registrations have been confirmed on Monday 7th March, [RegistrationConfirmationEmail](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016RegistrationConfirmationEmail#), including the draft training programme, and other course instructions.  If you have registered, but have not received a confirmation email, please contact v.jemmeson@bom.gov.au.
 
 == Registered Participants
 
