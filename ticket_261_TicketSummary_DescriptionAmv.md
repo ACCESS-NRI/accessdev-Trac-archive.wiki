@@ -31,18 +31,30 @@ Note 1. AMV's from Himawari-8 were not assimilated for the trial period (Q. even
 
 ### How Ops_ExtractAndProcess processes AMV's
 
-In the OPS code in the trunk, the locally derived  AMV's which have originating centre of ??? are assigned the same M.O.T. as JMA-supplied AMV's. This sleight of hand is done in Ops_Satwind_SetObsType.f90,
+In the trunk code of OPS30.0.0, the locally derived  AMV's which have originating centre of 'OrigCtr_BOM' (=1) are assigned the same M.O.T. as JMA-supplied AMV's. This sleight of hand is done in 
+'OpsMod_Process/Ops_SetObsType.f90',
 
 ```
- CASE (OrigCtr_JMA, OrigCtr_BOM)
-   Obs % ObsType(iob) = ObsTYPEJmawinds
+      CASE (OrigCtr_JMA, OrigCtr_BOM)
+        ObsType = ObsTYPEJmawinds
 ```
 
-In the BNOC observation coverage plot,
+However, the locally modified OPS source that BNOC uses is (**ToDo** to be confirmed by Ivor),
+
+[https://access-svn.nci.org.au/trac/ops/log/branches/local/ops30.0.0](https://access-svn.nci.org.au/trac/ops/log/branches/local/ops30.0.0)
+
+and the corresponding lines have been changed to,
+
+```
+      CASE (OrigCtr_NESDIS, OrigCtr_CIMSS, OrigCtr_BOM)
+        ObsType = ObsTYPEGoesbufr
+```
+
+Consequently in the BNOC observation coverage plot,
 
 http://webnm.bom.gov.au/cgi-bin/nm/access/obs_coverage.pl
 
-For global the blue is GOES. There are some blue dots near Australian region which is our locally derived AMV's. These are surrounded by red dots which are JMA-produced AMV's
+for the global the blue is GOES. There are some blue dots near Australian region, which are in fact our locally derived AMV's. These are surrounded by red dots which are JMA-produced AMV's
 
 ### ToDo
 
