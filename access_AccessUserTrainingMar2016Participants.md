@@ -21,7 +21,7 @@
  | Decker | Mark | UNSW | m.decker@unsw.edu.au |
  | Degorski | Peter | UMelb | peter.degorski@gmail.com |
  | Delage | Francois | BoM | f.delage@bom.gov.au |
- | Deo | Anil | UMelb | deoa@unimelb.edu.au |
+ | Deo | Anil | UMelb | deoa@unimelb.edu.au anil.deo@unimelb.edu.au both bounce 7-Mar  |
  | Dharssi | Imitiaz | BoM | i.dharssi@bom.gov.au |
  | Dittus | Andrea | UMelb | andrea.dittus@icloud.com |
  | Dix | Martin | CSIRO | martin.dix@csiro.au |
@@ -55,17 +55,17 @@
  | Li | Zhihong | BoM | z.li@bom.gov.au |
  | Lim | Eun-Pa | BoM | e.lim@bom.gov.au |
  | Lipson | Mathew | UNSW | m.lipson@unsw.edu.au |
- | Liu | Guo | BoM | g.liu@bom.gov.a |
+ | Liu | Guo | BoM | g.liu@bom.gov.au |
  | Lu | Wenming | BoM | l.wenming@bom.gov.au |
  | Luhar | Ashok | CSIRO | ashok.luhar@csiro.au |
  | Luo | Jing-Jia | BoM | j.luo@bom.gov.au |
  | Manickam | Mey | BoM | m.manickam@bom.gov.au |
- | Marsland | Simon | CSIRO | s.marsland@csiro.au |
+ | Marsland | Simon | CSIRO | simon.marsland@csiro.au |
  | Moise | Aurel | Bom | a.moise@bom.gov.au |
  | Morrow | Tim | BoM | T.Morrow@bom.gov.au |
  | Naughton | Michael | BoM | m.naughton@bom.gov.au |
  | Ng | Benjamin | CSIRO | Benjamin.Ng@csiro.au |
- | Ng | Say Teong | CSIRO | say.teong.Ng@csiro.au |
+ | Ng | Say Teong | CSIRO | sayteong.ng@csiro.au |
  | Nguyen | Hanh | BoM | h.nguyen@bom.gov.au |
  | Noonan | Julie | CSIRO | julie.noonan@csiro.au |
  | Osbrough | Stacey | CSIRO | Stacey.Osbrough@csiro.au |
@@ -91,11 +91,11 @@
  | Smith | David | BoM | david.smith@bom.gov.au |
  | Srbinovsky | Jhan | CSIRO | jhan.srbinovsky@csiro.au |
  | Steinle | Peter | BoM | p.steinle@bom.gov.au |
- | Stevens | Lauren | CSIRO | lauren.stephens@csiro.au |
+ | Stevens | Lauren | CSIRO | lauren.stevens@csiro.au |
  | Sulaiman | Asri | BoM | a.sulaiman@bom.gov.au |
  | Sullivan | Arnold | CSIRO | arnold.sullivan@csiro.au |
  | Sun | Xudong | BoM | x.sun@bom.gov.au |
- | Sur | Sharmila | UMelb | sharmila.sur@unimelb.ed.au |
+ | Sur | Sharmila | UMelb | sharmila.sur@unimelb.edu.au |
  | Taylor | Andy | Bureau BNOC | a.taylor@bom.gov.au |
  | Teixeira | Joao | UKMO | joao.teixeira@metoffice.gov.uk |
  | Thatcher | Marcus | CSIRO | marcus.thatcher@csiro.au |
@@ -118,12 +118,12 @@
  | Williams | Jonny | NIWA | Jonny.Williams@niwa.co.nz |
  | Wilson | Louise | CSIRO | louise.wilson@csiro.au |
  | Wolff | Holger | Monash | holger.wolff@monash.edu.au |
- | Woodhouse | Matt | CSIRO | matt.woodhouse@csiro.au |
+ | Woodhouse | Matt | CSIRO | matthew.woodhouse@csiro.au |
  | Woods | Milton | BoM | m.woods@bom.gov.au |
  | Wu | Xiaoxi | Bureau BNOC | x.Wu@bom.gov.au |
  | Xiao | Yi | BoM | y.Xiao@bom.gov.au |
  | Xinmei | Huang | Bureau BNOC | x.huang@bom.gov.au |
- | Yan | Hailin | CSIRO | yan.halin@csiro.au |
+ | Yan | Hailin | CSIRO | yan.hailin@csiro.au |
  | Yin | Yonghong | BoM | y.yin@bom.gov.au |
  | Young | Griffith | BoM | g.young@bom.gov.au |
  | Zhang | Huqiang(Hugh) | BoM | h.zhang@bom.gov.au |
