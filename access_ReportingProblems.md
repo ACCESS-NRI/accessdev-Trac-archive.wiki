@@ -6,7 +6,7 @@ To report a problem or ask for help with any aspect of the ACCESS modelling syst
 
 This help system is monitored by people from NCI, the ARCCSS CMS team and the CAWCR Model Systems teams.
 
-If you have connection problems, the [GettingConnected](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/GettingConnected#) wiki page covers the principal connection aspects required for ACCESS modelling.
+If you have connection problems, [GettingConnected](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/GettingConnected#) covers the principal connection aspects required for ACCESS modelling.
 
 If you are reporting a problem with a model run please include a reference to the location of the run output files in your message. 
 
