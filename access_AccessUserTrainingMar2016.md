@@ -42,9 +42,9 @@ In your email, please include the following:
 3.  Will you be attending in person, or remotely?
 4.  For Bureau staff:  Will you require a Bureau laptop for the practical sessions? (if there is enough table room to accommodate Bureau staff in the Conference Room)
 
-Registrations have been confirmed on Monday 7th March, [RegistrationConfirmationEmail](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016RegistrationConfirmationEmail#), including the draft training programme, and other course instructions.  If you have registered, but have not received a confirmation email, please contact v.jemmeson@bom.gov.au.
-
 == Registered Participants
+
+**Registrations have been confirmed on Monday 7th March, [RegistrationConfirmationEmail](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016RegistrationConfirmationEmail#), including the draft training programme, and other important course instructions.  If you have registered, but have not received a confirmation email, please contact v.jemmeson@bom.gov.au.**
 
  * [AccessUserTrainingMar2016Participants](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Participants#)
 
