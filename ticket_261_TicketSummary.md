@@ -64,7 +64,7 @@ Following summarises OPS control file versions used by UKMO (from collab wiki).
 | 20150915 00Z - 20151019 18Z | v400 |
 | 20151020 00Z - 20151031 18Z | v401 |
 
-Used the latest version, v408. Some of the changes are,
+Used the version which was used during the last time period, v401. Some of the changes are,
 
 MTSATClear_stlist.nl - since the names, 'DayStart' and 'DayEnd' are not valid in OPS30.0.0 I commented out the lines; Q. What would be the effect????
 
@@ -79,6 +79,8 @@ MTSATClear_stlist.nl - since the names, 'DayStart' and 'DayEnd' are not valid in
 | 20150915 00Z - 20151019 18Z | v129 |
 | 20151020 00Z - 20151031 18Z | v130 |
 
+Used the version which was used during the last time period, v130.
+
 #### SatRad coeffs
 
 | Time period | Version |
@@ -90,6 +92,8 @@ MTSATClear_stlist.nl - since the names, 'DayStart' and 'DayEnd' are not valid in
 | 20151005 00Z - 20151020 18Z | v113 |
 | 20151021 00Z - 20151031 18Z | v114 |
 
+Used the version which was used during the last time period, v114.
+
 #### RTTOV7 coeffs
 
 | Time period | Version |
@@ -97,6 +101,8 @@ MTSATClear_stlist.nl - since the names, 'DayStart' and 'DayEnd' are not valid in
 | 20150717 18Z - 20150820 18Z | v40 |
 | 20150821 00Z - 20150823 18Z | v41 |
 | 20150824 00Z - 20151031 18Z | v42 |
+
+Used the version which was used during the last time period, v42
 
 #### MetDB Elements
 
@@ -106,6 +112,10 @@ MTSATClear_stlist.nl - since the names, 'DayStart' and 'DayEnd' are not valid in
 | v102 | Added MVIRIClear_ESACSR.elements, changes for GPSRO TPD |
 | v103 | Fix typo in ATMS elements file |
 | v106 | Corrected GPSRO elements for TPD |
+
+As the collab wiki page for MetDB elements files does not list dates I decided to ????
+
+Used the version which was used during the last time period, v106
 
 * There is a typo in ATMS_ATMS.elements - see v103/ATMS_ATMS.elements
 
