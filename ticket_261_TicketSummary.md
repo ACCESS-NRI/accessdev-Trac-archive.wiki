@@ -168,8 +168,13 @@ _ **ToDo** Use stationlist file from au-aa094 as a starting point. You may need 
 
 ### ODB and OPS versions
 
-ODB_VERSION is odb30.0.2
-OPS version is 30.0.0
+1. ODB_VERSION:
+   a. odb30.0.2
+
+2. OPS version:
+   a. OPS30.0.0
+   b. [https://access-svn.nci.org.au/trac/ops/browser/branches/dev/satda/ops30.0.0](https://access-svn.nci.org.au/trac/ops/browser/branches/dev/satda/ops30.0.0)
+   c. No changes are introduced to OPS code so locally generated AMV's are processed in the same as JMA-produced AMV's
 
 ### Preparing Bufr files
 
