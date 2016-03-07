@@ -6,11 +6,20 @@
 == Registered participants
 
 As at 8th March
-
-128 participants
-
-Some further confirmations still to be done
-
+ * 128 participants (115 on-site, 13 remote)
+  * 1 UK Met Office
+  * 71 Bureau 
+    * 68 Melbourne , 2 Hobart, 1 Adelaide (56 R&D, 11 BNOC, 4 ISS)
+  * 23 CSIRO 
+  * 26 Australian Universities
+    * 11 University of Melbourne
+    * 7 University of New South Wales
+    * 6 Monash University
+    * 1 University of Tasmania
+    * 1 ANU
+  * 4 NCI
+  * 2 NIWA
+  * 1 other
 
  | Ackerley | Duncan | Monash | Duncan.Ackerley@Monash.edu.au |
 | --- | --- | --- | --- |
