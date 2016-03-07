@@ -59,6 +59,7 @@
  | Lu | Wenming | BoM | l.wenming@bom.gov.au |
  | Luhar | Ashok | CSIRO | ashok.luhar@csiro.au |
  | Luo | Jing-Jia | BoM | j.luo@bom.gov.au |
+ | Ma | Shaoxiu | UNSW | shaoxiu.ma@unsw.edu.au |
  | Manickam | Mey | BoM | m.manickam@bom.gov.au |
  | Marsland | Simon | CSIRO | simon.marsland@csiro.au |
  | Moise | Aurel | Bom | a.moise@bom.gov.au |
