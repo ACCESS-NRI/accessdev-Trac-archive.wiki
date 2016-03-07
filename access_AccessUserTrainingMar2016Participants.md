@@ -124,7 +124,7 @@ As at 8th March
  | Trenham | Claire | NCI | claire.trenham@anu.edu.au | remote? |
  | Ukkola | Anna | UNSW | a.ukkola@unsw.edu.au |
  | Varma | Vidya | NIWA | Vidya.Varma@niwa.co.nz | remote |
- | Vijayeta | Asha | Monash U | asha.vijayeta@monash.edu.au |
+ | Vijayeta | Asha | Monash | asha.vijayeta@monash.edu.au |
  | Vohralik | Peter | CSIRO | peter.vohralik@csiro.au |
  | Wain | Alan | BoM BNOC | a.wain@bom.gov.au |
  | Wales | Scott | UMelb | scott.wales@unimelb.edu.au |
