@@ -45,7 +45,7 @@ Some further confirmations still to be done
  | Fraser | Jim | Bureau BNOC | j.fraser@bom.gov.au |
  | Freund | Mandy | UMelb | mfreund@student.unimelb.edu.au |
  | Gallant | Ailie | Monash | ailie.gallant@monash.edu.au |
- | Glowacki | Tomasz | BoM | t.glowacki.bom.gov.au | bom_laptop_requested |
+ | Glowacki | Tomasz | BoM | t.glowacki@bom.gov.au | bom_laptop_requested |
  | Gray-Weale | Angus | BoM | a.gray-weale@bom.gov.au |
  | Haughton | Ned | UNSW | ned@nedhaughton.com |
  | Heerdegen | Aidan | ARCCSS/ANU | aidan.heerdegen@anu.edu.au |
