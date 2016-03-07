@@ -27,7 +27,7 @@ Some further confirmations still to be done
  | Degorski | Peter | UMelb | peter.degorski@gmail.com |
  | Delage | Francois | BoM | f.delage@bom.gov.au |
  | Deo | Anil | UMelb | deoa@unimelb.edu.au anil.deo@unimelb.edu.au both bounce 7-Mar  |
- | Dharssi | Imitiaz | BoM | i.dharssi@bom.gov.au |
+ | Dharssi | Imitiaz | BoM | i.dharssi@bom.gov.au | bom_laptop_requested |
  | Dittus | Andrea | UMelb | andrea.dittus@icloud.com |
  | Dix | Martin | CSIRO | martin.dix@csiro.au |
  | Dobrohotoff | Peter | CSIRO | peter.dobrohotoff@csiro.au |
