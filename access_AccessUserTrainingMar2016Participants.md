@@ -5,7 +5,12 @@
 
 == Registered participants
 
-*As at 5th March; some further confirmations still to be done*
+As at 8th March
+
+128 participants
+
+Some further confirmations still to be done
+
 
  | Ackerley | Duncan | Monash | Duncan.Ackerley@Monash.edu.au |
 | --- | --- | --- | --- |
@@ -30,6 +35,7 @@
  | Dragana | Zovko Rajak | UMelb | d.zovkorajak@student.unimelb.edu.au |
  | Drost | Frank |  | fdrost2012@gmail.com] |
  | Duran | Earl | UNSW | earl.r.duran@gmail.com |
+ | Eizenberg | Nathan | BoM | d.jakob@bom.gov.au |
  | Engel | Chermelle | UMelb | chermelle.engel@unimelb.edu.au |
  | Erwin | Tim | CSIRO | tim.erwin@csiro.au |
  | Evans | Ben | NCI | Ben.Evans@anu.edu.au |
@@ -59,6 +65,7 @@
  | Lu | Wenming | BoM | l.wenming@bom.gov.au |
  | Luhar | Ashok | CSIRO | ashok.luhar@csiro.au |
  | Luo | Jing-Jia | BoM | j.luo@bom.gov.au |
+ | Ma | Yimin | BoM | y.ma@bom.gov.au |
  | Ma | Shaoxiu | UNSW | shaoxiu.ma@unsw.edu.au |
  | Manickam | Mey | BoM | m.manickam@bom.gov.au | bom_laptop_requested |
  | Marsland | Simon | CSIRO | simon.marsland@csiro.au |
@@ -95,6 +102,7 @@
  | Stevens | Lauren | CSIRO | lauren.stevens@csiro.au |
  | Sulaiman | Asri | BoM | a.sulaiman@bom.gov.au |
  | Sullivan | Arnold | CSIRO | arnold.sullivan@csiro.au |
+ | Su | Chun-Hsu | BoM | d.jakob@bom.gov.au |
  | Sun | Xudong | BoM | x.sun@bom.gov.au |
  | Sur | Sharmila | UMelb | sharmila.sur@unimelb.edu.au |
  | Taylor | Andy | Bureau BNOC | a.taylor@bom.gov.au |
