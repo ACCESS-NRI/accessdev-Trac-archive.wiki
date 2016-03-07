@@ -12,4 +12,4 @@
    c. UKMO updated to v106 to correct GPSRO elements for TPD (tangent point drift)
       1. this was done wit PS35 (OPS31.0.1)
 
-   d. **ToDo**It will be good to test what ODB we get
+   d. **ToDo**. It will be good to test what ODB we get
