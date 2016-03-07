@@ -9,15 +9,15 @@
 
  | Ackerley | Duncan | Monash | Duncan.Ackerley@Monash.edu.au |
 | --- | --- | --- | --- |
- | Aijaz | Saima | BoM | s.aijaz@bom.gov.au |
- | Bermous | Ilia | BoM | i.bermous@bom.gov.au |
+ | Aijaz | Saima | BoM | s.aijaz@bom.gov.au | bom_laptop_requested |
+ | Bermous | Ilia | BoM | i.bermous@bom.gov.au | bom_laptop_requested |
  | Bi | Dave | CSIRO | dave.bi@csiro.au |
  | Blockley | Ivor | Bureau BNOC | i.blockley@bom.gov.au |
  | Bowen | Robin | BoM | r.bowen@bom.gov.au |
  | Chung | Christine | BoM | c.chung@bom.gov.au |
  | Coleman | Tom | Bureau ISS | t.coleman@bom.gov.au |
  | Colman | Robin | BoM | r.colman@bom.gov.au |
- | Cooper | Shaun | BoM | s.cooper@bom.gov.au |
+ | Cooper | Shaun | BoM | s.cooper@bom.gov.au | bom_laptop_requested |
  | Decker | Mark | UNSW | m.decker@unsw.edu.au |
  | Degorski | Peter | UMelb | peter.degorski@gmail.com |
  | Delage | Francois | BoM | f.delage@bom.gov.au |
@@ -39,20 +39,20 @@
  | Fraser | Jim | Bureau BNOC | j.fraser@bom.gov.au |
  | Freund | Mandy | UMelb | mfreund@student.unimelb.edu.au |
  | Gallant | Ailie | Monash | ailie.gallant@monash.edu.au |
- | Glowacki | Tomasz | BoM | t.glowacki.bom.gov.au |
+ | Glowacki | Tomasz | BoM | t.glowacki.bom.gov.au | bom_laptop_requested |
  | Gray-Weale | Angus | BoM | a.gray-weale@bom.gov.au |
  | Haughton | Ned | UNSW | ned@nedhaughton.com |
  | Heerdegen | Aidan | ARCCSS/ANU | aidan.heerdegen@anu.edu.au |
  | Hudson | Debbie | BoM | d.hudson@bom.gov.au |
  | Jeppesen | Matthew | UMelb | matthew.jeppesen@unimelb.edu.au |
  | Kepert | Jeff | BoM | J.Kepert@Bom.gov.au |
- | Kociuba | Greg | BoM | g.kociuba@bom.gov.au |
+ | Kociuba | Greg | BoM | g.kociuba@bom.gov.au | bom_laptop_requested |
  | Kumar | Vinod | BoM | vinodk@bom.gov.au |
  | Law | Rachel | CSIRO | rachel.law@csiro.au |
  | Le | Tan | BoM | t.le@bom.gov.au |
  | Leeuwenburg | Tennessee | Bureau ISS | t.leeuwenburg@bom.gov.au |
  | Li | Shuhua | Bureau BNOC | s.li@bom.gov.au |
- | Li | Zhihong | BoM | z.li@bom.gov.au |
+ | Li | Zhihong | BoM | z.li@bom.gov.au | bom_laptop_requested |
  | Lim | Eun-Pa | BoM | e.lim@bom.gov.au |
  | Lipson | Mathew | UNSW | m.lipson@unsw.edu.au |
  | Liu | Guo | BoM | g.liu@bom.gov.au |
@@ -60,7 +60,7 @@
  | Luhar | Ashok | CSIRO | ashok.luhar@csiro.au |
  | Luo | Jing-Jia | BoM | j.luo@bom.gov.au |
  | Ma | Shaoxiu | UNSW | shaoxiu.ma@unsw.edu.au |
- | Manickam | Mey | BoM | m.manickam@bom.gov.au |
+ | Manickam | Mey | BoM | m.manickam@bom.gov.au | bom_laptop_requested |
  | Marsland | Simon | CSIRO | simon.marsland@csiro.au |
  | Moise | Aurel | Bom | a.moise@bom.gov.au |
  | Morrow | Tim | BoM | T.Morrow@bom.gov.au |
@@ -78,7 +78,7 @@
  | Rashid | Harun | CSIRO | harun.rashid@csiro.au |
  | Rauniyar | Surendra | BoM | s.rauniyar@bom.gov.au |
  | Reid | Phil | BoM | p.reid@bom.gov.au |
- | Rennie | Susan | BoM | s.rennie@bom.gov.au |
+ | Rennie | Susan | BoM | s.rennie@bom.gov.au | bom_laptop_requested |
  | Richter | Harald | BoM | h.richter@bom.gov.au |
  | Rikus | Lawrie | BoM | l.rikus@bom.gov.au |
  | Roberts | Dale | ANU | ds.roberts@anu.edu.au |
@@ -88,7 +88,7 @@
  | Santoso | Agus | UNSW | a.santoso@unsw.edu.au |
  | Santra | Abhik | Monash | abhik.santra@monash.edu.au |
  | Schroeter | Benjamin | BoM | b.schroeter@bom.gov.au |
- | Sims | Holly | BoM | h.sims@bom.gov.au |
+ | Sims | Holly | BoM | h.sims@bom.gov.au | bom_laptop_requested |
  | Smith | David | BoM | david.smith@bom.gov.au |
  | Srbinovsky | Jhan | CSIRO | jhan.srbinovsky@csiro.au |
  | Steinle | Peter | BoM | p.steinle@bom.gov.au |
@@ -125,7 +125,7 @@
  | Xiao | Yi | BoM | y.Xiao@bom.gov.au |
  | Xinmei | Huang | Bureau BNOC | x.huang@bom.gov.au |
  | Yan | Hailin | CSIRO | yan.hailin@csiro.au |
- | Yin | Yonghong | BoM | y.yin@bom.gov.au |
+ | Yin | Yonghong | BoM | y.yin@bom.gov.au | bom_laptop_requested |
  | Young | Griffith | BoM | g.young@bom.gov.au |
  | Zhang | Huqiang(Hugh) | BoM | h.zhang@bom.gov.au |
  | Zhao | Maggie | BoM | m.zhao@bom.gov.au |
