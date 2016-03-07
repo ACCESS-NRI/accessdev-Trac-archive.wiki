@@ -9,4 +9,5 @@
    b. The pre-operational BNOC SCS suite (saneg) uses locally modified elements files, /g/sc/ophome/ashare/APS2/OPS/control/Elements/gl/v101
       i. same changes as bom/common/aps2.![00]
       ii. in addition, Surface_BOGUS.elements is changed (Q. Why????)
-   c. UKMO 
+   c. UKMO updated to v106 to correct GPSRO elements for TPD (tangent point drift)
+      1. this was done wit PS35 (OPS31.0.1)
