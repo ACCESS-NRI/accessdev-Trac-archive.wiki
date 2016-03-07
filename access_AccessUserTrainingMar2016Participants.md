@@ -77,14 +77,14 @@ Some further confirmations still to be done
  | Nguyen | Hanh | BoM | h.nguyen@bom.gov.au |
  | Noonan | Julie | CSIRO | julie.noonan@csiro.au |
  | Osbrough | Stacey | CSIRO | Stacey.Osbrough@csiro.au |
- | Peace | Mika | BoM | m.peace@bom.gov.au | remote |
+ | Peace | Mika | BoM SA | m.peace@bom.gov.au | remote |
  | Petrelli | Paola | UTas | paola.petrelli@utas.edu.au | remote |
  | Puri | Kamal | BoM | k.puri@bom.gov.au |
  | Purich | Ariaan | CSIRO | Ariaan.Purich@csiro.au |
  | Qi | Lixin | Bureau BNOC | l.qi@bom.gov.au |
  | Rashid | Harun | CSIRO | harun.rashid@csiro.au |
  | Rauniyar | Surendra | BoM | s.rauniyar@bom.gov.au |
- | Reid | Phil | BoM | p.reid@bom.gov.au | remote |
+ | Reid | Phil | BoM Tas | p.reid@bom.gov.au | remote |
  | Rennie | Susan | BoM | s.rennie@bom.gov.au | bom_laptop_requested |
  | Richter | Harald | BoM | h.richter@bom.gov.au |
  | Rikus | Lawrie | BoM | l.rikus@bom.gov.au |
@@ -94,7 +94,7 @@ Some further confirmations still to be done
  | Sanders | Charles | Bureau BNOC | c.sanders@bom.gov.au |
  | Santoso | Agus | UNSW | a.santoso@unsw.edu.au | remote |
  | Santra | Abhik | Monash | abhik.santra@monash.edu.au |
- | Schroeter | Benjamin | BoM | b.schroeter@bom.gov.au | remote |
+ | Schroeter | Benjamin | BoM Tas (UTas) | b.schroeter@bom.gov.au | remote |
  | Sims | Holly | BoM | h.sims@bom.gov.au | bom_laptop_requested |
  | Smith | David | BoM | david.smith@bom.gov.au |
  | Srbinovsky | Jhan | CSIRO | jhan.srbinovsky@csiro.au |
