@@ -23,7 +23,7 @@ Some further confirmations still to be done
  | Coleman | Tom | Bureau ISS | t.coleman@bom.gov.au |
  | Colman | Robin | BoM | r.colman@bom.gov.au |
  | Cooper | Shaun | BoM | s.cooper@bom.gov.au | bom_laptop_requested |
- | Decker | Mark | UNSW | m.decker@unsw.edu.au |
+ | Decker | Mark | UNSW | m.decker@unsw.edu.au | remote |
  | Degorski | Peter | UMelb | peter.degorski@gmail.com |
  | Delage | Francois | BoM | f.delage@bom.gov.au |
  | Deo | Anil | UMelb | deoa@unimelb.edu.au anil.deo@unimelb.edu.au both bounce 7-Mar  |
@@ -34,11 +34,11 @@ Some further confirmations still to be done
  | Down | Chris | Bureau ISS | c.down@bom.gov.au |
  | Dragana | Zovko Rajak | UMelb | d.zovkorajak@student.unimelb.edu.au |
  | Drost | Frank |  | fdrost2012@gmail.com] |
- | Duran | Earl | UNSW | earl.r.duran@gmail.com |
+ | Duran | Earl | UNSW | earl.r.duran@gmail.com | remote |
  | Eizenberg | Nathan | BoM | d.jakob@bom.gov.au |
  | Engel | Chermelle | UMelb | chermelle.engel@unimelb.edu.au |
  | Erwin | Tim | CSIRO | tim.erwin@csiro.au |
- | Evans | Ben | NCI | Ben.Evans@anu.edu.au |
+ | Evans | Ben | NCI | Ben.Evans@anu.edu.au | remote? |
  | Fernon | Joan | Bureau BNOC | j.fernon@bom.gov.au |
  | Fiddes | Sonya | UMelb | s.fiddes@student.unimelb.edu.au |
  | Franklin | Charmaine | CSIRO | charmaine.franklin@csiro.au |
@@ -47,8 +47,8 @@ Some further confirmations still to be done
  | Gallant | Ailie | Monash | ailie.gallant@monash.edu.au |
  | Glowacki | Tomasz | BoM | t.glowacki@bom.gov.au | bom_laptop_requested |
  | Gray-Weale | Angus | BoM | a.gray-weale@bom.gov.au |
- | Haughton | Ned | UNSW | ned@nedhaughton.com |
- | Heerdegen | Aidan | ARCCSS/ANU | aidan.heerdegen@anu.edu.au |
+ | Haughton | Ned | UNSW | ned@nedhaughton.com | remote |
+ | Heerdegen | Aidan | ARCCSS/ANU | aidan.heerdegen@anu.edu.au | remote |
  | Hudson | Debbie | BoM | d.hudson@bom.gov.au |
  | Jeppesen | Matthew | UMelb | matthew.jeppesen@unimelb.edu.au |
  | Kepert | Jeff | BoM | J.Kepert@Bom.gov.au |
@@ -60,7 +60,7 @@ Some further confirmations still to be done
  | Li | Shuhua | Bureau BNOC | s.li@bom.gov.au |
  | Li | Zhihong | BoM | z.li@bom.gov.au | bom_laptop_requested |
  | Lim | Eun-Pa | BoM | e.lim@bom.gov.au |
- | Lipson | Mathew | UNSW | m.lipson@unsw.edu.au |
+ | Lipson | Mathew | UNSW | m.lipson@unsw.edu.au | remote |
  | Liu | Guo | BoM | g.liu@bom.gov.au |
  | Lu | Wenming | BoM | l.wenming@bom.gov.au |
  | Luhar | Ashok | CSIRO | ashok.luhar@csiro.au |
@@ -77,24 +77,24 @@ Some further confirmations still to be done
  | Nguyen | Hanh | BoM | h.nguyen@bom.gov.au |
  | Noonan | Julie | CSIRO | julie.noonan@csiro.au |
  | Osbrough | Stacey | CSIRO | Stacey.Osbrough@csiro.au |
- | Peace | Mika | BoM | m.peace@bom.gov.au |
- | Petrelli | Paola | UTas | paola.petrelli@utas.edu.au |
+ | Peace | Mika | BoM | m.peace@bom.gov.au | remote |
+ | Petrelli | Paola | UTas | paola.petrelli@utas.edu.au | remote |
  | Puri | Kamal | BoM | k.puri@bom.gov.au |
  | Purich | Ariaan | CSIRO | Ariaan.Purich@csiro.au |
  | Qi | Lixin | Bureau BNOC | l.qi@bom.gov.au |
  | Rashid | Harun | CSIRO | harun.rashid@csiro.au |
  | Rauniyar | Surendra | BoM | s.rauniyar@bom.gov.au |
- | Reid | Phil | BoM | p.reid@bom.gov.au |
+ | Reid | Phil | BoM | p.reid@bom.gov.au | remote |
  | Rennie | Susan | BoM | s.rennie@bom.gov.au | bom_laptop_requested |
  | Richter | Harald | BoM | h.richter@bom.gov.au |
  | Rikus | Lawrie | BoM | l.rikus@bom.gov.au |
- | Roberts | Dale | ANU | ds.roberts@anu.edu.au |
+ | Roberts | Dale | NCI | ds.roberts@anu.edu.au | remote? |
  | Robinson  | Ping | Bureau ISS | p.robinson@bom.gov.au |
  | Roux | Belinda | BoM | B.Roux@Bom.gov.au |
  | Sanders | Charles | Bureau BNOC | c.sanders@bom.gov.au |
- | Santoso | Agus | UNSW | a.santoso@unsw.edu.au |
+ | Santoso | Agus | UNSW | a.santoso@unsw.edu.au | remote |
  | Santra | Abhik | Monash | abhik.santra@monash.edu.au |
- | Schroeter | Benjamin | BoM | b.schroeter@bom.gov.au |
+ | Schroeter | Benjamin | BoM | b.schroeter@bom.gov.au | remote |
  | Sims | Holly | BoM | h.sims@bom.gov.au | bom_laptop_requested |
  | Smith | David | BoM | david.smith@bom.gov.au |
  | Srbinovsky | Jhan | CSIRO | jhan.srbinovsky@csiro.au |
@@ -110,9 +110,9 @@ Some further confirmations still to be done
  | Thatcher | Marcus | CSIRO | marcus.thatcher@csiro.au |
  | Thurston | William | BoM | w.thurston@bom.gov.au |
  | Tingwell | Chris | BoM | c.tingwell@bom.gov.au |
- | Trenham | Claire | ANU | claire.trenham@anu.edu.au |
+ | Trenham | Claire | NCI | claire.trenham@anu.edu.au | remote? |
  | Ukkola | Anna | UNSW | a.ukkola@unsw.edu.au |
- | Varma | Vidya | NIWA | Vidya.Varma@niwa.co.nz |
+ | Varma | Vidya | NIWA | Vidya.Varma@niwa.co.nz | remote |
  | Vijayeta | Asha | Monash U | asha.vijayeta@monash.edu.au |
  | Vohralik | Peter | CSIRO | peter.vohralik@csiro.au |
  | Wain | Alan | BoM BNOC | a.wain@bom.gov.au |
@@ -120,11 +120,11 @@ Some further confirmations still to be done
  | Walsh | Kevin | UMelb | kevin.walsh@unimelb.edu.au |
  | Wang | Guomin | BoM | g.wang@bom.gov.au |
  | Wang | Xingbao | BoM | x.wang@bom.gov.au |
- | Ward | Marshall | ANU | marshall.ward@anu.edu.au |
+ | Ward | Marshall | NCI | marshall.ward@anu.edu.au | remote? |
  | Warren | Robin | Monash | rob.warren@monash.edu.au |
  | Wedd | Robin | BoM | r.wedd@bom.gov.au |
  | Wheeler | Matthew | BoM | m.wheeler@bom.gov.au |
- | Williams | Jonny | NIWA | Jonny.Williams@niwa.co.nz |
+ | Williams | Jonny | NIWA | Jonny.Williams@niwa.co.nz | remote |
  | Wilson | Louise | CSIRO | louise.wilson@csiro.au |
  | Wolff | Holger | Monash | holger.wolff@monash.edu.au |
  | Woodhouse | Matt | CSIRO | matthew.woodhouse@csiro.au |
