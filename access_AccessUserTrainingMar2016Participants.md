@@ -1,9 +1,9 @@
 
-= ACCESS User Training Workshop -- 21-24 March 2016
+= ACCESS User Training Workshop -- 21-24 March 2016 -- Registered participants
 
 [[PageOutline]]
 
-== Registered participants
+== Summary
 
 As at 8th March
  * 128 participants (115 on-site, 13 remote)
@@ -21,7 +21,7 @@ As at 8th March
   * 2 NIWA
   * 1 other
 
-----
+== Registered participants
 
  | Ackerley | Duncan | Monash | Duncan.Ackerley@Monash.edu.au |
 | --- | --- | --- | --- |
