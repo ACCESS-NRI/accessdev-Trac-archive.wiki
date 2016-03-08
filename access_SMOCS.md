@@ -24,6 +24,10 @@
 
    The harvest scripts process the json files in the SMOCS data directory to produce various products. The initial plan was to generate continuously updated time series plots of a few specified variables and present them to a web page so that the 'health' of the model could be easily assessed - this is still under development. Another task which has evolved is to assess differences between models, e.g. the current model and an update candidate. As SMOCS collects statistics for all valid fields the differences can be assessed relatively easily.There is a harvest script which produces a spreadsheet of the differences between to models for all output fields and which can be used to assess the possible ramifications for downstream applications etc because all changes can be flagged.
 
+## Other utilities
+
+**bodoView.py** - a simple json tree viewer available to look at individual SMOCS json files. Available from my python directory on all machines.
+
 ### Known Bugs
   * Name translation errors
      * accumulated precip is identified as accum_prcp_rate_pa which propagates through the rate calculations
