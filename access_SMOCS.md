@@ -42,6 +42,10 @@
  
 # File Locations
 
+**Source code repository**
+
+https://code.metoffice.gov.uk/svn/utils/smocs/
+
 **Collections:**
 
    __Root directories:__
