@@ -5,11 +5,11 @@
 
 == Summary
 
-As at 8th March
- * 128 participants (115 on-site, 13 remote)
+As at 9th March
+ * 129 participants (116 on-site, 13 remote)
   * 1 UK Met Office
-  * 71 Bureau 
-    * 68 Melbourne , 2 Hobart, 1 Adelaide (56 R&D, 11 BNOC, 4 ISS)
+  * 72 Bureau 
+    * 69 Melbourne , 2 Hobart, 1 Adelaide (57 R&D, 11 BNOC, 4 ISS)
   * 23 CSIRO 
   * 26 Australian Universities
     * 11 University of Melbourne
@@ -49,7 +49,7 @@ As at 8th March
  | Eizenberg | Nathan | BoM | d.jakob@bom.gov.au |
  | Engel | Chermelle | UMelb | chermelle.engel@unimelb.edu.au |
  | Erwin | Tim | CSIRO | tim.erwin@csiro.au |
- | Evans | Ben | NCI | Ben.Evans@anu.edu.au | remote? |
+ | Evans | Ben | NCI | Ben.Evans@anu.edu.au | remote |
  | Fernon | Joan | Bureau BNOC | j.fernon@bom.gov.au |
  | Fiddes | Sonya | UMelb | s.fiddes@student.unimelb.edu.au |
  | Franklin | Charmaine | CSIRO | charmaine.franklin@csiro.au |
@@ -60,6 +60,7 @@ As at 8th March
  | Gray-Weale | Angus | BoM | a.gray-weale@bom.gov.au |
  | Haughton | Ned | UNSW | ned@nedhaughton.com | remote |
  | Heerdegen | Aidan | ARCCSS/ANU | aidan.heerdegen@anu.edu.au | remote |
+ | Huang | Xinmei | Bureau BNOC | x.huang@bom.gov.au |
  | Hudson | Debbie | BoM | d.hudson@bom.gov.au |
  | Jeppesen | Matthew | UMelb | matthew.jeppesen@unimelb.edu.au |
  | Kepert | Jeff | BoM | J.Kepert@Bom.gov.au |
@@ -99,7 +100,7 @@ As at 8th March
  | Rennie | Susan | BoM | s.rennie@bom.gov.au | bom_laptop_requested |
  | Richter | Harald | BoM | h.richter@bom.gov.au |
  | Rikus | Lawrie | BoM | l.rikus@bom.gov.au |
- | Roberts | Dale | NCI | ds.roberts@anu.edu.au | remote? |
+ | Roberts | Dale | NCI | ds.roberts@anu.edu.au |
  | Robinson  | Ping | Bureau ISS | p.robinson@bom.gov.au |
  | Roux | Belinda | BoM | B.Roux@Bom.gov.au |
  | Sanders | Charles | Bureau BNOC | c.sanders@bom.gov.au |
@@ -121,7 +122,7 @@ As at 8th March
  | Thatcher | Marcus | CSIRO | marcus.thatcher@csiro.au |
  | Thurston | William | BoM | w.thurston@bom.gov.au |
  | Tingwell | Chris | BoM | c.tingwell@bom.gov.au |
- | Trenham | Claire | NCI | claire.trenham@anu.edu.au | remote? |
+ | Trenham | Claire | NCI | claire.trenham@anu.edu.au | remote |
  | Ukkola | Anna | UNSW | a.ukkola@unsw.edu.au |
  | Varma | Vidya | NIWA | Vidya.Varma@niwa.co.nz | remote |
  | Vijayeta | Asha | Monash | asha.vijayeta@monash.edu.au |
@@ -131,7 +132,7 @@ As at 8th March
  | Walsh | Kevin | UMelb | kevin.walsh@unimelb.edu.au |
  | Wang | Guomin | BoM | g.wang@bom.gov.au |
  | Wang | Xingbao | BoM | x.wang@bom.gov.au |
- | Ward | Marshall | NCI | marshall.ward@anu.edu.au | remote? |
+ | Ward | Marshall | NCI | marshall.ward@anu.edu.au | remote |
  | Warren | Robin | Monash | rob.warren@monash.edu.au |
  | Wedd | Robin | BoM | r.wedd@bom.gov.au |
  | Wheeler | Matthew | BoM | m.wheeler@bom.gov.au |
@@ -142,12 +143,12 @@ As at 8th March
  | Woods | Milton | BoM | m.woods@bom.gov.au |
  | Wu | Xiaoxi | Bureau BNOC | x.Wu@bom.gov.au |
  | Xiao | Yi | BoM | y.Xiao@bom.gov.au |
- | Xinmei | Huang | Bureau BNOC | x.huang@bom.gov.au |
  | Yan | Hailin | CSIRO | yan.hailin@csiro.au |
  | Yin | Yonghong | BoM | y.yin@bom.gov.au | bom_laptop_requested |
  | Young | Griffith | BoM | g.young@bom.gov.au |
  | Zhang | Huqiang(Hugh) | BoM | h.zhang@bom.gov.au |
  | Zhao | Maggie | BoM | m.zhao@bom.gov.au |
+ | Zhou | Xiaobing | BoM | x.zhou@bom.gov.au |
  | Zhong | Aihong  | Bureau BNOC | a.zhong@bom.gov.au |
  | Zhu | Hongyan | BoM | h.zhu@bom.gov.au |
  | Zieger | Stefan | BoM | s.zieger@bom.gov.au |
