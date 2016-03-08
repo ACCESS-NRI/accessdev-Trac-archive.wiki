@@ -26,7 +26,7 @@
 
 ## Other utilities
 
-**bodoView.py** - a simple json tree viewer available to look at individual SMOCS json files. Available from my python directory on all machines.
+**bodoView.py** - a simple json tree viewer available to look at individual SMOCS json files. Available in the Tools svn subdirectory or from my python directory on all machines.
 
 ### Known Bugs
   * Name translation errors
