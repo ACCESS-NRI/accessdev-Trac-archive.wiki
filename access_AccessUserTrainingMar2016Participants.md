@@ -31,9 +31,9 @@ As at 9th March
  | Blockley | Ivor | Bureau BNOC | i.blockley@bom.gov.au |
  | Bowen | Robin | BoM | r.bowen@bom.gov.au |
  | Chung | Christine | BoM | c.chung@bom.gov.au |
- | Coleman | Tom | Bureau ISS | t.coleman@bom.gov.au |
  | Colman | Robin | BoM | r.colman@bom.gov.au |
  | Cooper | Shaun | BoM | s.cooper@bom.gov.au | bom_laptop_requested |
+ | deBurgh-Day | Catherine | Bureau ISS | c.deburgh-day@bom.gov.au |
  | Decker | Mark | UNSW | m.decker@unsw.edu.au | remote |
  | Degorski | Peter | UMelb | peter.degorski@gmail.com |
  | Delage | Francois | BoM | f.delage@bom.gov.au |
@@ -44,6 +44,7 @@ As at 9th March
  | Dobrohotoff | Peter | CSIRO | peter.dobrohotoff@csiro.au |
  | Down | Chris | Bureau ISS | c.down@bom.gov.au |
  | Dragana | Zovko Rajak | UMelb | d.zovkorajak@student.unimelb.edu.au |
+ | Druken | Kelsey | NCI | kelsey.druken@anu.edu.au | remote |
  | Drost | Frank |  | fdrost2012@gmail.com] |
  | Duran | Earl | UNSW | earl.r.duran@gmail.com | remote |
  | Eizenberg | Nathan | BoM | d.jakob@bom.gov.au |
@@ -59,7 +60,8 @@ As at 9th March
  | Glowacki | Tomasz | BoM | t.glowacki@bom.gov.au | bom_laptop_requested |
  | Gray-Weale | Angus | BoM | a.gray-weale@bom.gov.au |
  | Haughton | Ned | UNSW | ned@nedhaughton.com | remote |
- | Heerdegen | Aidan | ARCCSS/ANU | aidan.heerdegen@anu.edu.au | remote |
+ | Heerdegen | Aidan | ARCCSS/ANU | aidan.heerdegen@anu.edu.au | remote  |
+ | Henrichs | Joerg | Bureau ISS | j.henrichs@bom.gov.au |
  | Huang | Xinmei | Bureau BNOC | x.huang@bom.gov.au |
  | Hudson | Debbie | BoM | d.hudson@bom.gov.au |
  | Jeppesen | Matthew | UMelb | matthew.jeppesen@unimelb.edu.au |
@@ -69,6 +71,7 @@ As at 9th March
  | Law | Rachel | CSIRO | rachel.law@csiro.au |
  | Le | Tan | BoM | t.le@bom.gov.au |
  | Leeuwenburg | Tennessee | Bureau ISS | t.leeuwenburg@bom.gov.au |
+ | Leopardi | Paul | Bureau ISS | p.leopardi@bom.gov.au |
  | Li | Shuhua | Bureau BNOC | s.li@bom.gov.au |
  | Li | Zhihong | BoM | z.li@bom.gov.au | bom_laptop_requested |
  | Lim | Eun-Pa | BoM | e.lim@bom.gov.au |
@@ -134,7 +137,6 @@ As at 9th March
  | Wang | Xingbao | BoM | x.wang@bom.gov.au |
  | Ward | Marshall | NCI | marshall.ward@anu.edu.au | remote |
  | Warren | Robin | Monash | rob.warren@monash.edu.au |
- | Wedd | Robin | BoM | r.wedd@bom.gov.au |
  | Wheeler | Matthew | BoM | m.wheeler@bom.gov.au |
  | Williams | Jonny | NIWA | Jonny.Williams@niwa.co.nz | remote |
  | Wilson | Louise | CSIRO | louise.wilson@csiro.au |
