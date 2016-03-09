@@ -6,10 +6,10 @@
 == Summary
 
 As at 9th March
- * 129 participants (116 on-site, 13 remote)
+ * 131 participants (117 on-site, 14 remote)
   * 1 UK Met Office
-  * 72 Bureau 
-    * 69 Melbourne , 2 Hobart, 1 Adelaide (57 R&D, 11 BNOC, 4 ISS)
+  * 73 Bureau 
+    * 70 Melbourne , 2 Hobart, 1 Adelaide (56 R&D, 11 BNOC, 6 ISS)
   * 23 CSIRO 
   * 26 Australian Universities
     * 11 University of Melbourne
@@ -17,7 +17,7 @@ As at 9th March
     * 6 Monash University
     * 1 University of Tasmania
     * 1 ANU
-  * 4 NCI
+  * 5 NCI
   * 2 NIWA
   * 1 other
 
