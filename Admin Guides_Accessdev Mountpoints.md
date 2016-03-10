@@ -19,6 +19,14 @@ There are three storage types used on Accessdev
 /dev/vdb on /scratch type ext3 (rw)
 ```
 
+### Use of /local
+
+/etc/profile makes a directory /local/$PROJECT/$USER/tmp for $TMPDIR. /local is owned by root, so the script can't create /local/iv0 if absent. New projects need to have /local/$PROJECT created manually by
+```
+sudo mkdir --mode=2770 /local/$PROJECT       #(eg dp9)
+sudo chgrp $PROJECT /local/$PROJECT
+```
+
 ## NFS Mounts
 ### Home directories (includes /home/trac, /home/access-svn)
 ```
