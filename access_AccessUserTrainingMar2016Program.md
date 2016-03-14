@@ -70,7 +70,7 @@ Links here currently just point to sections in the [course outline](https://gith
 | **14:50** | **Afternoon Tea** |
 | 15:10 | Lawrie Rikus      | Synthetic satellite imagery from ACCESS NWP model forecasts  |
 | 15:25 | Lawrie Rikus      | Useful utilities -- SMOCS and pretty_stash |
-| 15:35 | Tan Le / Robin Bowen | Other NWP tools -- file format converters, CreateBC, etc. |
+| 15:35 | Tan Le / Robin Bowen | Other NWP tools -- File format converters, CreateBC, etc. |
 |  **16:30** | **Finish**    |
 
 === Thursday 24 March -- Development tools and work practices
