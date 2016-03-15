@@ -12,11 +12,16 @@ The course is aimed at current, new and prospective ACCESS users, to equip peopl
 
 **Presenters:** Joao Teixeira, UK Met Office, External Collaboration Team; plus staff from the ACCESS partner organisations.
 
-**Venue:** Bureau of Meteorology Conference Rooms, 700 Collins Street, Docklands.
+**Venue:** Bureau of Meteorology Conference Rooms, Level 6, 700 Collins Street, Docklands.
 
-**Introductory Course (Mon-Tue):**  Rose, Cylc and GA6 UM global model suite.
+**Monday:** ACCESS, Rose-Cylc and UM
 
-**Advanced Course (Wed-Thu):**  Building Rose applications from scratch; Coupled Climate and Regional NWP suites.
+**Tuesday:** Seasonal Forecasting and Climate Modelling
+
+**Wednesday:** Numerical Weather Prediction and High Resolution Modelling
+
+**Thursday:** Development tools and work practices
+
 
 The course will involve both presentations and practical sessions; both on-site and video-conference facilities for remote participation will be available.  It is planned to record the sessions and make them available online, if this can be accomplished.  
 
