@@ -10,3 +10,11 @@ Unfortunately the Bureau's gitlab repository is not accessible from outside of B
 
 https://access-svn.nci.org.au/svn/utils/trunk/VerPy
 
+## Installing VerPy on Raijin
+
+* Location of installation,
+  1. ~access/????/????
+
+* Pre-requisite Python modules,
+  1. docutils
+  2. ???? any others ????
