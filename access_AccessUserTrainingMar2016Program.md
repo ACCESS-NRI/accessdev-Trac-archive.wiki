@@ -27,7 +27,7 @@ Links here currently just point to sections in the [course outline](https://gith
 |  *9:00* | | *Arrival and pre-course setup* |
 | --- | --- | --- |
 |  9:15 | Peter May         | Welcome |
-|  9:20 | Michael Naughton  | Introduction |
+|  9:20 | Michael Naughton  | [attachment:Naughton_BoM_ACCESS_CSIRO_eResearch_Conf_Mar2016.pptx Introduction (sample for attachment syntax only)] |
 |  9:35 | Martin Dix        | [Introduction to ACCESS User Facilities](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#introductionto-accessenvironmentat-nci)   |
 | 10:00 | Wenming Lu / Joao Teixeira     | [Introduction to Rose and Cylc (1)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#introductionto-rose-cylc)  |
 | **10:50** | **Morning Tea**  |
