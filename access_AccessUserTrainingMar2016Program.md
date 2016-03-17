@@ -59,12 +59,12 @@ Links here currently just point to sections in the course [OUTLINE](https://gith
 
 |  **9:00** | | **Prac and tutorial time** |
 | --- | --- | --- |
-| 09:30 | Chris Tingwell | [attachment:Intro_to_ACCESS_NWP.pptx Introduction to ACCESS NWP] (draft presentation only) |
-| 09:50 | Joao Teixeira     | [Rose nesting suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#umrose-nested-suite)  |
+| 09:30 | Chris Tingwell | [attachment:Intro_to_ACCESS_NWP.pptx Introduction to ACCESS NWP] | DRAFT |
+| 09:50 | Joao Teixeira     | [Rose nesting suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#umrose-nested-suite) | OUTLINE  |
 | **10:50** | **Morning Tea**  |
-| 11:10 | Joao Teixeira     | [Practical exercise with Rose nesting suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#umrose-nested-suite) |
+| 11:10 | Joao Teixeira     | [Practical exercise with Rose nesting suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#umrose-nested-suite) | OUTLINE  |
 | **12:30** | **Lunch break** |
-| 13:30 | Peter Steinle     | [Report on Singapore Convective Scale Modelling Workshop](http://collab.metoffice.gov.uk/twiki/bin/view/Support/ConvectiveScaleWorkshop2016) |
+| 13:30 | Peter Steinle     | [Report on Singapore Convective Scale Modelling Workshop](http://collab.metoffice.gov.uk/twiki/bin/view/Support/ConvectiveScaleWorkshop2016) | PLACEHOLDER  |
 | 13:50 | Jeff Kepert       | High-resolution ensemble prediction of an East Coast Low |
 | 14:10 | Tan Le / Robin Bowen | RDS data repositories at NCI -- ACCESS NWP and Bureau-provided observational data |
 | **14:50** | **Afternoon Tea** |
@@ -77,9 +77,9 @@ Links here currently just point to sections in the course [OUTLINE](https://gith
 
 |  *9:00* | | *Prac and tutorial time* |
 | --- | --- | --- |
-| 09:30 | Joao Teixeira     | [Rose suite design for any application](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#rosesuitedesignforanygivensimplepieceofcode-pure-rose-cylcno-um) |
+| 09:30 | Joao Teixeira     | [Rose suite design for any application](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#rosesuitedesignforanygivensimplepieceofcode-pure-rose-cylcno-um) | OUTLINE  |
 | **10:50** | **Morning Tea**  |
-| 11:10 | Joao Teixeira     | [Practical exercise with simple Rose suite design](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#rosesuitedesignforanygivensimplepieceofcode-pure-rose-cylcno-um)  |
+| 11:10 | Joao Teixeira     | [Practical exercise with simple Rose suite design](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#rosesuitedesignforanygivensimplepieceofcode-pure-rose-cylcno-um)  | OUTLINE  |
 | **12:30** | **Lunch break** |
 | 13:30 | Scott Wales      | Code development working practices, rose stem, local testing, suite portability  |
 | **14:50** | **Afternoon Tea** |
