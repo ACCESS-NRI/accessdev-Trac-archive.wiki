@@ -20,23 +20,23 @@ This page contains the program for the training course.  Further information is 
  
 ## Program and links to materials
 
-Links here currently just point to sections in the [course outline](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#).  These will be updated to presentations and practical exercises materials before the course.
+Links here currently just point to sections in the course [OUTLINE](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#).  These will be updated to presentations and practical exercises materials before the course, labelled as DRAFT or FINAL, as indicated by the authors.
 
 === Monday 21 March -- ACCESS, Rose-Cylc and UM
 
 |  *9:00* | | *Arrival and pre-course setup* |
 | --- | --- | --- |
 |  9:15 | Peter May         | Welcome |
-|  9:20 | Michael Naughton  | [attachment:Naughton_BoM_ACCESS_CSIRO_eResearch_Conf_Mar2016.pptx Introduction (sample for attachment syntax only)] |
-|  9:35 | Martin Dix        | [Introduction to ACCESS User Facilities](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#introductionto-accessenvironmentat-nci)   |
-| 10:00 | Wenming Lu / Joao Teixeira     | [Introduction to Rose and Cylc (1)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#introductionto-rose-cylc)  |
+|  9:20 | Michael Naughton  | [attachment:Naughton_ACUT_Mar2016_Introduction_draft_18mar.pptx Introduction] | DRAFT |
+|  9:35 | Martin Dix        | [Introduction to ACCESS User Facilities](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#introductionto-accessenvironmentat-nci) | OUTLINE   |
+| 10:00 | Wenming Lu / Joao Teixeira     | [Introduction to Rose and Cylc (1)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#introductionto-rose-cylc) | OUTLINE |
 | **10:50** | **Morning Tea**  |
-| 11:10 | Joao Teixeira     | [Introduction to Rose and Cylc (2)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#introductionto-rose-cylc) |
-| 11:40 | Joao Teixeira     | [Introduction to UM (1)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#the-umrosesuite) |
+| 11:10 | Joao Teixeira     | [Introduction to Rose and Cylc (2)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#introductionto-rose-cylc) | OUTLINE |
+| 11:40 | Joao Teixeira     | [Introduction to UM (1)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#the-umrosesuite) | OUTLINE |
 | **12:30** | **Lunch (provided)**  |
-| 13:30 | Joao Teixeira     | [Introduction to UM (2)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#the-umrosesuite) |
+| 13:30 | Joao Teixeira     | [Introduction to UM (2)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#the-umrosesuite) | OUTLINE |
 |  **14:50** | **Afternoon Tea** |
-| 15:10 | Joao Teixeira     | [Practical exercise with UM suite (1)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#the-umrosesuite) |
+| 15:10 | Joao Teixeira     | [Practical exercise with UM suite (1)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#the-umrosesuite) | OUTLINE |
 |  **16:30** | **Finish**    |
 
 === Tuesday 22 March -- Seasonal Forecasting and Climate Modelling
@@ -44,15 +44,15 @@ Links here currently just point to sections in the [course outline](https://gith
 |  **9:00** | | **Prac and tutorial time** |
 | --- | --- | --- |
 | 09:30 | Martin Dix / Tony Hirst | ACCESS Climate Modelling |
-| 09:50 | Joao Teixeira     | [HadGEM-GC3 Rose Suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#had-gem-gc3-rose-suite)  |
+| 09:50 | Joao Teixeira     | [HadGEM-GC3 Rose Suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#had-gem-gc3-rose-suite) | OUTLINE  |
 | **10:50** | **Morning Tea**  |
-| 11:10 | Duncan Ackerley | The ARCCSS: Overview and modelling activities |
-| 11:30 | Joao Teixeira     | [Global Model Science Configurations -- GA and GC documentation in the GMED portal](https://code.metoffice.gov.uk/trac/gmed) |
+| 11:10 | Duncan Ackerley | [attachment:ACKERLEY_ARCCSS.pdf The ARCCSS: Overview and modelling activities] | DRAFT |
+| 11:30 | Joao Teixeira     | [Global Model Science Configurations -- GA and GC documentation in the GMED portal](https://code.metoffice.gov.uk/trac/gmed) | LINK |
 | **12:30** | **Lunch break**  |
-| 13:30 | Debbie Hudson | Bureau ACCESS-S Seasonal Forecasting |
-| 13:50 | Joao Teixeira     | [Using Iris for UM data visualisation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#pythondatavisualization) |
+| 13:30 | Debbie Hudson | [attachment:Hudson_ACCESS_Training_Workshop.pptx  Bureau ACCESS-S Seasonal Forecasting] | DRAFT |
+| 13:50 | Joao Teixeira     | [Using Iris for UM data visualisation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#pythondatavisualization) | OUTLINE |
 | **14:50** | **Afternoon Tea** |
-| 15:10 | Joao Teixeira     | [Practical exercise with Iris data visualisation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#pythondatavisualization) |
+| 15:10 | Joao Teixeira     | [Practical exercise with Iris data visualisation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#pythondatavisualization) | OUTLINE |
 |  **16:30** | **Finish**    |  |
 
 === Wednesday 23 March -- Numerical Weather Prediction and High Resolution Modelling
