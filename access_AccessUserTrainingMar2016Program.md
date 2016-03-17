@@ -31,10 +31,9 @@ Links here currently just point to sections in the course [OUTLINE](https://gith
 |  9:35 | Martin Dix        | [Introduction to ACCESS User Facilities](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#introductionto-accessenvironmentat-nci) | OUTLINE   |
 | 10:00 | Wenming Lu / Joao Teixeira     | [Introduction to Rose and Cylc (1)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#introductionto-rose-cylc) | OUTLINE |
 | **10:50** | **Morning Tea**  |
-| 11:10 | Joao Teixeira     | [Introduction to Rose and Cylc (2)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#introductionto-rose-cylc) | OUTLINE |
-| 11:40 | Joao Teixeira     | [Introduction to UM (1)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#the-umrosesuite) | OUTLINE |
+| 11:10 | Joao Teixeira     | [attachment:IntroUM.pptx#TheUMRosesuite Introduction to UM (1)] | DRAFT |
 | **12:30** | **Lunch (provided)**  |
-| 13:30 | Joao Teixeira     | [Introduction to UM (2)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#the-umrosesuite) | OUTLINE |
+| 13:30 | Joao Teixeira     | [attachment:IntroUM.pptx#TheUMRosesuite Introduction to UM (2)] | DRAFT |
 |  **14:50** | **Afternoon Tea** |
 | 15:10 | Joao Teixeira     | [Practical exercise with UM suite (1)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#the-umrosesuite) | OUTLINE |
 |  **16:30** | **Finish**    |
