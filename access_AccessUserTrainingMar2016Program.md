@@ -65,7 +65,7 @@ Links here currently just point to sections in the course [OUTLINE](https://gith
 | **12:30** | **Lunch break** |
 | 13:30 | Peter Steinle     | [Report on Singapore Convective Scale Modelling Workshop](http://collab.metoffice.gov.uk/twiki/bin/view/Support/ConvectiveScaleWorkshop2016) | PLACEHOLDER  |
 | 13:50 | Jeff Kepert       | High-resolution ensemble prediction of an East Coast Low |
-| 14:10 | Robin Bowen | RDS data repositories at NCI -- Bureau-provided datasets |
+| 14:10 | Robin Bowen | RDS data repositories at NCI -- Bureau provided datasets |
 | **14:50** | **Afternoon Tea** |
 | 15:10 | Lawrie Rikus      | Synthetic satellite imagery from ACCESS NWP model forecasts  |
 | 15:25 | Lawrie Rikus      | Useful utilities -- SMOCS and pretty_stash |
