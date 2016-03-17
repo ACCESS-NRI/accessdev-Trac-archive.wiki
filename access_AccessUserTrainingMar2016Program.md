@@ -46,7 +46,7 @@ Links here currently just point to sections in the [course outline](https://gith
 | 09:30 | Martin Dix / Tony Hirst | ACCESS Climate Modelling |
 | 09:50 | Joao Teixeira     | [HadGEM-GC3 Rose Suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#had-gem-gc3-rose-suite)  |
 | **10:50** | **Morning Tea**  |
-| 11:10 | Duncan Ackerley | Introduction to ARC Centre of Excellence for Climate Systems Science |
+| 11:10 | Duncan Ackerley | The ARCCSS: Overview and modelling activities |
 | 11:30 | Joao Teixeira     | [Global Model Science Configurations -- GA and GC documentation in the GMED portal](https://code.metoffice.gov.uk/trac/gmed) |
 | **12:30** | **Lunch break**  |
 | 13:30 | Debbie Hudson | Bureau ACCESS-S Seasonal Forecasting |
