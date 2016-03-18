@@ -182,7 +182,7 @@ Added install and model tasks and build configurations for NCI to the UM branch.
 
 
 ## vn8.6 GA6
-[Peter Uhe 23/7/2014]
+[Peter Uhe 23/07/2014]
 
  - Set up umui for vn8.6 on accessdev. 
  - Standard GA6 N96 job at vn8.6 is vaaod
@@ -191,16 +191,9 @@ Added install and model tasks and build configurations for NCI to the UM branch.
 
 
 ## vn8.4 PS33 for APS2
- * [azs, Wed 4/6/2014] [ACCESS BoM UM VN8.4 Work Notes](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessBom_UM_VN8.4_PS33_WorkNotes#) 
+ * [azs, 04/06/2014] [ACCESS BoM UM VN8.4 Work Notes](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessBom_UM_VN8.4_PS33_WorkNotes#) 
 
- 
+== Links 
 
-
-
-
-## Building and Managing UM Executables
-
-[MichaelNaughton and IanCampbell, March 2014]
-
-
-[AccessUmBuild](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUmBuild#) Page documenting use cases for UM Building and testing; created in preparation for March ACCESS-CWSL Training Workshop
+ * [ACCESS Wiki main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
+ * [AccessUmBuild](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUmBuild#) Building and Managing UM Executables page
