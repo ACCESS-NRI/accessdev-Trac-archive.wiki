@@ -2,11 +2,9 @@
 
 # Reporting problems and asking for help
 
-To report a problem or ask for help with any aspect of the ACCESS modelling system at NCI, please use access_help at nf.nci.org.au.
+To report a problem or ask for help with any aspect of the ACCESS modelling system at NCI, please use **access_help *at* nf.nci.org.au**. This help system is monitored by people from NCI, the ARCCSS CMS team and the CAWCR Model Systems teams.
 
-This help system is monitored by people from NCI, the ARCCSS CMS team and the CAWCR Model Systems teams.
-
-If you have connection problems, [GettingConnected](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/GettingConnected#) covers the principal connection aspects required for ACCESS modelling.
+For connection problems, [GettingConnected](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/GettingConnected#) covers the principal connection aspects required for ACCESS modelling.
 
 If you are reporting a problem with a model run please include a reference to the location of the run output files in your message. 
 
@@ -17,7 +15,7 @@ Note that many of the people on the help list won't be in the same project as yo
 
 Unless you're sure that the file is readable by the access group, please create a directory in /short/public and copy it there (and chmod -R a+rx on this directory). Doing this will save time and expand the group of people who may be able to help you.
 
-If you are reporting a Rose/Cylc related problem/issue, please go to the page [RoseCylcFAQ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/RoseCylcFAQ#) to check whether the problem has been reported previously. Go ahead with reporting if not.
+For Rose/Cylc related problems/issues, please go to the page [RoseCylcFAQ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/RoseCylcFAQ#) to check whether the problem has been reported previously. 
 
 ## Useful help emails for Bureau staff
 
@@ -41,7 +39,7 @@ At NCI
 
  * [FixToUMParexeWithUpdatedBash](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/FixToUMParexeWithUpdatedBash#) -- AsriSulaiman, WenmingLu
 
-## Links
+== Links
 
  * [ACCESS Wiki main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
 
