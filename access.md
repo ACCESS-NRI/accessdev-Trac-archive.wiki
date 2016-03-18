@@ -29,11 +29,9 @@ This is the main landing page for all general users and developers of the Austra
 
  * [Documentation on *access-svn* source code repository](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/access-svn#) - um, cable, mom4, oasis, ops, var, etc. (primarily pre-2015 versions only; new work migrating to MOSRS and accessdev platforms)
 
-# ACCESS user bulletins
+----
 
- * [Index page for ACCESS user information bulletins](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserBulletins#) (most recent June 2014; Robin Bowen et al.)
-
-# BoM
+= BoM
 
  * [BoM ACCESS documentation page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation#)
 
@@ -43,8 +41,7 @@ This is the main landing page for all general users and developers of the Austra
 
 # NeCTAR Climate and Weather Science Laboratory
 
- * [NeCTAR-CWSLab Work Package 1 - ACCESS Simulation and Modelling Project](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessNectarCwsl#)
-   * Includes material on ACCESS User Training Workshops
+ * [NeCTAR-CWSLab - ACCESS Simulation and Modelling Work Package](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessNectarCwsl#)
    * Includes [ACCESS Model Experiment Library](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessModelExperimentLibrary#)
 
 # ACCESS Technical Infrastructure Projects
@@ -52,13 +49,13 @@ This is the main landing page for all general users and developers of the Austra
  * [Access Technical Infrastructure Working Group](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessTechnicalInfrastructureWorking#) (Jan 2014 onwards)
  * [UMVersion_Status](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UMVersion_Status#) - Status of local implementation and testing of UM versions (vn8.6 onwards; Martin Dix et al.)
  * [UM Technical Infrastructure Collaboration Project](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UmPartnersTechnicalInfrastructureProject#) (2013 onwards)
- * [ACCESS-Opt Project](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessOpt#) (Jul 2015 onwards; Ben Evans et al.)
- * [IRIS graphics package](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/iris#)
  * [Model Evaluation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/ModelEvaluation#) (including Model Evaluation Workshop info; Lawrie Rikus et al.)
  * [ Technical Infrastructure Small Utilities Work Package](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/TISU#) (Lawrie Rikus et al.)
    * Including [Statistical Model Output Collection System](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/SMOCS#) (SMOCS; Lawrie Rikus)
+ * [ACCESS-Opt Project](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessOpt#) (Jul 2015 onwards; Ben Evans et al.)
+ * [IRIS graphics package](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/iris#) (Links to IRIS documentation)
  * [Automated Rose-Stem Tests using Jenkins](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./Jenkins#) (Scott Wales)
- * [Utilities Working Group](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UtilsWG#) (Peter Steinle,Wenming Lu)
+ * [Index page for ACCESS user information bulletins](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserBulletins#) (most recent June 2014; Robin Bowen et al.)
 
 # Links
 
