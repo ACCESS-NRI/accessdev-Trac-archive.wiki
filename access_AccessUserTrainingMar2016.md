@@ -49,7 +49,7 @@ In your email, please include the following:
 
 == Registered Participants
 
-**Registrations have been confirmed on Monday 7th March, as per [RegistrationConfirmationEmail](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016RegistrationConfirmationEmail#), including the draft program, and other important course instructions.  If you have registered, but have not received a confirmation email, please contact v.jemmeson@bom.gov.au.**
+**Registrations have been confirmed on Monday 7th March, as per [RegistrationConfirmationEmail](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016RegistrationConfirmationEmail#), including the draft program, and other important course instructions.  If you have registered, but have not received a confirmation email, please contact v.jemmeson at bom.gov.au.**
 
  * [AccessUserTrainingMar2016Participants](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Participants#)
 
