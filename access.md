@@ -56,8 +56,7 @@ This is the main landing page for all general users and developers of the Austra
  * [Index page for ACCESS user information bulletins](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserBulletins#) (most recent June 2014; Robin Bowen et al.)
 
 # Links
-
- * [CAWCR Earth System Modelling](http://www.cawcr.gov.au/research/esm/index.php) 
+ * [CAWCR ACCESS page](http://www.cawcr.gov.au/research/access/)  
  * [ARCCSS Centre of Excellence for Climate System Science](http://www.climatescience.org.au) ; [CMS Team](http://climate-cms.unsw.wikispaces.net)
  * [NCI National Facility Home Page (ORIGINAL)](http://nf.nci.org.au) ; [ NEW](http://nci.org.au/)
 
@@ -68,4 +67,3 @@ This is the main landing page for all general users and developers of the Austra
  * [Cylc documentation on github](http://cylc.github.io/cylc)
  * [FCM documentation on collab_wiki](http://www.metoffice.gov.uk/research/collaboration/fcm)
  * [umdocs on accessdev](https://accessdev.nci.org.au/umdocs/)
-]}
