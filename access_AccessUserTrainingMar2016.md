@@ -25,16 +25,16 @@ The course is aimed at current, new and prospective ACCESS users, to equip peopl
 
 The course will involve both presentations and practical sessions; both on-site and video-conference facilities for remote participation will be available.  It is planned to record the sessions and make them available online, if this can be accomplished.  
 
-The course is supported by the UM Consortium Strategic Infrastructure Fund, and the ACCESS partners (Bureau of Meteorology, CSIRO, ARC Centre for Climate Systems Science).  There is no registration fee for the course.
+The course is supported by the UM Consortium Strategic Infrastructure Fund, and the ACCESS partners (Bureau of Meteorology, CSIRO, ARC Centre of Excellence for Climate Systems Science).  There is no registration fee for the course.
 
 Those participants planning to do the practical exercises on-site will need to bring their own laptops, and will need to be registered ACCESS users with NCI accounts on accessdev and raijin.  Bureau guest wi-fi facilities will be provided for connecting with NCI facilities.  Some Bureau laptops will be available for Bureau staff, as required.
 
 Attendance will be limited to 120 participants on site for the presentations, with table space in the Conference Rooms for 65 for the practical sessions.  Since Head Office Bureau staff have access to their office machines, preference will be given for 60 places for non-Bureau participants for the practical sessions.
 
-## Draft program and links to materials
+## Course program and links to materials
  
- * [AccessUserTrainingMar2016Program](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Program#) -- Draft course program, subject to change
- * [AccessUserTrainingMar2016Outline](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#) -- Draft course outline, still subject to change
+ * [Program](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Program#) -- Draft course program, subject to change
+ * [Course outline](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#)
 
 == Registration
 
