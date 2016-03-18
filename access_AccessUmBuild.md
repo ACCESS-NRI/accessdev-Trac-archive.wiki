@@ -1,8 +1,6 @@
 [[PageOutline]]
 
-----
 = Building and Managing ACCESS UM Executables
-----
 
 This page aims to provide a top-level list of use cases and links to documentation about building and managing ACCESS UM executables.
 
@@ -27,7 +25,7 @@ This page aims to provide a top-level list of use cases and links to documentati
  * [Totalview debugging in Rose-Cylc suites](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TotalviewCylc#) (MartinDix) 
 
 ----
-''Older material from this point onwards  
+= ''Older material from this point onwards  
 
 ## Rose build jobs
  
