@@ -60,14 +60,14 @@ This is the main landing page for all general users and developers of the Austra
 # Links
 
  * [CAWCR Earth System Modelling](http://www.cawcr.gov.au/research/esm/index.php) 
- * [ARCCSS Centre of Excellence for Climate System Science](http://www.climatescience.org.au) 
- * [ARCCSS Computational Modelling Systems (CMS) Team](http://climate-cms.unsw.wikispaces.net)
- * [NCI National Facility Home Page (NF) ](http://nf.nci.org.au) [ NEW](http://nci.org.au/)
- * [Met Office Collab Home (TWiki) ](http://collab.metoffice.gov.uk)
- * [UM Page at UKMO Collab wiki ](http://collab.metoffice.gov.uk/twiki/bin/view/Support/UnifiedModel)
- * [UM shared repository (Met Office Science Repository Server)](https://code.metoffice.gov.uk)
- * [FCM documentation ](http://www.metoffice.gov.uk/research/collaboration/fcm)
+ * [ARCCSS Centre of Excellence for Climate System Science](http://www.climatescience.org.au) ; [CMS Team](http://climate-cms.unsw.wikispaces.net)
+ * [NCI National Facility Home Page (ORIGINAL)](http://nf.nci.org.au) ; [ NEW](http://nci.org.au/)
+
+ * [MOSRS Met Office shared repository](https://code.metoffice.gov.uk)
+ * [Met Office Collab Wiki](http://collab.metoffice.gov.uk) ; [UM](http://collab.metoffice.gov.uk/twiki/bin/view/Support/UnifiedModel)
+
  * [Rose documentation on github](http://metomi.github.io/rose/doc/rose.html)
  * [Cylc documentation on github](http://cylc.github.io/cylc)
+ * [FCM documentation on collab_wiki](http://www.metoffice.gov.uk/research/collaboration/fcm)
  * [umdocs on accessdev](https://accessdev.nci.org.au/umdocs/)
 ]}
