@@ -38,9 +38,9 @@ This is the main landing page for all general users and developers of the Austra
 
  * [ACCESS Research Leaders Group main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessResearchLeadersGroup#) (April 2015 onwards)
 
-= Model Evaluation
+= Model Evaluation Workshop and Projects
 
- * [Model Evaluation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/ModelEvaluation#) (including Model Evaluation Workshop info; Lawrie Rikus et al.)
+ * [Model Evaluation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/ModelEvaluation#) (Lawrie Rikus et al.)
 
 = NeCTAR Climate and Weather Science Laboratory
 
