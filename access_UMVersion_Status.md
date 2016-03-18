@@ -1,11 +1,9 @@
 [[PageOutline]]
-# Status of local implementation of UM versions
+# Status of ACCESS implementation of UM versions
+
 ** *Newest at the top* **
 
-See also our page on the MOSRS wiki https://code.metoffice.gov.uk/trac/um/wiki/StandardJobs
-
-
-
+See also our MOSRS [StandardJobs](https://code.metoffice.gov.uk/trac/um/wiki/StandardJobs) page
 
 ## vn10.3
 
@@ -64,28 +62,19 @@ Branch https://code.metoffice.gov.uk/trac/um/browser/main/branches/dev/martindix
  * nci_scm_hadgem
  * nci_scm_togacoare_ga6 
 
-## ps34
-
-###     Global N768L70 EndGame
- [AsriSulaiman 9/2/2015] 
-
+== PS34 -- Global N768L70 EndGame
+ 
+[AsriSulaiman 9/2/2015]
 
 Testing the "build" and "run" jobs with Global N768L70 EndGame settings from UKMO's PS34 suite (http://collab.metoffice.gov.uk/twiki/bin/view/Support/ParallelSuite34)
 
-
-* UKMO PS34 N768L70 Endgame setups are based on UM8.5
-* Both UMUI and rose suite are available.
- * For start, UMUI jobs will be tried first.
-* Work-in-progress: Details of this test are being documented in this page: [Access PS34 Test](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessPS34Test#)
-
-
-
-
-
-
-
+ * UKMO PS34 N768L70 Endgame setups are based on UM8.5
+ * Both UMUI and rose suite are available.
+   * For start, UMUI jobs will be tried first.
+ * Work-in-progress: Details being documented in [Access PS34 Test](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessPS34Test#)
 
 ## vn10.0
+
 [MartinDix 3/2/15]
 
 From vn10 the source code is on the Met Office shared repository rather than our own copy on access-svn, see [science_repository_server](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/science_repository_server#). For build jobs we have a local mirror.
@@ -101,7 +90,8 @@ Branch scottwales/r1279_rose-stem-rebase adds some changes to the configuration 
 
 Branch martindix/vn10.0_rose_stem_nci adds the nci_n96_amip_eg test.
 
-## vn9.1
+== vn9.1
+
 [MartinDix 11/7/14]
 
 Met Office internal release. UM, JULES and GCOM repositories patched. 
@@ -115,7 +105,8 @@ Branch https://access-svn.nci.org.au/svn/um/browser/branches/dev/vn9.1/local_cha
 rose stem --group=nci_install -S CENTRAL_INSTALL=true
 ```
 
-### rose stem tests
+=== rose stem tests
+
 N48 build and run works in the vn9.1/local_changes/ branch
 ```
 rose stem --group=nci_n48_noomp
@@ -135,32 +126,29 @@ This uses the upgrade scripts from /g/data/access.dev/rose-meta. The um upgrade 
 
 ## vn9.0
 
-### vn9.0 example job
-[MartinDix 11/6/14]
+=== vn9.0 example job
 
+[MartinDix 11/6/14]
 
 vn9.0 external release comes with a sample N48 EG suite. au-aa120 (revision 397) is a version modified to build and run at NCI. Build extracts on accessdev and compiles on raijin.
 
-### Testing vn9.0 advance N512 EndGame run through rose-stem
+=== Testing vn9.0 advance N512 EndGame run through rose-stem
 
-[AsriSulaiman, 14/04/2014] 
-
-
+[AsriSulaiman, 14/04/2014]
+ 
 Test run of UM vn9.0 N512 EndGame completed successfully using sample initial condition and increment files from UKMO. 
 More details [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/RoseStem_VN9.0_N512_EndGame#).
 
-### vn9.0 advance
+=== vn9.0 advance
 
 [MartinDix, 24/03/2014] 
-
 
 Advance provision of the internal version, provided by Douglas 2014-03-21 (i.e. same as Met Office internal release)
 
 Patches installed on branches:
 
-https://access-svn.nci.org.au/trac/um/browser/branches/test/Share/UM9.0_advance 
-
-https://access-svn.nci.org.au/trac/jules/browser/branches/dev/mrd599/UM9.0_advance/
+ * https://access-svn.nci.org.au/trac/um/browser/branches/test/Share/UM9.0_advance
+ * https://access-svn.nci.org.au/trac/jules/browser/branches/dev/mrd599/UM9.0_advance/
 
 Includes directory fcm-make/nci_x86_ifort with our build configuration. UM includes about 20 extra revisions compared to the advance testing pre-release.
 
@@ -168,30 +156,25 @@ Includes directory fcm-make/nci_x86_ifort with our build configuration. UM inclu
 
 [MartinDix, 24/03/2014] 
 
-
 Pre-release version vn9.0 RC1 (release candidate) supplied by Paul Cresswell 2014-02-21
 
-https://access-svn.nci.org.au/trac/um/browser/branches/test/mrd599/vn9.0_pretest 
-
-https://access-svn.nci.org.au/trac/jules/browser/branches/dev/mrd599/UM9.0_advance
+ * https://access-svn.nci.org.au/trac/um/browser/branches/test/mrd599/vn9.0_pretest
+ * https://access-svn.nci.org.au/trac/jules/browser/branches/dev/mrd599/UM9.0_advance
 
 Added install and model tasks and build configurations for NCI to the UM branch.
 
-
-
-
-
 ## vn8.6 GA6
+
 [Peter Uhe 23/07/2014]
 
- - Set up umui for vn8.6 on accessdev. 
- - Standard GA6 N96 job at vn8.6 is vaaod
-
-
-
+ * Set up umui for vn8.6 on accessdev. 
+ * Standard GA6 N96 job at vn8.6 is vaaod
 
 ## vn8.4 PS33 for APS2
- * [azs, 04/06/2014] [ACCESS BoM UM VN8.4 Work Notes](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessBom_UM_VN8.4_PS33_WorkNotes#) 
+
+[AsriSulaiman, 04/06/2014]
+
+ *  [ACCESS BoM UM VN8.4 Work Notes](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessBom_UM_VN8.4_PS33_WorkNotes#) 
 
 == Links 
 
