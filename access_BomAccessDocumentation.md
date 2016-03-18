@@ -32,7 +32,7 @@
 
  * [ChrisTingwell 01/04/2014] [ACCESS NWP Working Group](http://ngamai:8011/APS1) (link to Bureau internal wiki page, i.e. Bureau-only access)
 
-=== Old -- mainly for historical reference
+=== Older material - mainly for historical reference
 
  * [IanCampbell 07/03/2014] [Guide for upgrading Rose and Cylc on Bureau machines](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Upgrading_RoseCylc#)
  * [IanCampbell 30/01/2014] [Guide for using Rose and Cylc on Bureau machines](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Rose_Cylc_Bom#)
