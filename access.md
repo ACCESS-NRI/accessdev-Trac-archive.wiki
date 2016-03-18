@@ -21,13 +21,11 @@ This is the main landing page for all general users and developers of the Austra
  * [Program and materials for 21-24 Mar 2016 ACCESS User Training Course](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserTrainingMar2016#) **!** DON'T MISS THIS! !****
  * [ACCESS Training main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserTraining#)
   
-# accessdev, access-svn and Met Office shared repository
+# Accessdev, access-svn and Met Office Shared Repository
 
- * [Documentation on *accessdev* model control server](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/accessdev#) (incl. SSH, Rose, Cylc, UMUI, SMS, access-svn) 
-
- * [ACCESS Wiki page about the Shared Repository](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/science_repository_server#) Met Office Science Repository Service (MOSRS) - um, jules, gcom, rosie, etc. (2015 onwards)
-
- * [Documentation on *access-svn* source code repository](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/access-svn#) - um, cable, mom4, oasis, ops, var, etc. (primarily pre-2015 versions only; new work migrating to MOSRS and accessdev platforms)
+ * [Documentation on *accessdev* model control server](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/accessdev#) - Incl. SSH, Rose, Cylc, UMUI, SMS, access-svn) 
+ * [Documentation on MOSRS Met Office Shared Repository](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/science_repository_server#) - um, jules, gcom, rosie, GMED(GA/GC/..), RMED(RA), ..
+ * [Documentation on *access-svn* source code repository](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/access-svn#) - um, cable, mom4, oasis, ops, var, etc. Pre-2015 versions only; new work has moved to MOSRS and accessdev.
 
 ----
 
