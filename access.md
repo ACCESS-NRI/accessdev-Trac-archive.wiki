@@ -16,14 +16,11 @@ This is the main landing page for all general users and developers of the Austra
  * [GettingConnected](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/GettingConnected#) covers the principal connection aspects required for ACCESS modelling
  * [FAQ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/FAQ#) Index page for various ACCESS FAQ pages(to be added)
 
-
 = Training
 
- * [Program and materials for 21-24 Mar 2016 ACCESS User Training Course](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserTrainingMar2016#) **!** NEW -- DON'T MISS THIS! !****
-
- * [Program and materials for 14 Oct 2014 ACCESS User Training](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserTraining14Oct2014#)
- * [Program and materials for 26 Mar 2014 ACCESS User Training](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserTraining26Mar2014#)
- 
+ * [Program and materials for 21-24 Mar 2016 ACCESS User Training Course](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserTrainingMar2016#) **!** DON'T MISS THIS! !****
+ * [ACCESS Training main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserTraining#)
+  
 # accessdev, access-svn and Met Office shared repository
 
  * [Documentation on *accessdev* model control server](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/accessdev#) (incl. SSH, Rose, Cylc, UMUI, SMS, access-svn) 
@@ -53,24 +50,15 @@ This is the main landing page for all general users and developers of the Austra
 # ACCESS Technical Infrastructure Projects
 
  * [Access Technical Infrastructure Working Group](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessTechnicalInfrastructureWorking#) (Jan 2014 onwards)
-
  * [UMVersion_Status](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UMVersion_Status#) - Status of local implementation and testing of UM versions (vn8.6 onwards; Martin Dix et al.)
-
- * [UM Technical Infrastructure Collaboration Project](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UmPartnersTechnicalInfrastructureProject#)
- 
+ * [UM Technical Infrastructure Collaboration Project](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UmPartnersTechnicalInfrastructureProject#) (2013 onwards)
  * [ACCESS-Opt Project](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessOpt#) (Jul 2015 onwards; Ben Evans et al.)
-
  * [IRIS graphics package](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/iris#)
-
  * [Model Evaluation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/ModelEvaluation#) (including Model Evaluation Workshop info; Lawrie Rikus et al.)
-
- * [Statistical Model Output Collection System](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/SMOCS#) (SMOCS; Lawrie Rikus)
-
  * [ Technical Infrastructure Small Utilities Work Package](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/TISU#) (Lawrie Rikus et al.)
-
- * [Automated Rose-Stem Tests (using Jenkins)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./Jenkins#) (Scott Wales)
-
- * [Utilities Working Group](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UtilsWG#) (Peter Steinle)
+   * Including [Statistical Model Output Collection System](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/SMOCS#) (SMOCS; Lawrie Rikus)
+ * [Automated Rose-Stem Tests using Jenkins](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./Jenkins#) (Scott Wales)
+ * [Utilities Working Group](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UtilsWG#) (Peter Steinle,Wenming Lu)
 
 # Links
 
