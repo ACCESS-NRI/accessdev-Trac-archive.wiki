@@ -95,7 +95,7 @@ Telepresence Details
 	
 H.323:
 	
-+61386381102@bom.gov.au
++61386381102 at bom.gov.au
 
 	
 Meeting PIN: 7919 
@@ -114,7 +114,7 @@ Meeting PIN: 7919
 	
 SIP:
 	
-+61386381102@bom.gov.au
++61386381102 at bom.gov.au
 
 	
 Meeting PIN: 7919 
