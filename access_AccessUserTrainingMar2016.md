@@ -42,6 +42,8 @@ Video-conferencing details were supplied in the Registration Confirmation and In
 
  * [Video-Conferencing connection details](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016RegistrationConfirmationEmail#appendix.video-conferenceconnectiondetailsfor-accessuser-training-course)
 
+For Bureau staff, you should just need the 4-digit number 1102 and PIN 7919 to connect from your desk phone or desktop Jabber program.
+
 == Registration
 
 Registration is required for attending the course.  Registrations closed on **Wednesday 24 February.**  To request late registration, please email v.jemmeson at bom.gov.au.   
