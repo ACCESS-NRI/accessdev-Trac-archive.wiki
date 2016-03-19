@@ -36,9 +36,9 @@ Links here currently just point to sections in the course [OUTLINE](https://gith
 | 11:10 | Joao Teixeira     | [attachment:IntroUM.pptx#TheUMRosesuite Introduction to UM (1)] | DRAFT |
 | **12:30** | **Lunch (provided)**  |
 | 13:30 | Joao Teixeira     | [attachment:IntroGA.pptx#TheGA7Rosesuite UM Science Configurations - GA suite] | DRAFT |
-| 13:50 | Joao Teixeira     | [Practical exercise with UM suite (1)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#the-umrosesuite) | DRAFT |
+| 13:50 | Joao Teixeira     | [attachment:UMPracticals.pptx#TheGA7Rosesuite Practical exercise with UM suite] | DRAFT |
 |  **14:50** | **Afternoon Tea** |
-| 15:10 | Joao Teixeira     | [Practical exercise with UM suite (1)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#the-umrosesuite) | OUTLINE |
+| 15:10 | Joao Teixeira     | [attachment:UMPracticals.pptx#TheGA7Rosesuite Practical exercise with UM suite] | DRAFT |
 |  **16:30** | **Finish**    |
 
 === Tuesday 22 March -- Seasonal Forecasting and Climate Modelling
