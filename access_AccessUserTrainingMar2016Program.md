@@ -46,15 +46,15 @@ Links here currently just point to sections in the course [OUTLINE](https://gith
 |  **9:00** | | **Prac and tutorial time** |
 | --- | --- | --- |
 | 09:30 | Martin Dix / Tony Hirst | ACCESS Climate Modelling |
-| 09:50 | Joao Teixeira     | [HadGEM-GC3 Rose Suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#had-gem-gc3-rose-suite) | OUTLINE  |
+| 09:50 | Joao Teixeira     | [attachment::AccessUserTrainingMar2016Outline#GC3Intro.pptx HadGEM-GC3 Rose Suite] | OUTLINE  |
 | **10:50** | **Morning Tea**  |
 | 11:10 | Duncan Ackerley | [attachment:ACKERLEY_ARCCSS.pdf The ARCCSS: Overview and modelling activities] | DRAFT |
 | 11:30 | Joao Teixeira     | [Global Model Science Configurations -- GA and GC documentation in the GMED portal](https://code.metoffice.gov.uk/trac/gmed) | LINK |
 | **12:30** | **Lunch break**  |
 | 13:30 | Debbie Hudson | [attachment:Hudson_ACCESS_Training_Workshop.pptx  Bureau ACCESS-S Seasonal Forecasting] | DRAFT |
-| 13:50 | Joao Teixeira     | [Using Iris for UM data visualisation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#pythondatavisualization) | OUTLINE |
+| 13:50 | Joao Teixeira     | [attachment::AccessUserTrainingMar2016Outline#IntroIris.pptx Using Iris for UM data visualisation] | OUTLINE |
 | **14:50** | **Afternoon Tea** |
-| 15:10 | Joao Teixeira     | [Practical exercise with Iris data visualisation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#pythondatavisualization) | OUTLINE |
+| 15:10 | Joao Teixeira     | [Practical exercise with Iris data visualisation](https://github.com/SciTools/courses/blob/master/course_content/notebooks/iris_intro.ipynb#Pythondatavisualization) | LINK |
 |  **16:30** | **Finish**    |  |
 
 === Wednesday 23 March -- Numerical Weather Prediction and High Resolution Modelling
