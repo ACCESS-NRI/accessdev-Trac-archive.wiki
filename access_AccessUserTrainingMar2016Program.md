@@ -29,7 +29,7 @@ Links here currently just point to sections in the course [OUTLINE](https://gith
 |  9:15 | Peter May         | Welcome |
 |  9:20 | Michael Naughton  | [attachment:Naughton_ACUT_Mar2016_Introduction.pptx Introduction] | FINAL |
 |  9:35 | Martin Dix        | [attachment:Dix_ACCESS_User_Facilities.ppt Introduction to ACCESS User Facilities] | FINAL |
-| 10:00 | Wenming Lu / Joao Teixeira     | [attachment:01-IntroRose.pptx] | OUTLINE |
+| 10:00 | Wenming Lu / Joao Teixeira     | [attachment:01-IntroRose.pptx#Intro Rose & Cylc] | FINAL |
 | **10:50** | **Morning Tea**  |
 | 11:10 | Joao Teixeira     | [attachment:IntroUM.pptx#TheUMRosesuite Introduction to UM (1)] | FINAL |
 | **12:30** | **Lunch (provided)**  |
