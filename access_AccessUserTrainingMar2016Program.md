@@ -28,17 +28,15 @@ Links here currently just point to sections in the course [OUTLINE](https://gith
 | --- | --- | --- |
 |  9:15 | Peter May         | Welcome |
 |  9:20 | Michael Naughton  | [attachment:Naughton_ACUT_Mar2016_Introduction.pptx Introduction] | FINAL |
-
 |  9:35 | Martin Dix        | [attachment:Dix_ACCESS_User_Facilities.ppt Introduction to ACCESS User Facilities] | FINAL |
-| --- | --- | --- | --- |
 | 10:00 | Wenming Lu / Joao Teixeira     | [Introduction to Rose and Cylc (1)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#introductionto-rose-cylc) | OUTLINE |
 | **10:50** | **Morning Tea**  |
-| 11:10 | Joao Teixeira     | [attachment:IntroUM.pptx#TheUMRosesuite Introduction to UM (1)] | DRAFT |
+| 11:10 | Joao Teixeira     | [attachment:IntroUM.pptx#TheUMRosesuite Introduction to UM (1)] | FINAL |
 | **12:30** | **Lunch (provided)**  |
-| 13:30 | Joao Teixeira     | [attachment:IntroGA.pptx#TheGA7Rosesuite UM Science Configurations - GA suite] | DRAFT |
-| 13:50 | Joao Teixeira     | [attachment:UMPracticals.pptx#TheGA7Rosesuite Practical exercise with UM suite] | DRAFT |
+| 13:30 | Joao Teixeira     | [attachment:IntroGA.pptx#TheGA7Rosesuite UM Science Configurations - GA suite] | FINAL |
+| 13:50 | Joao Teixeira     | [attachment:UMPracticals.pptx#TheGA7Rosesuite Practical exercise with UM suite] | FINAL |
 |  **14:50** | **Afternoon Tea** |
-| 15:10 | Joao Teixeira     | [attachment:UMPracticals.pptx#TheGA7Rosesuite Practical exercise with UM suite] | DRAFT |
+| 15:10 | Joao Teixeira     | [attachment:UMPracticals.pptx#TheGA7Rosesuite Practical exercise with UM suite] | FINAL |
 |  **16:30** | **Finish**    |
 
 === Tuesday 22 March -- Seasonal Forecasting and Climate Modelling
