@@ -43,7 +43,7 @@ Links here currently just point to sections in the course [OUTLINE](https://gith
 
 |  **9:00** | | **Prac and tutorial time** |
 | --- | --- | --- |
-| 09:30 | Martin Dix / Tony Hirst | ACCESS Climate Modelling |
+| 09:30 | Martin Dix / Tony Hirst | [attachment: AccessUserTrainingMar2016Program/Hirst%20-%20ACCESS%20User%20Training%20-%20final.pptx  ACCESS Climate Modelling] | FINAL |
 | 09:50 | Joao Teixeira     | [attachment:GC3Intro.pptx#AccessUserTrainingMar2016Outline HadGEM-GC3 Rose Suite] | FINAL |
 | **10:50** | **Morning Tea**  |
 | 11:10 | Duncan Ackerley | [attachment:ACKERLEY_ARCCSS_final.pdf The ARCCSS: Overview and modelling activities] | FINAL |
