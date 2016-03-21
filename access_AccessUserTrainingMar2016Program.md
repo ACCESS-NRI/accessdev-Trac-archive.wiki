@@ -67,11 +67,11 @@ Links here currently just point to sections in the course [OUTLINE](https://gith
 | 13:30 | Peter Steinle     | [attachment:Steinle_ConvScaleWorkshop_ACCESStraining.pptx Report on Singapore Convective Scale Modelling Workshop] | DRAFT |
 |       |                   | [Web Page for Singapore Convective Scale Modelling Workshop](http://collab.metoffice.gov.uk/twiki/bin/view/Support/ConvectiveScaleWorkshop2016) | Workshop Web site |
 | 13:50 | Jeff Kepert       | High-resolution ensemble prediction of an East Coast Low |
-| 14:10 | Robin Bowen | RDS data repositories at NCI -- Bureau provided datasets |
+| 14:10 | Robin Bowen | [attachment:Bowen_ACUT_Mar2016_RDS_Introduction.pptx RDS data repositories at NCI -- Bureau provided datasets] | DRAFT |
 | **14:50** | **Afternoon Tea** |
 | 15:10 | Lawrie Rikus      | Synthetic satellite imagery from ACCESS NWP model forecasts  |
 | 15:25 | Lawrie Rikus      | Useful utilities -- SMOCS and pretty_stash |
-| 15:35 | Tan Le / Robin Bowen | [attachment:Le_ACUT_Mar2016_RDS.pptx ACCESS NWP datasets in RDS and tools for file format conversion] | DRAFT |
+| 15:35 | Tan Le | [attachment:Le_ACUT_Mar2016_RDS.pptx ACCESS NWP datasets in RDS and tools for file format conversion] | DRAFT |
 |  **16:30** | **Finish**    |
 
 === Thursday 24 March -- Development tools and work practices
