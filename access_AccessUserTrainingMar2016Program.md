@@ -59,7 +59,7 @@ Links here currently just point to sections in the course [OUTLINE](https://gith
 
 |  **9:00** | | **Prac and tutorial time** |
 | --- | --- | --- |
-| 09:30 | Chris Tingwell | [attachment:Intro_to_ACCESS_NWP.pptx Introduction to ACCESS NWP] | DRAFT |
+| 09:30 | Chris Tingwell | [attachment:Tingwell_Intro_ACCESS_NWP.pptx Introduction to ACCESS NWP] | DRAFT |
 | 09:50 | Joao Teixeira     | [attachment:NestingSuite.pptx#UMRoseNestedSuite Rose nesting suite] | DRAFT |
 | **10:50** | **Morning Tea**  |
 | 11:10 | Joao Teixeira     | [attachment:NestingSuite.pptx#UMRoseNestedSuite Practical exercise with Rose nesting suite] | DRAFT  |
