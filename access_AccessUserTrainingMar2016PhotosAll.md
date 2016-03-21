@@ -4,7 +4,7 @@
 
 == All Photos
 
-![IMG_3969_ACUT_Group_Photo.jpg,90%](/access/AccessUserTrainingMar2016PhotosAll/IMG_3969_ACUT_Group_Photo.jpg,90%)
+![AccessUserTrainingMar2016MainPhotosMain/IMG_3969_ACUT_Group_Photo.jpg,90%](/access/AccessUserTrainingMar2016PhotosAll/AccessUserTrainingMar2016MainPhotosMain/IMG_3969_ACUT_Group_Photo.jpg,90%)
 
 ## Links
 
