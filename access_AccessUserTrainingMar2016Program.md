@@ -71,7 +71,7 @@ Links here currently just point to sections in the course [OUTLINE](https://gith
 | **14:50** | **Afternoon Tea** |
 | 15:10 | Lawrie Rikus      | Synthetic satellite imagery from ACCESS NWP model forecasts  |
 | 15:25 | Lawrie Rikus      | Useful utilities -- SMOCS and pretty_stash |
-| 15:35 | Tan Le / Robin Bowen | ACCESS NWP datasets in RDS and tools for file format conversion |
+| 15:35 | Tan Le / Robin Bowen | [attachment:Le_ACUT_Mar2016_RDS.pptx ACCESS NWP datasets in RDS and tools for file format conversion] | DRAFT |
 |  **16:30** | **Finish**    |
 
 === Thursday 24 March -- Development tools and work practices
