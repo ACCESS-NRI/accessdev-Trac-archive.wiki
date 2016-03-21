@@ -46,10 +46,10 @@ Links here currently just point to sections in the course [OUTLINE](https://gith
 | 09:30 | Martin Dix / Tony Hirst | ACCESS Climate Modelling |
 | 09:50 | Joao Teixeira     | [attachment:GC3Intro.pptx#AccessUserTrainingMar2016Outline HadGEM-GC3 Rose Suite] | DRAFT |
 | **10:50** | **Morning Tea**  |
-| 11:10 | Duncan Ackerley | [attachment:ACKERLEY_ARCCSS.pdf The ARCCSS: Overview and modelling activities] | DRAFT |
+| 11:10 | Duncan Ackerley | [attachment:ACKERLEY_ARCCSS_final.pdf The ARCCSS: Overview and modelling activities] | FINAL |
 | 11:30 | Joao Teixeira     | [Global Model Science Configurations -- GA and GC documentation in the GMED portal](https://code.metoffice.gov.uk/trac/gmed) | LINK |
 | **12:30** | **Lunch break**  |
-| 13:30 | Debbie Hudson | [attachment:Hudson_ACCESS_Training_Workshop.pptx  Bureau ACCESS-S Seasonal Forecasting] | DRAFT |
+| 13:30 | Debbie Hudson | [attachment:Hudson_ACCESS_Training_Workshop.pptx  Bureau ACCESS-S Seasonal Forecasting] | FINAL |
 | 13:50 | Joao Teixeira     | [attachment:IntroIris.pptx#AccessUserTrainingMar2016Outline Using Iris for UM data visualisation] | DRAFT |
 | **14:50** | **Afternoon Tea** |
 | 15:10 | Joao Teixeira     | [Practical exercise with Iris data visualisation](https://github.com/SciTools/courses/blob/master/course_content/notebooks/iris_intro.ipynb#Pythondatavisualization) | LINK |
