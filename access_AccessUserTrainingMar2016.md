@@ -36,6 +36,8 @@ Attendance will be limited to 120 participants on site for the presentations, wi
  * [Program](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Program#) -- Draft course program, subject to change
  * [Course outline](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#)
 
+ * Photos -- [Main](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotosMain#) | [All](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016AllPhotosAll#) -- Nothing there yet 
+
 == Video-conferencing 
 
 Video-conferencing details were supplied in the Registration Confirmation and Instructions to Participants email (see below). Here's a direct link to the V-C info.
