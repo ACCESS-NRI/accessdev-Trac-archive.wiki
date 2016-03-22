@@ -70,7 +70,7 @@ Links here currently just point to sections in the course [OUTLINE](https://gith
 | 14:10 | Robin Bowen | [attachment:Bowen_ACUT_Mar2016_RDS_Introduction.pptx RDS data repositories at NCI -- Bureau provided datasets] | DRAFT |
 | **14:50** | **Afternoon Tea** |
 | 15:10 | Lawrie Rikus      | [attachment:ljr_sat.pptx Synthetic satellite imagery from ACCESS NWP model forecasts] | DRAFT  |
-| 15:25 | Lawrie Rikus      | [attachment:SMOCS.pptx Useful utilities -- SMOCS and STASH utilities] | DRAFT |
+| 15:25 | Lawrie Rikus      | [attachment:SMOCS.pptx Useful utilities -- SMOCS and STASH utilities] | FINAL |
 | 15:35 | Tan Le | [attachment:Le_ACUT_Mar2016_NWP_data+tools.pptx ACCESS NWP datasets in RDS and tools for file format conversion] | DRAFT |
 |  **16:30** | **Finish**    |
 
