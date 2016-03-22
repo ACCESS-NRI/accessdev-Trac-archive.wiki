@@ -4,13 +4,14 @@
 
 == MOSRS 1000th User Presentation
 
-Saima Aijaz, new ACCESS member in Bureau R&D Branch
+Presentation of a symbolof the growing UM Partnership to 1000th MOSRS registered user, 
+Saima Aijaz, new ACCESS member in Bureau R&D Branch.
 
-Registered with MOSRS Friday 18th March 2016  
+Registered with MOSRS Friday 18th March 2016.  
 
 ![IMG_3868.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3868.jpg,90%)
 
 ## Links
 
  * [ACCESS wiki home page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
- * [March 2016 ACCESS User Training Course home page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016#)
+ * [March 2016 ACCESS User Training Course home page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserTrainingMar2016#)
