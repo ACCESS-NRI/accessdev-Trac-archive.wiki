@@ -2,7 +2,7 @@
 
 [[PageOutline]]
 
-== Joao Photos
+== Joao Teixeira Photos
 
 === Joao teaching
 
