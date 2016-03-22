@@ -2,30 +2,31 @@
 
 [[PageOutline]]
 
-== All Photos
+== Joao Photos
 
+=== Joao teaching
 
-![IMG_3969_ACUT_Group_Photo.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016MainPhotosMain/IMG_3969_ACUT_Group_Photo.jpg,90%)
-
-![IMG_3791.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3791.jpg,90%)
-![IMG_3798.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3798.jpg,90%)
-![IMG_3801.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3801.jpg,90%)
-![IMG_3819.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3819.jpg,90%)
-![IMG_3825.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3825.jpg,90%)
-![IMG_3866.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3866.jpg,90%)
-![IMG_3868.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3868.jpg,90%)
-![IMG_3891.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3891.jpg,90%)
-![IMG_3899.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3899.jpg,90%)
-![IMG_3901.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3901.jpg,90%)
-![IMG_3912.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3912.jpg,90%)
-![IMG_3917.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3917.jpg,90%)
-![IMG_3922.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3922.jpg,90%)
-![IMG_3927.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3927.jpg,90%)
-![IMG_3933.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3933.jpg,90%)
-![IMG_3935.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3935.jpg,90%)
 ![IMG_3963.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3963.jpg,90%)
+
+=== Hands up who thinks Joao's a good teacher
+
+![IMG_3935.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3935.jpg,90%)
+
+Joao the tutor -- standing
+
+![IMG_3927.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3927.jpg,90%)
+
+Joao the tutor -- getting down to students' level
+
 ![IMG_3933.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3933.jpg,90%)
 
+=== Joao teaching with Wenming and Mike
+
+![IMG_3917.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3917.jpg,90%)
+
+Joao teaching
+
+![IMG_3922.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3922.jpg,90%)
 
 ## Links
 
