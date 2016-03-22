@@ -12,11 +12,11 @@
 
 ![IMG_3935.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3935.jpg,90%)
 
-Joao the tutor -- standing
+=== Joao the tutor -- standing
 
 ![IMG_3927.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3927.jpg,90%)
 
-Joao the tutor -- getting down to students' level
+=== Joao the tutor -- getting down to students' level
 
 ![IMG_3933.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3933.jpg,90%)
 
@@ -24,7 +24,7 @@ Joao the tutor -- getting down to students' level
 
 ![IMG_3917.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3917.jpg,90%)
 
-Joao teaching
+=== Joao teaching
 
 ![IMG_3922.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3922.jpg,90%)
 
