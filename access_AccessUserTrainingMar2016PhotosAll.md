@@ -24,7 +24,7 @@
 ![IMG_3933.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3933.jpg,90%)
 ![IMG_3935.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3935.jpg,90%)
 ![IMG_3963.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3963.jpg,90%)
-![IMG_3933.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3933.jpg,90%)
+![IMG_3978_Organising_Committee.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3978_Organising_Committee.jpg,90%)
 
 
 ## Links
