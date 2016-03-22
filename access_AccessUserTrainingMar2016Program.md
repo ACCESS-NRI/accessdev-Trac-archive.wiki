@@ -64,7 +64,7 @@ Links here currently just point to sections in the course [OUTLINE](https://gith
 | **10:50** | **Morning Tea**  |
 | 11:10 | Joao Teixeira     | [attachment:NestingSuite.pptx#UMRoseNestedSuite Practical exercise with Rose nesting suite] | FINAL |
 | **12:30** | **Lunch break** |
-| 13:30 | Peter Steinle     | [attachment:Steinle_ConvScaleWorkshop_ACCESStraining.pptx Report on Singapore Convective Scale Modelling Workshop] | DRAFT |
+| 13:30 | Peter Steinle     | [attachment:Steinle_ConvScaleWorkshop_ACCESStraining.pptx Report on Singapore Convective Scale Modelling Workshop] | FINAL |
 |       |                   | [Web Page for Singapore Convective Scale Modelling Workshop](http://collab.metoffice.gov.uk/twiki/bin/view/Support/ConvectiveScaleWorkshop2016) | Workshop Web site |
 | 13:50 | Jeff Kepert       | [attachment:ECL_access_user_training_workshop.pptx High-resolution ensemble prediction of an East Coast Low] | FINAL |
 | 14:10 | Robin Bowen | [attachment:Bowen_ACUT_Mar2016_RDS_Introduction.pptx RDS data repositories at NCI -- Bureau provided datasets] | FINAL |
