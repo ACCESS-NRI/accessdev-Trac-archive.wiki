@@ -82,7 +82,7 @@ Links here currently just point to sections in the course [OUTLINE](https://gith
 | **10:50** | **Morning Tea**  |
 | 11:10 | Joao Teixeira     | [attachment:Rose.pptx#RosesuitedesignforanygivensimplepieceofcodePureRoseCylcnoUM Practical exercise with simple Rose suite design]  | DRAFT |
 | **12:30** | **Lunch break** |
-| 13:30 | Scott Wales      | Code development working practices, rose stem, local testing, suite portability  |
+| 13:30 | Scott Wales      | [Code development working practices, rose stem, local testing, suite portability ](https://docs.google.com/presentation/d/17UVsW-Q5-AYaFH8oLaXbKSYyvxMpxKvekgcTbfeIQTc/edit?usp=sharing) | DRAFT |
 | **14:50** | **Afternoon Tea** |
 | 15:10 | Scott Wales | Tour through various useful sites |
 | **16:00** | **Finish**    |
@@ -104,8 +104,7 @@ Things to mention
 ## Links
 
  * [ACCESS wiki home page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
- * [ACCESS User Training Mar 2016 main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016#)
-# Attachments
+ * [ACCESS User Training Mar 2016 main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016#)# Attachments
 
 - [01-IntroRose.pptx](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016Program/01-IntroRose.pptx)
 - [ACKERLEY_ARCCSS.pdf](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016Program/ACKERLEY_ARCCSS.pdf)
