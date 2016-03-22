@@ -17,4 +17,16 @@ https://access-svn.nci.org.au/svn/utils/trunk/VerPy
 
 * Pre-requisite Python modules,
   1. docutils
-  2. ???? any others ????
+
+## Testing VerPy on Raijin
+
+### Initial set-up
+
+* VerPy makes calls to some VER scripts. But it looks like the version of VerPy Chris received is missing a script, "VerScr_GeneralPlotting". This was received from Rob Darvell and placed under VER 'build/bin' subdirectory.
+
+  . Q. Does VerPy use IDL for plotting?
+
+* Need to set the environment variable, GEN_BUILD_DIR which should point to the VER 'build/bin' subdirectory. E.g.
+```
+export GEN_BUILD_DIR=/g/data/dp9/jtl548/source/ver/r84_ver17.2_nci_mirror/build/bin
+```
