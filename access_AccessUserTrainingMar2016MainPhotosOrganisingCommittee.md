@@ -9,7 +9,7 @@ Wenming Lu (BoM), Yi Xiao (BoM), Martin Dix (CSIRO), Holger Wolff (ARCCSS), Val 
 Michael Naughton (BoM), Joao Teixeira (UK Met Office), Robin Bowen (BoM), 
 Scott Wales (ARCCSS)
 
-Missing: Oscar Alves (BoM), Ben Evans (NCI) 
+Absent: Oscar Alves (BoM), Ben Evans (NCI) 
 
 ![IMG_3978_Organising_Committee.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3978_Organising_Committee.jpg,90%),90%)]]
 
