@@ -4,7 +4,7 @@
 
 == MOSRS 1000th User Presentation
 
-Presentation of a symbolof the growing UM Partnership to 1000th MOSRS registered user, 
+Presentation of a symbol of the growing UM Partnership to 1000th MOSRS registered user, 
 Saima Aijaz, new ACCESS member in Bureau R&D Branch.
 
 Registered with MOSRS Friday 18th March 2016.  
