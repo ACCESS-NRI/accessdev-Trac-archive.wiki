@@ -31,12 +31,14 @@ Those participants planning to do the practical exercises on-site will need to b
 
 Attendance will be limited to 120 participants on site for the presentations, with table space in the Conference Rooms for 65 for the practical sessions.  Since Head Office Bureau staff have access to their office machines, preference will be given for 60 places for non-Bureau participants for the practical sessions.
 
-## Course program and links to materials
+== Course program and links to materials
  
  * [Program](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Program#) -- Draft course program, subject to change
  * [Course outline](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#)
 
- * Photos -- [Group](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotosMain#) | [Joao](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotosJoao#) | [1000th MOSRS User](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotos1000#) | [All](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016PhotosAll#)
+== Photos
+ 
+ * [Group Photo](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotosMain#) | [Joao](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotosJoao#) |  [Val & Sharon](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotosValSharon#) | [1000th MOSRS User](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotos1000#) | [All](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016PhotosAll#)
 
 == Video-conferencing 
 
