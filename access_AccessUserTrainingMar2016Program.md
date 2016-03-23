@@ -78,7 +78,7 @@ Links here currently just point to sections in the course [OUTLINE](https://gith
 
 |  *9:00* | | *Prac and tutorial time* |
 | --- | --- | --- |
-| 09:30 | Joao Teixeira     | [attachment:Rose.pptx#RosesuitedesignforanygivensimplepieceofcodePureRoseCylcnoUM Rose suite design for any application] | DRAFT  |
+| 09:30 | Joao Teixeira     | [attachment:Rose.2.pptx#RosesuitedesignforanygivensimplepieceofcodePureRoseCylcnoUM Rose suite design for any application] | DRAFT  |
 | **10:50** | **Morning Tea**  |
 | 11:10 | Joao Teixeira     | [attachment:Rose.pptx#RosesuitedesignforanygivensimplepieceofcodePureRoseCylcnoUM Practical exercise with simple Rose suite design]  | DRAFT |
 | **12:30** | **Lunch break** |
