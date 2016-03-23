@@ -71,4 +71,6 @@ This is the main landing page for all general users and developers of the Austra
  * [Rose documentation on github](http://metomi.github.io/rose/doc/rose.html)
  * [Cylc documentation on github](http://cylc.github.io/cylc)
  * [FCM documentation on collab_wiki](http://www.metoffice.gov.uk/research/collaboration/fcm)
+  * [FCM documentation on github ](http://metomi.github.io/fcm/doc/)
+ * [SVN Book online ](http://svnbook.red-bean.com/)
  * [umdocs on accessdev](https://accessdev.nci.org.au/umdocs/)
