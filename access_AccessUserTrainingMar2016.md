@@ -38,7 +38,7 @@ Attendance will be limited to 120 participants on site for the presentations, wi
 
 == Photos
  
-[Group Photo](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotosMain#) | [Joao](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotosJoao#) |  [Val & Sharon](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotosValSharon#) | [1000th MOSRS User](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotos1000#) | [Organising Committee](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotosOrganisingCommittee#) |[All](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016PhotosAll#)
+[Group Photo](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotosMain#) | [Joao](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotosJoao#) |  [Val & Sharon](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotosValSharon#) | [1000th MOSRS User](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotos1000#) | [Organising Committee](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotosOrganisingCommittee#) | [All](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016PhotosAll#)
 
 == Video-conferencing 
 
