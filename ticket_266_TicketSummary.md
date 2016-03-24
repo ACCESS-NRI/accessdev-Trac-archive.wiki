@@ -10,6 +10,12 @@ Unfortunately the Bureau's gitlab repository is not accessible from outside of B
 
 https://access-svn.nci.org.au/svn/utils/trunk/VerPy
 
+**N.B.** VerPy version 0.8 seems to have problems and I received a copy of version 1.1 from Adam Clayton.
+
+**ToDo**
+   a. this needs to be in repos - until MOSRS VerPy repos becomes available
+   b. need testing
+
 ## Installing VerPy on Raijin
 
 * Location of installation,
