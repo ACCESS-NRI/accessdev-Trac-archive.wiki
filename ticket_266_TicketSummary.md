@@ -8,21 +8,19 @@ git@gitlab.bom.gov.au:cbridge/VerPy.git
 
 Unfortunately the Bureau's gitlab repository is not accessible from outside of Bureau's firewall. As the bulk of R&D work is done at NCI the VerPy source was imported into the following location in the access-svn utils repository,
 
-https://access-svn.nci.org.au/svn/utils/trunk/VerPy
+~~https://access-svn.nci.org.au/svn/utils/trunk/VerPy~~
 
-**N.B.** VerPy version 0.8 seems to have problems and I received a copy of version 1.1 from Adam Clayton.
+**N.B.** VerPy version 0.8 seems to have problems and I received a copy of version 1.1 from Adam Clayton. This was imported into the following location of access-svn utils repository,
 
-**ToDo**
-   a. this needs to be in repos - until MOSRS VerPy repos becomes available
-   b. need testing
+https://access-svn.nci.org.au/trac/utils/browser/trunk/verpy/verpy1.1 
 
 ## Installing VerPy on Raijin
 
+* Pre-requisite Python modules needed on Raijin,
+  1. docutils
+
 * Location of installation,
   1. ~access/????/????
-
-* Pre-requisite Python modules,
-  1. docutils
 
 ## Testing VerPy on Raijin
 
@@ -31,10 +29,10 @@ https://access-svn.nci.org.au/svn/utils/trunk/VerPy
 * To use the VerPy module set PYTHONPATH to point to the VerPy installation. E.g.
 
 ```
-export PYTHONPATH=/g/data/dp9/jtl548/source/verpy/VerPy:$PYTHONPATH
+export PYTHONPATH=/g/data/dp9/jtl548/source/verpy/verpy1.1:$PYTHONPATH
 ```
 
-* VerPy makes calls to some VER scripts. But it looks like the version of VerPy Chris received is missing a script, "VerScr_GeneralPlotting". This was received from Rob Darvell and placed under VER 'build/bin' subdirectory.
+* VerPy makes calls to a VER script, "VerScr_GeneralPlotting". But it looks like VER17.2 on the shared repository is missing this script. Rob Darvell sent me a copy and I placed under VER 'build/bin' subdirectory.
 
   . Q. Does VerPy use IDL for plotting?
 
