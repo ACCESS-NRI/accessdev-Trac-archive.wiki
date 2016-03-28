@@ -24,7 +24,7 @@ https://access-svn.nci.org.au/trac/utils/browser/trunk/verpy/verpy1.1
 
 ## Testing VerPy on Raijin
 
-### Initial set-up
+### Environment needed by VerPy
 
 * To use the VerPy module set PYTHONPATH to point to the VerPy installation. E.g.
 
