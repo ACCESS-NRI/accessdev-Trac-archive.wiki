@@ -39,7 +39,7 @@ After the initial group registration, individual registrations for ACCESS users 
 
 ## Support
 
-Please contact access_help@nci.org.au if you have any problems.
+Please contact access_help at nci.org.au if you have any problems.
 
 ## Links
 
