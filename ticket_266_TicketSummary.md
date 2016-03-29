@@ -44,7 +44,7 @@ export GEN_BUILD_DIR=/g/data/dp9/jtl548/source/ver/r84_ver17.2_nci_mirror/build/
 
 ### Plotting data in ARDFiles using VerPy
 
-In order to test whether the ARDFiles produced by VER are correct or not I am using VerPy to read data from ARDFiles and plot the data. The generated ARDFiles are from the deterministic cycles of the Rose suite, "u-ac315" and are under,
+In order to test whether the ARDFiles produced by VER are correct or not I am using VerPy to read data from ARDFiles and plot the data. The generated ARDFiles are from the deterministic cycles of the Rose suite, "u-ac651" and are under,
 
 raijin6:/g/data1/dp9/jtl548/cylc-run/u-ac651/share/data/ver/ARD_GM
 
@@ -62,8 +62,8 @@ opts = {
       'fcrs'    : [1200],
       'system'  : 'ABV',
       'type'    : 'continuous',
-      'source'  : '/g/data/dp9/jtl548/cylc-run/u-ac315/share/data/ver/ARD_GM',
-      'expids'  : ['u-ac315-GM'],
+      'source'  : '/g/data/dp9/jtl548/cylc-run/u-ac651/share/data/ver/ARD_GM',
+      'expids'  : ['u-ac651-GM'],
       'names'   : ['ARD_GM'],
       'area'    : [101,102,103],
       'grid'    : 2,
