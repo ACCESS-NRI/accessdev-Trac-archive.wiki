@@ -39,7 +39,22 @@ After the initial group registration, individual registrations for ACCESS users 
 
 ## Support
 
-Please contact access_help at nci.org.au if you have any problems.
+Please contact access_help at nf.nci.org.au if you have any problems.
+
+Admin note: From the login page: 
+```
+To register for an account, Met Office staff should contact Scientific_Partnerships@metoffice.gov.uk. 
+Other users should contact their local institutional sponsor. If in doubt, please contact 
+Scientific_Partnerships@metoffice.gov.uk for advice stating your affiliate institution 
+and your reason for wanting access.
+
+If your password is due to expire in the next 14 days, you will be prompted to change it. 
+If you cache your password using GNOME keyring, please remember to update this cache 
+when you change your password.
+
+If you are having problems logging on, please contact servicedesk@metoffice.gov.uk
+To reset your password click here.
+```
 
 ## Links
 
