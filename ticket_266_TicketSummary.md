@@ -10,9 +10,9 @@ Unfortunately the Bureau's gitlab repository is not accessible from outside of B
 
 ~~https://access-svn.nci.org.au/svn/utils/trunk/VerPy~~
 
-**N.B.** VerPy version 0.8 seems to have problems and I received a copy of version 1.1 from Adam Clayton. This was imported into the following location of access-svn utils repository,
+**Update.** VerPy version 0.8 seems to have problems and I received a copy of version 1.1 from Adam Clayton. This was imported into the following location of access-svn utils repository,
 
-https://access-svn.nci.org.au/trac/utils/browser/trunk/verpy/verpy1.1 
+https://access-svn.nci.org.au/trac/utils/browser/trunk/verpy/verpy1.1
 
 ## Installing VerPy on Raijin
 
@@ -32,7 +32,7 @@ https://access-svn.nci.org.au/trac/utils/browser/trunk/verpy/verpy1.1
 export PYTHONPATH=/g/data/dp9/jtl548/source/verpy/verpy1.1:$PYTHONPATH
 ```
 
-* VerPy makes calls to a VER script, "VerScr_GeneralPlotting". But it looks like VER17.2 on the shared repository is missing this script. Rob Darvell sent me a copy and I placed under VER 'build/bin' subdirectory.
+* VerPy makes a call to the VER script, "VerScr_GeneralPlotting". But it looks like in VER17.2 on the shared repository this script is missing. Rob Darvell sent me a copy and I placed under VER 'build/bin' subdirectory.
 
   . Q. Does VerPy use IDL for plotting?
 
@@ -46,7 +46,7 @@ export GEN_BUILD_DIR=/g/data/dp9/jtl548/source/ver/r84_ver17.2_nci_mirror/build/
 
 In order to test whether the ARDFiles produced by VER are correct or not I am using VerPy to read data from ARDFiles and plot the data. The generated ARDFiles are from the deterministic cycles of the Rose suite, "u-ac315" and are under,
 
-raijin6:/g/data1/dp9/jtl548/cylc-run/u-ac315/share/data/ver/ARD_GM
+raijin6:/g/data1/dp9/jtl548/cylc-run/u-ac651/share/data/ver/ARD_GM
 
 
 Following is the commands I used to plot errors vs. forecast lead times,
