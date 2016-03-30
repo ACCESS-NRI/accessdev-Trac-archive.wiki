@@ -78,13 +78,13 @@ Links here currently just point to sections in the course [OUTLINE](https://gith
 
 |  *9:00* | | *Prac and tutorial time* |
 | --- | --- | --- |
-| 09:30 | Joao Teixeira     | [attachment:Rose.2.pptx#RosesuitedesignforanygivensimplepieceofcodePureRoseCylcnoUM Rose suite design for any application] | DRAFT  |
+| 09:30 | Joao Teixeira     | [attachment:Rose.2.pptx#RosesuitedesignforanygivensimplepieceofcodePureRoseCylcnoUM Rose suite design for any application] | FINAL  |
 | **10:50** | **Morning Tea**  |
-| 11:10 | Joao Teixeira     | [attachment:Rose.pptx#RosesuitedesignforanygivensimplepieceofcodePureRoseCylcnoUM Practical exercise with simple Rose suite design]  | DRAFT |
+| 11:10 | Joao Teixeira     | [attachment:Rose.pptx#RosesuitedesignforanygivensimplepieceofcodePureRoseCylcnoUM Practical exercise with simple Rose suite design]  | FINAL |
 | **12:30** | **Lunch break** |
-| 13:30 | Scott Wales      | [Code development working practices, rose stem, local testing, suite portability ](https://docs.google.com/presentation/d/17UVsW-Q5-AYaFH8oLaXbKSYyvxMpxKvekgcTbfeIQTc/edit?usp=sharing) | DRAFT |
+| 13:30 | Scott Wales      | [Code development working practices, rose stem, local testing, suite portability ](https://docs.google.com/presentation/d/17UVsW-Q5-AYaFH8oLaXbKSYyvxMpxKvekgcTbfeIQTc/edit?usp=sharing) | FINAL |
 | **14:50** | **Afternoon Tea** |
-| 15:10 | Scott Wales | Tour through various useful sites |
+| 15:10 | All | Post-course tour to St. Brew (aka. Summit), Imperial Hotel, and [MCG](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotosFooty#) |
 | **16:00** | **Finish**    |
 
 Other possibilities for Thursday
