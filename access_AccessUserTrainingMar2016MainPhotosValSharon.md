@@ -4,6 +4,8 @@
 
 == Val Jemmeson and Sharon Hendon keep us fed and looked after
 
+Photos: Grace Hsu
+
 === All smiles in the kitchen, Monday lunch all set to go
 
 ![IMG_3801.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3801.jpg,90%)
