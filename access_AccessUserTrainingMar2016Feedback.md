@@ -69,6 +69,11 @@ Louise Wilson
 
 CSIRO Marine and Atmospheric Research
 
+== Ratings summary
+
+ * Mean 4.3
+ * 1 x 3, 2 x 5
+
 == Links
 
  * [ACCESS wiki home page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
