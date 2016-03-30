@@ -9,7 +9,7 @@ Post-course outing to Round 1 Aussie Rules footy game MCG Round 1 Richmond v Car
 http://www.afl.com.au/match-centre/2016/1/rich-v-carl
 
 
-![Joao_Mike_MCG_Richmond_Carlton_24Mar2016.jpg,60%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/Joao_Mike_MCG_Richmond_Carlton_24Mar2016.jpg,60%)
+![Joao_Mike_MCG_Richmond_Carlton_24Mar2016.jpg,45%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/Joao_Mike_MCG_Richmond_Carlton_24Mar2016.jpg,45%)
 
 ## Links
 
