@@ -14,7 +14,6 @@ Photo: Graham Hawke
 
 
 ![IMG_0870_Kamal_PSM.JPG,30%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_0870_Kamal_PSM.JPG,30%)
-
 ![IMG_0877_Kamal_PSM_2.JPG,30%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_0877_Kamal_PSM_2.JPG,30%)
 
 
