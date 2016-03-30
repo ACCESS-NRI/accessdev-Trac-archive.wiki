@@ -4,6 +4,8 @@
 
 == Joao Teixeira Photos
 
+Photos: Grace Hsu
+
 === Joao teaching
 
 ![IMG_3963.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3963.jpg,90%)
