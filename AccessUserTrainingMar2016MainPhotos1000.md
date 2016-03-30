@@ -7,7 +7,9 @@
 Presentation of a symbol of the growing UM Partnership to 1000th MOSRS registered user, 
 Saima Aijaz, new ACCESS member in Bureau R&D Branch.
 
-Registered with MOSRS Friday 18th March 2016.  
+Registered with MOSRS Friday 18th March 2016.
+
+Photo: Grace Hsu
 
 ![IMG_3868.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3868.jpg,90%)
 
