@@ -71,13 +71,11 @@ CSIRO Marine and Atmospheric Research
 
 === Response 4
 
-1. Please give a rating from 1-5 for the value of the course, i.e. from lowest to highest.
- *              5
-
-2. Please indicate your level of prior experience with the ACCESS model and with Rose & Cylc.
+1. Rating: 5
+2. Prior experience 
  *                 I don't have any exposure to ACCESS model at all. So I gained a limited understanding of ACCESS and UM.
  *                 I work with SMS on BNOC operational scheduler. Now I have got a useful, hands-on introduction to Rose & Cylc, through the workshop.
-3.  Please provide whatever review comments you would like on the course.  Comments are welcome on what was done well, what could be improved, what we did too much of, and what we missed out on.
+3.  Comments
  *                 I find the workshop very useful , well organised and well executed.
 
 == Ratings summary
