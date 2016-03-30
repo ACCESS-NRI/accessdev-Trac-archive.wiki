@@ -10,7 +10,7 @@ Award dinner at Old Parliament House, Canberra
 
 Tuesday 22 March 2016
 
-Photo: Graham Hawke
+Photos: Graham Hawke
 
 
 ![IMG_0870_Kamal_PSM.JPG,30%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_0870_Kamal_PSM.JPG,30%)
