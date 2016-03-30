@@ -80,13 +80,10 @@ CSIRO Marine and Atmospheric Research
 3.  Please provide whatever review comments you would like on the course.  Comments are welcome on what was done well, what could be improved, what we did too much of, and what we missed out on.
  *                 I find the workshop very useful , well organised and well executed.
 
-=== Response 3
-
-
 == Ratings summary
 
- * Mean 4.3
- * 1 x 3, 2 x 5
+ * Mean 4.5
+ * 1 x 3, 3 x 5
 
 == Links
 
