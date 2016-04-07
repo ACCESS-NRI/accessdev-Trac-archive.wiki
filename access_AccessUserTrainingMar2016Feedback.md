@@ -186,10 +186,24 @@ Thank you for organising the course, please find my feedback below.
 2. Prior experience: none
 3.  This workshop was very informative and practical. It helped me gain all the necessary information for the model and rose and cylc, which is very useful for my future work.
 
+=== Response 16 -- 8 April
+
+1. Rating: 4
+2. Prior experience
+ * I have run Access-C suite before but never played around with the source code.
+ * With rose and cylc I have zero background, except enough to run access-C suite.
+ 
+3. Comments
+ * I read an idea for a follow up workshop: I think that would be a great idea.
+ * Good mix of explaining how to do things and hands on time to do things.
+ * A good context was given at the start of the workshop about how ACCESS got to where it is now (much apprieciated by me and other early career student/researchers).
+ * An overview or similar contextualization of where BOM would find most value with linking to other research organizations would engage/motivate and inspire people to learn how to use ACCESS, Rose and Cylc. 
+ * ... Food was excellent.
+
 == Ratings summary
 
- * Mean 4.2
- * 1x2, 2x3, 1x3.9, 3x4, 3x4.5, 5x5
+ * Mean 4.15
+ * 1x2, 2x3, 1x3.9, 4x4, 3x4.5, 5x5
 
 == Links
 
