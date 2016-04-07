@@ -192,13 +192,31 @@ Thank you for organising the course, please find my feedback below.
 2. Prior experience
  * I have run Access-C suite before but never played around with the source code.
  * With rose and cylc I have zero background, except enough to run access-C suite.
- 
 3. Comments
  * I read an idea for a follow up workshop: I think that would be a great idea.
  * Good mix of explaining how to do things and hands on time to do things.
  * A good context was given at the start of the workshop about how ACCESS got to where it is now (much apprieciated by me and other early career student/researchers).
  * An overview or similar contextualization of where BOM would find most value with linking to other research organizations would engage/motivate and inspire people to learn how to use ACCESS, Rose and Cylc. 
  * ... Food was excellent.
+
+=== Response 17 -- 8 April
+
+1. Rating: 5
+2. Prior experience
+ *  I have had extensive experience with ACCESS/UMUI and limited experience with Rose and Cylc.
+3. Comments
+ * The course was very useful, much more so than the one-day training in Rose and Cylc that I had previously attended.  The reason for this is that it takes time to get across the big picture and detail, and every lecture and tutorial added something important.  I found that the time spent stepping through multiple example suites, and ultimately creating one almost from scratch, was very valuable -- much better value than a shorter course.  
+ * Spending an afternoon on Iris visualisation was good: I already knew of the tool but now I’ll probably use it.
+ * Many thanks to Joao for taking on such a huge teaching load and to all the presenters, tutors and organisers.
+ * Perhaps one tip for a future course would be that a cheat sheet be permanently on display during the tutorial sessions including everything that needs to be typed, or at least the first several commands to set things up.
+
+Happy for my comments to be attributed on the wiki.
+
+All the best,
+
+Peter Dobrohotoff
+
+CSIRO Marine and Atmospheric Research
 
 == Ratings summary
 
