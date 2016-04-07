@@ -3,7 +3,7 @@
 
 This page contains the program for the training course.  Further information is available from the main course page, at the link below.
 
-**DRAFT -- The main details below are final, but program details are still subject to change.**  
+**STATUS -- The main details below are all final, except for addition of video recordings.  When they are ready, the plan is for them to be linked in the program table below.  Participants will be notified when this is done.**  
 
 **Presenters:** Joao Teixeira, UK Met Office, External Collaboration Team; plus staff from the ACCESS partner organisations.
 
