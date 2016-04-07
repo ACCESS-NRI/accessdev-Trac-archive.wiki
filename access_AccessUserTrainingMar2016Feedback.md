@@ -171,7 +171,6 @@ CSIRO Marine and Atmospheric Research
 
 === Response 14 -- 8 April
 
-
 Thank you for organising the course, please find my feedback below.
 
 1. Rating: 4
@@ -181,10 +180,16 @@ Thank you for organising the course, please find my feedback below.
  * The practical exercises were well done and provided a good way to learn the GUI and basic aspects of the model. However the first day’s practical was a bit frustrating due to it not working properly. 
  * Joao was very helpful and the presentations and course materials were clear and easy to follow.
 
+=== Response 15 -- 8 April
+
+1. Rating: 5
+2. Prior experience: none
+3.  This workshop was very informative and practical. It helped me gain all the necessary information for the model and rose and cylc, which is very useful for my future work.
+
 == Ratings summary
 
- * Mean 4.1
- * 1x2, 2x3, 1x3.9, 3x4, 3x4.5, 4x5
+ * Mean 4.2
+ * 1x2, 2x3, 1x3.9, 3x4, 3x4.5, 5x5
 
 == Links
 
