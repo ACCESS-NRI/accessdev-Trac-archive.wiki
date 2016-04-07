@@ -37,7 +37,7 @@ for the Organising Committee
 
 == Responses
 
-=== Response 1
+=== Response 1 -- 1 April
 
 1. Course rating 3 - neutral - I learned things but felt there was room for improvement.
 2. Prior experience close to nil - I am familiar with ACCESS output through CMIP but have never looked at the modelling input side before.
@@ -49,13 +49,13 @@ for the Organising Committee
 
 Thanks for organising this course!
 
-=== Response 2
+=== Response 2 -- 1 April
 
 1. Rating: 5. The course was extremely informative and helpful.
 2. Minimal experience, had read some of the rose and cylc documentation.
 3. The ability to attend remotely was very useful. Personally, I think having the presentations available online (in real time) for the attendees was exceptionally helpful. Attendees were able to download and view their own copy of the presentations allowing them  to review previous slides if having trouble with the practical exercises.
 
-=== Response 3
+=== Response 3 -- 1 April
 
 Thanks for a fantastic workshop.
 
@@ -69,7 +69,7 @@ Louise Wilson
 
 CSIRO Marine and Atmospheric Research
 
-=== Response 4
+=== Response 4 -- 1 April
 
 1. Rating: 5
 2. Prior experience 
@@ -78,7 +78,7 @@ CSIRO Marine and Atmospheric Research
 3.  Comments
  *                 I find the workshop very useful , well organised and well executed.
 
-=== Response 5
+=== Response 5 -- 4 April
 
 1. Rating: 4 
 2. No prior experience
@@ -88,23 +88,103 @@ CSIRO Marine and Atmospheric Research
  * Access is an incredibly complex model, an amalgamation of several modules and would be impossible to cover the physics of each in one week's time.  Perhaps a summary slide (which probably was presented, so when I review the slides, I may find it) would be useful.
  * Tutorials with examples of changing certain parameters in previously set-up model spec files were excellent in getting familiar with the cylc interface. Similarly, including the import of input data for example from climatology would also be useful.
 
-=== Response 6
+=== Response 6 -- 4 April
 
 1. Rating: 4.5*
 2. None, totally new.
 3. More specific practical examples (instead of playing with the suite settings). A little more details on the various output that we can obtain would have been great. Also some indications as to what command to use in the bash shell would have been handy (even in the form of a cheat sheet). Otherwise the course was well organised and most of the lectures were interesting and helpful.
 
-=== Response 7
+=== Response 7 -- 4 April
 
 1. Rating: 4 
 2. No prior experience
 3.  Comments
  * Thank you so much for organising such a useful training course & helping me to get an account for code wiki pages. 
  * For me who is a very beginner of the ACCESS-S system, it was a great opportunity to learn the overview of the model structure, what are rose & cylc, and where to get necessary information (i.e. various wiki pages).  It'll definitely help me to work better in my team, understanding my colleagues' lingos!
+
+=== Response 8 -- 8 April
+
+1. Rating: The course was useful to me overall - 3/5.
+ * I walked away with an understanding of how to run and (to a lesser extent) schedule the model.
+2. The pitch of the guided exercises was a challenge. The participants ranged from absolute beginners (me) to quite advanced users. 
+3. Comments
+ * The pitch was centred on semi-advanced users which bore the risk of losing the beginners. 
+ * A second mechanism that led to me disconnecting from most exercises some ways in was the discovery of necessary pre-requisite settings and accounts. This could be solved by succinct and adequately emphasised individual user setup testing instructions - a simple tick list of tests that ensures that the user will not encounter setting-related show stoppers during the course.
+ * Thanks for putting in the big effort, and thanks to Val for the good food and background work in the foyer.
+
+=== Response 9 -- 8 April
+
+
+1. Rating: 3.9/5
+2. No prior experience
+3.  Comments
+ * Lectures were of high quality
+ * Exercises could be made to run smoother. It would have been better to have scripts or partial scripts available, or at least allowing the commands in the powerpoint presentation to be selectable to avoid typing while listening (the commands are currently an image format).
+ * Key commands summary would have been handy
+ * Perhaps it would be better to do the UMPracticals after the lectures & exercises from Thursday
+ 
+=== Response 10 -- 8 April
+
+
+1. Rating: 5 
+2. No previous exposure to ACCESS or Rose-Cylc.
+3.  Comments
+ a. The first morning setup and access to Rose and Cylc was too brief;
+ b. The complexity of the applications caused loss of continuity during the presentations.
+ c. Maybe the Organisors consider a "Beginners" course.
+ d. A follow-up workshop be organised six to twelve months time.
+
+=== Response 11 -- 8 April
+
+
+1. Rating 
+ * 2 for me right now in my current role.  As the later versions of UM come closer to a production environment at BoM (APS 3 or 4?), I may need to take a similar course at that time. 
+2. Prior experience
+ * I am somewhat familiar with the structure of the older versions of the UM software (8.2 and 8.4), having built and run a number of models. I have little to no familiarity with model construction and parameterization.
+ * The course was the first time I saw Rose and Cylc.
+3.  Comments
+ * I only attended a few sessions, the first and second morning sessions, and the talk on ACCESS-S. It is good to know what may be coming down the pipeline. It was also good to meet some of the people from CAWCR, CSIRO and universities. 
+ * It would be interesting to know more about the relationship between ACCCESS-S and UM. For example, what UM versions have been tested, etc. 
+ * Also, I did not try the exercises on my laptop. From what I saw during exercises, the programming environment for the exercises lacked some controls, and the instructions for setup were not very clearly conveyed or quickly followed up. This resulted in some people having difficulties in following along. Of course, all this is second hand, since I did not try the exercises myself.
+
+=== Response 12 -- 8 April
+
+
+1. Rating: 4.5
+ * This was a very useful and well organised training – particularly the magnificent contribution from Joao. I have now started to used Rose&Cylc for forecasting only experiments directly benefited from the workshop. Well done and thanks!
+2. Prior experience
+ * Have been using ACCESS with UMUI for AMIP and transposeAMIP but not Rose&Cylc
+3.  Comments
+ * Next time some in-depth training on some specific details will be valuable such as: 
+   i) ancillary files preparation/creation/modification 
+   i) tricks/ticks for porting/running jobs listed on shared repository on local machine here; 
+   i) diagnoses/verification/evaluation packages MO use such as VER/AutoAssess/Trui etc so our APS evaluation/verification can be easily shared with MO.
+ * Thanks and congratulations for the coordination.
+
+=== Response 13 -- 8 April
+
+
+1. Rating: 4-5  Joao's presentation in particular were fantastic
+2. Prior experience
+ * Vicarious – had looked over people's shoulders for ages, and discussed aspects at length. This was great for filling in the gaps
+3. Comments
+
+=== Response 14 -- 8 April
+
+
+Thank you for organising the course, please find my feedback below.
+
+1. Rating: 4
+2. No prior experience
+3.  Comments
+ * The course was very valuable as an introduction to Rose/Cylc but I think some parts were lacking in detail. More in-depth practicals on running and editing the model in Rose would be useful.
+ * The practical exercises were well done and provided a good way to learn the GUI and basic aspects of the model. However the first day’s practical was a bit frustrating due to it not working properly. 
+ * Joao was very helpful and the presentations and course materials were clear and easy to follow.
+
 == Ratings summary
 
- * Mean 4.4
- * 1 x 3, 2 x 4, 1 x 4.5, 3 x 5
+ * Mean 4.1
+ * 1x2, 2x3, 1x3.9, 3x4, 3x4.5, 4x5
 
 == Links
 
