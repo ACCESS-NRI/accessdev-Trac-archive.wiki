@@ -220,8 +220,8 @@ CSIRO Marine and Atmospheric Research
 
 == Ratings summary
 
- * Mean 4.15
- * 1x2, 2x3, 1x3.9, 4x4, 3x4.5, 5x5
+ * Mean 4.2
+ * 1x2, 2x3, 1x3.9, 4x4, 3x4.5, 6x5
 
 == Links
 
