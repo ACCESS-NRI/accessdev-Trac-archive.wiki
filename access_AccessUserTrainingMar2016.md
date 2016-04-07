@@ -42,9 +42,9 @@ Attendance will be limited to 120 participants on site for the presentations, wi
 [Kamal Puri Public Service Medal Award](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotosKamalPSM#) | [Organising Committee](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotosOrganisingCommittee#) | 
 [Footy Outing](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotosFooty#) | [All](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016PhotosAll#)
 
-== Reviews and comments
+== Feedback
 
-  * [Course feedback](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Feedback#) **WORK-IN_PROGRESS -- NOT FINAL** 
+  * [Reviews and comments](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Feedback#) **WORK-IN_PROGRESS -- NOT FINAL** 
 
 == Video-conferencing 
 
