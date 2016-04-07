@@ -4,7 +4,7 @@
 
 **Running the ACCESS model for research and operations**
 
-This is the wiki page for the next ACCESS User Training Workshop.  It is being built up in preparation for the workshop.  It is expected that all the main workshop presentations and materials will be available here when the workshop is run.  Until then, all the material and presentations are subject to change.
+This is the wiki page for the March 2016 ACCESS User Training Workshop, held at the Bureau of Meteorology.  
 
 == Course plan
 
