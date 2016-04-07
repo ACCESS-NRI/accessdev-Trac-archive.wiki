@@ -78,10 +78,40 @@ CSIRO Marine and Atmospheric Research
 3.  Comments
  *                 I find the workshop very useful , well organised and well executed.
 
+=== Response 5
+
+1. Rating: 4 
+2. No prior experience
+3.  Comments
+ * Thank you for a very well-organised course. The food was great too!
+ * The general lectures were informative and good. Joao's lectures and tutorials on Access were very methodical. The exercises that I managed to complete quickly without any hiccups of access/login/other issues made the Rose/Cylc interface look very user friendly. However when I trailed behind in one or two exercises then I had difficulty catching up due to the fast pace of the lectures.
+ * Access is an incredibly complex model, an amalgamation of several modules and would be impossible to cover the physics of each in one week's time.  Perhaps a summary slide (which probably was presented, so when I review the slides, I may find it) would be useful.
+ * Tutorials with examples of changing certain parameters in previously set-up model spec files were excellent in getting familiar with the cylc interface. Similarly, including the import of input data for example from climatology would also be useful.
+
+=== Response 6
+
+1. Rating: 4 
+2. No prior experience
+3.  Comments
+ * Thank you for a very well-organised course. The food was great too!
+ * The general lectures were informative and good. Joao's lectures and tutorials on Access were very methodical. The exercises that I managed to complete quickly without any hiccups of access/login/other issues made the Rose/Cylc interface look very user friendly. However when I trailed behind in one or two exercises then I had difficulty catching up due to the fast pace of the lectures.
+ * Access is an incredibly complex model, an amalgamation of several modules and would be impossible to cover the physics of each in one week's time.  Perhaps a summary slide (which probably was presented, so when I review the slides, I may find it) would be useful.
+ * Tutorials with examples of changing certain parameters in previously set-up model spec files were excellent in getting familiar with the cylc interface. Similarly, including the import of input data for example from climatology would also be useful.
+
+=== Response 7
+
+1. Rating: 4 
+2. No prior experience
+3.  Comments
+ * Thank you for a very well-organised course. The food was great too!
+ * The general lectures were informative and good. Joao's lectures and tutorials on Access were very methodical. The exercises that I managed to complete quickly without any hiccups of access/login/other issues made the Rose/Cylc interface look very user friendly. However when I trailed behind in one or two exercises then I had difficulty catching up due to the fast pace of the lectures.
+ * Access is an incredibly complex model, an amalgamation of several modules and would be impossible to cover the physics of each in one week's time.  Perhaps a summary slide (which probably was presented, so when I review the slides, I may find it) would be useful.
+ * Tutorials with examples of changing certain parameters in previously set-up model spec files were excellent in getting familiar with the cylc interface. Similarly, including the import of input data for example from climatology would also be useful.
+
 == Ratings summary
 
- * Mean 4.5
- * 1 x 3, 3 x 5
+ * Mean 4.4
+ * 1 x 3, 1 x 4, 3 x 5
 
 == Links
 
