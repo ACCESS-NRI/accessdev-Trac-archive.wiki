@@ -44,7 +44,7 @@ Attendance will be limited to 120 participants on site for the presentations, wi
 
 == Reviews and comments
 
-  * [Course feedback](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Feedbackx#) **WORK-IN_PROGRESS -- NOT READY YET** 
+  * [Course feedback](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Feedback#) **WORK-IN_PROGRESS -- NOT FINAL** 
 
 == Video-conferencing 
 
