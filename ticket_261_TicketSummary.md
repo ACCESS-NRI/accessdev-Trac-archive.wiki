@@ -112,7 +112,7 @@ Used the version which was used during the last time period - "ukmo/v42"
 | v103 | Fix typo in ATMS elements file |
 | v106 | Corrected GPSRO elements for TPD |
 
-As the collab wiki page for MetDB elements files does not list dates I decided to use "bom/common/aps2.[00]" (this is based on "ukmo/v101")
+As the collab wiki page for MetDB elements files does not list dates I decided to use "bom/common/aps2.![00]" (this is based on "ukmo/v101")
 
 **N.B.**
    * There is a typo in ATMS_ATMS.elements (compare ATMS_ATMS.elements in v101 and v103) - check ATMS is processed correctly by OPS
