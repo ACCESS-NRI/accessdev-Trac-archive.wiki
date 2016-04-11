@@ -207,6 +207,11 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
 
 ### Luke-warm start
 
+* "luke-warm" start files come from the BNOC APS2 SCS trial suite, "saneg". The suite's archive location is,
+
+
+  ngamaidm04:/g/ns/lustre/users/bnoc/rto/access_g/saneg/2015_TEST
+
 * start dump (iau-start-dump) from 20150717 12Z
 
 * analysis increment (an_inc) from 20150717 18Z
