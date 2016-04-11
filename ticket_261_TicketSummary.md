@@ -64,7 +64,7 @@ Following summarises OPS control file versions used by UKMO (from collab wiki) a
 | 20150915 00Z - 20151019 18Z | v400 |
 | 20151020 00Z - 20151031 18Z | v401 |
 
-Used the version which was used during the last time period, v401. aps2_r00.v401. Some of the changes are,
+Based on the the version used during the last time period, "ukmo/v401" modified it to come up with "bom/common/aps2_r00.v401". Some of the changes are,
 
 MTSATClear_stlist.nl - since the names, 'DayStart' and 'DayEnd' are not valid in OPS30.0.0 I commented out the lines; Q. What would be the effect????
 
@@ -79,7 +79,7 @@ MTSATClear_stlist.nl - since the names, 'DayStart' and 'DayEnd' are not valid in
 | 20150915 00Z - 20151019 18Z | v129 |
 | 20151020 00Z - 20151031 18Z | v130 |
 
-Used the version which was used during the last time period, v130.
+Used the version which was used during the last time period, "ukmo/v130".
 
 #### SatRad coeffs
 
@@ -92,7 +92,7 @@ Used the version which was used during the last time period, v130.
 | 20151005 00Z - 20151020 18Z | v113 |
 | 20151021 00Z - 20151031 18Z | v114 |
 
-Used the version which was used during the last time period, v114.
+Used the version which was used during the last time period, "ukmo/v114".
 
 #### RTTOV7 coeffs
 
@@ -102,7 +102,7 @@ Used the version which was used during the last time period, v114.
 | 20150821 00Z - 20150823 18Z | v41 |
 | 20150824 00Z - 20151031 18Z | v42 |
 
-Used the version which was used during the last time period, v42
+Used the version which was used during the last time period, "ukmo/v42"
 
 #### MetDB Elements
 
@@ -113,11 +113,11 @@ Used the version which was used during the last time period, v42
 | v103 | Fix typo in ATMS elements file |
 | v106 | Corrected GPSRO elements for TPD |
 
-As the collab wiki page for MetDB elements files does not list dates I decided to ????
+As the collab wiki page for MetDB elements files does not list dates I decided to use "bom/common/aps2.[00]" (this is based on "ukmo/v101")
 
-Used the version which was used during the last time period, v106
-
-* There is a typo in ATMS_ATMS.elements - see v103/ATMS_ATMS.elements
+**N.B.**
+   * There is a typo in ATMS_ATMS.elements (compare ATMS_ATMS.elements in v101 and v103) - check ATMS is processed correctly by OPS
+   * v103/GPSRO_GPSRO.elements was changed to include tangent point lat, lon and azimuth - check OPS processes GPSRO correctly
 
 #### Scatwind coeffs
 
@@ -126,7 +126,7 @@ Used the version which was used during the last time period, v106
 | 20150717 18Z - 20150908 18Z | v24 |
 | 20150909 00Z - present | v25 |
 
-Used the version which was used during the last time period, v25
+Used the version which was used during the last time period, "ukmo/v25"
 
 #### Satwind coeffs
 
@@ -134,7 +134,7 @@ Used the version which was used during the last time period, v25
 | --- | --- |
 | 20150717 18Z - 20151031 18Z | v19 |
 
-Used the version which was used during the last time period, v19
+Used the version which was used during the last time period, "ukmo/v19"
 
 #### Sonde coeffs
 
@@ -142,7 +142,7 @@ Used the version which was used during the last time period, v19
 | --- | --- |
 | for a long time | v3 |
 
-Used the version which was used for a long time, v3
+Used the version which was used for a long time, "ukmo/v3"
 
 #### GPSRO coeffs
 
@@ -150,7 +150,9 @@ Used the version which was used for a long time, v3
 | --- | --- |
 | latest version | v14 |
 
-Used the lastest version, v14
+Used the lastest version, "ukmo/v14"
+
+* Is this O.K.?
 
 #### rose-suite.conf
 
