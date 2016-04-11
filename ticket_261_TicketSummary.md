@@ -160,13 +160,13 @@ Used the lastest version - "ukmo/v14"
 | | | |
 | Stationlist | bom/common/aps2_r00.v401 | |
 | Screen stationlist | ukmo/v130 | |
-| SatRad coeffs | ukmo/v114 | **'May need changing to output SatRad NetCDF writefiles for o-b** |
+| SatRad coeffs | bom/users/au-aa427/aps2_r00_my00.v114 | To output SatRad NetCDF writefiles for o-b created suite-specific control file |
 | RTTOV7 coeffs | ukmo/v42 | |
-| MetDB Elements | ukmo/v101 | |
+| MetDB Elements | ukmo/v101 | **Need checking** |
 | Scatwind coeffs | ukmo/v25 | |
 | Satwind coeffs | ukmo/v19 | |
 | Sonde coeffs | ukmo/v3 | |
-| GPSRO coeffs | ukmo/v14 | |
+| GPSRO coeffs | ukmo/v14 | **Need to check stdout log output** |
 
 #### set_ops_stationlist.ksh
 
