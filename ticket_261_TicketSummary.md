@@ -52,7 +52,7 @@ Two suites are used: a control (au-aa427) and a trial run without IASI observati
 
 ### Preparing configuration
 
-Following summarises OPS control file versions used by UKMO (from collab wiki).
+Following summarises OPS control file versions used by UKMO (from collab wiki) and what I finally decided to use.
 
 #### Stationlist
 
@@ -126,11 +126,15 @@ Used the version which was used during the last time period, v106
 | 20150717 18Z - 20150908 18Z | v24 |
 | 20150909 00Z - present | v25 |
 
+Used the version which was used during the last time period, v25
+
 #### Satwind coeffs
 
 | version used | note |
 | --- | --- |
 | 20150717 18Z - 20151031 18Z | v19 |
+
+Used the version which was used during the last time period, v19
 
 #### Sonde coeffs
 
@@ -138,11 +142,15 @@ Used the version which was used during the last time period, v106
 | --- | --- |
 | for a long time | v3 |
 
+Used the version which was used for a long time, v3
+
 #### GPSRO coeffs
 
 | Time period | version used |
 | --- | --- |
 | latest version | v14 |
+
+Used the lastest version, v14
 
 #### rose-suite.conf
 
@@ -159,6 +167,7 @@ _ **ToDo** Use stationlist file from au-aa094 as a starting point. You may need 
 
 
 #### set_ops_bias_files.ksh
+
 
 #### Summary of versions of various OPS control files to be used=
 
