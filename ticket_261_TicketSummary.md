@@ -91,7 +91,7 @@ MTSATClear_stlist.nl - since the names, 'DayStart' and 'DayEnd' are not valid in
 | 20151005 00Z - 20151020 18Z | v113 |
 | 20151021 00Z - 20151031 18Z | v114 |
 
-Used the version which was used during the last time period - "ukmo/v114".
+The version, "ukmo/v114" is what's used during the last period. Because I need to output SatRad NetCDF writefiles I put together "bom/users/au-aa427/aps2_r00_my00.v114". I used "bom/users/au-aa094/aps2_r00_my00.v98" as an example.
 
 #### RTTOV7 coeffs
 
