@@ -64,10 +64,9 @@ Following summarises OPS control file versions used by UKMO (from collab wiki) a
 | 20150915 00Z - 20151019 18Z | v400 |
 | 20151020 00Z - 20151031 18Z | v401 |
 
-Based on the the version used during the last time period, "ukmo/v401" modified it to come up with "bom/common/aps2_r00.v401". Some of the changes are,
+* Based on the the version used during the last time period - "ukmo/v401" - I modified it and came up with "bom/common/aps2_r00.v401". Some of the changes are,
 
 MTSATClear_stlist.nl - since the names, 'DayStart' and 'DayEnd' are not valid in OPS30.0.0 I commented out the lines; Q. What would be the effect????
-
 
 #### Screen stationlist
 
@@ -79,7 +78,7 @@ MTSATClear_stlist.nl - since the names, 'DayStart' and 'DayEnd' are not valid in
 | 20150915 00Z - 20151019 18Z | v129 |
 | 20151020 00Z - 20151031 18Z | v130 |
 
-Used the version which was used during the last time period, "ukmo/v130".
+* Used the version which was used during the last time period - "ukmo/v130".
 
 #### SatRad coeffs
 
@@ -92,7 +91,7 @@ Used the version which was used during the last time period, "ukmo/v130".
 | 20151005 00Z - 20151020 18Z | v113 |
 | 20151021 00Z - 20151031 18Z | v114 |
 
-Used the version which was used during the last time period, "ukmo/v114".
+Used the version which was used during the last time period - "ukmo/v114".
 
 #### RTTOV7 coeffs
 
@@ -102,7 +101,7 @@ Used the version which was used during the last time period, "ukmo/v114".
 | 20150821 00Z - 20150823 18Z | v41 |
 | 20150824 00Z - 20151031 18Z | v42 |
 
-Used the version which was used during the last time period, "ukmo/v42"
+Used the version which was used during the last time period - "ukmo/v42"
 
 #### MetDB Elements
 
@@ -126,7 +125,7 @@ As the collab wiki page for MetDB elements files does not list dates I decided t
 | 20150717 18Z - 20150908 18Z | v24 |
 | 20150909 00Z - present | v25 |
 
-Used the version which was used during the last time period, "ukmo/v25"
+Used the version which was used during the last time period - "ukmo/v25"
 
 #### Satwind coeffs
 
@@ -134,7 +133,7 @@ Used the version which was used during the last time period, "ukmo/v25"
 | --- | --- |
 | 20150717 18Z - 20151031 18Z | v19 |
 
-Used the version which was used during the last time period, "ukmo/v19"
+Used the version which was used during the last time period - "ukmo/v19"
 
 #### Sonde coeffs
 
@@ -142,7 +141,7 @@ Used the version which was used during the last time period, "ukmo/v19"
 | --- | --- |
 | for a long time | v3 |
 
-Used the version which was used for a long time, "ukmo/v3"
+Used the version which was used for a long time - "ukmo/v3"
 
 #### GPSRO coeffs
 
@@ -150,13 +149,24 @@ Used the version which was used for a long time, "ukmo/v3"
 | --- | --- |
 | latest version | v14 |
 
-Used the lastest version, "ukmo/v14"
+Used the lastest version - "ukmo/v14"
 
 * Is this O.K.?
 
-#### rose-suite.conf
+#### Summary of versions of various OPS control files used=
 
-Change CONF_START and CONF_STOP
+| OPS controlfile type | Version used | Comment |
+| --- | --- | --- |
+| | | |
+| Stationlist | bom/common/aps2_r00.v401 | |
+| Screen stationlist | ukmo/v130 | |
+| SatRad coeffs | ukmo/v114 | **'May need changing to output SatRad NetCDF writefiles for o-b** |
+| RTTOV7 coeffs | ukmo/v42 | |
+| MetDB Elements | ukmo/v101 | |
+| Scatwind coeffs | ukmo/v25 | |
+| Satwind coeffs | ukmo/v19 | |
+| Sonde coeffs | ukmo/v3 | |
+| GPSRO coeffs | ukmo/v14 | |
 
 #### set_ops_stationlist.ksh
 
@@ -171,21 +181,9 @@ _ **ToDo** Use stationlist file from au-aa094 as a starting point. You may need 
 #### set_ops_bias_files.ksh
 
 
-#### Summary of versions of various OPS control files to be used=
+#### rose-suite.conf
 
-| OPS controlfile type | 20150717 18Z - 20150720 18Z | 2015072 - 20151031 18Z | ???? - ???? |
-| --- | --- | --- | --- |
-| | | |
-| Stationlist | v397 | |
-| Screen stationlist | | |
-| | | |
-| SatRad coeffs | | |
-| RTTOV7 coeffs | | |
-| MetDB Elements | | |
-| Scatwind coeffs | | |
-| Satwind coeffs | | |
-| Sonde coeffs | | |
-| GPSRO coeffs | | |
+Change CONF_START and CONF_STOP
 
 ### ODB and OPS versions
 
