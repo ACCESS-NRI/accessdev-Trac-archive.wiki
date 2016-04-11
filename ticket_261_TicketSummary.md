@@ -64,7 +64,7 @@ Following summarises OPS control file versions used by UKMO (from collab wiki) a
 | 20150915 00Z - 20151019 18Z | v400 |
 | 20151020 00Z - 20151031 18Z | v401 |
 
-Used the version which was used during the last time period, v401. Some of the changes are,
+Used the version which was used during the last time period, v401. aps2_r00.v401. Some of the changes are,
 
 MTSATClear_stlist.nl - since the names, 'DayStart' and 'DayEnd' are not valid in OPS30.0.0 I commented out the lines; Q. What would be the effect????
 
