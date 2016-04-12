@@ -68,10 +68,15 @@ Another collaboration step has been to move the access_wiki to accessdev, which 
 ## Draft Notes for August Highlight Reports
 
 wiki:UmTechnicalInfrastructureProjectAug15Highlights
+
+== Previous years 
+
+ * [2014-2015](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject?version=3#) March 2015 version of this page
+ * [2015-2016](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject?version=6#) August 2015 version of this page]
+
 ## Links
 
  * [UM Consortium Technical Infrastructure Trac wiki main page](https://code.metoffice.gov.uk/trac/TI)
- * [March 2015 version of this page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject?version=3#)
  * [Program for Keir Bovis and Charline Marzin visit, 24-27 March 2015](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/KeirBovisCharlineMarzinVisitMar2015#) 
 
  * Back to [ACCESS wiki main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Home#)
