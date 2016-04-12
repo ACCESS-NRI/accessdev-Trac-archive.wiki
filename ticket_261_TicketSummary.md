@@ -225,12 +225,16 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
 
 * all the warm-running files are from pre-operational APS2 ACCESS-G, saneg.
 
-### Spin-up run
+### History
 
-* Only control suite does the spin-up as the same warm-cycling files will be fed to the trial suite
+#### RUN 1: Spin-up for bias correction
+  
+* Start date:  20150717 18Z (luke-warm start; first full OPS, VAR and UM were for the cycle time of 20150718 00Z) 
 
-* The spin-up starts from 20150717 18Z and finishes 20150731 18Z
+* End date:    20150731 18Z 
 
-* Then the bias coefficients are updated.
 
-* The suite restarts from 20150801 00Z and finishes 20151031 18Z
+**Note 1.** Only the control did spin-up for bias correction; the trial started from 20150731 18Z and used the same warm-running files used in control
+
+**Note 2.** Initial bias regression coefficients file came from au-aa094.
+#### Diary
