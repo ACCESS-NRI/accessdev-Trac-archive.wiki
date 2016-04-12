@@ -164,7 +164,7 @@ Used the lastest version - "ukmo/v14"
 | Screen stationlist | ukmo/v130 | |
 | SatRad coeffs | bom/users/au-aa427/aps2_r00_my00.v114 | To output SatRad NetCDF writefiles for o-b created suite-specific control file |
 | RTTOV7 coeffs | ukmo/v42 | |
-| MetDB Elements | ukmo/v101 | **Need checking** |
+| MetDB Elements | bom/common/aps2.[00] | **Need checking** |
 | Scatwind coeffs | ukmo/v25 | |
 | Satwind coeffs | ukmo/v19 | |
 | Sonde coeffs | ukmo/v3 | |
