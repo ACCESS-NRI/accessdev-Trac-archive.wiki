@@ -53,7 +53,7 @@ Two suites are used: a control (au-aa427) and a trial run without IASI observati
   1. ???? need to turn on SatRad NetCDF writefiles for o-b statistics
   2. ???? need to turn on o-a statistics from VAR
 
-### Preparing configuration
+### NWP Configuration
 
 Following summarises OPS control file versions used by UKMO (from collab wiki) and what I finally decided to use.
 
