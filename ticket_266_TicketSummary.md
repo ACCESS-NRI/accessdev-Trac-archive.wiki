@@ -75,4 +75,8 @@ opts = {
 ver.job.run('.',opts)
 ```
 
-At the moment the command, 'ver.job.run('.',opts)' generates an error. Rob Darvell is looking into this.
+## VerPy Documentation
+
+1. UKMO plans to make VerPy sources available through MOSRS shared repository. Until then please use a copy of VerPy documentation I have installed ( [https://accessdev.nci.org.au/~jtl548/verpy/verpy1.1](https://accessdev.nci.org.au/~jtl548/verpy/verpy1.1)).
+
+2. You may need to refer to the VER documentation. Please use the MOSRS VER documentation page ([https://code.metoffice.gov.uk/doc/ver](https://code.metoffice.gov.uk/doc/ver)).
