@@ -75,7 +75,7 @@ opts = {
 ver.job.run('.',opts)
 ```
 
-## VerPy Documentation
+## Documentation
 
 1. UKMO plans to make VerPy sources available through MOSRS shared repository. Until then please use a copy of VerPy documentation I have installed ( [https://accessdev.nci.org.au/~jtl548/verpy/verpy1.1](https://accessdev.nci.org.au/~jtl548/verpy/verpy1.1)).
 
