@@ -44,3 +44,7 @@ in long term, Lawrie is still working on the conversion tool to convert APS2 STA
 
 
 5. Lawrie and Wenming to put SMOCS into module; when it is done, the work of putting SMOCS in suite will kick start
+
+
+
+6. Tan has kindly provided his working through an email. He summarised his work on archiving, obs_monitoring and othe issues.
