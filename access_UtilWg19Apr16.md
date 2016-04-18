@@ -17,21 +17,21 @@ People: Lawrie, Tomasz, Chris, Susan, Nathan, Wenming
 
 1. Susan has made the obspy work in a suite; Susan has also updated obspy; 
 
-Wenming and Susan need to put the updated obsypy into a module;
+Wenming and Susan need to put the updated obspy into a module;
 
 Currently, obspy is part of pyutils; check with Peter on how to manage/group those utils?
 
-2. Susan is still working on processing suite log file to  extract information, walltime, memory useage, exit status;
+2. Susan is still working on processing suite log file to  extract information, walltime, memory usage, exit status;
 
 we discussed the other information that should be extracted and processed for checking suite running
 
 3. We briefly discussed the SVN on MOSRS and access-svn. Lawrie mentioned that MO requires the code at MOSRS to be open 
 
-sourced and BOM is yet to make decision on this request; theerfore, we need to be careful on putting what utils at MOSRS;
+sourced and BOM is yet to make decision on this request; therefore, we need to be careful on putting what utils at MOSRS;
 
 for this reason, utils at MOSRS and access-svn must be independent; Wenming to check with Asri to make sure of that
 
-4. Lawrie willl have STATSH ver.0 this week; in short term, we are using this STATSH for APS3 development;
+4. Lawrie will have STATSH ver.0 this week; in short term, we are using this STATSH for APS3 development;
 
 in long term, Lawrie is still working on the conversion tool to convert APS2 STATSH for APS3 suites.
 
