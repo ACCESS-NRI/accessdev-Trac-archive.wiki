@@ -15,7 +15,7 @@ People: Lawrie, Tomasz, Chris, Susan, Nathan, Wenming
 
 
 
-1. Susan has made the obspy work in a suite; Susan has also updated obspy; 
+1. Susan has made the obspy work in a suite; Susan is also updating the obspy suite to run stats across multiple cycles in one run; 
 
 Wenming and Susan need to put the updated obspy into a module;
 
