@@ -25,9 +25,9 @@ Currently, obspy is part of pyutils; check with Peter on how to manage/group tho
 
 we discussed the other information that should be extracted and processed for checking suite running
 
-3. We briefly discussed the SVN on MOSRS and access-svn. Lawrie mentioned that MO requires the code at MOSRS to be open 
+3. We briefly discussed the SVN on MOSRS and access-svn. Lawrie mentioned that MO requires the code at MOSRS to be 
 
-sourced and BOM is yet to make decision on this request; therefore, we need to be careful on putting what utils at MOSRS;
+open-sourced and BOM is yet to make decision on this request; therefore, we need to be careful on putting what utils at MOSRS;
 
 for this reason, utils at MOSRS and access-svn must be independent; Wenming to check with Asri to make sure of that
 
