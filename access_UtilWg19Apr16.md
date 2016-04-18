@@ -47,4 +47,5 @@ in long term, Lawrie is still working on the conversion tool to convert APS2 STA
 
 
 
-6. Tan has kindly provided his working through an email. He summarised his work on archiving, obs_monitoring and othe issues.
+6. Tan has kindly provided his working through an email. He summarised his work on archiving, obs_monitoring and other issues.
+
