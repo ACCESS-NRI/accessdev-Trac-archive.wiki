@@ -31,6 +31,7 @@
 === Current
 
  * [ChrisTingwell 01/04/2014] [ACCESS NWP Working Group](http://ngamai:8011/APS1) (link to Bureau internal wiki page, i.e. Bureau-only access)
+ * [PeterSteinle 16/04/2016] [Reanalysis and Hindcast Working Group](http://wiki.bom.gov.au/foswiki/CAWCR/ReanalysisWorkingGroup) (link to Bureau internal wiki page, i.e. Bureau-only access)
 
 === Older material - mainly for historical reference
 
