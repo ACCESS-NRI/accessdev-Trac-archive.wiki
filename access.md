@@ -36,7 +36,7 @@ This is the main landing page for all general users and developers of the Austra
   * [ACCESS NWP Working Group](http://ngamai:8011/APS1) (link to Bureau internal wiki page, i.e. Bureau-only access)
   * [Reanalysis and Hindcast Working Group](http://wiki.bom.gov.au/foswiki/CAWCR/ReanalysisWorkingGroup) (link to Bureau internal wiki page, i.e. Bureau-only access)
 
- * [General BoM page - list of Bureau projects at NCI](https://trac.nci.org.au/trac/bom) (ACCESS and non-ACCESS; Robin Bowen et al.)
+ * [General BoM NCI info and List of Bureau projects at NCI](https://trac.nci.org.au/trac/bom) (ACCESS and non-ACCESS; Robin Bowen et al.)
 
 = ACCESS Research Leaders Group
 
