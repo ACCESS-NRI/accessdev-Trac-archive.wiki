@@ -18,7 +18,7 @@ Work Packages, leads and ACCESS points of contact.
 | TIRS | *Rose development and migration*                   | Dave Matthews, Keir Bovis     | none                                      |     |      |
 | TISD | *Suite Development*                                | Dave Matthews, Hilary Oliver  | Yi Xiao, Martin Dix, Scott Wales; Michael Naughton, Peter Steinle, Jin Lee  | 0.3 | 0.5  |
 | TICM | *Common shared repositories and Trac environments* | Dave Matthews, Keir Bovis     | Martin Dix, Scott Wales                   | 0.1 | 0.1  |
-| TICT | *UM Configuration testing and system refresh*      | **Michael Naughton**, Glenn Greed | Michael Naughton, Scott Wales; Martin Dix | 0.1 |      |
+| TICT | *UM Configuration testing and system refresh*      | **Michael Naughton**, Glenn Greed | Michael Naughton, Scott Wales; Martin Dix | 0.2   |      |
 | TIFF | *File Formats – STASH, NetCDF and GRIB2*           | Mark Hedley                   | Martin Dix                                |     | 0.3  |
 | TIAN | *Stabilising and re-engineering ancillary file system* |Jamie Kettleborough        | Martin Dix, Peter Dobrohotoff             |     | 0.2  |
 | TICF | *Coupling Frameworks OASIS-MCT*                    | TBC                         | Dave Bi, Scott Wales                      |     | 0.2  |
@@ -39,7 +39,7 @@ Work Packages, leads and ACCESS points of contact.
 
 A large part of the activities for 2016-2017 will be continuation of 2015-2016 work, especially in relation to Rose-Cylc suite development and transition to use the shared repositories.
 
-From 2015-16 onwards, each of the UM Partners was asked to nominate work packages where they would take lead role, and work packages where they would be devoting a significant part of a single staff member's effort.  For 2016-17, Bureau contributions in TIAG, TISD, TIHP, TIDA, TISU, TIRA, TIOP work packages are put forward in what follows.
+From 2015-16 onwards, each of the UM Partners was asked to nominate work packages where they would take lead role, and work packages where they would be devoting a significant part of a single staff member's effort.  For 2016-17, Bureau contributions in TIAG, TISD, TICT, TIHP, TIDA, TISU, TIRA, TIOP work packages are put forward in what follows.
 
 The following significant activities are in progress or proposed with Bureau key involvement.
 
@@ -49,17 +49,23 @@ The following significant activities are in progress or proposed with Bureau key
  * Michael Naughton perform role as TAG chair
  * Peter May handle ACCESS TI aspects on UM Consortium Board
 
-2. TICT: UM Configuration Testing (Michael Naughton)
-
- * 0.2 FTE's; (CD: 0.1, LI: 0.1)
- * Lawrie Rikus working on ACCESS NWP STASH specification and procedures and tools for maintaining STASH settings in shared NWP suites.  This will involve engagement with MO developers and partners on STASH practices.
- * Other work is LI work keeping up with cycle of UM releases.
-
 2. TISD: Suite Design (Yi Xiao)
 
- * 0.3 FTE's; (CD: 0.2, LI: 0.1)
+ * 0.3 FTE's; (CD: 0.1, LI: 0.2)
+ * CD: Collaborate on design, implementation and testing of shared portable versions of the main global and regional NWP suites.
+ * LI: Keep in step with latest versions of Met Office suites.
+
+2. TICT: UM Configuration Testing (Lawrie Rikus)
+
+ * 0.2 FTE's; (CD: 0.1, LI: 0.1)
+ * CD: Lawrie Rikus working on ACCESS NWP STASH specification and procedures and tools for maintaining STASH settings in shared NWP suites.  This will involve engagement with MO developers and partners on STASH practices.
+ * LI: Keep up with cycle of UM releases.
 
 3. TIHP: High Performance Optimisation and Benchmarking (Ben Evans; NCI)
+
+ * CD: Contribute Bureau / ACCESS-Opt developments to UM partnership.
+ * LI: Implement and test latest MO optimisations in ACCESS models.
+ * CD/LI: Collaborate on benchmark de
 
 4. TIDA: Data Assimilation (Peter Steinle)
 
