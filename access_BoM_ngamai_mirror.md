@@ -139,7 +139,7 @@ Availability is from within BoM network only.
 
 
 
-# raijin mirrors of  UKMO Shared repositories
+## raijin mirrors of  UKMO Shared repositories
 
  * Since mirror of UKMO share repository at NCI is made available on accessdev only, rsync is made of ngamai mirror to raijin:~access/bom where it is available to users in "access" group.
 
@@ -156,7 +156,7 @@ Availability is from within BoM network only.
 
 
 
-# Additional MOSRS repository to add to mirrored list
+## Additional MOSRS repository to add to mirrored list
 
  * verx (ver) already added
  * ops, var etc yet to be added
