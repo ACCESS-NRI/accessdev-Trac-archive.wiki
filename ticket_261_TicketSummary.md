@@ -4,7 +4,7 @@
 
 ### Overview
 
-Two suites are used: a control (au-aa427) and a trial run without IASI observations (au-aa???). Both suites are based on APS2 ACCESS-G Rose suite, au-aa068 at ![1316].
+Two suites are used: a control (au-aa427) and a trial run without IASI observations (au-aa461). Both suites are based on APS2 ACCESS-G Rose suite, au-aa068 at ![1316].
 
 * Resolution: N512L70 
 
