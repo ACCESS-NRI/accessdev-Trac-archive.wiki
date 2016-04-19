@@ -1,0 +1,31 @@
+[[PageOutline]]
+
+= UM Consortium Technical Infrastructure Collaboration Project
+
+== BoM Contribution Working Table
+
+| **WP** | **WP description**                | BoM | CD | LI |
+| --- | --- | --- | --- | --- |
+| TIAG | ''Advisory Group                        | 0.3 | 0.1  |
+| TIRS | ''Rose development                      |     |      |
+| TISD | *Suite Design*                        | 0.3 | 0.5  |
+| TICM | *Config Mgmt (Shared repositories)*   | 0.1 | 0.1  |
+| TICT | *UM Configuration Testing*            | 0.2 |      |
+| TIFF | *File Formats*                        |     | 0.3  |
+| TIAN | *Ancillaries*                         |     | 0.2  |
+| TICF | *Coupling Frameworks*                 |     | 0.2  |
+| TIAV | *IRIS -- Diagnostics & visualisation* | 0.1 | 0.1  |
+| TIHP | *HPC Optimisation & Benchmarking*     | 0.5 |      |
+| TIDA | *Data Assimilation*                   | 0.3 |      |
+| TILS | *Land-surface*                        |     | 0.55 |
+| TISU | *Small Utilities*                     | 0.2 |      |
+| TIVE | *Verification*                        | 0.1 |      |
+| TIDS | *Data Sharing -- Jasmin*              | 0.1 |      |
+| TIRA | *Reanalysis*                          | 0.2 |      |
+| TIOP | *Operational systems*                 | 0.2 |      |
+|Total |                                         | 2.6 | 2.05 |
+
+## Links
+
+ * Back to [ACCESS wiki main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
+ * Back to [ACCESS UMTIP main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#)
