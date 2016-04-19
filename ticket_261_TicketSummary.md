@@ -67,10 +67,11 @@ Following summarises OPS control file versions used by UKMO (from collab wiki) a
 | 20150915 00Z - 20151019 18Z | v400 |
 | 20151020 00Z - 20151031 18Z | v401 |
 
-Based on the the version used during the last time period - "ukmo/v401" - I modified it and came up with "bom/common/aps2_r00.v401". Some of the changes are,
+Based on the the version used during the last time period - "ukmo/v401" - I modified it and came up with "users/au-aa427/aps2_r00.my00.v401". Some of the changes are,
    * ATOVS_stlist.nl - changed thinning distance in extra-tropics
    * IASI_stlist.nl - ditto
    * MTSATClear_stlist.nl - commented out some stationlist keywords ('DayStart' and 'DayEnd') which were not available in OPS30.0.0
+   * Satwind_stlist.nl - commented out some stationlist keywords ('DayStart' and 'DayEnd') which were not available in OPS30.0.0
 
 #### Screen stationlist
 
