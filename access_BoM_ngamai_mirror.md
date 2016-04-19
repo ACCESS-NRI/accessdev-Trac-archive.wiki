@@ -1,3 +1,19 @@
+```
+#!html
+<h1 style="text-align: center; color: blue">ACCESS-SVN AND MOSRS MIRROR REPOSITORIES</h1>
+<h1 style="text-align: center; color: green">   ----------- ON NGAMAI AND RAIJIN -----------</h1>
+<font face="verdana" color="green">
+```
+[[PageOutline]]
+
+
+
+
+
+
+
+
+
 
 
 
@@ -61,6 +77,7 @@ Most also have associated trac project on ngamai.
 
 
 
+* FURTHER MIRRORS ADDED TO LIST. See section below:
 
 
 
@@ -104,8 +121,9 @@ Documentation on how the mirror repositories were set up are documented within t
  * The following UKMO shared repositories are available using "svn:" protocol from ngamai04
    * ** um      :    !svn://ngamai04/access/svnrep/umx         ** 
    * ** jules   :    !svn://ngamai04/access/svnrep/julesx      ** 
-   * **  gcom    :    !vn://ngamai04/access/svnrep/gcomx       ** 
+   * **  gcom    :    !svn://ngamai04/access/svnrep/gcomx       ** 
    * **  roses-u :    !svn://ngamai04/access/svnrep/roses-ux   ** 
+   * New MOSRS repositories to be added - see section below
 
 Availability is from within BoM network only.
 
@@ -127,12 +145,21 @@ Availability is from within BoM network only.
 
 
 
- * The following repositories are available through svn "file://" protocol.
-  * umx file:///projects/access/bom/umx
-  * julesx file:///projects/access/bom/julesx
-  * gcomx file:///projects/access/bom/gcomx
-  * roses-ux file:///projects/access/bom/roses-ux
+ * The following repositories are available through svn "!file://" protocol on raijin
+  * umx           **  !file:///projects/access/bom/umx          **
+  * julesx         **  !file:///projects/access/bom/julesx       **
+  * gcomx       ** !file:///projects/access/bom/gcomx       **
+  * roses-ux   ** !file:///projects/access/bom/roses-ux    **
 
+
+
+
+
+
+# Additional MOSRS repository to add to mirrored list
+
+ * verx (ver) already added
+ * ops, var etc yet to be added
 
 
 
