@@ -99,7 +99,7 @@ The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archi
 * Land parameters
   * CABLE name list: /projects/access/data/ACCESS_CMIP5/um_control/access1.3/cable_cnp_only_switches2.nml
 * Ocean parameters
-  * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/oct13b/bgc_param.280.nc bgc_param.nc
+  * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/oct13b/bgc_param.280.nc 
 
 **9. HI-C2C-10V**
 * Historical run from year 1850 to 2005 (ensemble member 3)
@@ -111,8 +111,103 @@ The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archi
 * Land parameters
   * CABLE name list: /projects/access/data/ACCESS_CMIP5/um_control/access1.3/cable_cnp_only_switches2.nml
 * Ocean parameters
-  * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/oct13b/bgc_param.280.nc bgc_param.nc
+  * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/oct13b/bgc_param.280.nc 
 
+**10. RCP-26-10E**
+* Future scenario RCP2.6 run from year 2006 to 2100
+* Prescribed LAI
+* Executables used
+  * Atmosphere: ~access/data/ACCESS_CMIP5/exec/um_hg3.exe-mct-CABLE2_cc-20140317 
+  * Ocean: /short/p66/hxy599/ACCESS/bin/mom4_MPI1-bgc.mct_carbon.20140828
+  * Sea Ice: /short/p66/hxy599/ACCESS/bin/cice4.1_access-mct-12p-20160111
+* Land parameters
+  * CABLE name list: /projects/access/data/ACCESS_CMIP5/um_control/access1.3/cable_cnp_only_switches.nml
+* Ocean parameters
+  * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/oct13b/bgc_param.280.nc
+
+**11. RCP-26-10F**
+* Future scenario RCP2.6 run from year 2006 to 2100 (ensemble member 1)
+* Prognostic LAI
+* Executables used
+  * Atmosphere: ~access/data/ACCESS_CMIP5/exec/um_hg3.exe-mct-CABLE2_cc-20140317 
+  * Ocean: /short/p66/hxy599/ACCESS/bin/mom4_MPI1-bgc.mct_carbon.20140828
+  * Sea Ice: /short/p66/hxy599/ACCESS/bin/cice4.1_access-mct-12p-20160111
+* Land parameters
+  * CABLE name list: /projects/access/data/ACCESS_CMIP5/um_control/access1.3/cable_cnp_only_switches2.nml
+* Ocean parameters
+  * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/aug14/bgc_param.aug14.fe_0p45.285co2.nc 
+
+**12. RCP-26-10U**
+* Future scenario RCP2.6 run from year 2006 to 2100 (ensemble member 2)
+* Prognostic LAI
+* Executables used
+  * Atmosphere: ~access/data/ACCESS_CMIP5/exec/um_hg3.exe-mct-CABLE2_cc-20140317 
+  * Ocean: /short/p66/hxy599/ACCESS/bin/mom4_MPI1-bgc.mct_carbon.20140828
+  * Sea Ice: /short/p66/hxy599/ACCESS/bin/cice4.1_access-mct-12p-20160111
+* Land parameters
+  * CABLE name list: /projects/access/data/ACCESS_CMIP5/um_control/access1.3/cable_cnp_only_switches2.nml
+* Ocean parameters
+  * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/aug14/bgc_param.aug14.fe_0p45.285co2.nc
+
+**13. RCP-26-10V**
+* Future scenario RCP2.6 run from year 2006 to 2100 (ensemble member 3)
+* Prognostic LAI
+* Executables used
+  * Atmosphere: ~access/data/ACCESS_CMIP5/exec/um_hg3.exe-mct-CABLE2_cc-20140317 
+  * Ocean: /short/p66/hxy599/ACCESS/bin/mom4_MPI1-bgc.mct_carbon.20140828
+  * Sea Ice: /short/p66/hxy599/ACCESS/bin/cice4.1_access-mct-12p-20160111
+* Land parameters
+  * CABLE name list: /projects/access/data/ACCESS_CMIP5/um_control/access1.3/cable_cnp_only_switches2.nml
+* Ocean parameters
+  * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/aug14/bgc_param.aug14.fe_0p45.285co2.nc
+
+**14. RCP-45-10E**
+* Future scenario RCP4.5 run from year 2006 to 2100
+* Prescribed LAI
+* Executables used
+  * Atmosphere: ~access/data/ACCESS_CMIP5/exec/um_hg3.exe-mct-CABLE2_cc-20140317 
+  * Ocean: /short/p66/hxy599/ACCESS/bin/mom4_MPI1-bgc.mct_carbon.20140828
+  * Sea Ice: ~access/data/ACCESS_CMIP5/exec/cice4.1_access-mct-12p-20140303
+* Land parameters
+  * CABLE name list: /projects/access/data/ACCESS_CMIP5/um_control/access1.3/cable_cnp_only_switches.nml
+* Ocean parameters
+  * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/oct13b/bgc_param.280.nc
+
+**15. RCP-45-10F**
+* Future scenario RCP4.5 run from year 2006 to 2100 (ensemble member 1)
+* Prognostic LAI 
+* Executables used
+  * Atmosphere: ~access/data/ACCESS_CMIP5/exec/um_hg3.exe-mct-CABLE2_cc-20140317 
+  * Ocean: /short/p66/hxy599/ACCESS/bin/mom4_MPI1-bgc.mct_carbon.20140828
+  * Sea Ice: ~access/data/ACCESS_CMIP5/exec/cice4.1_access-mct-12p-20140303
+* Land parameters
+  * CABLE name list: /projects/access/data/ACCESS_CMIP5/um_control/access1.3/cable_cnp_only_switches2.nml
+* Ocean parameters
+  * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/aug14/bgc_param.aug14.fe_0p45.285co2.nc
+
+**16. RCP-45-10U**
+* Future scenario RCP4.5 run from year 2006 to 2100 (ensemble member 2)
+* Prognostic LAI 
+* Executables used
+  * Atmosphere: ~access/data/ACCESS_CMIP5/exec/um_hg3.exe-mct-CABLE2_cc-20140317 
+  * Ocean: /short/p66/hxy599/ACCESS/bin/mom4_MPI1-bgc.mct_carbon.20140828
+  * Sea Ice: ~access/data/ACCESS_CMIP5/exec/cice4.1_access-mct-12p-20140303
+* Land parameters
+  * CABLE name list: /projects/access/data/ACCESS_CMIP5/um_control/access1.3/cable_cnp_only_switches2.nml
+* Ocean parameters
+  * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/aug14/bgc_param.aug14.fe_0p45.285co2.nc
+
+**17. RCP-45-10V**
+* Future scenario RCP4.5 run from year 2006 to 2100 (ensemble member 3)
+* Prognostic LAI 
+* Executables used
+  * Atmosphere: ~access/data/ACCESS_CMIP5/exec/um_hg3.exe-mct-CABLE2_cc-20140317 
+  * Ocean: /short/p66/hxy599/ACCESS/bin/mom4_MPI1-bgc.mct_carbon.20140828
+  * Sea Ice: ~access/data/ACCESS_CMIP5/exec/cice4.1_access-mct-12p-20140303
+* Land parameters
+  * CABLE name list: /projects/access/data/ACCESS_CMIP5/um_control/access1.3/cable_cnp_only_switches2.nml
+* Ocean parameters
+  * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/aug14/bgc_param.aug14.fe_0p45.285co2.nc
 
 
 
