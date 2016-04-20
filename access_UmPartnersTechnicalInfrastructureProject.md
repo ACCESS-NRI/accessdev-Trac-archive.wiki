@@ -57,53 +57,59 @@ For 2016-17, significant Bureau contributions are proposed in TIAG, TISD, TICT, 
  * LI: Keep in step with latest versions of Met Office suites. (0.2)
  * Yi Xiao, Jin Lee, Susan Rennie, Michael Naughton, Peter Steinle and other Bureau staff are involved in aspects of suites work.
 
-2. TICT: UM Configuration Testing (Lawrie Rikus)
+3. TICT: UM Configuration Testing (Lawrie Rikus)
 
  * 0.2 FTE's; (CD: 0.1, LI: 0.1)
  * CD: Lawrie Rikus working on ACCESS NWP STASH specification and procedures and tools for maintaining STASH settings in shared NWP suites.  This will involve engagement with MO developers and partners on STASH practices. (0.1)
  * LI: Keep up with cycle of UM releases. (0.1)
- * Lawrie Rikus, Asri Sulaiman, Ilia Bermous, Milton Woods, Yi Xiao, Wenming Lu. 
+ * Lawrie Rikus, Asri Sulaiman, Ilia Bermous, Milton Woods, Yi Xiao, Wenming Lu all contributing.
 
-3. TIHP: High Performance Optimisation and Benchmarking (Ben Evans; NCI)
+4. TIHP: High Performance Optimisation and Benchmarking (Ben Evans; NCI)
 
- * CD: Contribute Bureau / ACCESS-Opt developments to UM partnership.
- * LI: Implement and test latest MO optimisations in ACCESS models.
- * CD/LI: Collaborate on benchmark de
+ * 0.5 FTE's; (CD: 0.3, LI: 0.2)
+ * CD: Contribute Bureau / ACCESS-Opt developments to UM partnership. (0.2)
+ * LI: Implement and test latest MO optimisations in ACCESS models. (0.2)
+ * CD: Collaborate on benchmark development, testing, sharing. (0.1)
+ * Ilia Bermous, Milton Woods are principal staff allocated; Robin Bowen, Justin Freeman, Michael Naughton, Peter Steinle all contributing.
+ * Ben Evans and other NCI ACCESS-Opt staff have major involvement in this work package.
 
 4. TIDA: Data Assimilation (Peter Steinle)
 
+ * 0.3 FTE's; (CD: 0.2, LI: 0.1) 
+ * *Peter to provide details.*'
+ * Work on aspects of obs monitoring and obs processing software components.
+ * Ref. Peter's 18-Apr email "DA Technical Infrastructure" and [0216-bom](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA/checkPoints/0216-bom) wiki notes.
+ * Tan Le, Peter Steinle will be staff involved.
+
 5. TISU: Small Utilities (Lawrie Rikus)
 
-6. TIRA: Reanalysis (Lawrie Rikus)
+ * 0.2 FTE's; (CD: 0.2; LI: 0.0) 
+ * *Lawrie to provide details.*
+ * CD: ACCESS to create and manage projects in MOSRS utils svn repository ([trac](https://code.metoffice.gov.uk/trac/utils), [svn](https://code.metoffice.gov.uk/svn/utils/)). (0.2)
+ * Lawrie Rikus, Susan Rennie, Peter Steinle contributors.
 
-7. TIOP: 
+6. TIRA: Reanalysis (Peter Steinle)
 
-----
+ * 0.2 FTE's; (CD: 0.1; LI: 0.1) 
+ * *These items from Keir's spreadsheet -- Peter to check.*
+ * Development and delivery of reanalysis suite in roses-u.
+ * Perform short parallel trial to validate suite installation c.f. standard refernce reanalysis suite.
+ * Run reanalysis.
+ * Report to TAG summarising progress and capability.
+ * Peter Steinle, Chun-Hsu Su, Greg Kociuba, Nathan Eizenberg all contributing.
+ * Alignsd with Bureau Reanalysis project.
 
-1. TISU UM productivity and debugging tools
+7. TIOP: Operational Systems (Tennessee Leeuwenburg)
 
-ACCESS to create a wiki resource and associated source repositories with a number of useful tools for model diagnosis and debugging and optimisation.  These may include 
-
- * Gary Dietachmayer (gsd) UMExplore python interactive environment
- * Greg Roff and gsd's model input settings comparison tools
- * Lawrie Rikus and gsd's Standard Model Output Comparison System (SMOCS)
- * Martin Dix's file manipulation utilities
-
-3. TIHP UM performance and benchmark HPC collaboration framework
-
-ACCESS to help facilitate set-up and maintenance of standard UM HPC benchmark cases and sharing of partners results and performance optimisations.
-
-4. TIDA Obs monitoring and obs processing diagnostics (Peter Steinle & Adam Maycock)
-
-5. TIAN NetCDF file usage in Ancil program (Martin Dix, Peter Dobrohotoff)
-
-6. TILS JULES-CABLE improvements (Rachel Law, Jhan Srbinovsky)
-
-Another collaboration step has been to move the access_wiki to accessdev, which will provide greater flexibility in authorising external users to view ACCESS information, documentation and workshop and training presentations. 
+ * 0.2 FTE's; (CD: 0.2; LI: 0.0) 
+ * CD: Bureau to take lead on security enhancement of UM TI components. (0.1)
+ * CD: Bueau to participate in discussions and meetings on operational technical infratructure aspects. (0.1)
+ * Tennessee Leeuwenburg and other ISS experts will be involved in this area, which follows on from 2015 visits and contacts.
 
 ## Summary of CSIRO 2016-2017 contributions
 
-To be added.
+ * *To be added.*
+ * *Currently postponed pending more information re CSIRO changes.* 
 
 == Working tables
 
