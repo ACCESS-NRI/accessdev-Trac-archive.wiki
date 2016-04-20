@@ -119,7 +119,7 @@ For 2016-17, significant Bureau contributions are proposed in TIAG, TISD, TICT, 
 == Previous years 
 
  * [2014-2015](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject?version=3#) March 2015 version of this page
- * [2015-2016](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject?version=6#) August 2015 version of this page]
+ * [2015-2016](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject?version=6#) August 2015 version of this page
 
 ## Links
 
