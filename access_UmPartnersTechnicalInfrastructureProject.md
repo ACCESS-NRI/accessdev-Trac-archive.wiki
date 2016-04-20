@@ -18,7 +18,7 @@ Work Packages, leads and ACCESS points of contact.
 | TIRS | *Rose development and migration*                   | Dave Matthews, Keir Bovis     | none                                      |     |      |
 | TISD | *Suite Development*                                | Dave Matthews, Hilary Oliver  | Yi Xiao, Martin Dix, Scott Wales; Michael Naughton, Peter Steinle, Jin Lee  | 0.3 | 0.5  |
 | TICM | *Common shared repositories and Trac environments* | Dave Matthews, Keir Bovis     | Martin Dix, Scott Wales                   | 0.1 | 0.1  |
-| TICT | *UM Configuration testing and system refresh*      | **Michael Naughton**, Glenn Greed | Michael Naughton, Scott Wales; Martin Dix | 0.2   |      |
+| TICT | *UM Configuration testing and system refresh*      | **Michael Naughton**, Glenn Greed | Michael Naughton, Scott Wales; Martin Dix, Lawrie Rikus | 0.2   |      |
 | TIFF | *File Formats – STASH, NetCDF and GRIB2*           | Mark Hedley                   | Martin Dix                                |     | 0.3  |
 | TIAN | *Stabilising and re-engineering ancillary file system* |Jamie Kettleborough        | Martin Dix, Peter Dobrohotoff             |     | 0.2  |
 | TICF | *Coupling Frameworks OASIS-MCT*                    | TBC                         | Dave Bi, Scott Wales                      |     | 0.2  |
@@ -26,20 +26,20 @@ Work Packages, leads and ACCESS points of contact.
 | TIHP | *HPC Optimisation*                                 | **Ben Evans (NCI)**, Paul Selwood | Ilia Bermous, Milton Woods, ACCESS-Opt project members                                      | 0.5 |      |
 | TIDA | *Data Assimilation*                                | **Peter Steinle**, Adam Maycock | Peter Steinle, Tan Le             | 0.3 |      |
 | TILS | *Land-surface model interoperability*              | **Rachel Law**              | Rachel Law, Jhan Srbinovsky               |     | 0.55 |
-| TISU | *Small Utilities*                                  | **Lawrie Rikus** | Peter Steinle, Martin Dix, Wenming Lu, Gary Dietcahmayer | 0.2 |      |
+| TISU | *Small Utilities*                                  | **Lawrie Rikus** | Peter Steinle, Martin Dix, Wenming Lu, Gary Dietachmayer | 0.2 |      |
 | TIVE | *Verification     *                                | Adam Clayton, Phil Gill | Chris Bridge; Jin Lee, Yi Xiao               | 0.1 |      |
 | TIDS | *Data Sharing -- Jasmin*                           | Keir Bovis | Martin Dix, Jin Lee, Scott Wales                             | 0.1 |      |
 | TIRA | *Reanalysis*                                       | | Peter Steinle, Chun-Hsu Su                                           | 0.2 |      |
 | TIOP | *Operational systems*                                | | Tennessee Leeuwenburg                                  | 0.2 |      |
 |Total |                                                      |                               |                                           | 2.6 | 2.05 |
 
-(*) CSIRO figures are 2015-16 numbers until they are updated for 2016-17.
+*(*) CSIRO figures are 2015-16 numbers until they are updated for 2016-17.*
 
 ## Summary of Bureau 2016-2017 contributions
 
 Rose-Cylc and shared repository developments have formed a large part of activities for the last couple of years.  These are now well established, only require a small effort to keep updating to latest versions.  
 
-From 2015-16 onwards, each of the UM Partners was asked to nominate work packages where they would take lead role, and work packages where they would be devoting a significant part of a single staff member's effort.  Partners have also been asked to classify the work into Consortium Development (CD) and Local Implementagtion components. 
+From 2015-16 onwards, each of the UM Partners was asked to nominate work packages where they would take lead role, and work packages where they would be devoting a significant part of a single staff member's effort.  Partners have also been asked to classify the work into Consortium Development (CD) and Local Implementation components. 
 
 For 2016-17, significant Bureau contributions are proposed in TIAG, TISD, TICT, TIHP, TIDA, TISU, TIRA, TIOP work packages as follows.
 
@@ -48,7 +48,7 @@ For 2016-17, significant Bureau contributions are proposed in TIAG, TISD, TICT, 
  * 0.3 FTE's; (CD: 0.2, LI: 0.1)
  * CD: Michael Naughton perform role as TAG chair. (0.1)
  * CD: Peter May handle ACCESS TI aspects on UM Consortium Board. (0.1)
- * LI: Michael Naughton, Peter May, Robin Bowen, Gary Dietcahmayer engage in management activites to plan and deliver Bureau TIP contribution. (0.1)
+ * LI: Michael Naughton, Peter May, Robin Bowen, Gary Dietachmayer engage in management activites to plan and deliver Bureau TIP contribution. (0.1)
 
 2. TISD: Suite Design (Yi Xiao)
 
@@ -57,7 +57,7 @@ For 2016-17, significant Bureau contributions are proposed in TIAG, TISD, TICT, 
  * LI: Keep in step with latest versions of Met Office suites. (0.2)
  * Yi Xiao, Jin Lee, Susan Rennie, Michael Naughton, Peter Steinle and other Bureau staff are involved in aspects of suites work.
 
-3. TICT: UM Configuration Testing (Lawrie Rikus)
+3. TICT: UM Configuration Testing (Michael Naughton)
 
  * 0.2 FTE's; (CD: 0.1, LI: 0.1)
  * CD: Lawrie Rikus working on ACCESS NWP STASH specification and procedures and tools for maintaining STASH settings in shared NWP suites.  This will involve engagement with MO developers and partners on STASH practices. (0.1)
