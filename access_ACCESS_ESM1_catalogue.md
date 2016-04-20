@@ -53,6 +53,68 @@ The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archi
 * Ocean parameters
   * BGC parameters: /projects/access/data/ACCESS_CMIP5/bgc_y0001/bgc_param_oct13b.nc
 
+**5. PI-C2C-10T**
+* Pre-industrial control run from year 501 to 1000
+* Prognostic LAI
+* Executables used
+  * Atmosphere: ~access/data/ACCESS_CMIP5/exec/um_hg3.exe-mct-CABLE2_cc-20140317 
+  * Ocean: /short/p66/hxy599/ACCESS/bin/mom4_MPI1-bgc.mct_carbon.20140828
+  * Sea Ice: ~access/data/ACCESS_CMIP5/exec/cice4.1_access-mct-12p-20140303
+* Land parameters
+  * CABLE name list: /projects/access/data/ACCESS_CMIP5/um_control/access1.3/cable_cnp_only_switches2.nml
+* Ocean parameters
+  * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/aug14/bgc_param.aug14.fe_0p45.285co2.nc
+
+**6. HI-C2C-10E**
+* Historical run from year 1850 to 2005
+* Prescribed LA
+* Executables used
+  * Atmosphere: ~access/data/ACCESS_CMIP5/exec/um_hg3.exe-mct-CABLE2_cc-20140317 
+  * Ocean: /short/p66/hxy599/ACCESS/bin/mom4_MPI1-bgc.mct_carbon.20140828
+  * Sea Ice: ~access/data/ACCESS_CMIP5/exec/cice4.1_access-mct-12p-20140303
+* Land parameters
+  * CABLE name list: /projects/access/data/ACCESS_CMIP5/um_control/access1.3/cable_cnp_only_switches.nml
+* Ocean parameters
+  * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/oct13b/bgc_param.280.nc
+
+**7. HI-C2C-10F**
+* Historical run from year 1850 to 2005 (ensemble member 1)
+* Prognostic LA
+* Executables used
+  * Atmosphere: ~access/data/ACCESS_CMIP5/exec/um_hg3.exe-mct-CABLE2_cc-20140317 
+  * Ocean: /short/p66/hxy599/ACCESS/bin/mom4_MPI1-bgc.mct_carbon.20140828
+  * Sea Ice: ~access/data/ACCESS_CMIP5/exec/cice4.1_access-mct-12p-20140303
+* Land parameters
+  * CABLE name list: /projects/access/data/ACCESS_CMIP5/um_control/access1.3/cable_cnp_only_switches2.nml
+* Ocean parameters
+  * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/aug14/bgc_param.aug14.fe_0p45.285co2.nc
+
+**8. HI-C2C-10U**
+* Historical run from year 1850 to 2005 (ensemble member 2)
+* Prognostic LA
+* Executables used
+  * Atmosphere: ~access/data/ACCESS_CMIP5/exec/um_hg3.exe-mct-CABLE2_cc-20140317 
+  * Ocean: /short/p66/hxy599/ACCESS/bin/mom4_MPI1-bgc.mct_carbon.20140828
+  * Sea Ice: ~access/data/ACCESS_CMIP5/exec/cice4.1_access-mct-12p-20140303
+* Land parameters
+  * CABLE name list: /projects/access/data/ACCESS_CMIP5/um_control/access1.3/cable_cnp_only_switches2.nml
+* Ocean parameters
+  * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/oct13b/bgc_param.280.nc bgc_param.nc
+
+**9. HI-C2C-10V**
+* Historical run from year 1850 to 2005 (ensemble member 3)
+* Prognostic LA
+* Executables used
+  * Atmosphere: ~access/data/ACCESS_CMIP5/exec/um_hg3.exe-mct-CABLE2_cc-20140317 
+  * Ocean: /short/p66/hxy599/ACCESS/bin/mom4_MPI1-bgc.mct_carbon.20140828
+  * Sea Ice: ~access/data/ACCESS_CMIP5/exec/cice4.1_access-mct-12p-20140303
+* Land parameters
+  * CABLE name list: /projects/access/data/ACCESS_CMIP5/um_control/access1.3/cable_cnp_only_switches2.nml
+* Ocean parameters
+  * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/oct13b/bgc_param.280.nc bgc_param.nc
+
+
+
 
 ## Emission driven runs (prescribed CO,,2,, emissions)
 
