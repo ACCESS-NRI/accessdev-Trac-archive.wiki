@@ -37,29 +37,32 @@ Work Packages, leads and ACCESS points of contact.
 
 ## Summary of Bureau 2016-2017 contributions
 
-A large part of the activities for 2016-2017 will be continuation of 2015-2016 work, especially in relation to Rose-Cylc suite development and transition to use the shared repositories.
+Rose-Cylc and shared repository developments have formed a large part of activities for the last couple of years.  These are now well established, only require a small effort to keep updating to latest versions.  
 
-From 2015-16 onwards, each of the UM Partners was asked to nominate work packages where they would take lead role, and work packages where they would be devoting a significant part of a single staff member's effort.  For 2016-17, Bureau contributions in TIAG, TISD, TICT, TIHP, TIDA, TISU, TIRA, TIOP work packages are put forward in what follows.
+From 2015-16 onwards, each of the UM Partners was asked to nominate work packages where they would take lead role, and work packages where they would be devoting a significant part of a single staff member's effort.  Partners have also been asked to classify the work into Consortium Development (CD) and Local Implementagtion components. 
 
-The following significant activities are in progress or proposed with Bureau key involvement.
+For 2016-17, significant Bureau contributions are proposed in TIAG, TISD, TICT, TIHP, TIDA, TISU, TIRA, TIOP work packages as follows.
 
 1. TIAG: Advisory Group (Michael Naughton)
 
  * 0.3 FTE's; (CD: 0.2, LI: 0.1)
- * Michael Naughton perform role as TAG chair
- * Peter May handle ACCESS TI aspects on UM Consortium Board
+ * CD: Michael Naughton perform role as TAG chair. (0.1)
+ * CD: Peter May handle ACCESS TI aspects on UM Consortium Board. (0.1)
+ * LI: Michael Naughton, Peter May, Robin Bowen, Gary Dietcahmayer engage in management activites to plan and deliver Bureau TIP contribution. (0.1)
 
 2. TISD: Suite Design (Yi Xiao)
 
  * 0.3 FTE's; (CD: 0.1, LI: 0.2)
- * CD: Collaborate on design, implementation and testing of shared portable versions of the main global and regional NWP suites.
- * LI: Keep in step with latest versions of Met Office suites.
+ * CD: Collaborate on design, implementation and testing of shared portable versions of the main global and regional NWP suites. (0.1)
+ * LI: Keep in step with latest versions of Met Office suites. (0.2)
+ * Yi Xiao, Jin Lee, Susan Rennie, Michael Naughton, Peter Steinle and other Bureau staff are involved in aspects of suites work.
 
 2. TICT: UM Configuration Testing (Lawrie Rikus)
 
  * 0.2 FTE's; (CD: 0.1, LI: 0.1)
- * CD: Lawrie Rikus working on ACCESS NWP STASH specification and procedures and tools for maintaining STASH settings in shared NWP suites.  This will involve engagement with MO developers and partners on STASH practices.
- * LI: Keep up with cycle of UM releases.
+ * CD: Lawrie Rikus working on ACCESS NWP STASH specification and procedures and tools for maintaining STASH settings in shared NWP suites.  This will involve engagement with MO developers and partners on STASH practices. (0.1)
+ * LI: Keep up with cycle of UM releases. (0.1)
+ * Lawrie Rikus, Asri Sulaiman, Ilia Bermous, Milton Woods, Yi Xiao, Wenming Lu. 
 
 3. TIHP: High Performance Optimisation and Benchmarking (Ben Evans; NCI)
 
