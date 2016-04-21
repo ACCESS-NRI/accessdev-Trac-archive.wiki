@@ -6,11 +6,11 @@
 
 Bureau contributions for each work package, and division into Consortium Development and Local Implementation components.
 
-| **WP** | **WP description**                | BoM | CD  | LI  |
+| **WP** | **WP description**            | BoM | CD  | LI  |
 | --- | --- | --- | --- | --- |
-|      |                                         |     |     |     |   |
-| TIAG | Advisory Group                        | 0.3 | 0.2 | 0.1 |
-| TIRS | Rose development                      |     |     |     |
+|      |                                     |     |     |     |   |
+| TIAG | Advisory Group                      | 0.3 | 0.2 | 0.1 |
+| TIRS | Rose development                    |     |     |     |
 | TISD | Suite Design                        | 0.3 | 0.1 | 0.2 |  |
 | TICM | Config Mgmt (Shared repositories)   | 0.1 | 0.1 |     |
 | TICT | UM Configuration Testing            | 0.2 | 0.1 | 0.1 |
@@ -21,13 +21,13 @@ Bureau contributions for each work package, and division into Consortium Develop
 | TIHP | HPC Optimisation & Benchmarking     | 0.5 | 0.3 | 0.2 |  |
 | TIDA | Data Assimilation                   | 0.3 | 0.2 | 0.1 |
 | TILS | Land-surface                        |     |     |     |  |
-| TISU | Small Utilities                     | 0.2 | 0.2 |     |   |
+| TISU | Small Utilities                     | 0.2 | 0.1 | 0.1 |   |
 | TIVE | Verification                        | 0.1 |     | 0.1 |  |
 | TIDS | Data Sharing -- Jasmin              | 0.1 | 0.1 |     |  |
 | TIRA | Reanalysis                          | 0.2 | 0.1 | 0.1 |  |
 | TIOP | Operational systems                 | 0.2 | 0.2 |     |
 |      |                                     |     |     |     |   |
-| **Total** |                              | 2.6 | 1.7 | 0.9 |  |
+| **Total** |                              | 2.6 | 1.6 | 1.0 |  |
 
 ## Links
 
