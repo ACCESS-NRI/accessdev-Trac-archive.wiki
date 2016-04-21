@@ -12,13 +12,13 @@ Participation of core members (UK Met Office, Bureau-CSIRO, KMA, NCMRWF and NIWA
 
 Work Packages, leads and ACCESS points of contact.
 
-| **WP** | **WP description**                             | **WP lead**                 | **ACCESS points of contact and contributors**            | BoM | CSIRO (*) |
+| **WP** | **WP description**                             | **WP lead**                 | **ACCESS points of contact; ACCESS contributors**            | BoM | CSIRO (*) |
 | --- | --- | --- | --- | --- | --- |
 | TIAG | *Advisory Group (and other management contributions)*                                   | Keir Bovis, **Michael Naughton**                    | Michael Naughton, Martin Dix, Scott Wales; Peter May, Gary Dietachmayer, Robin Bowen and others         | 0.3 | 0.1  |
 | TIRS | *Rose development and migration*                   | Dave Matthews, Keir Bovis     | none                                      |     |      |
-| TISD | *Suite Development*                                | Dave Matthews, Hilary Oliver  | Yi Xiao, Martin Dix, Scott Wales; Michael Naughton, Peter Steinle, Jin Lee  | 0.3 | 0.5  |
+| TISD | *Suite Development*                                | Dave Matthews, Hilary Oliver  | Yi Xiao, Martin Dix, Scott Wales; Michael Naughton, Peter Steinle, Jin Lee, Susan Rennie | 0.3 | 0.5  |
 | TICM | *Common shared repositories and Trac environments* | Dave Matthews, Keir Bovis     | Martin Dix, Scott Wales                   | 0.1 | 0.1  |
-| TICT | *UM Configuration testing and system refresh*      | **Michael Naughton**, Glenn Greed | Michael Naughton, Scott Wales; Martin Dix, Lawrie Rikus | 0.2   |      |
+| TICT | *UM Configuration testing and system refresh*      | **Michael Naughton**, Glenn Greed | Michael Naughton, Scott Wales; Martin Dix, Lawrie Rikus and others | 0.2   |      |
 | TIFF | *File Formats – STASH, NetCDF and GRIB2*           | Mark Hedley                   | Martin Dix                                |     | 0.3  |
 | TIAN | *Stabilising and re-engineering ancillary file system* |Jamie Kettleborough        | Martin Dix, Peter Dobrohotoff             |     | 0.2  |
 | TICF | *Coupling Frameworks OASIS-MCT*                    | TBC                         | Dave Bi, Scott Wales                      |     | 0.2  |
@@ -26,14 +26,16 @@ Work Packages, leads and ACCESS points of contact.
 | TIHP | *HPC Optimisation*                                 | **Ben Evans (NCI)**, Paul Selwood | Ilia Bermous, Milton Woods, ACCESS-Opt project members                                      | 0.5 |      |
 | TIDA | *Data Assimilation*                                | **Peter Steinle**, Adam Maycock | Peter Steinle, Tan Le             | 0.3 |      |
 | TILS | *Land-surface model interoperability*              | **Rachel Law**              | Rachel Law, Jhan Srbinovsky               |     | 0.55 |
-| TISU | *Small Utilities*                                  | **Lawrie Rikus** | Peter Steinle, Martin Dix, Wenming Lu, Gary Dietachmayer | 0.2 |      |
+| TISU | *Small Utilities*                                  | **Lawrie Rikus** | Peter Steinle, Martin Dix, Wenming Lu, Gary Dietachmayer, Tan Le, Jin Lee | 0.2 |      |
 | TIVE | *Verification     *                                | Adam Clayton, Phil Gill | Chris Bridge; Jin Lee, Yi Xiao               | 0.1 |      |
 | TIDS | *Data Sharing -- Jasmin*                           | Keir Bovis | Martin Dix, Jin Lee, Scott Wales                             | 0.1 |      |
 | TIRA | *Reanalysis*                                       | | Peter Steinle, Chun-Hsu Su                                           | 0.2 |      |
-| TIOP | *Operational systems*                                | | Tennessee Leeuwenburg                                  | 0.2 |      |
+| TIOP | *Operational systems*                                | | Tennessee Leeuwenburg, Tim Pugh                                  | 0.2 |      |
 |Total |                                                      |                               |                                           | 2.6 | 2.05 |
 
-*(*) CSIRO figures are 2015-16 numbers until they are updated for 2016-17.*
+Notes:
+ * *(*) CSIRO figures are 2015-16 numbers until they are updated for 2016-17.*\\
+ * Nominal contributions are rounded up to 0.1, since we are not aiming to track contibutions to finer than this scale.
 
 ## Summary of Bureau 2016-2017 contributions
 
@@ -50,12 +52,12 @@ For 2016-17, significant Bureau contributions are proposed in TIAG, TISD, TICT, 
  * CD: Peter May handle ACCESS TI aspects on UM Consortium Board. (0.1)
  * LI: Michael Naughton, Peter May, Robin Bowen, Gary Dietachmayer engage in management activites to plan and deliver Bureau TIP contribution. (0.1)
 
-2. TISD: Suite Design (Yi Xiao)
+2. TISD: Suite Development and Design (Yi Xiao)
 
  * 0.3 FTE's; (CD: 0.1, LI: 0.2)
  * CD: Collaborate on design, implementation and testing of shared portable versions of the main global and regional NWP suites. (0.1)
- * LI: Keep in step with latest versions of Met Office suites. (0.2)
- * Yi Xiao, Jin Lee, Susan Rennie, Michael Naughton, Peter Steinle and other Bureau staff are involved in aspects of suites work.
+ * LI: Keep in step with latest versions of Met Office NWP and Seasonal suites. (0.2)
+ * Yi Xiao, Jin Lee, Susan Rennie, Michael Naughton, Peter Steinle and other Bureau NWP and Season staff are involved in aspects of suites development and design work.
 
 3. TICT: UM Configuration Testing (Michael Naughton)
 
@@ -83,21 +85,22 @@ For 2016-17, significant Bureau contributions are proposed in TIAG, TISD, TICT, 
 
 5. TISU: Small Utilities (Lawrie Rikus)
 
- * 0.2 FTE's; (CD: 0.2; LI: 0.0) 
+ * 0.2 FTE's; (CD: 0.1; LI: 0.1) 
  * *Lawrie to provide details.*
- * CD: ACCESS to create and manage projects in MOSRS utils svn repository ([trac](https://code.metoffice.gov.uk/trac/utils), [svn](https://code.metoffice.gov.uk/svn/utils/)). (0.2)
- * Lawrie Rikus, Susan Rennie, Peter Steinle contributors.
+ * CD: ACCESS to create and manage projects in MOSRS utils svn repository ([trac](https://code.metoffice.gov.uk/trac/utils), [svn](https://code.metoffice.gov.uk/svn/utils/)). (0.1)
+ * LI: Evaluate Met Office model asessment software (AutoAssess, TRUI, VER, VerPy) with recommendations for next steps in collaboration; overlaps with TIVE work package. (0.1) 
+ * Lawrie Rikus, Susan Rennie, Peter Steinle, Tan Le, Gary Dietachmayer, Wenming Lu, Jin Lee contributors.
 
 6. TIRA: Reanalysis (Peter Steinle)
 
  * 0.2 FTE's; (CD: 0.1; LI: 0.1) 
  * *These items from Keir's spreadsheet -- Peter to check.*
  * Development and delivery of reanalysis suite in roses-u.
- * Perform short parallel trial to validate suite installation c.f. standard refernce reanalysis suite.
+ * Perform short parallel trial to validate suite installation c.f. standard reference reanalysis suite.
  * Run reanalysis.
  * Report to TAG summarising progress and capability.
  * Peter Steinle, Chun-Hsu Su, Greg Kociuba, Nathan Eizenberg all contributing.
- * Alignsd with Bureau Reanalysis project.
+ * Aligned with Bureau Reanalysis project.
 
 7. TIOP: Operational Systems (Tennessee Leeuwenburg)
 
