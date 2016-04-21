@@ -2,7 +2,7 @@
 
 The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archive/{run_name}. Atmosphere and land output are in UM binary format (pp-files) and ocean output in netcdf format.
 
-## Concentration driven runs (prescribed atmospheric CO,,2,,)
+## Concentration driven runs (prescribed atmospheric CO,,2,, concentrations)
 
 ### Control runs
 
@@ -128,11 +128,34 @@ The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archi
 * Ocean parameters
   * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/aug14/bgc_param.aug14.fe_0p45.285co2.nc
 
+**11. HI-noAA-10U**
+* Historical run (no anthropogenic aerosols) from year 1850 to 2005 (ensemble member 2)
+* Prognostic LA
+* Executables used
+  * Atmosphere: ~access/data/ACCESS_CMIP5/exec/um_hg3.exe-mct-CABLE2_cc-20140317 
+  * Ocean: /short/p66/hxy599/ACCESS/bin/mom4_MPI1-bgc.mct_carbon.20140828
+  * Sea Ice: ~access/data/ACCESS_CMIP5/exec/cice4.1_access-mct-12p-20140303
+* Land parameters
+  * CABLE name list: /projects/access/data/ACCESS_CMIP5/um_control/access1.3/cable_cnp_only_switches2.nml
+* Ocean parameters
+  * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/oct13b/bgc_param.280.nc
+
+**12. HI-noAA-10V**
+* Historical run (no anthropogenic aerosols) from year 1850 to 2005 (ensemble member 3)
+* Prognostic LA
+* Executables used
+  * Atmosphere: ~access/data/ACCESS_CMIP5/exec/um_hg3.exe-mct-CABLE2_cc-20140317 
+  * Ocean: /short/p66/hxy599/ACCESS/bin/mom4_MPI1-bgc.mct_carbon.20140828
+  * Sea Ice: ~access/data/ACCESS_CMIP5/exec/cice4.1_access-mct-12p-20140303
+* Land parameters
+  * CABLE name list: /projects/access/data/ACCESS_CMIP5/um_control/access1.3/cable_cnp_only_switches2.nml
+* Ocean parameters
+  * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/oct13b/bgc_param.280.nc
 
 
 ### Future scenarios
 
-**10. RCP-26-10E**
+**13. RCP-26-10E**
 * Future scenario RCP2.6 run from year 2006 to 2100
 * Prescribed LAI
 * Executables used
@@ -144,7 +167,7 @@ The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archi
 * Ocean parameters
   * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/oct13b/bgc_param.280.nc
 
-**11. RCP-26-10F**
+**14. RCP-26-10F**
 * Future scenario RCP2.6 run from year 2006 to 2100 (ensemble member 1)
 * Prognostic LAI
 * Executables used
@@ -156,7 +179,7 @@ The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archi
 * Ocean parameters
   * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/aug14/bgc_param.aug14.fe_0p45.285co2.nc 
 
-**12. RCP-26-10U**
+**15. RCP-26-10U**
 * Future scenario RCP2.6 run from year 2006 to 2100 (ensemble member 2)
 * Prognostic LAI
 * Executables used
@@ -168,7 +191,7 @@ The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archi
 * Ocean parameters
   * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/aug14/bgc_param.aug14.fe_0p45.285co2.nc
 
-**13. RCP-26-10V**
+**16. RCP-26-10V**
 * Future scenario RCP2.6 run from year 2006 to 2100 (ensemble member 3)
 * Prognostic LAI
 * Executables used
@@ -180,7 +203,7 @@ The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archi
 * Ocean parameters
   * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/aug14/bgc_param.aug14.fe_0p45.285co2.nc
 
-**14. RCP-45-10E**
+**17. RCP-45-10E**
 * Future scenario RCP4.5 run from year 2006 to 2100
 * Prescribed LAI
 * Executables used
@@ -192,7 +215,7 @@ The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archi
 * Ocean parameters
   * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/oct13b/bgc_param.280.nc
 
-**15. RCP-45-10F**
+**18. RCP-45-10F**
 * Future scenario RCP4.5 run from year 2006 to 2100 (ensemble member 1)
 * Prognostic LAI 
 * Executables used
@@ -204,7 +227,7 @@ The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archi
 * Ocean parameters
   * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/aug14/bgc_param.aug14.fe_0p45.285co2.nc
 
-**16. RCP-45-10U**
+**19. RCP-45-10U**
 * Future scenario RCP4.5 run from year 2006 to 2100 (ensemble member 2)
 * Prognostic LAI 
 * Executables used
@@ -216,7 +239,7 @@ The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archi
 * Ocean parameters
   * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/aug14/bgc_param.aug14.fe_0p45.285co2.nc
 
-**17. RCP-45-10V**
+**20. RCP-45-10V**
 * Future scenario RCP4.5 run from year 2006 to 2100 (ensemble member 3)
 * Prognostic LAI 
 * Executables used
@@ -228,7 +251,7 @@ The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archi
 * Ocean parameters
   * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/aug14/bgc_param.aug14.fe_0p45.285co2.nc
 
-**18. RCP-85-10E**
+**21. RCP-85-10E**
 * Future scenario RCP8.5 run from year 2006 to 2100
 * Prescribed LAI
 * Executables used
@@ -240,7 +263,7 @@ The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archi
 * Ocean parameters
   * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/oct13b/bgc_param.280.nc
 
-**19. RCP-85-10F**
+**22. RCP-85-10F**
 * Future scenario RCP8.5 run from year 2006 to 2100 (ensemble member 1)
 * Prognostic LAI 
 * Executables used
@@ -252,7 +275,7 @@ The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archi
 * Ocean parameters
   * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/aug14/bgc_param.aug14.fe_0p45.285co2.nc
 
-**20. RCP-85-10U**
+**23. RCP-85-10U**
 * Future scenario RCP8.5 run from year 2006 to 2100 (ensemble member 2)
 * Prognostic LAI 
 * Executables used
@@ -264,7 +287,7 @@ The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archi
 * Ocean parameters
   * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/aug14/bgc_param.aug14.fe_0p45.285co2.nc
 
-**21. RCP-85-10V**
+**24. RCP-85-10V**
 * Future scenario RCP8.5 run from year 2006 to 2100 (ensemble member 3)
 * Prognostic LAI 
 * Executables used
@@ -278,7 +301,7 @@ The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archi
 
 ### Climate sensitivity runs
 
-**22. PI-1PCT-10A**
+**25. PI-1PCT-10A**
 * 1% increase in CO,,2,, every year from year 801 to 950 
 * Prescribed LAI
 * Executables used
@@ -290,7 +313,7 @@ The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archi
 * Ocean parameters
   * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/oct13b/bgc_param.280.nc
 
-**23. PI-1PCT-10B**
+**26. PI-1PCT-10B**
 * 1% increase in CO,,2,, every year from year 801 to 950 
 * Prognostic LAI
 * Executables used
@@ -302,7 +325,7 @@ The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archi
 * Ocean parameters
   * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/aug14/bgc_param.aug14.fe_0p45.285co2.nc
 
-**24. PI-1PCT-10C**
+**27. PI-1PCT-10C**
 * 1% increase in CO,,2,, (radiation only, set to 285 ppm for land and ocean) every year from year 801 to 950 
 * Prognostic LAI
 * Executables used
@@ -314,7 +337,7 @@ The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archi
 * Ocean parameters
   * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/oct13b/bgc_param.280.nc
 
-**25. PI-1PCT-10D**
+**28. PI-1PCT-10D**
 * 1% increase in CO,,2,, (land and ocean only, radiation set to 285 ppm) every year from year 801 to 950 
 * Prognostic LAI
 * Executables used
@@ -326,7 +349,7 @@ The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archi
 * Ocean parameters
   * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/oct13b/bgc_param.280.nc
 
-**26. PI-4co2-10B**
+**29. PI-4co2-10B**
 * 4 times CO,,2,, run from year 801 to 950 
 * Prognostic LAI
 * Executables used
@@ -341,6 +364,45 @@ The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archi
 
 ## Emission driven runs (prescribed CO,,2,, emissions)
 
-**1. PI-EDC-10T**
+### Control runs
 
+**30. PI-EDC-10T**
+* Pre-industrial control run from year 801 to 1000
+* Prognostic LAI
+* Executables used
+  * Atmosphere: ~access/data/ACCESS_CMIP5/exec/um_hg3.exe-mct-CABLE2_cc-20140317 
+  * Ocean: /short/p66/hxy599/ACCESS/bin/mom4_MPI1-bgc.mct_carbon.20140828
+  * Sea Ice: ~access/data/ACCESS_CMIP5/exec/cice4.1_access-mct-12p-20140303
+* Land parameters
+  * CABLE name list: /projects/access/data/ACCESS_CMIP5/um_control/access1.3/cable_cnp_only_switches2.nml
+* Ocean parameters
+  * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/aug14/bgc_param.aug14.fe_0p45.285co2.nc
+
+### Historical runs
+
+**31. HI-EDC-10A**
+* Historical run from year 1850 to 2005
+* Prognostic LAI
+* Executables used
+  * Atmosphere: ~access/data/ACCESS_CMIP5/exec/um_hg3.exe-mct-CABLE2_cc-20140317 
+  * Ocean: /short/p66/hxy599/ACCESS/bin/mom4_MPI1-bgc.mct_carbon.20140828
+  * Sea Ice: ~access/data/ACCESS_CMIP5/exec/cice4.1_access-mct-12p-20140303
+* Land parameters
+  * CABLE name list: /projects/access/data/ACCESS_CMIP5/um_control/access1.3/cable_cnp_only_switches2.nml
+* Ocean parameters
+  * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/aug14/bgc_param.aug14.fe_0p45.285co2.nc
+
+### Future scenarios
+
+**32. RCP85-EDC-10A**
+* Future scenario RCP8.5 run from year 2006 to 2100
+* Prognostic LAI
+* Executables used
+  * Atmosphere: ~access/data/ACCESS_CMIP5/exec/um_hg3.exe-mct-CABLE2_cc-20140317 
+  * Ocean: /short/p66/hxy599/ACCESS/bin/mom4_MPI1-bgc.mct_carbon.20140828
+  * Sea Ice: ~access/data/ACCESS_CMIP5/exec/cice4.1_access-mct-12p-20140303
+* Land parameters
+  * CABLE name list: /projects/access/data/ACCESS_CMIP5/um_control/access1.3/cable_cnp_only_switches2.nml
+* Ocean parameters
+  * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/aug14/bgc_param.aug14.fe_0p45.285co2.nc
 
