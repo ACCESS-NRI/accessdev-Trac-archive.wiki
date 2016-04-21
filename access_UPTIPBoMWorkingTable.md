@@ -2,6 +2,8 @@
 
 = UM Consortium Technical Infrastructure Collaboration Project
 
+**WORK-IN-PROGRESS -- (22 April 2016) THIS PAGE IS CURRENTLY BEING WORKED ON FOR 2016-17 -- ALL FIGURES BELOW ARE SUBJECT TO CONFIRMATION AND CHANGE**
+
 == BoM Contribution Working Table
 
 Bureau contributions for each work package, and division into Consortium Development and Local Implementation components.
