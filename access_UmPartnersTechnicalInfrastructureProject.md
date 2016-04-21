@@ -2,6 +2,8 @@
 
 # UM Consortium Technical Infrastructure Collaboration Project
 
+**WORK-IN-PROGRESS -- (22 April 2016) THIS PAGE IS CURRENTLY BEING WORKED ON FOR 2016-17 -- ALL FIGURES BELOW ARE SUBJECT TO CONFIRMATION AND CHANGE**
+
 ## Overview
 
 The UM Consortium Technical Infrastructure Project is a collaborative project involving the core and associate UM Consortium members.  Project documentation is available on the [Technical Infrastructure TRAC wiki](https://code.metoffice.gov.uk/trac/TI) ([registration required](https://code.metoffice.gov.uk)), in particular, in the [Advisory Group](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG) sub-page.  The project [vision statement](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG/ProgrammeVisionStatement) therein gives the context, purpose, scope and goals of the project.
