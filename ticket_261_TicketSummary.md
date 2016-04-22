@@ -53,6 +53,10 @@ Two suites are used: a control (au-aa427) and a trial run without IASI observati
   1. ???? need to turn on SatRad NetCDF writefiles for o-b statistics
   2. ???? need to turn on o-a statistics from VAR
 
+**Note 1.** ReconSST task fails because (I guess) somehow Cylc does not receive the completion of UM job. So I decided to use older Cylc and Rose versions under which this task worked. Following line was used to allow the use of old Cylc and Rose versions,
+
+export CYLC_VERSION=6.4.1; export ROSE_VERSION=2015.04.1
+ 
 ### NWP Configuration
 
 Following summarises OPS control file versions used by UKMO (from collab wiki) and what I finally decided to use.
