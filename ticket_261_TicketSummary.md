@@ -246,3 +246,7 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
 **Note 2.** Initial bias regression coefficients file came from au-aa094 and the file is quite old
 
 #### Diary
+
+2015072012 - in both au-aa427 and au-aa461 MTSAT SCR (get_mtsatcsr) failed due to Bufr-to-ODB conversion; set to succeeded
+
+**Do a proper table based on Ngamai page**
