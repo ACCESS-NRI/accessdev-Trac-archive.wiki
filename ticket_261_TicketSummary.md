@@ -249,4 +249,15 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
 
 2015072012 - in both au-aa427 and au-aa461 MTSAT SCR (get_mtsatcsr) failed due to Bufr-to-ODB conversion; set to succeeded
 
-**Do a proper table based on Ngamai page**
+##### au-aa427
+
+| Cycle time | Failed task | Reason for failure | Action taken |
+| --- | --- | --- | --- |
+| | | | |
+| 2015072012 | get_mtsatcsr | Error, 
+
+ BUFR TABLES TO BE LOADED  B0000000000000010000.TXT,D0000000000000010000.TXT 
+ |
+ BUPMRK : 
+ INCREMENT VALUE FOR COMPRESSED DATA TOO BIG. 
+ MY_EXIT-code = 2 || reset to succeeded ||
