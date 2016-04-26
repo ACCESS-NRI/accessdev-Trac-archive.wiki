@@ -254,7 +254,7 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
 | Cycle time | Failed task | Reason for failure | Action taken |
 | --- | --- | --- | --- |
 | | | | |
-| 2015072012 | get_mtsatcsr | bufr2odb failed with stdout, 
+| 2015071718 | get_mtsatcsr | bufr2odb failed with stdout, 
 
  BUFR TABLES TO BE LOADED  B0000000000000010000.TXT,D0000000000000010000.TXT 
  BUPMRK : 
@@ -272,6 +272,12 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
 | Cycle time | Failed task | Reason for failure | Action taken |
 | --- | --- | --- | --- |
 | | | | |
+| 2015071718 | get_mtsatcsr | bufr2odb failed with stdout, 
+
+ BUFR TABLES TO BE LOADED  B0000000000000010000.TXT,D0000000000000010000.TXT 
+ BUPMRK : 
+ INCREMENT VALUE FOR COMPRESSED DATA TOO BIG. 
+ MY_EXIT-code = 2 | reset to succeeded |
 | 2015072012 | get_mtsatcsr | bufr2odb failed with stdout, 
 
  BUFR TABLES TO BE LOADED  B0000000000000010000.TXT,D0000000000000010000.TXT 
