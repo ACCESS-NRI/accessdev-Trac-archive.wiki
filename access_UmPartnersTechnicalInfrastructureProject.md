@@ -77,7 +77,7 @@ For 2016-17, significant Bureau contributions are proposed in TIAG, TISD, TICT, 
  * Ilia Bermous, Milton Woods are principal staff allocated; Robin Bowen, Justin Freeman, Michael Naughton, Peter Steinle all contributing.
  * Ben Evans and other NCI ACCESS-Opt staff have major involvement in this work package.
 
-5 TIDA: Data Assimilation (Peter Steinle)
+5. TIDA: Data Assimilation (Peter Steinle)
 
  * 0.3 FTE's; (CD: 0.2, LI: 0.1) 
  * *Peter to provide details.*'
