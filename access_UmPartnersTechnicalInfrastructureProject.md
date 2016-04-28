@@ -77,7 +77,7 @@ For 2016-17, significant Bureau contributions are proposed in TIAG, TISD, TICT, 
  * Ilia Bermous, Milton Woods are principal staff allocated; Robin Bowen, Justin Freeman, Michael Naughton, Peter Steinle all contributing.
  * Ben Evans and other NCI ACCESS-Opt staff have major involvement in this work package.
 
-4. TIDA: Data Assimilation (Peter Steinle)
+5 TIDA: Data Assimilation (Peter Steinle)
 
  * 0.3 FTE's; (CD: 0.2, LI: 0.1) 
  * *Peter to provide details.*'
@@ -85,7 +85,7 @@ For 2016-17, significant Bureau contributions are proposed in TIAG, TISD, TICT, 
  * Ref. Peter's 18-Apr email "DA Technical Infrastructure" and [0216-bom](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA/checkPoints/0216-bom) wiki notes.
  * Tan Le, Peter Steinle will be staff involved.
 
-5. TISU: Small Utilities (Lawrie Rikus)
+6. TISU: Small Utilities (Lawrie Rikus)
 
  * 0.2 FTE's; (CD: 0.1; LI: 0.1) 
  * *Lawrie to provide details.*
@@ -93,7 +93,7 @@ For 2016-17, significant Bureau contributions are proposed in TIAG, TISD, TICT, 
  * LI: Evaluate Met Office model asessment software (AutoAssess, TRUI, VER, VerPy) with recommendations for next steps in collaboration; overlaps with TIVE work package. (0.1) 
  * Lawrie Rikus, Susan Rennie, Peter Steinle, Tan Le, Gary Dietachmayer, Wenming Lu, Jin Lee contributors.
 
-6. TIRA: Reanalysis (Peter Steinle)
+7. TIRA: Reanalysis (Peter Steinle)
 
  * 0.2 FTE's; (CD: 0.1; LI: 0.1) 
  * *These items from Keir's spreadsheet -- Peter to check.*
@@ -104,7 +104,7 @@ For 2016-17, significant Bureau contributions are proposed in TIAG, TISD, TICT, 
  * Peter Steinle, Chun-Hsu Su, Greg Kociuba, Nathan Eizenberg all contributing.
  * Aligned with Bureau Reanalysis project.
 
-7. TIOP: Operational Systems (Tennessee Leeuwenburg)
+8. TIOP: Operational Systems (Tennessee Leeuwenburg)
 
  * 0.2 FTE's; (CD: 0.2; LI: 0.0) 
  * CD: Bureau to take lead on security enhancement of UM TI components. (0.1)
