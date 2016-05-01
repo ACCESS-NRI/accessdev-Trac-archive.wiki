@@ -3,36 +3,56 @@
 
 [[PageOutline]]
 
-= GA6 N96 UM10.2
+= Nesting Suite
 
 == Configuration Information
 
 [[TicketQuery(id=272, format=table)]]
 
- Rose Job::  
-    u-aa753
+ Rose Job::
+    [{
+    rosie copy u-aa753
+    ```
  Changelog:: 
     roses-u:log:a/a/7/5/3/trunk
  Release Type::
-    [{
     Technical
-    ```
  Test Status::
     ![https://climate-cms.nci.org.au/jenkins/buildStatus/icon?job=RoseExperiments/u-aa753-Nesting-Suite,link=https://climate-cms.nci.org.au/jenkins/job/RoseExperiments/job/u-aa753-Nesting-Suite](https://climate-cms.nci.org.au/jenkins/buildStatus/icon?job=RoseExperiments/u-aa753-Nesting-Suite,link=https://climate-cms.nci.org.au/jenkins/job/RoseExperiments/job/u-aa753-Nesting-Suite)
 
  Description::
 
     *Describe the configuration, who created it and who would find it useful*
-    ```
-    
-    ```
+
+The Nesting Suite enables one-way nesting from within a UM experiment, creating a series of nested limited area domains that pass boundary conditions from lower resolution to higher resolution.
+
+Users of the suite can specify their own nesting domains, and can seed the run from either a global model run or from existing output files. The suite is designed as a generic framework, so specific science settings are up to the user and can for example be imported from a GA job.
+
+Originally developed by Stu Webster at the Met Office, ported to NCI by Scott Wales. This is the development suite and will change as new features are added, for a full list of changes see the changelog or roses-u trac ticket 52.
+
+More information:
+ * http://collab.metoffice.gov.uk/twiki/bin/view/Support/ROSENestingSuite1
+ * http://collab.metoffice.gov.uk/twiki/bin/view/Support/ROSENestingSuiteLSMIssues
+ * https://code.metoffice.gov.uk/trac/roses-u/ticket/52
+
 
  Run Instructions::
 
     *Describe how to run the model at NCI*
+
+To specify the number of nests to use:
     ```
-    
+cd bin
+./setup-metadata $REGIONS $RESOLUTIONS $CONFIGS
     ```
+
+ * `REGIONS` is the number of nested groups being run from the driving model
+ * `RESOLUTIONS` is the number of nests within each region
+ * `CONFIGS` allows simultaneous science settions, processor decomposition or timestepping to be run for the same domain for comparison purposes.
+
+In `rose edit` go to `jinja2:suite.rc- > General Run Options` and set `SITE` to `NCI` to use Raijin's PBS configuration.
+
+For more information see the Nesting Suite presentation from the ACCESS workshop: [attachment:NestingSuite.pptx:wiki:access/AccessUserTrainingMar2016Program NestingSuite.pptx]
 
  Reviews::
   * [./ReleaseReview](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./ReleaseReview#)
@@ -42,23 +62,26 @@
  *Describe the component model versions used and their configurations*
 
  Atmosphere::
-    ```
-    
-    ```
+
+    UM 10.3 with user-selectable science configuration
 
  Ocean::
     ```
-
+N/A
     ```
 
  Sea Ice::
     ```
-
+N/A
     ```
+
+ Land Surface::
+
+    Jules 10.3
 
  Coupler::
     ```
-
+N/A
     ```
 
 == Input Data
@@ -71,26 +94,26 @@
 == Output Data
 
   *Where does the model put its output, and how much does it generate?*
-    ```
 
-    ```
+Model output is placed in `/short/$PROJECT/$USER/cylc-run/$RUNID`:
+
+ * Ancillary files for each domain are in `share/data/ancils`
+ * Forecast output and boundary conditions for each domain are under `share/cycle/$TIMESTAMP`
 
 == Instructions for Testing
 
   *How should this model be modified for testing? Tests should require minimal resources but still show the model's full behaviour - e.g. how do you reduce the run length to 2 cycles*
 
+A trivial test of a 50x50 grid inside a N216 global model can be run with
     ```
-
+    rose suite-run -O nci-test
     ```
 
 == Performance
 
   *How does the model perform on the NCI systems? Units should be modified as appropriate, e.g. per model hour for NWP runs*
 
-    ```
-
-    ```
-
+Performance of the model will vary depending on the selected domains and their resolutions, and should be tested when developing a new configuration
 
 == How to Cite
 
