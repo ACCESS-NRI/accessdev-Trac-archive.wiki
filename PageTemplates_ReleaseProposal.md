@@ -3,7 +3,7 @@
 
 [[PageOutline]]
 
-= GA6 N96 UM10.2
+= [ CONFIG NAME]
 
 == Configuration Information
 
@@ -14,14 +14,14 @@
  Changelog:: 
     roses-u:log:X/X/X/X/X/trunk
  Release Type::
-    [{
     Technical
-    ```
+ Test Status::
+    ![https://climate-cms.nci.org.au/jenkins/buildStatus/icon?job=RoseExperiments/u-XXXXX,link=https://climate-cms.nci.org.au/jenkins/job/RoseExperiments/job/u-XXXXX](https://climate-cms.nci.org.au/jenkins/buildStatus/icon?job=RoseExperiments/u-XXXXX,link=https://climate-cms.nci.org.au/jenkins/job/RoseExperiments/job/u-XXXXX)
 
  Description::
 
     *Describe the configuration, who created it and who would find it useful*
-    ```
+    [{
     
     ```
 
