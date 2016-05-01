@@ -102,6 +102,7 @@ module load $PACKAGE
 * oasis3-mct
 * odb
 * openjpeg
+* [PFunit](http://pfunit.sourceforge.net) Parallel Unit Testing for Fortran
 * pspline
 * py_utils
 * pythonlib
