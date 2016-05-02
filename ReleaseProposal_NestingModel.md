@@ -52,7 +52,7 @@ cd bin
 
 In `rose edit` go to `jinja2:suite.rc- > General Run Options` and set `SITE` to `NCI` to use Raijin's PBS configuration.
 
-For more information see the Nesting Suite presentation from the ACCESS workshop: [attachment:NestingSuite.pptx:wiki:access/AccessUserTrainingMar2016Program NestingSuite.pptx]
+For information on how to set up the domains see the Nesting Suite presentation from the ACCESS workshop: [attachment:NestingSuite.pptx:wiki:access/AccessUserTrainingMar2016Program NestingSuite.pptx]
 
  Reviews::
   * [./ReleaseReview](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./ReleaseReview#)
@@ -87,9 +87,11 @@ N/A
 == Input Data
 
   *Where are the input files used by the model, and are they accessible to all ACCESS users?*
-    ```
 
-    ```
+ * Global model ancillaries are from TIDS
+ * Limited area ancillaries are generated using CAP
+
+For testing purposes the model runs from an initial conditions file in TIDS, however users of the suite need to replace this with their own in production runs with the correct start date and resolution.
 
 == Output Data
 
