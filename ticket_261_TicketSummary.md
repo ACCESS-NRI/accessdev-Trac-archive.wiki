@@ -241,7 +241,7 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
 * End date:    20150731 18Z 
 
 
-**Note 1.** Initial bias regression coefficients file came from au-aa094 and the file is quite old
+  **Note 1.** Initial bias regression coefficients file came from au-aa094 and the file is quite old
 
 #### RUN 2: After first update of bias regresssion coefficients
 
