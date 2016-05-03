@@ -245,11 +245,14 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
 
 **Note 2.** Initial bias regression coefficients file came from au-aa094 and the file is quite old
 
-#### Diary
+#### RUN 2: After first update of bias regresssion coefficients
 
-2015072012 - in both au-aa427 and au-aa461 MTSAT SCR (get_mtsatcsr) failed due to Bufr-to-ODB conversion; set to succeeded
+* Start date:  20150801 00Z
+* End date: 20150831 18Z
 
-##### au-aa427
+### Diary
+
+#### au-aa427
 
 | Cycle time | Failed task | Reason for failure | Action taken |
 | --- | --- | --- | --- |
@@ -267,7 +270,7 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
  INCREMENT VALUE FOR COMPRESSED DATA TOO BIG. 
  MY_EXIT-code = 2 | reset to succeeded |
 
-##### au-aa461
+#### au-aa461
 
 | Cycle time | Failed task | Reason for failure | Action taken |
 | --- | --- | --- | --- |
