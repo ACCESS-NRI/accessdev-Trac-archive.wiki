@@ -31,7 +31,7 @@ Two suites are used: a control (au-aa427) and a trial run without IASI observati
   | surface | SYNOP, METAR, ???? | |
   | gpsro | GRACE-A, COSMIC-1, -2, -3, -4, -5, -6, C/NOFS, GRAS-A, GRAS-B | For more details see [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki//ticket/261/TicketSummary/DescriptionGPSRO#) |
   | scat | ASCAT | |
-  | ssmis | SSMIS | Note used |
+  | ssmis | SSMIS | **Note used** |
 
   
 
