@@ -232,7 +232,7 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
 
 * all the warm-running files are from pre-operational APS2 ACCESS-G, saneg.
 
-### History
+### Bias coefficient updates
 
 #### RUN 1: Spin-up for bias correction
   
@@ -241,9 +241,7 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
 * End date:    20150731 18Z 
 
 
-**Note 1.** Only the control did spin-up for bias correction; the trial started from 20150731 18Z and used the same warm-running files used in control
-
-**Note 2.** Initial bias regression coefficients file came from au-aa094 and the file is quite old
+**Note 1.** Initial bias regression coefficients file came from au-aa094 and the file is quite old
 
 #### RUN 2: After first update of bias regresssion coefficients
 
