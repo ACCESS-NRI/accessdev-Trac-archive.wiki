@@ -242,7 +242,8 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
 
 
   **Note 1.** Initial bias regression coefficients file came from au-aa094 and the file is quite old
-
+  **Note 2.** After the cycle, 20150731 18Z I attempted to update the bias coefficients. However, there was a problem with NOAA-15 as the script, "LaunchBiasCorrection.ksh" did not contain NOAA-15 in the list of the satellites for ATOVS. The script should be updated!
+ 
 #### RUN 2: After first update of bias regresssion coefficients
 
 * Start date:  20150801 00Z
