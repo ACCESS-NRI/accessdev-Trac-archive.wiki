@@ -31,7 +31,7 @@ To get the prebuilds in /g/data/access/prebuilds it's necessary to modify the fc
 
 Because we're running with PREBUILDS=false, the PREBUILD variable isn't defined so can't use that.
 
-In `app/fcm_make_um/rose_app.conf` add
+In `app/fcm_make_um/rose_app.conf` and `app/fcm_make_um_single_precis/rose_app.conf` add
 ```
 dest-orig=$NCI_PREBUILD_DIR
 dest-cont=$NCI_PREBUILD_DIR
