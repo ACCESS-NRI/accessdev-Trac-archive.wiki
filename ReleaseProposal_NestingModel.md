@@ -1,4 +1,4 @@
-```
+ ```
 #!div style="max-width: 1000px; margin: 0 auto;"
 
 [[PageOutline]]
@@ -28,7 +28,7 @@ The Nesting Suite enables one-way nesting from within a UM experiment, creating 
 
 Users of the suite can specify their own nesting domains, and can seed the run from either a global model run or from existing output files. The suite is designed as a generic framework, so specific science settings are up to the user and can for example be imported from a GA job.
 
-Originally developed by Stu Webster at the Met Office, ported to NCI by Scott Wales. This is the development suite and will change as new features are added, for a full list of changes see the changelog or roses-u trac ticket 52.
+Originally developed by Stu Webster at the Met Office, ported to NCI by Scott Wales. This is the development suite and will change as new features are added, for a full list of changes see the [[roses-u:log:a/a/7/5/3/trunk|changelog]] or [roses-u trac ticket 52](https://code.metoffice.gov.uk/trac/roses-u/ticket/52).
 
 More information:
  * http://collab.metoffice.gov.uk/twiki/bin/view/Support/ROSENestingSuite1
