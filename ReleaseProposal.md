@@ -1,1 +1,1 @@
-[[TitleIndex('ReleaseProposal')]]
+[[TitleIndex(ReleaseProposal/,hideprefix,format=hierarchy,exclude=*ReleaseReview)]]
