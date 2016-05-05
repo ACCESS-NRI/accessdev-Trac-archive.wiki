@@ -22,7 +22,7 @@
  Support::
     Email `access_help@nci.org.au` if experiencing technical difficulties running the suite.
 
- Description::
+== Description
 
     *Describe the configuration, who created it and who would find it useful*
 
@@ -38,7 +38,7 @@ More information:
  * https://code.metoffice.gov.uk/trac/roses-u/ticket/52
 
 
- Run Instructions::
+== Run Instructions
 
     *Describe how to run the model at NCI*
 
