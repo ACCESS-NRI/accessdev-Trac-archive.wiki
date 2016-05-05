@@ -14,9 +14,12 @@
  Changelog:: 
     roses-u:log:X/X/X/X/X/trunk
  Release Type::
-    Technical
+    Technical - The model is confirmed to run at NCI for any ACCESS user, but results have not been checked for validity
+    Scientific - This is a bit-reproducible replica of a published ACCESS experiment
  Test Status::
     ![https://climate-cms.nci.org.au/jenkins/buildStatus/icon?job=RoseExperiments/u-XXXXX,link=https://climate-cms.nci.org.au/jenkins/job/RoseExperiments/job/u-XXXXX](https://climate-cms.nci.org.au/jenkins/buildStatus/icon?job=RoseExperiments/u-XXXXX,link=https://climate-cms.nci.org.au/jenkins/job/RoseExperiments/job/u-XXXXX)
+ Support::
+    Email `access_help@nci.org.au` if experiencing technical difficulties running the suite.
 
  Description::
 
