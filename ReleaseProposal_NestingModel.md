@@ -54,6 +54,12 @@ In `rose edit` go to `jinja2:suite.rc- > General Run Options` and set `SITE` to 
 
 For information on how to set up the domains see the Nesting Suite presentation from the ACCESS workshop: [attachment:NestingSuite.pptx:wiki:access/AccessUserTrainingMar2016Program NestingSuite.pptx]
 
+The model can be configured to run from either a global model or from archived output files. Running from a global model is recommended at NCI, to configure this go to `jinja2:suite.rc -> Driving Model Setup` and select `RUN_MODE = Re-run from analyses on disk`. Set `dm_ic_file` to the initial conditions being used. Also in `jinja2:suite.rc -> Cycling Options` set `INITIAL_CYCLE_POINT` and `FINAL_CYCLE_POINT` to the same date as the input file, failing to do this will cause errors in the lateral boundary condition generation.
+
+The suite uses its own date handling, so both `CYCLE_POINT` values should be the same. To specify the run length go to `jinja2:suite.rc -> Nested Region I Setup` and set `rgI_runlen`. If multiple regions are in use the global model will run for the maximum run length of all regions.
+
+The configuration settings used for testing can be found in the file `opt/rose-suite-nci-test.conf`.
+
  Reviews::
   * [./ReleaseReview](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./ReleaseReview#)
 
@@ -91,7 +97,7 @@ N/A
  * Global model ancillaries are from TIDS
  * Limited area ancillaries are generated using CAP
 
-For testing purposes the model runs from an initial conditions file in TIDS, however users of the suite need to replace this with their own in production runs with the correct start date and resolution.
+For testing purposes the model runs from an initial conditions file in TIDS, however users of the suite need to replace this with their own initial conditions in production runs with the correct start date and resolution.
 
 == Output Data
 
