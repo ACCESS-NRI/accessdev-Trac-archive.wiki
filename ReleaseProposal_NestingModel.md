@@ -40,7 +40,7 @@ More information:
 
     *Describe how to run the model at NCI*
 
-To specify the number of nests to use:
+The nesting suite requires metadata to be created for each nested region before it can be configured. To specify the maximum number of nests to use:
     ```
 cd bin
 ./setup-metadata $REGIONS $RESOLUTIONS $CONFIGS
@@ -63,7 +63,7 @@ For information on how to set up the domains see the Nesting Suite presentation 
 
  Atmosphere::
 
-    UM 10.3 with user-selectable science configuration
+    UM 10.3 with user-selectable science configuration. Users can specify the configuration for each nest with `jinja2:suite.rc -> Nested Region I -> Resolution J -> Config K setup: rgI_rsJ_mK_config`, which has options including `ga6`, `ukv` and `singv`. These act as overrides, and are combined with the settings in the `um` Rose App.
 
  Ocean::
     ```
@@ -77,7 +77,7 @@ N/A
 
  Land Surface::
 
-    Jules 10.3
+    Jules 10.3, see Atmosphere for how to specify the configuration
 
  Coupler::
     ```
