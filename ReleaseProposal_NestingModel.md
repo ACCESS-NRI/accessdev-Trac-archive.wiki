@@ -16,7 +16,7 @@
  Changelog:: 
     roses-u:log:a/a/7/5/3/trunk
  Release Type::
-    Technical
+    Technical - The model is confirmed to run at NCI for any ACCESS user, but results have not been checked for validity
  Test Status::
     ![https://climate-cms.nci.org.au/jenkins/buildStatus/icon?job=RoseExperiments/u-aa753-Nesting-Suite,link=https://climate-cms.nci.org.au/jenkins/job/RoseExperiments/job/u-aa753-Nesting-Suite](https://climate-cms.nci.org.au/jenkins/buildStatus/icon?job=RoseExperiments/u-aa753-Nesting-Suite,link=https://climate-cms.nci.org.au/jenkins/job/RoseExperiments/job/u-aa753-Nesting-Suite)
 
