@@ -50,9 +50,9 @@ cd bin
  * `RESOLUTIONS` is the number of nests within each region
  * `CONFIGS` allows simultaneous science settions, processor decomposition or timestepping to be run for the same domain for comparison purposes.
 
-In `rose edit` go to `jinja2:suite.rc- > General Run Options` and set `SITE` to `NCI` to use Raijin's PBS configuration.
-
 For information on how to set up the domains see the Nesting Suite presentation from the ACCESS workshop: [attachment:NestingSuite.pptx:wiki:access/AccessUserTrainingMar2016Program NestingSuite.pptx]
+
+In `rose edit` go to `jinja2:suite.rc- > General Run Options` and set `SITE` to `NCI` to use Raijin's PBS configuration.
 
 The model can be configured to run from either a global model or from archived output files. Running from a global model is recommended at NCI, to configure this go to `jinja2:suite.rc -> Driving Model Setup` and select `RUN_MODE = Re-run from analyses on disk`. Set `dm_ic_file` to the initial conditions being used. Also in `jinja2:suite.rc -> Cycling Options` set `INITIAL_CYCLE_POINT` and `FINAL_CYCLE_POINT` to the same date as the input file, failing to do this will cause errors in the lateral boundary condition generation.
 
