@@ -19,6 +19,8 @@
     Technical - The model is confirmed to run at NCI for any ACCESS user, but results have not been checked for validity
  Test Status::
     ![https://climate-cms.nci.org.au/jenkins/buildStatus/icon?job=RoseExperiments/u-aa753-Nesting-Suite,link=https://climate-cms.nci.org.au/jenkins/job/RoseExperiments/job/u-aa753-Nesting-Suite](https://climate-cms.nci.org.au/jenkins/buildStatus/icon?job=RoseExperiments/u-aa753-Nesting-Suite,link=https://climate-cms.nci.org.au/jenkins/job/RoseExperiments/job/u-aa753-Nesting-Suite)
+ Support::
+    Email `access_help@nci.org.au` if experiencing technical difficulties running the suite.
 
  Description::
 
@@ -28,7 +30,7 @@ The Nesting Suite enables one-way nesting from within a UM experiment, creating 
 
 Users of the suite can specify their own nesting domains, and can seed the run from either a global model run or from existing output files. The suite is designed as a generic framework, so specific science settings are up to the user and can for example be imported from a GA job.
 
-Originally developed by Stu Webster at the Met Office, ported to NCI by Scott Wales. This is the development suite and will change as new features are added, for a full list of changes see the [[roses-u:log:a/a/7/5/3/trunk|changelog]] or [roses-u trac ticket 52](https://code.metoffice.gov.uk/trac/roses-u/ticket/52).
+Originally developed by Stu Webster at the Met Office, ported to NCI by Scott Wales. This is the development suite and will change as new features are added, for a full list of changes see the [[roses-u:log:a/a/7/5/3/trunk|changelog]] or [roses-u trac ticket 52](https://code.metoffice.gov.uk/trac/roses-u/ticket/52). The suite is automatically tested at NCI whenever a change is made - see **Test Status** above for the latest result.
 
 More information:
  * http://collab.metoffice.gov.uk/twiki/bin/view/Support/ROSENestingSuite1
