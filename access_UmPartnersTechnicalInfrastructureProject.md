@@ -118,8 +118,9 @@ For 2016-17, significant Bureau contributions are proposed in TIAG, TISD, TICT, 
 
 == Working tables
 
- * [BoM Contributions Work Table](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UPTIPBoMWorkingTable#)
- * [TI-2016-17.xlsx](https://code.metoffice.gov.uk/trac/TI/attachment/wiki/TIAG/ProgrammePlan/TI-2016-17.xlsx) -- spreadsheet of 2016-17 initial proposed plans
+ * [TI-2016_17_FINAL.pdf](https://code.metoffice.gov.uk/trac/TI/attachment/wiki/TIAG/TAG_20160511/TI-2016_17_FINAL.pdf) Table of 2016-17 plans (May2106)
+ * [BoM Contributions Work Table](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UPTIPBoMWorkingTable#) (Apr2016)
+ * [TI-2016-17.xlsx](https://code.metoffice.gov.uk/trac/TI/attachment/wiki/TIAG/ProgrammePlan/TI-2016-17.xlsx) -- Draft spreadsheet of 2016-17 initial proposed plans (Apr2016)
 
 == Previous years 
 
