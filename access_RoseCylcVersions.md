@@ -1,21 +1,26 @@
-## Rose and cylc version upodates
+# Rose and Cylc versions
+## Updates
 The default versions of rose and cylc on accessdev and raijin will be updated as new versions are released. The current and previous default versions will be kept but older versions may be removed if there's been no recent use (rose on raijin logs which version is used).
 
-Running suites will not be affected by an upgrade because the environment variables ROSE_VERSION and CYLC_VERSION record which versions they started with.
+Running suites will not be affected by an upgrade because the environment variables ROSE_VERSION and CYLC_VERSION record which versions they started with. This is also set in the `$HOME/cylc-run/NAME/suite.rc` created when rose processes a suite, e.g. this will have something like
+```
+{# Rose Configuration Insertion: Init #}
+{% set CYLC_VERSION="6.9.1" %}
+{% set DRYRUN=false %}
+{% set ROSE_ORIG_HOST="accessdev.nci.org.au" %}
+{% set ROSE_VERSION="2016.03.0" %}
+{# Rose Configuration Insertion: Done #}
+```
 
-If for some reason you need to run a suite at the particular version you can specify this with, e.g.
+If for some reason you need to run a suite at a particular version you can specify this with, e.g.
 ```
 ROSE_VERSION=2016.02.0 CYLC_VERSION=6.9.1 rose suite-run
 ```
 
 Note that matching versions of rose and cylc should be used (see following table for compatible versions). 
 
-If you are restarting a stopped suite
+If you simply restart a stopped suite it will use the new default versions which may work (except for the cylc5 to cylc6 change which was incompatible). However it's safer to specify the original versions explicitly (whether you're using `rose suite-run --restart` or starting from the cylc GUI).
 
-There may also be problems using a newer version of gcylc to control an old suite. To use a particular version
-```
-CYLC_VERSION=6.7.2 gcylc suite
-```
 
 ## Version history
 
