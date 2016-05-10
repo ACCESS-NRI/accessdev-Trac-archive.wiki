@@ -122,7 +122,7 @@ fcm::version: 2015.09.0
 
 ## Testing
 
-New puppet configuration should be added on a branch and tested on accessdev-test.
+New puppet configuration should be added on a branch and tested on accessdev-test. A ticket should be created to record the testing.
 
 The suite au-aa398 is a simple test cycling suite that runs background and PBS jobs on raijin and background jobs on accessdev. On accessdev-test, rosie doesn't see the accessdev database by default, so to checkout the suite run the command
 ```
@@ -153,3 +153,5 @@ Also check that the previous versions of rose and cylc still work by running a s
 ```
 CYLC_VERSION=6.4.1 ROSE_VERSION=2015.04.1 rose suite-run
 ```
+
+A few days before installing and updating default modules on raijin send a message to access_users informing them of the upcoming change, including a pointer to https://accessdev.nci.org.au/trac/wiki/access/RoseCylcVersions. Also update the version table on that page. 
