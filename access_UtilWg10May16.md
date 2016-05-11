@@ -19,7 +19,7 @@ People: Lawrie, Tomasz, Mike, Susan, Robin, Nathan, Wenming, Tan, Peter
 1. Susan has updated the work on suite_audit util,
  * The ticket of this work is https://code.metoffice.gov.uk/trac/utils/ticket/5
  * utc/local time is discussed to be employed in the util
- * suite_usage: wall time, memory, exit status etc
+ * suite_usage: wall time, memory, exit status etc.
  * suite_task_run_time: average time of a cycle
  * var_task: cost function value(?)
  * max_vertical_wind:
