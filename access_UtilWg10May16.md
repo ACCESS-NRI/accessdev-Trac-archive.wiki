@@ -30,7 +30,7 @@ Codes at https://code.metoffice.gov.uk/svn/utils/access/branches/dev/martindix/r
  * utc/local time is discussed to be employed in the util
  * suite_usage: wall time, memory, exit status etc.
  * suite_task_run_time: average time of a cycle
- * var_task: cost function value(?)
+ * var_task: cost function start and finish value
  * max_vertical_wind:
 
 
@@ -39,7 +39,7 @@ Codes at https://code.metoffice.gov.uk/svn/utils/access/branches/dev/martindix/r
 3. Susan updated the progress on obspy,
  * suite id is u-ac398; u-ad221 with BoM STASH from Lawrie
  * suite u-ac402 is a copy of u-aa670 but with working obspy task
- * verpy is assigned to Tan to have a look
+ * verify is assigned to Tan to have a look
  * issues about calling sub-suite in a main suite is discussed
 
 
