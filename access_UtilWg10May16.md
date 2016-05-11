@@ -18,8 +18,10 @@ People: Lawrie, Tomasz, Mike, Susan, Robin, Nathan, Wenming, Tan, Peter
 
 1. First of all, Martin has provided an updated tool to manage the land/sea mask. See the link
 
-
 https://accessdev.nci.org.au/trac/ticket/258 
+
+
+
 
 2. Susan has updated the work on suite_audit util,
  * The ticket of this work is https://code.metoffice.gov.uk/trac/utils/ticket/5
