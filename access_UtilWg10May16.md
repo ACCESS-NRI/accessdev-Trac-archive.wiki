@@ -56,3 +56,10 @@ People: Lawrie, Tomasz, Mike, Susan, Robin, Nathan, Wenming, Tan, Peter
  ``` 
  
 
+
+
+4. Lawrie's updates
+ * SMOCS: Lawrie and Wenming have tried to make a module of SMOCS; the module setup is working; Lawrie will clean up the codes and then make the module offcially available
+ * STASH: in consistent profile name in MO; starting the STASH for ensemble suites
+ * Lawrie mentioned ROSE_MACRO util in rose
+
