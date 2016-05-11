@@ -16,9 +16,11 @@ People: Lawrie, Tomasz, Mike, Susan, Robin, Nathan, Wenming, Tan, Peter
 
 
 
-1. First of all, Martin has provided an updated tool to manage the land/sea mask. See the link
+1. First of all, Martin has provided an updated tool to manage the land/sea mask. See the ticket
 
 https://accessdev.nci.org.au/trac/ticket/258 
+
+Codes at https://code.metoffice.gov.uk/svn/utils/access/branches/dev/martindix/r133_mask_tools/mask_tools/
 
 
 
