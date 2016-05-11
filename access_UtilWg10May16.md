@@ -16,7 +16,12 @@ People: Lawrie, Tomasz, Mike, Susan, Robin, Nathan, Wenming, Tan, Peter
 
 
 
-1. Susan has updated the work on suite_audit util,
+1. First of all, Martin has provided an updated tool to manage the land/sea mask. See the link
+
+
+https://accessdev.nci.org.au/trac/ticket/258 
+
+2. Susan has updated the work on suite_audit util,
  * The ticket of this work is https://code.metoffice.gov.uk/trac/utils/ticket/5
  * utc/local time is discussed to be employed in the util
  * suite_usage: wall time, memory, exit status etc.
@@ -27,7 +32,7 @@ People: Lawrie, Tomasz, Mike, Susan, Robin, Nathan, Wenming, Tan, Peter
 
 
 
-2. Susan updated the progress on obspy,
+3. Susan updated the progress on obspy,
  * suite id is u-ac398; u-ad221 with BoM STASH from Lawrie
  * suite u-ac402 is a copy of u-aa670 but with working obspy task
  * verpy is assigned to Tan to have a look
@@ -36,7 +41,7 @@ People: Lawrie, Tomasz, Mike, Susan, Robin, Nathan, Wenming, Tan, Peter
 
 
 
-3. Tan has updated some work,
+4. Tan has updated some work,
  * archival scripts are ready; single day archival tested OK; more through tests to be done when space available
  * Tan to test obstat from ECMWF; Wenming to send Tan SMS wiki; see Tan's email for details
  ```
@@ -58,7 +63,7 @@ People: Lawrie, Tomasz, Mike, Susan, Robin, Nathan, Wenming, Tan, Peter
 
 
 
-4. Lawrie's updates
+5. Lawrie's updates
  * SMOCS: Lawrie and Wenming have tried to make a module of SMOCS; the module setup is working; Lawrie will clean up the codes and then make the module officially available
  * STASH: in consistent profile name in MO; starting the STASH for ensemble suites
  * Lawrie mentioned ROSE_MACRO util in rose
