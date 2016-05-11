@@ -75,8 +75,5 @@ Codes at https://code.metoffice.gov.uk/svn/utils/access/branches/dev/martindix/r
  * profile names in MO STASH are inconsistent between packages and models and different to ours
  * Changing to standard names based on UM global suite for easier comparison.
  * Older scripts being replaced by new ones using the rose stash utilities.
-
-            defining a set of standard names based on UM global model suite for easier comparison.
-          * started the STASH for ensemble suites
- * Lawrie mentioned ROSE_MACRO util in rose
+ * Started developing the STASH for ensemble suites
 
