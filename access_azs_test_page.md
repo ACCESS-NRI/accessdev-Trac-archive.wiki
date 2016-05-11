@@ -48,25 +48,33 @@
 ```
 
 
+
 # ACCESS PORTALS 
 
-* **APS3 Portal ** ( ngamai trac ) 
- --->http://ngamai04.bom.gov.au:8011/APS1/wiki/APS3                   
+## *'APS3 Portal  and WGs *
+   * APS3 Portal on ngamai trac
+      * http://ngamai04.bom.gov.au:8011/APS1/wiki/APS3                   
 
    * APS3 Working Groups
       * **[SuiteWG]** APS3 Suites portal    http://ngamai04.bom.gov.au:8011/APS1/wiki/APSSuiteWG         
       * **[ExeWG]** APS3 Executables WG portal  http://ngamai04.bom.gov.au:8011/APS1/wiki/APSExeWG 
       * **[UtiWG]** APS3 Utilities portal  http://ngamai04.bom.gov.au:8011/APS1/wiki/APSUtilsWG                    
 
+  * **[NWPWG]** NWP WG (APS) main page - ngamai trac
+     * http://ngamai04.bom.gov.au:8011/APS1                                                                 
+
+
+
+
+## ROSE STEM : ROSESTEM
+  * Old notes from Oct 2014
+       * https://accessdev.nci.org.au/trac/wiki/access/RoseStem_VN9.0_N512_EndGame
+
+
 
  *  **xtra links**
    *  Ticket 237 APS3 G & GE -- -- https://accessdev.nci.org.au/trac/ticket/237
    *  APS3 Global Suite Development Main Page -- --  http://ngamai04.bom.gov.au:8011/APS1/wiki/aps3_suite_dev_g
-
-  * **[NWPWG]** NWP WG (APS) main page - ngamai trac
-    * http://ngamai04.bom.gov.au:8011/APS1                                                                 
-
-
 
  * **access_ge ge22 running log**
    * http://ngamai04.bom.gov.au:8011/APS1/wiki/ACCESS_GE2G2_RunningLog       
