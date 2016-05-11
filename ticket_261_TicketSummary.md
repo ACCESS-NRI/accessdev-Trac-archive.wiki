@@ -19,9 +19,9 @@ Two suites are used: a control (au-aa427) and a trial run without IASI observati
   | | | |
   | screen | METAR (?), SYNOP | |
   | as | AMDAR's, AIREP's, TEMP, WIND, wind profilers | |
-  | atovs | NOAA-15 (check????), NOAA18, NOAA19, MetOp-A, MetOp-B | |
+  | atovs | NOAA-15, NOAA-18, NOAA-19, MetOp-1, MetOp-2 | |
   | airs | Aqua | |
-  | iasi | MetOp-A and MetOp-B (check????) | |
+  | iasi | MetOp-1 and MetOp-2 | |
   | cris | Suomi-NPP | |
   | atms | Suomi-NPP | |
   | mtsatcsr | MTSAT-2 | |
