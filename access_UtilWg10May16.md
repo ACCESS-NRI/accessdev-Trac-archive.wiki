@@ -19,7 +19,7 @@ People: Lawrie, Tomasz, Mike, Susan, Robin, Nathan, Wenming, Tan, Peter
 1. Susan has updated the work on suite_audit util,
  * The ticket of this work is https://code.metoffice.gov.uk/trac/utils/ticket/5
  * utc/local time is discussed to be employed in the util
- * suite_usage: wall time, memory, exit staus etc
+ * suite_usage: wall time, memory, exit status etc
  * suite_task_run_time: average time of a cycle
  * var_task: cost function value(?)
  * max_vertical_wind:
@@ -36,8 +36,8 @@ People: Lawrie, Tomasz, Mike, Susan, Robin, Nathan, Wenming, Tan, Peter
 
 
 
-3. Tan has updated some wrok,
- * archival scripts are ready; sigle day archival tested OK; more through tests to be done when space available
+3. Tan has updated some work,
+ * archival scripts are ready; single day archival tested OK; more through tests to be done when space available
  * Tan to test obstat from ECMWF; Wenming to send Tan SMS wiki; see Tan's email for details
  ```
     Hi all,
@@ -59,7 +59,7 @@ People: Lawrie, Tomasz, Mike, Susan, Robin, Nathan, Wenming, Tan, Peter
 
 
 4. Lawrie's updates
- * SMOCS: Lawrie and Wenming have tried to make a module of SMOCS; the module setup is working; Lawrie will clean up the codes and then make the module offcially available
+ * SMOCS: Lawrie and Wenming have tried to make a module of SMOCS; the module setup is working; Lawrie will clean up the codes and then make the module officially available
  * STASH: in consistent profile name in MO; starting the STASH for ensemble suites
  * Lawrie mentioned ROSE_MACRO util in rose
 
