@@ -269,6 +269,7 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
  BUPMRK : 
  INCREMENT VALUE FOR COMPRESSED DATA TOO BIG. 
  MY_EXIT-code = 2 | reset to succeeded |
+| 2015080206 | Analysis108 | failure at early step (?) | rerun task |
 
 #### au-aa461
 
@@ -287,3 +288,4 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
  BUPMRK : 
  INCREMENT VALUE FOR COMPRESSED DATA TOO BIG. 
  MY_EXIT-code = 2 | reset to succeeded |
+| 2015080206 | Analysis108 | failure at early step (?) | rerun task |
