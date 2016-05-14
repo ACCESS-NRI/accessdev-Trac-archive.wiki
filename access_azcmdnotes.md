@@ -15,7 +15,7 @@
 
 
 
-# Miscellaneous notes
+# ROSE STEM DEVELOPMENT FOR BoM ExeWG
  * rose stem --source <directory path to checked out UM source>  --group=< eg: nci_n512_noomp_eg >
   * refer to  [old notes on rose stem](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/RoseStem_VN9.0_N512_EndGame#)
      * ==  https://accessdev.nci.org.au/trac/wiki/access/RoseStem_VN9.0_N512_EndGame
@@ -31,7 +31,19 @@ due to maintenance downtime or capacity problems.
 Please try again later.
  ```
     * Also cannot access: 
-      * https://test.climate-cms.org/jenkins/job/UM/job/trunk-nightly/
+      * https://test.climate-cms.org/jenkins/job/UM/job/trunk-nightly/     
+
+
+
+
+ * ROSE BUSH LINK: https://accessdev.nci.org.au/rose-bush/suites/axs599
+
+
+
+
+
+
+
 
 
 
