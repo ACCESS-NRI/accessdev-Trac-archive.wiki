@@ -292,5 +292,5 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
  INCREMENT VALUE FOR COMPRESSED DATA TOO BIG. 
  MY_EXIT-code = 2 | reset to succeeded |
 | 2015080206 | Analysis108 | failure at early step (?) | rerun task |
-| 2015080412 | FC and FC_short | failure during IAU step: last UM routine called is mpl_allreduce.f90 | rerun FC task |
+| 2015080412 | FC and FC_short | failure during IAU step: last UM routine called is mpl_allreduce.f90 | rerun task |
 | 2015080500 | Analysis216 | Last VAR routine called before failure is Var_InitMatchCovKE.f90 | rerun task |
