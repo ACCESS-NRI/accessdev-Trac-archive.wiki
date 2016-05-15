@@ -272,6 +272,7 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
 | 2015080206 | Analysis108 | failure at early step (?) | rerun task |
 | 2015080312 | Analysis216 | Last VAR routine called before failure is Var_InitMatchCovKE.f90 | rerun task |
 | 2015080412 | Analysis216 | Last VAR routine called before failure is Var_InitMatchCovKE.f90 | rerun task |
+| 2015080718 | Analysis216 | Last VAR routine called before failure is Var_InitMatchCovKE.f90 | rerun task |
 
 #### au-aa461
 
