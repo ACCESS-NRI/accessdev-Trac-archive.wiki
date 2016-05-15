@@ -14,7 +14,7 @@ Running suites will not be affected by an upgrade because the environment variab
 
 If for some reason you need to run a suite at a particular version you can specify this with, e.g.
 ```
-ROSE_VERSION=2016.02.0 CYLC_VERSION=6.9.1 rose suite-run
+ROSE_VERSION=2016.03.0 CYLC_VERSION=6.9.1 rose suite-run
 ```
 
 Note that matching versions of rose and cylc should be used (see following table for compatible versions). 
