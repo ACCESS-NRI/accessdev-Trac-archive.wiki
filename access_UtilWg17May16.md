@@ -48,7 +48,7 @@ Apologies: Lawrie
 5. Related issue
  * Please be aware that on raijin, there are two main modules: 
   ```
-    /apps/Modules/modulefiles : send request to access_help@nf.nci.org.au
-    /projects/access/modules : send request to help@nf.nci.org.au
-  ```
+    /apps/Modules/modulefiles : send request to help@nf.nci.org.au
+    /projects/access/modules : send request to access_help@nf.nci.org.au
+ ```
   Please check two modules thoroughly before making request
