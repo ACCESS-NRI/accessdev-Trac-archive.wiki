@@ -40,7 +40,7 @@ Apologies: Lawrie
 
 4. Nathan's query
  * Nathan is working on checking metadata of some cilmate data and needs CF_compliant_check tool (CF: Climate Formate);
-Tan to provide Nathan the location of the tool on raijin; this issue will be fixed in aps3
+   Tan to provide Nathan the location of the tool on raijin; this issue will be fixed in aps3
 
 
 
