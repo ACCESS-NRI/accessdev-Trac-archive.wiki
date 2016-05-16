@@ -33,7 +33,7 @@ Apologies: Lawrie
 
 3. Wenming's update
  * nwp_plot module 0.0.9 is under test; works woth G2 and R2, C2 to be tested; user instruction to be done after test
- * move from matplotlib 1.2.1 to 1.4.3 (need module six) to fix the background transparence bug
+ * move from matplotlib 1.2.1 to 1.4.3 (need module six) to fix the background transparency bug
 
 
 
