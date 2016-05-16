@@ -12,6 +12,7 @@
 
 # Minutes for 17th May 2016 
 People: Tomasz, Chris, Susan, Robin, Nathan, Wenming, Tan
+
 Apologies: Lawrie
 
 
