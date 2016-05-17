@@ -74,6 +74,24 @@ Please try again later.
 
 
 
+
+==============================================================
+
+
+
+
+## NCI HELP
+
+* INTRODUCTION TO NCI
+     * http://nci.org.au/user-support/training/intro2015-ga/
+        * For VDI, see http://vdi.nci.org.au/help
+
+
+
+
+
+
+
 ==============================================================
 
 
