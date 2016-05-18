@@ -35,3 +35,10 @@
 
    ```
 
+4. Note: to make a deafult version
+   create a .version at /projects/access/modules/moose-client-wrapper
+   in this .version,
+  ```
+   #%Module1.0
+   set ModulesVersion $DEAULT_VER
+  ```
