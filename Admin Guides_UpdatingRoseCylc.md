@@ -39,7 +39,7 @@ module load rose/2015.08.0
 module load fcm
 ```
 
-Note that no cylc module is required. However `~access/bin/cylc` should be modified to load the appropriate version of rose (probably not necessary with the cylc conf set as above - **need to test this**).
+Note that no version specific cylc module is required.
 
 See https://accessdev.nci.org.au/trac/ticket/199#comment:7 for some other minor changes required with cylc 6.7.0 and 6.7.1.
 
