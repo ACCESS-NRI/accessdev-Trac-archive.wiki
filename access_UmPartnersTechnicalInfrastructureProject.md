@@ -57,9 +57,9 @@ For 2016-17, significant Bureau contributions (at least 0.2 FTE's) are proposed 
 === TISD: Suite Development and Design (Yi Xiao)
 
  * 0.3 FTE's; (CD: 0.1, LI: 0.2)
- * CD: Collaborate on design, implementation and testing of shared portable versions of the main global and regional NWP suites. (0.1)
+ * CD: Collaborate on design, implementation and testing of shared portable versions of the main global and regional NWP and Seasonal Prediction suites. (0.1)
  * LI: Keep in step with latest versions of Met Office NWP and Seasonal suites. (0.2)
- * Yi Xiao, Jin Lee, Susan Rennie, Michael Naughton, Peter Steinle and other Bureau NWP and Season staff are involved in aspects of suites development and design work.
+ * Yi Xiao, Jin Lee, Susan Rennie, Michael Naughton, Peter Steinle and other Bureau NWP and Seasonal Prediction staff are involved in aspects of suites development and design work.
 
 === TICT: UM Configuration Testing (Michael Naughton)
 
@@ -145,6 +145,7 @@ Minor Bureau contibutions of 0.1 FTE are also are proposed in TIAV, TICM, TIDS, 
 
 == Working tables
 
+ * [First revision of 2016-17 TI Programme Plan](https://code.metoffice.gov.uk/trac/TI/attachment/wiki/TIAG/ProgrammePlan/UM_Partner_Tech_WP2016-17_v1.0.docx) (19-May-2016) Excludes Advisory Group and Local Implementation programme components.
  * [TI-2016_17_FINAL.pdf](https://code.metoffice.gov.uk/trac/TI/attachment/wiki/TIAG/TAG_20160511/TI-2016_17_FINAL.pdf) Table of 2016-17 plans (May2106)
  * [BoM Contributions Work Table](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UPTIPBoMWorkingTable#) (Apr2016)
  * [TI-2016-17.xlsx](https://code.metoffice.gov.uk/trac/TI/attachment/wiki/TIAG/ProgrammePlan/TI-2016-17.xlsx) -- Draft spreadsheet of 2016-17 initial proposed plans (Apr2016)
