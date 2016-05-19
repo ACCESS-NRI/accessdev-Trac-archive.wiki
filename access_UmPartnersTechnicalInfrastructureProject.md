@@ -2,13 +2,13 @@
 
 # UM Consortium Technical Infrastructure Collaboration Project
 
-**WORK-IN-PROGRESS -- (22 April 2016) THIS PAGE IS CURRENTLY BEING WORKED ON FOR 2016-17 -- ALL FIGURES BELOW ARE SUBJECT TO CONFIRMATION AND CHANGE**
-
 ## Overview
 
 The UM Consortium Technical Infrastructure Project is a collaborative project involving the core and associate UM Consortium members.  Project documentation is available on the [Technical Infrastructure TRAC wiki](https://code.metoffice.gov.uk/trac/TI) ([registration required](https://code.metoffice.gov.uk)), in particular, in the [Advisory Group](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG) sub-page.  The project [vision statement](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG/ProgrammeVisionStatement) therein gives the context, purpose, scope and goals of the project.
 
 Participation of core members (UK Met Office, Bureau-CSIRO, KMA, NCMRWF and NIWA) is part of the UM Licence Agreement.  Under the terms of the UM Licence Agreement, the UM core partners have each agreed to 4 Full Time Equivalent (FTE) staff commitment to this programme.  In the ACCESS case, the commitment is 2 FTEs each for BoM and CSIRO.  The ARCCSS is not required to have a formal resource commitment to the partnership, but they are also involved in the project as UM associate members.
+
+**Bureau planned 2016-17 activities are provided below.  As far as possible, these contributions have been discussed and agreed with relevant managers in each of the work areas.**
 
 ## ACCESS 2016-2017 contributions
 
