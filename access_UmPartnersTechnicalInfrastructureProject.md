@@ -45,30 +45,30 @@ Rose-Cylc and shared repository developments have formed a large part of activit
 
 From 2015-16 onwards, each of the UM Partners was asked to nominate work packages where they would take lead role, and work packages where they would be devoting a significant part of a single staff member's effort.  Partners have also been asked to classify the work into Consortium Development (CD) and Local Implementation components. 
 
-For 2016-17, significant Bureau contributions are proposed in TIAG, TISD, TICT, TIHP, TIDA, TISU, TIRA, TIOP work packages as follows.
+For 2016-17, significant Bureau contributions (at least 0.2 FTE's) are proposed in TIAG, TISD, TICT, TIHP, TIDA, TISU, TIRA, TIOP work packages as follows.  
 
-1. TIAG: Advisory Group (Michael Naughton)
+=== TIAG: Advisory Group (Michael Naughton)
 
  * 0.3 FTE's; (CD: 0.2, LI: 0.1)
  * CD: Michael Naughton perform role as TAG chair. (0.1)
  * CD: Peter May handle ACCESS TI aspects on UM Consortium Board. (0.1)
  * LI: Michael Naughton, Peter May, Robin Bowen, Gary Dietachmayer engage in management activites to plan and deliver Bureau TIP contribution. (0.1)
 
-2. TISD: Suite Development and Design (Yi Xiao)
+=== TISD: Suite Development and Design (Yi Xiao)
 
  * 0.3 FTE's; (CD: 0.1, LI: 0.2)
  * CD: Collaborate on design, implementation and testing of shared portable versions of the main global and regional NWP suites. (0.1)
  * LI: Keep in step with latest versions of Met Office NWP and Seasonal suites. (0.2)
  * Yi Xiao, Jin Lee, Susan Rennie, Michael Naughton, Peter Steinle and other Bureau NWP and Season staff are involved in aspects of suites development and design work.
 
-3. TICT: UM Configuration Testing (Michael Naughton)
+=== TICT: UM Configuration Testing (Michael Naughton)
 
  * 0.2 FTE's; (CD: 0.1, LI: 0.1)
  * CD: Lawrie Rikus working on ACCESS NWP STASH specification and procedures and tools for maintaining STASH settings in shared NWP suites.  This will involve engagement with MO developers and partners on STASH practices. (0.1)
  * LI: Keep up with cycle of UM releases. (0.1)
  * Lawrie Rikus, Asri Sulaiman, Ilia Bermous, Milton Woods, Yi Xiao, Wenming Lu all contributing.
 
-4. TIHP: High Performance Optimisation and Benchmarking (Ben Evans; NCI)
+=== TIHP: High Performance Optimisation and Benchmarking (Ben Evans; NCI)
 
  * 0.5 FTE's; (CD: 0.3, LI: 0.2)
  * CD: Contribute Bureau / ACCESS-Opt developments to UM partnership. (0.2)
@@ -77,7 +77,7 @@ For 2016-17, significant Bureau contributions are proposed in TIAG, TISD, TICT, 
  * Ilia Bermous, Milton Woods are principal staff allocated; Robin Bowen, Justin Freeman, Michael Naughton, Peter Steinle all contributing.
  * Ben Evans and other NCI ACCESS-Opt staff have major involvement in this work package.
 
-5. TIDA: Data Assimilation (Peter Steinle)
+=== TIDA: Data Assimilation (Peter Steinle)
 
  * 0.3 FTE's; (CD: 0.2, LI: 0.1) 
  * *Peter to provide details.*'
@@ -85,7 +85,7 @@ For 2016-17, significant Bureau contributions are proposed in TIAG, TISD, TICT, 
  * Ref. Peter's 18-Apr email "DA Technical Infrastructure" and [0216-bom](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA/checkPoints/0216-bom) wiki notes.
  * Tan Le, Peter Steinle will be staff involved.
 
-6. TISU: Small Utilities (Lawrie Rikus)
+=== TISU: Small Utilities (Lawrie Rikus)
 
  * 0.2 FTE's; (CD: 0.1; LI: 0.1) 
  * *Lawrie to provide details.*
@@ -93,7 +93,7 @@ For 2016-17, significant Bureau contributions are proposed in TIAG, TISD, TICT, 
  * LI: Evaluate Met Office model asessment software (AutoAssess, TRUI, VER, VerPy) with recommendations for next steps in collaboration; overlaps with TIVE work package. (0.1) 
  * Lawrie Rikus, Susan Rennie, Peter Steinle, Tan Le, Gary Dietachmayer, Wenming Lu, Jin Lee contributors.
 
-7. TIRA: Reanalysis (Peter Steinle)
+=== TIRA: Reanalysis (Peter Steinle)
 
  * 0.2 FTE's; (CD: 0.1; LI: 0.1) 
  * *These items from Keir's spreadsheet -- Peter to check.*
@@ -104,12 +104,39 @@ For 2016-17, significant Bureau contributions are proposed in TIAG, TISD, TICT, 
  * Peter Steinle, Chun-Hsu Su, Greg Kociuba, Nathan Eizenberg all contributing.
  * Aligned with Bureau Reanalysis project.
 
-8. TIOP: Operational Systems (Tennessee Leeuwenburg)
+=== TIOP: Operational Systems (Tennessee Leeuwenburg)
 
  * 0.2 FTE's; (CD: 0.2; LI: 0.0) 
  * CD: Bureau to take lead on security enhancement of UM TI components. (0.1)
  * CD: Bueau to participate in discussions and meetings on operational technical infratructure aspects. (0.1)
  * Tennessee Leeuwenburg and other ISS experts will be involved in this area, which follows on from 2015 visits and contacts.
+
+Minor Bureau contibutions of 0.1 FTE are also are proposed in TIAV, TICM, TIDS, TIVE work packages
+
+=== TIAV: IRIS -- Diagnostics and visualisation (Lawrie Rikus)
+
+ * 0.1 FTE's; (CD: 0.1; LI: 0.0) 
+ * CD: Bureau to implement, test and review IRIS tools and GUI developments. (0.1)
+ * CD: Bueau to participate in discussions and meetings on operational technical infratructure aspects. (0.1)
+ * Lawrie Rikus to be primary Bureau contact point for TIAV work.
+
+=== TICM: Configuration Management (Asri Sulaiman)
+
+ * 0.1 FTE's; (CD: 0.0; LI: 0.1) 
+ * LI: Maintain Bureau mirroring of MOSRS repositories and Bureau ACCESS TRAC systems. (0.1)
+ * Asri Sulaiman to be primary Bureau contact point for TICM work.
+
+=== TIDS: Data Server (Jin Lee)
+
+ * 0.1 FTE's; (CD: 0.1; LI: 0.0) 
+ * LI: Identify files to be added to Jasmin data server; maintain Bureau TIDS mirror. (0.1)
+ * Jin Lee, Asri Sulaiman to be primary Bureau contact points for TICM work.
+
+=== TIVE: Verification (Jin Lee)
+
+ * 0.1 FTE's; (CD: 0.0; LI: 0.1) 
+ * LI: Explore Bureau use of VER/VerPy verification packages in NWP suites. (0.1)
+ * Jin Lee to be primary Bureau contact point, with several other Bureau NWP suite developers also participating.
 
 ## Summary of CSIRO 2016-2017 contributions
 
