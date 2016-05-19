@@ -14,7 +14,7 @@ Bureau contributions for each work package, and division into Consortium Develop
 | TIAG | Advisory Group                      | 0.3 | 0.2 | 0.1 |
 | TIRS | Rose development                    |     |     |     |
 | TISD | Suite Design                        | 0.3 | 0.1 | 0.2 |  |
-| TICM | Config Mgmt (Shared repositories)   | 0.1 | 0.1 |     |
+| TICM | Config Mgmt (Shared repositories)   | 0.1 |     | 0.1 |
 | TICT | UM Configuration Testing            | 0.2 | 0.1 | 0.1 |
 | TIFF | File Formats                        |     |     |     |    |
 | TIAN | Ancillaries                         |     |     |     |
@@ -29,7 +29,7 @@ Bureau contributions for each work package, and division into Consortium Develop
 | TIRA | Reanalysis                          | 0.2 | 0.1 | 0.1 |  |
 | TIOP | Operational systems                 | 0.2 | 0.2 |     |
 |      |                                     |     |     |     |   |
-| **Total** |                              | 2.6 | 1.6 | 1.0 |  |
+| **Total** |                              | 2.6 | 1.5 | 1.1 |  |
 
 ## Links
 
