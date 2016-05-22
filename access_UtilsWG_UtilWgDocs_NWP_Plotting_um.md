@@ -18,7 +18,7 @@ NWP_PLOT is a python/matplotlib app that plots UM data in netCDF format. NWP_PLO
 
 mslp_Precip, mslp_Thik, screen_Dewpoint, Screen_Temperature, Screen_Relative_Humidity, 10m_Wind, 
 
-and 200/500/700/850hPa Temperature, Relative_Humidity and #HtWind, and 200/500/700/850/900hPa wind.
+and 200/500/700/850hPa Temperature, Relative_Humidity and HtWind, and 200/500/700/850/900hPa wind.
 
 NWP_PLOT also plots the any field in a netCDF file and also is able to plot the difference of a field  
 
@@ -44,3 +44,15 @@ and Michael Naughton have also contributed to the application. Wenming Lu is the
 
 
 ## NWP_PLOT Using Existing Data
+
+
+`HtWind
+~HtWind
+HtWind
+@HtWind
+#HtWind
+$HtWind
+%HtWind
+^HtWind
+
+
