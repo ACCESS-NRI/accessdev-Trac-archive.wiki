@@ -25,6 +25,9 @@ NWP_PLOT also plots the any field in a netCDF file and also is able to plot the 
 between two netCDF files at the same region.
 
 
+
+
+
 This application was initiated by Gary Dietachmayer, Lawrie Rikus, Peter Steinle. Ilia Bermous was the 
 
 developer to deliver the first working application and then Wenming Lu took over the development. Ivor Blockley
