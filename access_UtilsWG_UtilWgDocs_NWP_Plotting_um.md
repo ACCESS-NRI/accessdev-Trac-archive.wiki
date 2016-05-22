@@ -14,8 +14,10 @@
 
 
 ## Introduction
+NWP_PLOT is a python/matplotlib app that plots UM data in netCDF format. NWP_PLOT produces ten standard plots,
 
 
+mslpPrecip, mslpThik, 
 
 
 
