@@ -273,7 +273,7 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
 | 2015080312 | Analysis216 | Last VAR routine called before failure is Var_InitMatchCovKE.f90 | rerun task |
 | 2015080412 | Analysis216 | Last VAR routine called before failure is Var_InitMatchCovKE.f90 | rerun task |
 | 2015080718 | Analysis216 | Last VAR routine called before failure is Var_InitMatchCovKE.f90 | rerun task |
-| 2015081818 | Ops_surface | Problem reading ODB? | Decided not to assimilate surface observations (same should happen with au-aa461).  |
+| 2015081818 | Ops_surface | Problem reading ODB? | Decided not to assimilate surface observations for this cycle (same should happen with au-aa461). Reset to succeeded |
 
 #### au-aa461
 
