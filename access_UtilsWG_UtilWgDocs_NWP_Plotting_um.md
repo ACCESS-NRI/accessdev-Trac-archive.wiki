@@ -46,37 +46,6 @@ and Michael Naughton have also contributed to the application. Wenming Lu is the
 ## NWP_PLOT Using Existing Data
 
 
-`HtWind
-~HtWind
-HtWind
-@HtWind
-#HtWind
-$HtWind
-%HtWind
-^HtWind
-&HtWind
-*HtWind
-(HtWind
-)HtWind
--HtWind
-_HtWind
-+HtWind
-=HtWind
-[HtWind
-{HtWind
-]HtWind
-}HtWind
-\HtWind
-|HtWind
-;HtWind
-:HtWind
-'HtWind
-"HtWind
-<HtWind
->HtWind
-,HtWind
-.HtWind
-?HtWind
-/HtWind
 
+>HtWind
 
