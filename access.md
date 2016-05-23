@@ -42,6 +42,10 @@ This is the main landing page for all general users and developers of the Austra
 
  * [ACCESS Research Leaders Group main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessResearchLeadersGroup#) (April 2015 onwards)
 
+= UM Partners Technical Infrastructure Collaboration Programme
+
+ * [ACCESS UMTIP main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UmPartnersTechnicalInfrastructureProject#) (2013 onwards)
+
 = Model Evaluation Workshop and Projects
 
  * [Model Evaluation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/ModelEvaluation#) (Lawrie Rikus et al.)
@@ -54,7 +58,6 @@ This is the main landing page for all general users and developers of the Austra
 = ACCESS Technical Infrastructure Projects
 
  * [Access Technical Infrastructure Working Group](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessTechnicalInfrastructureWorking#) (Jan 2014 onwards)
- * [UM Technical Infrastructure Collaboration Project](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UmPartnersTechnicalInfrastructureProject#) (2013 onwards)
  * [ACCESS UM Building page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUmBuild#)
    * Including [ACCESS UM versions page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UMVersion_Status#) (Martin Dix et al.)
  * [ACCESS-Opt Project](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessOpt#) (Jul 2015 onwards; Ben Evans et al.)
