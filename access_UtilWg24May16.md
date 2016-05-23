@@ -25,7 +25,7 @@ Apologies:
 
 
 2. Susan
- * suite_audit: added the function to comapre cpu_time and wall_time to check the efficiency
+ * suite_audit: added the function to compare cpu_time and wall_time to check the efficiency
 
 
 
