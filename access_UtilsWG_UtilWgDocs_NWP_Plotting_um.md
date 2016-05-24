@@ -50,6 +50,7 @@ This application NWP_PLOT is provided as a module at raijin:/projects/access/mod
 
 
 ## NWP_PLOT Using Existing Data
-
+The sample data is TEMPORATILY located at `raijin:/short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/fcst/`.
+In this folder, theer are sample data for APS2 Global, Reginal and City forecast data.
 
 
