@@ -41,6 +41,9 @@ and Michael Naughton have also contributed to the application. Wenming Lu is the
 
 ## NWP_PLOT Module
 
+This application NWP_PLOT is provided as a module at raijin:/projects/access/modules. To load the module,
+
+module load nwp_plot/0.0.9
 
 
 
