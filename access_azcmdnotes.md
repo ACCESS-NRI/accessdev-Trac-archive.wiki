@@ -18,13 +18,23 @@
 
 
 
+ - leave blanks for toc.
+
+
+
+
+
+
+
+
+
 ==============================================================
 
 
 
 
 
-# ROSE STEM DEVELOPMENT FOR BoM ExeWG
+# ROSE STEM Development for ExeWG
  * rose stem --source <directory path to checked out UM source>  --group=< eg: nci_n512_noomp_eg >
   * refer to  [old notes on rose stem](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/RoseStem_VN9.0_N512_EndGame#)
      * ==  https://accessdev.nci.org.au/trac/wiki/access/RoseStem_VN9.0_N512_EndGame
@@ -52,6 +62,17 @@ Please try again later.
 
 
 
+==============================================================
+
+
+
+
+# RandomUMCrash
+
+ * https://code.metoffice.gov.uk/trac/roses-u/wiki/ticket/1/TicketSummary/description_ad074
+
+ * Jin Lee's report on roses-u ticket-1
+  * https://code.metoffice.gov.uk/trac/roses-u/wiki/ticket/1/TicketSummary/RandomFailureOfUMRuns
 
 
 
@@ -62,7 +83,8 @@ Please try again later.
 
 
 
-## UKMO DOC INDEX
+
+# UKMO Doc Index
 
 *   METO UM Page https://code.metoffice.gov.uk/trac/um
 *   METO umdocs page  https://code.metoffice.gov.uk/doc/um/index.html
@@ -80,7 +102,7 @@ Please try again later.
 
 
 
-## NCI HELP
+# NCI VDI
 
 * INTRODUCTION TO NCI
      * http://nci.org.au/user-support/training/intro2015-ga/
