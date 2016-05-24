@@ -41,7 +41,7 @@ and Michael Naughton have also contributed to the application. Wenming Lu is the
 
 ## NWP_PLOT Module
 
-This application NWP_PLOT is provided as a module at raijin:/projects/access/modules. To load the module,
+This application NWP_PLOT is provided as a module at `raijin:/projects/access/modules`. To load the module,
 
 `module load nwp_plot/0.0.9`
 
@@ -50,7 +50,17 @@ This application NWP_PLOT is provided as a module at raijin:/projects/access/mod
 
 
 ## NWP_PLOT Using Existing Data
-The sample data is TEMPORATILY located at `raijin:/short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/fcst/`.
-In this folder, theer are sample data for APS2 Global, Reginal and City forecast data.
+The APS2 sample data is TEMPORATILY located at `raijin:/short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/fcst/`.
+
+In this folder, there are sample data for Global, Reginal and City forecast data.
+
+Before trying any plots, 
+
+`export DATADIR=/short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/fcst/`
+
+
+
+
+
 
 
