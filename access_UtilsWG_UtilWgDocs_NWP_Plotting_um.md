@@ -82,7 +82,7 @@ nwp_plot -plot         mslpprecip    \
 	 -levtype      sfc           \
 	 -levelist     NULL          \
 	 -model        ACCESS_G      \
-	 -domain       NULL          \
+	 -domain       Full_Domain   \
 	 -range        NULL          \
 	 -perspective  NORMAL        \
 	 -plotsetting  accessg       \
@@ -96,9 +96,9 @@ This command plots three mslpPrecip of Global forecast in PNG format. The sample
 
 are located at `/short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/plot/G`
 ```
-mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T120000~NULL.png
-mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T180000~NULL.png
-mslp-precip~sfc~ACCESS_G~20150601T000000~20150602T000000~NULL.png
+mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
+mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
+mslp-precip~sfc~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
 
 
