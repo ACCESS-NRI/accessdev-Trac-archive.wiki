@@ -59,8 +59,46 @@ Before trying any plots,
 `export DATADIR=/short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/fcst/`
 
 
+
+
+
 ### Plot Global Forecast Data
+1. Plot mslpPrecip 
+The command is very complicated and it is as 
 
+```
+nwp_plot -plot         mslpprecip    \
+         -plottype     NULL          \
+	 -dbase        opendap       \
+	 -class        rd            \
+	 -stream       oper          \
+	 -expver       00pl          \
+	 -number       0             \
+	 -time         00            \
+	 -date         20150601      \
+	 -step         12/24//6      \
+	 -param        0             \
+         -field        NULL          \
+	 -levtype      sfc           \
+	 -levelist     NULL          \
+	 -model        ACCESS_G      \
+	 -domain       NULL          \
+	 -range        NULL          \
+	 -perspective  NORMAL        \
+	 -plotsetting  accessg       \
+	 -plottitle    0             \
+	 -template     Globe         \
+	 -input        $DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc        \
+	 -output       NULL
+```
 
+This command plots three mslpPrecip of Global forecast in PNG format. The sample plots 
+
+are located at `/short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/plot/G`
+```
+mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T120000~NULL.png
+mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T180000~NULL.png
+mslp-precip~sfc~ACCESS_G~20150601T000000~20150602T000000~NULL.png
+```
 
 
