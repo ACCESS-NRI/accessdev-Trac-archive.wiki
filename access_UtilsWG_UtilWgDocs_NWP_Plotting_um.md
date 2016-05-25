@@ -141,9 +141,8 @@ TEMPLATE="Globe"
 ```
 
 Then we can plot the mslpPrecip using the following command,
-```
-nwp_plot -conf ./conf.aps2g -plot mslpprecip -input $DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc
-```
+`nwp_plot -conf ./conf.aps2g -plot mslpprecip -input $DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc`
+
 Please note that in the `conf.aps2g`, it is defined 
 
 `INPUT="NULL"`
@@ -151,4 +150,63 @@ Please note that in the `conf.aps2g`, it is defined
 However, we specify a new value in the argument list for `INPUT` as `$DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc`.
 
 This command produces exactly same three PBG plots as in the previous section.
+
+
+
+
+3. Plot Only Australia Region mslpPrecip Using a conf File
+In the `conf.aps2g`, please modify
+```
+DOMAIN="Full_Domain"
+RANGE="NULL"
+TEMPLATE="Globe"
+```
+to
+```
+DOMAIN=Australia
+RANGE="-55,0,90,180"
+TEMPLATE=REGION
+```
+and execute the command
+`nwp_plot -conf ./conf.aps2g -plot mslpprecip -input $DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc`
+
+Since  `DOMAIN` is specified to cover only Australia, `nwp_plot` only produces the plots of mslpPrecip of Australia
+
+Region. Three plots are at `$MYPLOTDIR/G` for reference,
+```
+mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T120000~Australia.png
+mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T180000~Australia.png
+mslp-precip~sfc~ACCESS_G~20150601T000000~20150602T000000~Australia.png
+```
+
+
+
+
+4. Plot South Hemisphere mslpPrecip from Polar Perspective Using a conf File
+In the `conf.aps2g`, please modify
+```
+DOMAIN="Full_Domain"
+RANGE="NULL"
+TEMPLATE="Globe"
+```
+to
+```
+DOMAIN="South_Hemisphere"
+RANGE="-90,90,0,360"
+TEMPLATE=POLAR
+PERSPECTIVE="POLAR"     #Note that you need to specify the PLOAR perspective
+```
+and execute the command
+`nwp_plot -conf ./conf.aps2g -plot mslpprecip -input $DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc`
+
+Three plots for South Hemisphere from polar view are produced from this command. They are located 
+
+at `$MYPLOTDIR/G` for reference,
+```
+mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T120000~South_Hemisphere.png
+mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T180000~South_Hemisphere.png
+mslp-precip~sfc~ACCESS_G~20150601T000000~20150602T000000~South_Hemisphere.png
+```
+
+
 
