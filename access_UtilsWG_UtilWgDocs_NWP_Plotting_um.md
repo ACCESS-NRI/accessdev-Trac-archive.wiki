@@ -75,7 +75,7 @@ nwp_plot -plot         mslpprecip    \
 	 -expver       00pl          \
 	 -number       0             \
 	 -time         00            \
-	 -date         20150601      \
+	 -date         20160228      \
 	 -step         12/24//6      \
 	 -param        0             \
          -field        NULL          \
@@ -119,7 +119,7 @@ CLASS="rd"
 STREAM="oper"   
 EXPVER="00pl"           
 NUMBER=0
-DATE=20150601       
+DATE=20160228       
 TIME=00
 STEP="12/24//6"
 PARAM=0
@@ -199,6 +199,10 @@ PERSPECTIVE="POLAR"     #Note that you need to specify the PLOAR perspective
 and execute the command
 `nwp_plot -conf ./conf.aps2g -plot mslpprecip -input $DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc`
 
+or 
+`nwp_plot -conf ./conf.aps2g -plot mp -input $DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc`
+`mp` is a shorthand for `mslpprecip`.
+
 Three plots for South Hemisphere from polar view are produced from this command. They are located 
 
 at `$MYPLOTDIR/G` for reference,
@@ -207,6 +211,73 @@ mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T120000~South_Hemisphere.png
 mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T180000~South_Hemisphere.png
 mslp-precip~sfc~ACCESS_G~20150601T000000~20150602T000000~South_Hemisphere.png
 ```
+
+
+
+
+5. Plot Other sfc Standard Plots
+This `NWP_PLOT` app provides 10 standard plotting methods, of which there are 5 standard plotting methods are
+
+based on sfc fields. Except for mslpPrecip, they are Screen Dewpoint, Screen Temperature, Screen Relative Humidity
+
+and 10m Wind. Note: `conf.aps2g` is as same as in Section2
+
+To plot Screen Dewpoint, please run the following command,
+```
+nwp_plot -conf ./conf.aps2g -plot td -input $DATADIR/G/od_access-g_3002_sfc_2016022800_tdscreen.nc
+
+OUTPUT:
+TdScreen~sfc~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
+TdScreen~sfc~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
+TdScreen~sfc~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
+```
+
+To plot Screen Temperature, please run the following command,
+```
+nwp_plot -conf ./conf.aps2g -plot ts -input $DATADIR/G/od_access-g_3002_sfc_2016022800_tscreen.nc
+
+OUTPUT:
+TScreen~sfc~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
+TScreen~sfc~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
+TScreen~sfc~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
+```
+
+
+To plot Screen Relative Humidity, please run the following command,
+```
+nwp_plot -conf ./conf.aps2g -plot rs -input $DATADIR/G/od_access-g_3002_sfc_2016022800_rhscreen.nc
+
+OUTPUT:
+RHScreen~sfc~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
+RHScreen~sfc~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
+RHScreen~sfc~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
+```
+
+To plot 10m Wind, please run the following command,
+```
+nwp_plot -conf ./conf.aps2g -plot w -input $DATADIR/G/od_access-g_3002_sfc_2016022800_wind.nc
+
+OUTPUT:
+windbarb~10m~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
+windbarb~10m~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
+windbarb~10m~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
