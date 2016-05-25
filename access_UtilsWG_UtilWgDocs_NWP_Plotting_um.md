@@ -57,7 +57,7 @@ In this folder, there are sample data for Global, Reginal and City forecast data
 Before trying any plots, 
 
 `export DATADIR=/short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/fcst/`
-
+`export MYPLOTDIR=/short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/plot/`
 
 
 
@@ -94,11 +94,61 @@ nwp_plot -plot         mslpprecip    \
 
 This command plots three mslpPrecip of Global forecast in PNG format. The sample plots 
 
-are located at `/short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/plot/G`
+are located at `$MYPLOTDIR/G`
 ```
 mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
 mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 mslp-precip~sfc~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
 
+
+
+
+2. Plot mslpPrecip Using a conf File
+As seen previously, the command of plotting is quite complicated. There is an alternative way, we can define 
+
+most/all those variables in a conf file and feed the conf file to the `nwp_plot`. It is possible to specify 
+
+variables again as arguments for `nwp_plot` and those defined in conf file is overwritten. Here is a conf file 
+
+for APS2 G (This file `conf.aps2g` is located at `$MYPLOTDIR/G/`),
+
+```
+database="opendap"
+CLASS="rd"
+STREAM="oper"   
+EXPVER="00pl"           
+NUMBER=0
+DATE=20150601       
+TIME=00
+STEP="12/24//6"
+PARAM=0
+FIELD="NULL"
+
+LEVTYPE="NULL"   #same as LEVTYPE="sfc"
+LEVELIST="NULL"
+ 
+MODEL=ACCESS_G 
+INPUT="NULL"
+OUTPUT="NULL"
+PLOTSETTING="accessg"
+PLOTTITLE=0
+
+DOMAIN="Full_Domain"
+PERSPECTIVE="NORMAL"   
+RANGE="NULL"
+TEMPLATE="Globe"
+```
+
+Then we can plot the mslpPrecip using the following command,
+```
+nwp_plot -conf ./conf.aps2g -plot mslpprecip -input $DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc
+```
+Please note that in the `conf.aps2g`, it is defined 
+
+`INPUT="NULL"`
+
+However, we specify a new value in the argument list for `INPUT` as `$DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc`.
+
+This command produces exactly same three PBG plots as in the previous section.
 
