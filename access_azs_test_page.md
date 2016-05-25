@@ -49,9 +49,12 @@
 
 
 
-# ACCESS PORTALS 
+# PORTALS 
 
 ## *'APS3 Portal  and WGs *
+   * ACCESS Main Page
+      *  https://accessdev.nci.org.au/trac/wiki/access                           
+
    * APS3 Portal on ngamai trac
       * http://ngamai04.bom.gov.au:8011/APS1/wiki/APS3                   
 
@@ -60,20 +63,15 @@
       * **[ExeWG]** APS3 Executables WG portal  http://ngamai04.bom.gov.au:8011/APS1/wiki/APSExeWG 
       * **[UtiWG]** APS3 Utilities portal  http://ngamai04.bom.gov.au:8011/APS1/wiki/APSUtilsWG                    
 
-  * **[NWPWG]** NWP WG (APS) main page - ngamai trac
+  * **[NWP-WG]** NWP WG (APS) main page - ngamai trac
      * http://ngamai04.bom.gov.au:8011/APS1                                                                 
-
-
-
 
 
 
  * misc notes - https://accessdev.nci.org.au/trac/wiki/access/azcmdnotes
 
 
-
-
-## ROSE STEM : ROSESTEM
+## Rose Stem : ROSESTEM
   * Old notes from Oct 2014
        * https://accessdev.nci.org.au/trac/wiki/access/RoseStem_VN9.0_N512_EndGame
 
