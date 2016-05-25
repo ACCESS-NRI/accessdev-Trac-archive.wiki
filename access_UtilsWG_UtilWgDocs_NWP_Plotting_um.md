@@ -360,7 +360,11 @@ windbarb~900hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 windbarb~900hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
 
+For all those sfc and pressure level plot methods, you may modify the domain and perspective described in Section 3&4 
 
+to plot only the Region of Australia or the South Hemisphere from polar view. You may also define your own domain of interest 
+
+and produce the plots accordingly.
 
 
 
