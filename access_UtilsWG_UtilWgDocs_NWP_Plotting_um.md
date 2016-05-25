@@ -188,6 +188,7 @@ In the `conf.aps2g`, please modify
 DOMAIN="Full_Domain"
 RANGE="NULL"
 TEMPLATE="Globe"
+PERSPECTIVE="NORMAL" 
 ```
 to
 ```
@@ -372,12 +373,37 @@ and produce the plots accordingly.
 
 
 ### Plot Regional Forecast Data
+All APS2 ACCESS-R sample data is located at $DATADIR/R/. The conf file `conf.aps2r` and the sample plots are in 
 
+`$MYPLOTDIR/R.`
+
+Plot ACCESS-R data is same as plotting ACCESS-G data. For example, to plot mslpPrecip,
+
+`nwp_plot -conf ./conf.aps2r -plot mp -input $DATADIR/R/rd_oper_r2t6_sfc_2016010100_mslpprecip.nc`
+
+and OUTPUT are
+```
+mslp-precip~sfc~ACCESS_R~20160101T000000~20160101T120000~Full_Domain.png
+mslp-precip~sfc~ACCESS_R~20160101T000000~20160101T180000~Full_Domain.png
+mslp-precip~sfc~ACCESS_R~20160101T000000~20160102T000000~Full_Domain.png
+mslp-precip~sfc~ACCESS_R~20160101T000000~20160102T060000~Full_Domain.png
+mslp-precip~sfc~ACCESS_R~20160101T000000~20160102T120000~Full_Domain.png
+mslp-precip~sfc~ACCESS_R~20160101T000000~20160102T180000~Full_Domain.png
+mslp-precip~sfc~ACCESS_R~20160101T000000~20160103T000000~Full_Domain.png
+mslp-precip~sfc~ACCESS_R~20160101T000000~20160103T060000~Full_Domain.png
+mslp-precip~sfc~ACCESS_R~20160101T000000~20160103T120000~Full_Domain.png
+mslp-precip~sfc~ACCESS_R~20160101T000000~20160103T180000~Full_Domain.png
+mslp-precip~sfc~ACCESS_R~20160101T000000~20160104T000000~Full_Domain.png
+```
+
+You can refer to the previous chapter of plotting Global data to produce other standard plots.
 
 
 
 
 
 ### Plot City Forecast Data
+All APS2 ACCESS-C sample data is located at $DATADIR/C/. The conf file `conf.aps2c` and the sample plots are in 
 
+`$MYPLOTDIR/C.`
 
