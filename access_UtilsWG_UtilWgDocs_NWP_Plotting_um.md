@@ -216,7 +216,7 @@ mslp-precip~sfc~ACCESS_G~20150601T000000~20150602T000000~South_Hemisphere.png
 
 
 5. Plot Other sfc Standard Plots
-This `NWP_PLOT` app provides 10 standard plotting methods, of which there are 5 standard plotting methods are
+This `NWP_PLOT` app provides 10 standard plotting methods, of which 5 standard plotting methods are
 
 based on sfc fields. Except for mslpPrecip, they are Screen Dewpoint, Screen Temperature, Screen Relative Humidity
 
@@ -266,9 +266,99 @@ windbarb~10m~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 
 
 
+6. Plot Pressure Level Standard Plots
+There are 5 pressure level plots, mslpThik, 200/500/700/850hPa Temperature, Relative_Humidity and HtWind, 
 
+and 200/500/700/850/900hPa wind. We will introduce how to do the plotting one by one.
 
+To plot mslpThik, please run the following command,
+```
+nwp_plot -conf ./conf.aps2g -plot mt -input $DATADIR/G/od_access-g_3002_pl_2016022800_mslpthik.nc -levtype pl -levelist 500/1000
 
+OUTPUT:
+mslp-thick~sfc~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
+mslp-thick~sfc~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
+mslp-thick~sfc~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
+```
+
+To plot 200/500/700/850hPa Temperature, please run the following command,
+```
+nwp_plot -conf ./conf.aps2g -plot tm -input $DATADIR/G/od_access-g_3002_pl_2016022800_tmulti.nc -levtype pl -levelist 200/500/700/850
+
+OUTPUT:
+T~200hPa~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
+T~200hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
+T~200hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
+T~500hPa~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
+T~500hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
+T~500hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
+T~700hPa~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
+T~700hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
+T~700hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
+T~850hPa~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
+T~850hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
+T~850hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
+```
+
+To plot 200/500/700/850hPa Relative_Humidity, please run the following command,
+```
+nwp_plot -conf ./conf.aps2g -plot rm -input $DATADIR/G/od_access-g_3002_pl_2016022800_rhmulti.nc -levtype pl -levelist 200/500/700/850
+
+OUTPUT:
+RH~200hPa~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
+RH~200hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
+RH~200hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
+RH~500hPa~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
+RH~500hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
+RH~500hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
+RH~700hPa~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
+RH~700hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
+RH~700hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
+RH~850hPa~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
+RH~850hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
+RH~850hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
+```
+
+To plot 200/500/700/850hPa HtWind, please run the following command,
+```
+nwp_plot -conf ./conf.aps2g -plot ht -input $DATADIR/G/od_access-g_3002_pl_2016022800_htwind.nc -levtype pl -levelist 200/500/700/850
+
+OUTPUT:
+HtWind~200hPa~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
+HtWind~200hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
+HtWind~200hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
+HtWind~500hPa~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
+HtWind~500hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
+HtWind~500hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
+HtWind~700hPa~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
+HtWind~700hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
+HtWind~700hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
+HtWind~850hPa~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
+HtWind~850hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
+HtWind~850hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
+```
+
+To plot 200/500/700/850/900hPa Wind, please run the following command,
+```
+nwp_plot -conf ./conf.aps2g -plot wm -input $DATADIR/G/od_access-g_3002_pl_2016022800_wmulti.nc -levtype pl -levelist 200/500/700/850/900
+
+OUTPUT:
+windbarb~200hPa~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
+windbarb~200hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
+windbarb~200hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
+windbarb~500hPa~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
+windbarb~500hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
+windbarb~500hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
+windbarb~700hPa~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
+windbarb~700hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
+windbarb~700hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
+windbarb~850hPa~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
+windbarb~850hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
+windbarb~850hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
+windbarb~900hPa~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
+windbarb~900hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
+windbarb~900hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
+```
 
 
 
