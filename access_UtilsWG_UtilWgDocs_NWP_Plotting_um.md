@@ -407,3 +407,32 @@ All APS2 ACCESS-C sample data is located at $DATADIR/C/. The conf file `conf.aps
 
 `$MYPLOTDIR/C.`
 
+There are 6 domains in ACCESS-C, SY, VT, BN, AD, PH and DN. The conf file `conf.aps2c` is currently set up for SY.
+
+To plot ACCESS-C SY mslpPrecip, simply run
+`nwp_plot -conf ./conf.aps2c -plot mp -input $DATADIR/C/rd_access-ff_bnms_sfc_2016051400_mslpprecip.nc -step 12`
+
+Note: We specify `-step` to be 12 for avoiding to produce so many plots. 
+
+OUTPUT is
+`mslp-precip~sfc~ACCESS_C~20160516T000000~20160516T120000~SY.png`
+
+If you plan to plot other domain, you need to modify the `conf.aps2c`
+```
+...
+EXPVER="bnms"   #bnmv, bnmb, bnma, bnmp, bnmd
+...
+DOMAIN="SY"     #VT, BN, AD, PH, DN
+...
+```
+
+You alos need to check the input data
+`rd_access-ff_bnms_sfc_2016051400_mslpprecip.nc`
+
+to be
+`rd_access-ff_bnm[svbapd]_sfc_2016051400_mslpprecip.nc`
+
+Please refer to the chapter of plotting Global forecast data to produce other plots.
+
+
+# END
