@@ -1,4 +1,4 @@
-## User Guide - NCI moo translator
+## User Guide - moo translator for NCI
 
 ```
 Usage: moo <sub-command> [options] [arguments]
