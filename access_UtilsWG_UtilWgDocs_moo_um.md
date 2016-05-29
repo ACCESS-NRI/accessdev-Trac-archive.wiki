@@ -2,9 +2,9 @@
 
 ### Introduction
 
-Many UKMO Rose suites use Rose's built-in application, "rose_arch" to archive suite files. "rose_arch" in turn calls UKMO "moo" command to carry out archiving.
+Many UKMO Rose suites use Rose's built-in application, "rose_arch" to archive suite files. "rose_arch" in turn calls the UKMO "moo" command to carry out archiving.
 
-During APS3 global suite development we thought it would be best to create a script that would translate UKMO "moo" command to the equivalent for NCI. The name of the NCI "moo" is same as UKMO "moo" so that all suite definition and apps do not need to be changed.
+During APS3 global suite development we thought it would be best to create a script that would translate UKMO "moo" command to the equivalent for NCI rather than modifying archive suite apps to archive files to NCI storage locations. This way no part of the original UKMO suite definition and apps would need to be changed, which contributes towards suite non-divergence. The name of the NCI "moo" is same as UKMO "moo" for the same reason.
 
 To use NCI "moo" translator,
 ```
@@ -13,14 +13,14 @@ module load moose-client-wrapper
 
 This simply adds the location of the "moo" script to the environment variable, $PATH.
 
-Two environment variables are used to control where the data are retrieved and archived. The environment variables and their defaults are,
+Two environment variables are used to control where data files are retrieved from and archived to. The environment variables and their defaults are,
 
 ```
-$STORAGE_TYPE=gdata
-$STORAGE_TOP_DIR=/g/data/dp9/ukmo_mass
+STORAGE_TYPE=gdata
+STORAGE_TOP_DIR=/g/data/dp9/ukmo_mass
 ```
 
-**N.B.** moo version 1.0.0 does not allow retrieval or archiving from MDSS. This functionality will be written soon.
+**N.B.** moo version 1.0.0 does not allow retrieval or archiving from MDSS. This functionality will be written shortly.
 
 ### Command usage
 
