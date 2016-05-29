@@ -45,3 +45,5 @@ arguments can be,
    For sub-command=mkset       name of directory to create
    For sub-command=get/put     source files/directories and target files/directories
 ```
+
+For examples of how the "moo" translator is used refer to APS3 global suite, "u-aa670".
