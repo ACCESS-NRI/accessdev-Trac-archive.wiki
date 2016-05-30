@@ -1,9 +1,12 @@
 ### Version 0.0.1
 
-1. cd /projects/access/modules
+1. 
+```
+   cd /projects/access/modules
    mkdir moose-client-wrapper
    cd /projects/access/apps
    mkdir moose-client-wrapper
+```
 
 2. version=0.0.1
    cd /projects/access/apps/moose-client-wrapper
