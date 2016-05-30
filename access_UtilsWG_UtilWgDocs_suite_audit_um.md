@@ -1,8 +1,4 @@
-### suite_audit
-
 ## suite_audit
-
-### README
 
 Program to rip information from rose/cylc suite logfiles and compile statistics.
 
