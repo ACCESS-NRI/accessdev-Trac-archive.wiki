@@ -8,14 +8,20 @@
    mkdir moose-client-wrapper
 ```
 
-2. version=0.0.1
+2. 
+```
+   version=0.0.1
    cd /projects/access/apps/moose-client-wrapper
    mkdir 0.0.1
    cd 0.0.1
    svn checkout https://code.metoffice.gov.uk/svn/utils/access/trunk/moo
+```
 
-3. cd /projects/access/modules/moose-client-wrapper
+3. 
+```
+   cd /projects/access/modules/moose-client-wrapper
    touch 0.0.1
+```
    the conten of 0.0.1 is,
    ```
     #%Module
@@ -50,10 +56,13 @@
 
 ### Version 1.0.0
 1. version=1.0.0
+```   
    cd /projects/access/apps/moose-client-wrapper
    mkdir 1.0.0
    cd 1.0.0
    svn checkout https://code.metoffice.gov.uk/svn/utils/access/trunk/moo
+```
+
    The output is
    ```
     A    moo/moo
@@ -61,8 +70,11 @@
     Checked out revision 208.
    ```
 
-3. cd /projects/access/modules/moose-client-wrapper
+3. 
+```
+   cd /projects/access/modules/moose-client-wrapper
    cp 0.0.1 1.0.0
+```
    the conten of 1.0.0 is,
    ```
     #%Module
