@@ -26,17 +26,17 @@ Apologies:
 
 2. There is a detailed discussion about APS3 STASH. Lawrie has pretty much done the conversions of 
 
-APS2 STASH to APS3 in rose_app.conf format. Lawrie has scripts to do the conversion in adition to the ROSE MACRO.
+APS2 STASH to APS3 in rose_app.conf format. Lawrie has scripts to do the conversion in addition to the ROSE MACRO.
 
 Details of Global STASH is discussed further. The decision is to do 1 hourly for 3 days and then 3/6 hourly for the rest.
 
-To check the details, please go to STATSH wiki on ngamai. Tan is also coworking with Lawrie on STASH.
+To check the details, please go to STATSH wiki on ngamai. Tan is also co-working with Lawrie on STASH.
 
 
 
 
 
-3. smocs/0.0.9 beta version is avalaible on raijin. Docs to be completed soon.
+3. smocs/0.0.9 beta version is available on raijin. Docs to be completed soon.
 
 
 
