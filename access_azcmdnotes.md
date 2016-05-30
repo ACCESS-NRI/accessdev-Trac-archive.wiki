@@ -32,6 +32,18 @@
 
 
 
+# ge2 migration to raijin
+ * Comparison Dir: /short/dp9/axs599/gew
+
+
+
+
+
+
+
+
+==============================================================
+
 
 
 # ROSE STEM Development for ExeWG
@@ -149,9 +161,35 @@ https://accessdev.nci.org.au/trac/wiki/access/UKD
 
 
 
+# PDS
+```
+
+1. Work with BNOC to bring acces_ge Ensemble Forecasting System into operational status as part of APS2
+2. Starts on operational development of APS3 systems
+3. Supports Porting to new cray supercomputer
+4. Support ACCESS infrastructure applications - In particular ROSE/CYLC
+- Also legacy UIs
+5. Provide miscellaneous adhoc IT support to ACCESS Users
+6. Maintain and support a number of specific ACCESS application tasks
+- mirror of various SVN repositories
+- TRAC wiki systems
+- Daily data downloads - Cron monitoring jobs
+7. Contribute to various Working Groups
+- In particular Executable working group
+8. Keep updated documentation of ACCESS systems
+
+```
+
+
+
+
+==============================================================
+
+
+
+
 # BACK TO azs test page
   * https://accessdev.nci.org.au/trac/wiki/access/azs_test_page
-
 
 
 
