@@ -2,17 +2,41 @@
 
 Program to rip information from rose/cylc suite logfiles and compile statistics.
 
+There are two programs.
+
+*readlogs.py*
+
+  Provides a summary of information from the suite log files.
+
+  To write to excel output rather than text files, the xlsxwriter driver is needed.
+  Run "easy_install --user xlsxwriter" with the python modules loaded first.
+
+*suite_profile.py*
+
+  Creates a graph of the typical run time of a whole suite cycle, using submit and run times relative to the housekeep task. (Assumes there is a housekeep task). It uses readlogs to pull the time information from the log files.
+  This is most use if you have a couple of clean (failure free) cycles.
+  The resultant graph is very large - best viewed on a large portrait-oriented screen.
+
+
 NOTE: This program was created for PBS Pro 13, and cylc 6.7.2. It may not work for other versions.
+
+
+** Module suite_audit **
+
+Run ` $ module load suite_audit ` to be able to access the program.
+
+** Development **
+
+The suite_audit program is available under MOSRS at https://code.metoffice.gov.uk/svn/utils/access/trunk/suite_audit.
+For developing new features, create a branch from here.
 
 Recommended software versions: 
 
 python/2.7.6
 
-pythonlib/pandas/0.15.2
+pythonlib/pandas/0.18.1
 
-To write to excel output rather than text files, the xlsxwriter driver is needed.
-Run "easy_install --user xlsxwriter" with the python modules loaded first.
-
+To run interactively, ` import readlogs ` inside python.
 
 ** Usage:** 
 
@@ -49,10 +73,12 @@ usage: readlogs.py [-h] [-a] [-o [OUTPATH]] [-l [LOGARCHIVE]]  [-m [MODE [MODE .
 ** Examples:** 
 
 Read all files on raijin, resource stats only
-python /path/to/readlogs.py $HOME/cylc-run/u-aa670 -o $HOME/suitestats
+readlogs.py $HOME/cylc-run/u-aa670 -o $HOME/suitestats
 
 Read all files on accessdev, maximum output
-python /path/to/readlogs.py $HOME/cylc-run/u-aa670 -o $HOME/suitestats -a -m r t u v
+readlogs.py $HOME/cylc-run/u-aa670 -o $HOME/suitestats -a -m r t u v
+
+To analyse a selection of cycles, manually extract them to a location and supply with the --logarchive /path/to/archive option. This will still also analyse the log files on raijin.
 
 
 ** Functionality:** 
@@ -75,8 +101,7 @@ Time option=
 
 
 It is also possible to read the logs from any previous runs that have been gzipped, by
-using the -a or --doall flag. This is useful if the log archiving is not on (since it deletes
-the log files).
+using the -a or --doall flag. This is useful if the log archiving is not on (since it deletes the log files).
 
 The information is written to a temporary file and then read into a pandas dataframe.
 Python complies information for each task, each cycle, and different error types.
@@ -98,7 +123,6 @@ standard output, and the rest are written to separate CSV text files.
 To output to excel, you need the xlswriter engine. To access this, run e.g.
 $ easy_install --user xlsxwriter
 after loading the appropriate python modules.
-** See Limitations
 
 
 ** Recommended application:** 
@@ -125,7 +149,7 @@ This program does not search for Fortran error messages, for example.
 The program relies on fixed formatting, which makes it not portable or functional across different
 software versions. It may be possible to generalise it for wider usage.
 
-Writing dates to excel appears to write the times incorrectly.
+Writing dates to excel appears to write the times incorrectly when using pandas v0.15.2.
 
 
 
@@ -136,7 +160,13 @@ matched to each other. There is also some sensitivity to the order in which line
 it is assumed that job.log is grepped first, and these lines will be read first by python.
 
 ----------------------------------------
-Sample script to run
+Command to run from the command line (or put in a PBS script)
+``` 
+module load suite_audit
+readlogs.py $HOME/cylc-run/u-aa670 -a -m t r u v
+```
+
+Sample script to run for development of a branch
 ```
 #!/bin/bash
 #PBS -l mem=500M
@@ -144,9 +174,9 @@ Sample script to run
 #PBS -q express
 
 module load python/2.7.6
-module load pythonlib/pandas/0.15.2
+module load pythonlib/pandas/0.18.1
 
-export PYTHONPATH=$PYTHONPATH:$HOME/utils/access/suite_audit
+export PYTHONPATH=$PYTHONPATH:$HOME/utils/access/<branch>/suite_audit
 
-python $HOME/utils/access/suite_audit/readlogs.py $HOME/cylc-run/u-aa670 -a -m t r u v
+python $HOME/utils/access/<branch>/suite_audit/readlogs.py $HOME/cylc-run/u-aa670 -a -m t r u v
 ```
