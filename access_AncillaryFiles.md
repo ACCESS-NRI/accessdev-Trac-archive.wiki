@@ -19,8 +19,13 @@ https://code.metoffice.gov.uk/doc/ancil/ants/index.html
 Met Office Technical Infrastructure ancillary project
 https://code.metoffice.gov.uk/trac/TI/wiki/TIAN
 
-Building latest version of CAP on raijin (still testing)
+Building latest version of CAP on raijin (includes rose-stem tests that generate ancillaries for n768e, ukv and e4_11001000_euro
 https://code.metoffice.gov.uk/trac/ancil/ticket/259
+
+## Suites for ancillary files
+
+## ACCESS grid namelists
+Ticket for adding ACCESS ancillary namelists to repository https://code.metoffice.gov.uk/trac/ancil/ticket/313
 
 ### Older versions of CAP
 Local repository
