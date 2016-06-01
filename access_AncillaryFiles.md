@@ -41,7 +41,7 @@ HighResolutionAustralianOrography
 Smoothing of ACCESS-R orography over PNG to avoid crashes
 http://ngamai04.bom.gov.au:8011/APS1/wiki/R12Orog
 
-=## Mask issues
+### Mask issues
 
 Missing Fiji and Australian orography #165, http://ngamai04.bom.gov.au:8011/APS1/wiki/MissingFiji
 
