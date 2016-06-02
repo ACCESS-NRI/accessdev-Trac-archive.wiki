@@ -18,7 +18,7 @@
 | **Observations** | *bufrextract*  | | | |
 | **Observations** | *bfr_cf_odb*  | | | |
 | **Observations** | *ODBmigrator *  | | | |
-| **Grids** | *SMOCS Data Collection * | | | |
+| **Grids** | *SMOCS Data Collection * |[User Manual](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UtilsWG/UtilWgDocs/smocs_um#)|[Deployment Guide](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UtilsWG/UtilWgDocs/smocs_dg#) |[Development Reference](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UtilsWG/UtilWgDocs/smocs_dr#)|
 | **Grids** | *SMOCS Data Visualization* | | | |
 | **Grids** | *grib_subset* | | | |
 | **Grids** | *access_regrid* | | | |
