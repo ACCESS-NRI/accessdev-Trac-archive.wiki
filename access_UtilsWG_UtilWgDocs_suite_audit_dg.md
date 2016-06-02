@@ -28,7 +28,7 @@ the conten of 0.0.8 is,
 #%Module
 source /opt/Modules/extensions/extensions.tcl
 
-set name "smocs"
+set name "suite_audit"
 set version "0.0.8"
 set install-contact "Susan Rennie <srennie@bom.gov.au>; Wenming Lu <l.wenming@bom.gov.au>"
 set install-date    "31-05-16"
