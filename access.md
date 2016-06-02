@@ -17,7 +17,7 @@ This is the main landing page for all general users and developers of the Austra
  * [FAQ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/FAQ#) Index page for various ACCESS FAQ pages (to be added)
 
 = Events
- * [UM User Workshop 2016](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMUW2016#)
+ * [UM User Workshop 2016](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMUW2016#) ***** UPCOMING *****
 
   * [ACCESS Training main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserTraining#)
   
