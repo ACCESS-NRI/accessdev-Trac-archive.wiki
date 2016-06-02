@@ -16,10 +16,10 @@ This is the main landing page for all general users and developers of the Austra
  * [GettingConnected](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/GettingConnected#) covers the principal connection aspects required for ACCESS modelling
  * [FAQ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/FAQ#) Index page for various ACCESS FAQ pages (to be added)
 
-= Training
+= Events
+ * [UM User Workshop 2016](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMUW2016#)
 
- * [ACCESS User Training Course 21-24 Mar 2016](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserTrainingMar2016#) - Program and materials 
- * [ACCESS Training main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserTraining#)
+  * [ACCESS Training main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserTraining#)
   
 = Accessdev and Met Office Shared Repository
 
