@@ -1,1 +1,1 @@
-===USER Guide: SMOCS on NCI raijin ===
+### USER Guide: SMOCS on NCI raijin
