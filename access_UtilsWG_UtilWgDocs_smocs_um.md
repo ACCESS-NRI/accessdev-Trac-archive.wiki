@@ -16,7 +16,7 @@ and only part of the forecast hours are copied.
 
 Standard Output:
 /short/dp9/aps_test_data/util_mosrs/smocs/output
-This folder conatins all output json files for your reference. It also contains a smocs.ksh which will be explained in section3.
+This folder contains all output json files for your reference. It also contains a smocs.ksh which will be explained in section3.
 ```
 
 3. Method 1
@@ -35,7 +35,7 @@ UM_DecumDir.py ${MODEL} ${PREFIX} ${MODELDIR}
   The output is aps2_vt_hprc_2014050500.json
 
 UM_ScanDir.py ${MODELDIR} ${PREFIX} -xj ${MODEL}_hprc_${YYYYMMDDZZ}.json  -nobin -noperc
-  this step raed all files and produces statistics for all fields 
+  this step read all files and produces statistics for all fields 
   if -xj ${MODEL}_hprc_${YYYYMMDDZZ}.json is specified, the step will combine the data from the previous step together
   The output is xbnmya_2014050500.json
   Note: This command uses huge computing resources. It will get killed before producing s result. You need to refer to 
@@ -57,7 +57,7 @@ UM_DecumDir.py ${MODEL}  ${PREFIX} ${MODELDIR}
   this step is as same as the first step in section3.
 
 UM_ScanConcat.py ${MODEL} ${YYYYMMDDZZ} -x ${MODEL}_hprc_${YYYYMMDDZZ}.json
-  this step combine all json files produced in step 1$2 abd produces aps2_vt_2014050500.json.
+  this step combine all json files produced in step 1$2 and produces aps2_vt_2014050500.json.
   You may skip -x ${MODEL}_hprc_${YYYYMMDDZZ}.json not to include statistics of precipitation/evaporation fields.
 ```
 
