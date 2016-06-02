@@ -16,7 +16,11 @@ mkdir smocs
    cd 0.0.9
    svn checkout https://code.metoffice.gov.uk/svn/utils/smocs/trunk/
 ```
-
+We need to fix the magic as well,
+```
+   cp -r ~ljr548/.local/lib/python2.7/site-packages/python_magic-0.4.6-py2.7.egg /projects/access/apps/smocs/0.0.9
+```
+This is not standard practice. We will request this magic to be installed on raijin to fix this issue.
 
 3. 
 ```
