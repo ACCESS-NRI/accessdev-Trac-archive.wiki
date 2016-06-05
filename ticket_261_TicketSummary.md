@@ -250,6 +250,11 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
 * Start date:  20150801 00Z
 * End date: 20150831 18Z
 
+#### RUN 3: After second update of bias regresssion coefficients
+
+* Start date:  20150901 00Z
+* End date: 20150930 18Z
+
 ### Diary
 
 #### au-aa427
