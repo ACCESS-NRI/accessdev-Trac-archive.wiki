@@ -1,13 +1,30 @@
-STASH and NWP
+=STASH and NWP
 
-Planned usage in the rose/cylc era:
+==Philosophy
+ * STASH needs to be modular to allow sets of requests (packages) to be inserted and removed.
+ * Although it is possible to turn off stash requests individually it is probably better to remove unused stash requests and profiles to avoid extra clutter in the rose files.
+ * STASH should be as similar as possible across the model suites to streamline downstream processing, facilitate modification, insertion and deletion of fields across models and make it easier to keep users informed. 
+ * Where possible it is better to leverage existing stash/rose macros to process stash. (This is complicated by the fact that I didn't find the relevant macros until I was well into the process and by the fact that they seem to be based on a different philosophy to mine.)
 
-Originally I intended to translate the umui NWP STASH (which was relatively common across all model suites) to the rose-app.conf format using a simple python translation script with as few changes as possible. This was to be followed by another script which extracts all user labelled stash requests and their associated profiles out of the UM suite (a copy of u-aa670) saving the extracted namelist blocks in a file in the opt subdirectory.
-The last part of the process was to inject the translated BoM stash into the stripped-down rose-app.conf file correcting for duplicate profiles, changes in the hash-based names etc.
+==The original plan to move from the UMUI style files to the rose/cylc era.
+
+The pre-rose operational models use stash settings generated to reproduce (as much as possible) the output from the legacy models to minimise disruptions to downstream processes etc. The same philosophy is the basis for the original plan to translate the information in the STASHC file into a rose-app.conf style file. Hence the process was suppoed to be:
+
+ 1. Translate the STASHC (and some auxiliary information) into namelist blocks in the rose-app.conf standard saved as a specifically named file in the opt sub-directory.
+
+ 2. Removing the user stash requests from the rose development suite (u-aa670) and saving them to a file in the opt sub-directory thereby leaving the requests required for other components of the suite (e.g. background errors etc) in a stripped-down rose-app.conf file.
+
+ 3. Insert the BoM stash from the translated file in opt into the rose-app.conf file and clean up any errors so that the validation macros are happy.
 
 In the process I discovered all sorts of interesting quirks which required extra processing to solve and the conversion/translation script now does a few extra changes to improve the layout of the output for our current plans (e.g. removal of the 4v fields, changes to frequency of output, additional fields, removal of some fields etc)
 
-The rose/cylc version of stash has some improvements over the old umui version but also adds some frustrating complications.
+==Thoughts on the process
 
-Naming the profiles and stash requests with a hash code based on the content is good for finding changes, conflicts etc but it is a nightmare to use:
- * the profile name is not part of the hashing process but it is the profile name which is used by the stash requests. This means that there is no solid link between the profiles and the associated profiles - you need to be able to search for the specified name in the differently named profile namelist blocks. 
+The rose/cylc version of stash has some improvements over the old umui version but also adds some frustrating complications. Some of these undoubtedly stem from the conflict between my philosophy  and that at the UKMO about how the output should be laid out but need to be solved if the process is to be portable between institutions.
+
+ * Requests needed by other components in the suite are unlabelled and therefore identified as user stash as a first cut. For gl_um_fcst this easier to solve because the aberrant packages did not write to standard user model output streams (e.g. pa,pb, pc etc) but this was not the case for the engl_um_fcst where there are packages which write to pb (ETKF) and pc (??).)
+**Some of these problems would be ameliorated if a consistent package labelling policy was put in place!**
+
+ * Setting identification (ID) for the profiles and stash requests with a hash code based on the content is good for finding changes, conflicts etc but it is a nightmare to use when you are initially setting up a large stash set as every change requires a rehash (admittedly easy enough to do with the rose validateTransform macros but still...)
+
+ * the profile name is not part of the hashing process but it is the profile name and not the ID which is used by the stash requests. This means that there is no solid link between the profiles and the associated profiles - you can unwittingly change the output profile by introducing another profile with the same name but different ID. (Since the ID's are used to identify identical profiles this should get picked up but it does require special care when inserting and deleing package sets). 
