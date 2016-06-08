@@ -25,7 +25,7 @@ The pre-rose operational models use stash settings generated to reproduce (as mu
 
 In the process I discovered all sorts of interesting quirks which required extra processing to solve and the conversion/translation script now does a few extra changes to improve the layout of the output for our current plans (e.g. removal of the 4v fields, changes to frequency of output, additional fields, removal of some fields etc)
 
-==Thoughts on the process
+== Thoughts on the process
 
 The rose/cylc version of stash has some improvements over the old umui version but also adds some frustrating complications. Some of these undoubtedly stem from the conflict between my philosophy  and that at the UKMO about how the output should be laid out but need to be solved if the process is to be portable between institutions.
 
