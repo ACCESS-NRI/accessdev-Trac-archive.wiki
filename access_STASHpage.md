@@ -1,12 +1,19 @@
-=STASH and NWP
+= STASH and NWP
 
-==Philosophy
+== Philosophy
  * STASH needs to be modular to allow sets of requests (packages) to be inserted and removed.
+   - This means that the package label becomes paramount; if a request belongs to an important suite function (e.g. etkf, background errors etc) it MUST BE LABELLED as such.
+   - The hash ID needs to be de-emphasised; the user should not need to know them or have to deliberately change them (it should be a background task done by the modifying script when saving changes).
+   - When saving packages the profiles need to be saved as well - preferably with modified names so that conflicts don't arise when reading them back in.
+
  * Although it is possible to turn off stash requests individually it is probably better to remove unused stash requests and profiles to avoid extra clutter in the rose files.
  * STASH should be as similar as possible across the model suites to streamline downstream processing, facilitate modification, insertion and deletion of fields across models and make it easier to keep users informed. 
  * Where possible it is better to leverage existing stash/rose macros to process stash. (This is complicated by the fact that I didn't find the relevant macros until I was well into the process and by the fact that they seem to be based on a different philosophy to mine.)
+ * We need a STASH editor which allows group edits where collections of requests can be moved from package to package, have common properties edited etc.
 
-==The original plan to move from the UMUI style files to the rose/cylc era.
+
+
+== The original plan to move from the UMUI style files to the rose/cylc era.
 
 The pre-rose operational models use stash settings generated to reproduce (as much as possible) the output from the legacy models to minimise disruptions to downstream processes etc. The same philosophy is the basis for the original plan to translate the information in the STASHC file into a rose-app.conf style file. Hence the process was suppoed to be:
 
