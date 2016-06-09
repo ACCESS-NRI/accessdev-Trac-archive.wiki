@@ -75,6 +75,12 @@ opts = {
 ver.job.run('.',opts)
 ```
 
+Or to set the key/value pairs of the dictionary variable, 'opts' in a single line to be copy-and-paste friendly,
+
+```
+opts={'start':20150615, 'end':20150616, 'times':[0,600,1200,1800], 'stat':[6051,6752], 'output':'timeseries', 'fcrs': [1200], 'system':'ABV', 'type':'continuous', 'source':'/g/data/dp9/jtl548/cylc-run/u-ac651/share/data/ver/ARD_GM', 'expids':['u-ac651-GM'], 'names':['ARD_GM'], 'area':[101,102,103], 'grid': 2, 'param':[(16,8,1.0)], 'jobid':'Jin', 'confopts':'stderr', 'dataopts':['equalize','K to C', 'm/s to kt', 'Pa to hPa'], 'truth': 0}
+```
+
 ## Documentation
 
 1. UKMO plans to make VerPy sources available through MOSRS shared repository. Until then please use a copy of VerPy documentation I have installed ( [https://accessdev.nci.org.au/~jtl548/verpy/verpy1.1](https://accessdev.nci.org.au/~jtl548/verpy/verpy1.1)).
