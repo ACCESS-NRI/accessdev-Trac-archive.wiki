@@ -86,3 +86,9 @@ opts={'start':20150615, 'end':20150616, 'times':[0,600,1200,1800], 'stat':[6051,
 1. UKMO plans to make VerPy sources available through MOSRS shared repository. Until then please use a copy of VerPy documentation I have installed ( [https://accessdev.nci.org.au/~jtl548/verpy/verpy1.1](https://accessdev.nci.org.au/~jtl548/verpy/verpy1.1)).
 
 2. From time to time you may need to refer to the VER documentation. Please use the MOSRS VER documentation page ([https://code.metoffice.gov.uk/doc/ver](https://code.metoffice.gov.uk/doc/ver)).
+
+## Sample VerPy scripts
+
+Adam Clayton (the person who works on Hybrid VAR for UKMO but has been in KMA for a number of years) sent me a tarball with a newer version of VerPy (version 1.1). In that tarball there are some example VerPy scripts for generating different types of plots. I untar'ed the tarball and placed all the files under,
+ 
+   raijin1:/g/data/dp9/jtl548/source/verpy/verification_package/
