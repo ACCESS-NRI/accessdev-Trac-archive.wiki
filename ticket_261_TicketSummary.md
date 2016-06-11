@@ -280,6 +280,7 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
 | 2015080718 | Analysis216 | Last VAR routine called before failure is Var_InitMatchCovKE.f90 | rerun task |
 | 2015081818 | Ops_surface | Problem reading ODB? | Decided not to assimilate surface observations for this cycle (same should happen with au-aa461). Reset to succeeded |
 | 2015090312 |  Ops_mtsatcsr | Size of Bufr file zero | reset to succeeded |
+| 2015090400 |  Ops_mtsatcsr | Size of Bufr file zero | reset to succeeded |
 
 #### au-aa461
 
@@ -304,3 +305,4 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
 | 2015081400 | ReconSST | [FailureOfReconSST](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketSummary/FailureOfReconSST#) | rerun task |
 | 2015081818 | Ops_surface | Problem reading ODB? | Decided not to assimilate surface observations for this cycle (same as what happened with au-aa427). Reset to succeeded |
 | 2015090312 |  Ops_mtsatcsr | Size of Bufr file zero | reset to succeeded |
+| 2015090400 |  Ops_mtsatcsr | Size of Bufr file zero | reset to succeeded |
