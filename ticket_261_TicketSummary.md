@@ -282,7 +282,7 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
 | 2015090312 |  Ops_mtsatcsr | Size of Bufr file zero | reset to succeeded |
 | 2015090400 |  Ops_mtsatcsr | Size of Bufr file zero | reset to succeeded |
 | 2015090406 |  Ops_mtsatcsr | Size of Bufr file zero | reset to succeeded |
-| 2015090412 |  Ops_mtsatcsr | Size of Bufr file zero | reset to succeeded (????) |
+| 2015090412 |  Ops_mtsatcsr | Size of Bufr file zero | reset to succeeded |
 
 #### au-aa461
 
@@ -309,4 +309,4 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
 | 2015090312 |  Ops_mtsatcsr | Size of Bufr file zero | reset to succeeded |
 | 2015090400 |  Ops_mtsatcsr | Size of Bufr file zero | reset to succeeded |
 | 2015090406 |  Ops_mtsatcsr | Size of Bufr file zero | reset to succeeded |
-| 2015090412 |  Ops_mtsatcsr | Size of Bufr file zero | reset to succeeded (????) |
+| 2015090412 |  Ops_mtsatcsr | Size of Bufr file zero | reset to succeeded |
