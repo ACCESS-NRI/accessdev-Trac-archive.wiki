@@ -19,6 +19,12 @@ As a preliminary to the main investigation the penalties and the norms of their 
 
 Following shows the 3 penalties: total, background and observation,
 
+![penalties.png](/ticket/278/TicketSummary/penalties.png)
+
+Norms of the gradients of corresponding penalty functions are,
+ 
+![norm_grad_penalties.png](/ticket/278/TicketSummary/norm_grad_penalties.png)
+
 ### Single observation test
 
 In order to simplify the problem I have carried out a single-observation test,
