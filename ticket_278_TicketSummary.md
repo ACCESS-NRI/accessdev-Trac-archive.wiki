@@ -16,6 +16,7 @@ As a preliminary to the main investigation the penalties and the norms of their 
 * suite ID: u-ac651
 * cycle time: 20150621T12
 * resolution of PFM: N216
+* script used to plot: raijin6:/home/548/jtl548/da/var_diag/convergence/scripts/python/J_gradJ.py
 
 Following shows the 3 penalties: total, background and observation,
 
