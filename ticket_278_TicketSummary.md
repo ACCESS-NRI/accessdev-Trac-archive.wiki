@@ -26,7 +26,7 @@ Norms of the gradients of corresponding penalty functions are,
  
 ![norm_grad_penalties.png](/ticket/278/TicketSummary/norm_grad_penalties.png)
 
-I don't understand the plots at all:
+Aspects of the plots I don't understand:
 
    * Why does the observation cost dominate the total cost?
    * Why at certain iterations the cost and the norm of its gradient increase?
