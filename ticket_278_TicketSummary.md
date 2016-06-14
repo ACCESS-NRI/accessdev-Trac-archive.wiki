@@ -27,13 +27,13 @@ Norms of the gradients of corresponding penalty functions are,
 
 I don't understand the plots at all:
 
-   * Why is does the observation cost dominate the total cost?
+   * Why does the observation cost dominate the total cost?
    * Why at certain iterations the cost and the norm of its gradient increase?
-      * At its face value it suggests that the minimisation moved away from a local minimum. So this means at the iteration the direction and step size were "wrong" and so this resulted in an increase in Jo,
+      * At its face value it suggests that the minimisation moved away from a local minimum. So this means at that iteration the direction and step size were "wrong" and so this resulted in an increase in Jo,
 ```
 Sum[(modelob[i]-ob[i]^T) R^-1 (modelob[i]-ob[i]),{i,0,num_obs}]
 ```
-        modelobs and modelob!^T are computed by PF and its adjoint. Does this suggest that there was a problem with the linearised models?
+        modelobs and modelob!^T are computed by PF and its adjoint. Does this suggest any problem with the linearised models?
  
 ### Single observation test
 
