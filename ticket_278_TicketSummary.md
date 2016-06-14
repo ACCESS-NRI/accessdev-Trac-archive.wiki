@@ -41,7 +41,7 @@ Sum[(modelob[i]-ob[i]^T) R^-1 (modelob[i]-ob[i]),{i,0,num_obs}]
 
 In order to simplify the problem I have carried out a single-observation test.
 
-Here's an instruction from Sun on how to set up a single-ob test,
+[An instruction from Sun on how to set up a single-ob test](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketSummary/SingleObTest_InstructionFromSun#)
 
 ```
 From: Xudong Sun 
