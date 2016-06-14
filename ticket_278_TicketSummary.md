@@ -34,12 +34,54 @@ I don't understand the plots at all:
 Sum[(modelob[i]-ob[i]^T) R^-1 (modelob[i]-ob[i]),{i,0,num_obs}]
 ```
         modelobs and modelob!^T are computed by PF and its adjoint. Does this suggest any problem with the linearised models?
+   * What is the effect of mis-specified background error covariance on convergence?
  
 ### Single observation test
 
-In order to simplify the problem I have carried out a single-observation test,
+In order to simplify the problem I have carried out a single-observation test.
 
-suite ID: u-ae207# Attachments
+Here's an instruction from Sun on how to set up a single-ob test,
+
+```
+From: Xudong Sun 
+Sent: Friday, 10 June 2016 1:53 PM
+To: Jin Lee
+Subject: PseudoOb study [SEC=UNCLASSIFIED]
+
+Hi Jin:
+Example is: /home/548/xds548/cylc-run/u-ad040/app/gl_var_anal_high/2rose-app.confplot
+
+I have found that you need following to make it work.
+
+In VAR ENV.:
+VAR_VARBC=false
+VAR_MAIN_VARIANT=VAR4D_PseudoOb
+
+In VAR name list
+[namelist:var_penandgradnl]
+PseudoObN=1
+PseudoObRow=250
+PseudoObPt=250
+PseudoObTS=
+PseudoObLevel=1
+PseudoObY=20
+PseudoObErr=
+PseudoObPGE=
+PseudoObLatestPGE=(
+PseudoObPdBad=
+PseudoObField="u"
+
+Which set up the location, variable, obs error and which field.
+(if guessmode=2, you need to remove it).
+
+
+Sun
+```
+
+My set-up,
+
+   * suite ID: u-ae207
+# Attachments
 
 - [norm_grad_penalties.n108.png](https://accessdev.nci.org.au/trac/attachment/ticket/278/TicketSummary/norm_grad_penalties.n108.png)
 - [norm_grad_penalties.png](https://accessdev.nci.org.au/trac/attachment/ticket/278/TicketSummary/norm_grad_penalties.png)
