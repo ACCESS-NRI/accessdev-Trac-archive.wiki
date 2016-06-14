@@ -25,15 +25,21 @@ Norms of the gradients of corresponding penalty functions are,
  
 ![norm_grad_penalties.png](/ticket/278/TicketSummary/norm_grad_penalties.png)
 
+I don't understand the plots at all:
+
+   * Why is does the observation cost dominate the total cost?
+   * Why at certain iterations the cost and the norm of its gradient increase?
+      * At its face value it suggests that the minimisation moved away from a local minimum. So this means at the iteration the direction and step size were "wrong" and so this resulted in an increase in Jo,
+```
+Sum[(modelob[i]-ob[i]^T) R^-1 (modelob[i]-ob[i]),{i,0,num_obs}]
+```
+        modelobs and modelob!^T are computed by PF and its adjoint. Does this suggest that there was a problem with the linearised models?
+ 
 ### Single observation test
 
 In order to simplify the problem I have carried out a single-observation test,
 
-suite ID: u-ae207
-
-
-
-# Attachments
+suite ID: u-ae207# Attachments
 
 - [norm_grad_penalties.n108.png](https://accessdev.nci.org.au/trac/attachment/ticket/278/TicketSummary/norm_grad_penalties.n108.png)
 - [norm_grad_penalties.png](https://accessdev.nci.org.au/trac/attachment/ticket/278/TicketSummary/norm_grad_penalties.png)
