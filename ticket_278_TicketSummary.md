@@ -39,45 +39,12 @@ Sum[(modelob[i]-ob[i]^T) R^-1 (modelob[i]-ob[i]),{i,0,num_obs}]
  
 ### Single observation test
 
-In order to simplify the problem I have carried out a single-observation test.
+#### Background information
 
-[An instruction from Sun on how to set up a single-ob test](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketSummary/SingleObTest_InstructionFromSun#)
+A single-observation test is a useful way to understand the characteristics of 4DVAR.
 
-```
-From: Xudong Sun 
-Sent: Friday, 10 June 2016 1:53 PM
-To: Jin Lee
-Subject: PseudoOb study [SEC=UNCLASSIFIED]
-
-Hi Jin:
-Example is: /home/548/xds548/cylc-run/u-ad040/app/gl_var_anal_high/2rose-app.confplot
-
-I have found that you need following to make it work.
-
-In VAR ENV.:
-VAR_VARBC=false
-VAR_MAIN_VARIANT=VAR4D_PseudoOb
-
-In VAR name list
-[namelist:var_penandgradnl]
-PseudoObN=1
-PseudoObRow=250
-PseudoObPt=250
-PseudoObTS=
-PseudoObLevel=1
-PseudoObY=20
-PseudoObErr=
-PseudoObPGE=
-PseudoObLatestPGE=(
-PseudoObPdBad=
-PseudoObField="u"
-
-Which set up the location, variable, obs error and which field.
-(if guessmode=2, you need to remove it).
-
-
-Sun
-```
+   * [An instruction from Sun on how to set up a single-ob test](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketSummary/SingleObTest_InstructionFromSun#)
+   * VTDP 27 - Single Ob Tests with the VAR & AC Schemes
 
 My set-up,
 
