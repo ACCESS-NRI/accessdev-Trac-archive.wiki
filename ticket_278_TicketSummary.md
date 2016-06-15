@@ -49,7 +49,10 @@ A single-observation test is a useful way to understand the characteristics of 4
 My set-up,
 
    * suite ID: u-ae207
-# Attachments
+
+### ToDo
+
+* Try preliminary convergence plots for N106. J would be more smooth for the N106 resolution so search direction/step size would be less prone to be "caught" in "wrong" direction/step (?). So the cost function is more likely to decrease monotonically (?)# Attachments
 
 - [norm_grad_penalties.n108.png](https://accessdev.nci.org.au/trac/attachment/ticket/278/TicketSummary/norm_grad_penalties.n108.png)
 - [norm_grad_penalties.png](https://accessdev.nci.org.au/trac/attachment/ticket/278/TicketSummary/norm_grad_penalties.png)
