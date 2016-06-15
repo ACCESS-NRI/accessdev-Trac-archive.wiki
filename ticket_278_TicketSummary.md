@@ -9,6 +9,10 @@ Some papers of interest,
    * Courtier, Thepaut and Hollingsworth, 1994, QJ. A strategy for operational implementation of 4D-Var, using an incremental approach
    * Lawless and Nichols, 2006, MWR. Inner-Loop Stopping Criteria for Incremental Four-Dimensional Variational Data Assimilation
 
+#### Related work
+
+Xingbao has a ticket which documents his investigation of 4DVAR convergence for ACCESS-TCX (ticket #279).
+
 #### Questions
 
 As a preliminary to the main investigation the penalties and the norms of their gradients are plotting for a typical 4DVAR run.
