@@ -24,9 +24,11 @@ As a preliminary to the main investigation the penalties and the norms of their 
 
 Following shows the 3 penalties: total, background and observation,
 
+
 ![penalties.png, 15%](/ticket/278/TicketSummary/penalties.png, 15%)
 
 Norms of the gradients of corresponding penalty functions are,
+
  
 ![norm_grad_penalties.png, 15%](/ticket/278/TicketSummary/norm_grad_penalties.png, 15%)
 
