@@ -19,23 +19,23 @@ As a preliminary to the main investigation the penalties and the norms of their 
 
 * suite ID: u-ac651
 * cycle time: 20150621T12
-* resolution of PFM: N216
+* resolution of PFM: N108 and N216
 * script used to plot: raijin6:/home/548/jtl548/da/var_diag/convergence/scripts/python/pen_gradpen/J_gradJ.py
 
-Following shows the 3 penalties: total, background and observation,
+The first of the following 2 plots shows the values of 3 penalties (total, background and observation) as a function of inner loop iteration count for N216. The second, norms of the gradients of corresponding penalty functions:
 
 
-![penalties.png, 15%](/ticket/278/TicketSummary/penalties.png, 15%)
+![penalties.png, 15%](/ticket/278/TicketSummary/penalties.png, 15%) ![norm_grad_penalties.png, 15%](/ticket/278/TicketSummary/norm_grad_penalties.png, 15%)
 
-Norms of the gradients of corresponding penalty functions are,
+Following shows same quantities but for N108:
 
- 
-![norm_grad_penalties.png, 15%](/ticket/278/TicketSummary/norm_grad_penalties.png, 15%)
+
+![penalty.n108.png, 15%](/ticket/278/TicketSummary/penalty.n108.png, 15%) ![norm_grad_penalties.n108.png, 15%](/ticket/278/TicketSummary/norm_grad_penalties.n108.png, 15%)
 
 Aspects of the plots I don't understand:
 
    * Why does the observation cost dominate the total cost?
-   * Why at certain iterations the cost and the norm of its gradient increase?
+   * At N216 why at certain iterations the cost and the norm of its gradient increase?
       * At its face value it suggests that the minimisation moved away from a local minimum. So this means at that iteration the direction and step size were "wrong" and so this resulted in an increase in Jo,
 ```
 Sum[(modelob[i]-ob[i]^T) R^-1 (modelob[i]-ob[i]),{i,0,num_obs}]
