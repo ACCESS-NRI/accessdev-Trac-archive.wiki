@@ -24,11 +24,11 @@ As a preliminary to the main investigation the penalties and the norms of their 
 
 Following shows the 3 penalties: total, background and observation,
 
-![penalties.png](/ticket/278/TicketSummary/penalties.png)
+![penalties.png, 25%](/ticket/278/TicketSummary/penalties.png, 25%)
 
 Norms of the gradients of corresponding penalty functions are,
  
-![norm_grad_penalties.png](/ticket/278/TicketSummary/norm_grad_penalties.png)
+![norm_grad_penalties.png, 25%](/ticket/278/TicketSummary/norm_grad_penalties.png, 25%)
 
 Aspects of the plots I don't understand:
 
