@@ -13,6 +13,16 @@ Some papers of interest,
 
 Xingbao has a ticket which documents his investigation of 4DVAR convergence for ACCESS-TCX (ticket #279).
 
+After looking at its VAR settings there are a few questions which may require some thought:
+
+   1. In our global 4DVAR - both non-hybrid and hybrid - multi-incremental technique is used. The first minimisation at a coarser resolution tries to analyse the larger scales.
+      a. 4DVAR which analyses larger scales would better fit the assumptions of 4DVAR: PFM and its adjoint would more likely be a better approximation at larger scales; at larger scales errors in initial condition would grow more slowly so the non-incremental, full-field (observation) cost function would suffer less from the effect of nonlinearity (Q. How does this relate to the cost function in incremental form? See Fisher (2012), lecture notes from Les Houches Summer School).
+      b. Consequence of (a) is that the first multi-incremental (observation) cost function would be exactly quadratic in the control variables (Q. Is this true?). This means there's exactly 1 minimum.
+
+   2. The humidity control variable used in ACCESS-TCX is relative humidity (Fortran namelist varaible, optionvp_mu=1 under Fortran namelist group, "var_transformnl"). This may not be suitable at higher resolution where moist processes become more important.
+      a. At higher resolution moist processes become more dominant (Q. Is this true?) This means the assumptions about moisture control variable in deriving 4DVAR break down more at higher resolution.
+      b. One of the assumptions of 4DVAR is that the state variables (consequently control variables????) have error distributions which are Gaussian. Relative humidity certainly doesn't obey Gaussian distribution.
+
 #### Questions
 
 As a preliminary to the main investigation the penalties and the norms of their gradients are plotting for a typical 4DVAR run.
