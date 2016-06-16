@@ -52,7 +52,11 @@ Sum[(modelob[i]-ob[i]^T) R^-1 (modelob[i]-ob[i]),{i,0,num_obs}]
 ```
         modelobs and modelob!^T are computed by PF and its adjoint. Does this suggest any problem with the linearised models?
    * What is the effect of mis-specified background error covariance on convergence?
- 
+
+### Relevant VAR code and settings
+
+[This link](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketSummary/VarCodeAndSettingsForVarConvergence#) describes what I think are the relevant parts of VAR code and some of VAR settings.
+
 ### Single observation test
 
 #### Background information
