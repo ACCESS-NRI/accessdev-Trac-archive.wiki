@@ -25,7 +25,14 @@ Then the updated installation may go into,
 
 As VARstats is not available yet on the MOSRS repository its documentation is not browserable either. As a temporary solution I have put a copy of Anna Booton's User Guide on my accessdev 'public_html' location. So it's URL is,
 
-https://accessdev.nci.org.au/~jtl548/varstats/VARstats.pdf# Attachments
+https://accessdev.nci.org.au/~jtl548/varstats/VARstats.pdf
+
+## VARSTATS Testing
+Xudong Sun currently tests VARSTATS at /g/data/dp9/xds548/source/VARSTATS.
+
+Relevant plots at above directory.
+
+More to come.# Attachments
 
 - [VARSTATS.tgz](https://accessdev.nci.org.au/trac/attachment/ticket/280/TicketSummary/VARSTATS.tgz)
 - [VARstats.pdf](https://accessdev.nci.org.au/trac/attachment/ticket/280/TicketSummary/VARstats.pdf)
