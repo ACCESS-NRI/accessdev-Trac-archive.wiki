@@ -45,6 +45,7 @@ Following shows same quantities but for N108:
 Aspects of the plots I don't understand:
 
    * Why does the observation cost dominate the total cost?
+   * When the cost function seems to have converged to a local minimum why does the observation cost decrease so little from its value at the start of the inner loop? (Peter)
    * At N216 why at certain iterations the cost and the norm of its gradient increase?
       * At its face value it suggests that the minimisation moved away from a local minimum. So this means at that iteration the direction and step size were "wrong" and so this resulted in an increase in Jo,
 ```
