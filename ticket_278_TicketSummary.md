@@ -42,6 +42,8 @@ Following shows same quantities but for N108:
 
 ![penalty.n108.png, 15%](/ticket/278/TicketSummary/penalty.n108.png, 15%) ![norm_grad_penalties.n108.png, 15%](/ticket/278/TicketSummary/norm_grad_penalties.n108.png, 15%)
 
+Note that the convergence behaviour is not that different from that of UKMO suite.
+
 Aspects of the plots I don't understand:
 
    * Why does the observation cost dominate the total cost?
