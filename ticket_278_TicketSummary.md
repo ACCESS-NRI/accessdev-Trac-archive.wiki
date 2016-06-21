@@ -56,6 +56,12 @@ Sum[(modelob[i]-ob[i]^T) R^-1 (modelob[i]-ob[i]),{i,0,num_obs}]
         modelobs and modelob!^T are computed by PF and its adjoint. Does this suggest any problem with the linearised models?
    * What is the effect of mis-specified background error covariance on convergence?
 
+### Looking at Jo/Jb at minimum from the information content point of view
+
+Talagrand (Les Houches, 2012) discusses information content in a data assimilation system.
+
+Talking to Peter size of R for satellite observations may be larger than B. In our global 4DVAR satellite obs dominiate. So following is to test whether the ratio, Jo/Jb at minimum is changed when all satellite obs are removed.
+
 ### Relevant VAR code and settings
 
 [This link](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketSummary/VarCodeAndSettingsForVarConvergence#) describes what I think are the relevant parts of VAR code and some of VAR settings.
