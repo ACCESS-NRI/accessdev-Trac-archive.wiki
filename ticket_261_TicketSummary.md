@@ -312,5 +312,5 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
 | 2015090400 |  Ops_mtsatcsr | Size of Bufr file zero | reset to succeeded |
 | 2015090406 |  Ops_mtsatcsr | Size of Bufr file zero | reset to succeeded |
 | 2015090412 |  Ops_mtsatcsr | Size of Bufr file zero | reset to succeeded |
-| 2015092900 |  get_amv | Bufr files for AVM's are all of zero size | reset to succeeded (????) |
-| 2015092900 |  Ops_amv | Bufr files for AVM's are all of zero size | reset to succeeded (????) |
+| 2015092900 |  get_amv | Bufr files for AVM's are all of zero size | reset to succeeded |
+| 2015092900 |  Ops_amv | Bufr files for AVM's are all of zero size | reset to succeeded |
