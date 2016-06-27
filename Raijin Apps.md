@@ -71,7 +71,7 @@ Generic BUFR file reader written in python. File support is similar to the ECMWF
 
 ```
 module use ~access/modules
-module load pythonlib/<packagename>
+module load <packagename>
 ```
 (replace `<packagename>` with the name of the package you wish to load from the list below)
 
