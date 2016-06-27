@@ -16,8 +16,9 @@ For help with using these libraries at NCI, or to request a library be added, em
 The base Python module at NCI comes with Numpy and Scipy. We also have the following libraries available, which can be loaded using
 ```
 module use ~access/modules
-module load pythonlib/$PACKAGE
+module load pythonlib/<packagename>
 ```
+(replace `<packagename>` with the name of the package you wish to load from the list below)
 
 === Plotting
 
@@ -68,10 +69,11 @@ Generic BUFR file reader written in python. File support is similar to the ECMWF
 
 == Other Packages
 
-```
+[
 module use ~access/modules
-module load $PACKAGE
-```
+module load pythonlib/<packagename>
+]}
+(replace `<packagename>` with the name of the package you wish to load from the list below)
 
 * bufrdc
 * cap
