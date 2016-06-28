@@ -56,15 +56,17 @@ Sum[(modelob[i]-ob[i]^T) R^-1 (modelob[i]-ob[i]),{i,0,num_obs}]
         modelobs and modelob!^T are computed by PF and its adjoint. Does this suggest any problem with the linearised models?
    * What is the effect of mis-specified background error covariance on convergence?
 
-### Looking at Jo/Jb at minimum from the information content point of view
+### A posteriori statistics - Jo/Jb at minimum
 
-Talagrand (Les Houches, 2012) discusses information content in a data assimilation system.
+Talagrand (Les Houches, 2012) discusses a posteriori statistics from a data assimilation system.
 
-Talking to Peter size of R for satellite observations may be larger than B. In our global 4DVAR satellite obs dominiate. So following is to test whether the ratio, Jo/Jb at minimum is changed when all satellite obs are removed.
+Michel (2014, NPG) has an alternative derviation of Bennett-Talagrand criterion.
 
-### Relevant VAR code and settings
+Talking to Peter the stdev's in R for satellite observations may be larger than B. In our global 4DVAR satellite obs dominiate. So I did a test whether the ratio, Jo/Jb at minimum is changed when all satellite obs are removed.
 
-[This link](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketSummary/VarCodeAndSettingsForVarConvergence#) describes what I think are the relevant parts of VAR code and some of VAR settings.
+* suite ID: u-ae335
+* cycle time: 20150615T12
+* resolution of PFM: N108
 
 ### Single observation test
 
@@ -72,12 +74,16 @@ Talking to Peter size of R for satellite observations may be larger than B. In o
 
 A single-observation test is a useful way to understand the characteristics of 4DVAR.
 
-   * [An instruction from Sun on how to set up a single-ob test](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketSummary/SingleObTest_InstructionFromSun#)
-   * VTDP 27 - Single Ob Tests with the VAR & AC Schemes
+* [An instruction from Sun on how to set up a single-ob test](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketSummary/SingleObTest_InstructionFromSun#)
+* VTDP 27 - Single Ob Tests with the VAR & AC Schemes
 
-My set-up,
+#### My set-up
 
-   * suite ID: u-ae207
+* suite ID: u-ae207
+
+### Relevant VAR code and settings
+
+[This link](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketSummary/VarCodeAndSettingsForVarConvergence#) describes what I think are the relevant parts of VAR code and some of VAR settings.
 
 ### ToDo
 
