@@ -153,9 +153,11 @@ The corresponding testing job is /access/nwpdir/share/APS/scripts/run_jobs/R_aps
    * Add to ~access/nwpdir/share/APS/scripts/build_scripts
 
 
+
 ## Build Documentation for ACCESS-GE executables
-   * Include test run script
-   * Add to ~access/nwpdir/share/APS/scripts/build_scripts
+   * see  http://ngamai04.bom.gov.au:8011/APS1/wiki/ACCESS_GE2G2_HandOver_Document#Howtobuildexecutablesusedinaccess_gesuites 
+
+
 
 
 ## Build Documentation for SURF18.5.1 (Thanks for helps from Imtiaz )
