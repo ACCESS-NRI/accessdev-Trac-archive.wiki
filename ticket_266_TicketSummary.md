@@ -92,3 +92,7 @@ opts={'start':20150615, 'end':20150616, 'times':[0,600,1200,1800], 'stat':[6051,
 Adam Clayton (the person who works on Hybrid VAR for UKMO but has been in KMA for a number of years) sent me a tarball with a newer version of VerPy (version 1.1). In that tarball there are some example VerPy scripts for generating different types of plots. I untar'ed the tarball and placed all the files under,
  
    raijin1:/g/data/dp9/jtl548/source/verpy/verification_package/
+
+Xudong Sun tested various Verpy plots at Raijin:
+/g/data/dp9/xds548/verpy for APS3
+Discussions and plots at (APS3) Suite Working Group Wiki
