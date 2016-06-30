@@ -32,7 +32,9 @@ Xudong Sun currently tests VARSTATS at /g/data/dp9/xds548/source/VARSTATS.
 
 Relevant plots at above directory.
 
-More to come.# Attachments
+sample display and its explanation at Wiki:
+ http://ngamai04:8011/APS1/wiki/SWGNotes_20160603
+# Attachments
 
 - [VARSTATS.tgz](https://accessdev.nci.org.au/trac/attachment/ticket/280/TicketSummary/VARSTATS.tgz)
 - [VARstats.pdf](https://accessdev.nci.org.au/trac/attachment/ticket/280/TicketSummary/VARstats.pdf)
