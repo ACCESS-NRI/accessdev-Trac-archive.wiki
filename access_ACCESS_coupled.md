@@ -27,6 +27,13 @@ cp /short/p66/hxy599/access-cm2/submodels/UM8.5/umatmos/cfg/bld-ACCESS_CPL.cfg
 
 The compile script is compile/compile_UM8.5_CABLE_185
 
+```
+# 1. Copy UM (coupled) configuration without CABLE
+cp /short/p66/hxy599/access-cm2/submodels/UM8.5/compile/compile_UM-185
+ /short/p66/hxy599/ACCESS2/submodels/UM8.5_CABLE/compile/compile_UM8.5_CABLE_185
+# 2. Edit compile_UM8.5_CABLE_185
+```
+
 The run script is /short/p66/hxy599/access-cm2/exp/b96pi1C/b96pi1C
 
 #### FAQ
