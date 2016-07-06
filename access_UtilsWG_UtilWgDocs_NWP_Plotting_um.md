@@ -57,6 +57,7 @@ In this folder, there are sample data for Global, Reginal and City forecast data
 Before trying any plots, 
 
 `export DATADIR=/short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/fcst/`
+
 `export MYPLOTDIR=/short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/plot/`
 
 
