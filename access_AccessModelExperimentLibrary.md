@@ -102,6 +102,10 @@ As at the end of May 2014, this library is being made available to the broad ACC
 
  * [ACCESS Limited Area Climate Model Prototype](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESS_LAM_prototype#) (PeterDobrohotoff)
 
+## Coupled Model
+
+ * [ACCESS Coupled Model](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESS_coupled#) (PeterDobrohotoff)
+
 ## United Kingdom Chemistry and Aerosols Model (UKCA)
  * [UKCA](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UKCA#)
 
