@@ -12,6 +12,6 @@ The compilation configuration file umatmos/cfg/bld-ACCESS_CM2_CABLE.cfg has been
 
 The compile script is compile/compile_UM8.5_CABLE_185
 
-The run script is /short/p66/hxy599/access-cm2/exp/b96pi1C# Attachments
+The run script is /short/p66/hxy599/access-cm2/exp/b96pi1C/b96pi1C# Attachments
 
 - [Getting_started_with_ACCESS_rev031017c.pdf](https://accessdev.nci.org.au/trac/attachment/access/ACCESS_coupled/Getting_started_with_ACCESS_rev031017c.pdf)
