@@ -12,6 +12,11 @@ The compilation configuration file umatmos/cfg/bld-ACCESS_CM2_CABLE.cfg has been
 
 The compile script is compile/compile_UM8.5_CABLE_185
 
-The run script is /short/p66/hxy599/access-cm2/exp/b96pi1C/b96pi1C# Attachments
+The run script is /short/p66/hxy599/access-cm2/exp/b96pi1C/b96pi1C
+
+#### FAQ
+
+1. **My job fails with an error like: "[[742]:26000] Signal: Bus error (7)"**
+This indicates a problem on node 742, eg. due to a Lustre error.  Try restarting the job.# Attachments
 
 - [Getting_started_with_ACCESS_rev031017c.pdf](https://accessdev.nci.org.au/trac/attachment/access/ACCESS_coupled/Getting_started_with_ACCESS_rev031017c.pdf)
