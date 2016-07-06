@@ -6,14 +6,30 @@
 
 The UM code is at /short/p66/hxy599/ACCESS2/submodels/UM8.5_CABLE/
 
-This is the UM8.5/GA6 AMIP CABLE code with updates to the OASIS coupler:
+This consists of:
+
+1. The UM8.5/GA6 AMIP CABLE code
+
+```
+# UM:
+fcm:um-tr
+fcm:um_br/dev/vn8.5/GlobalAtmos6p0/src
+fcm:um_dev/vn8.5/local_changes/src
+fcm:um_dev/jxs599/ACCESS/ACCESS_CM2/UM8.5_t2/src
+# JULES:
+fcm:jules_br/dev/jxs599/ACCESS_CM2/myJuleSvnUrl
+fcm:jules_br/dev/jxs599/ACCESS_CM2/myGlobalLand
+fcm:jules_br/share/CABLE-JULES-ACCESS_CM2/JULES_t8
+```
+
+2. Updates to the OASIS coupler
 
 ```
 # 1. Copy CABLE AMIP
 cp -R /short/p66/pbd562/UM_ROUTDIR/pbd562/vaqyb/* /short/p66/hxy599/ACCESS2/submodels/UM8.5_CABLE/*
 # 2. Edit /short/p66/hxy599/ACCESS2/submodels/UM8.5_CABLE/baserepos/UMATMOS/src/UM/control/coupling/
-# Note that the code in /short/p66/hxy599/ACCESS2/submodels/UM8.5_CABLE/umatmos/ppsrc/ is generated at compile time
-# and is subsequently redundant.
+# Note that the code in /short/p66/hxy599/ACCESS2/submodels/UM8.5_CABLE/umatmos/ppsrc/ is automatically generated
+# at compile time and is subsequently redundant.
 ```
 
 The compilation configuration file umatmos/cfg/bld-ACCESS_CM2_CABLE.cfg has been updated with the CABLE namelist:
