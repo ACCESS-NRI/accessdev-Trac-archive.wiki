@@ -6,9 +6,24 @@
 
 The UM code is at /short/p66/hxy599/ACCESS2/submodels/UM8.5_CABLE/
 
-This is the UM8.5/GA6 AMIP CABLE code with updates to the OASIS coupler in umscripts/src/UM/control/coupling
+This is the UM8.5/GA6 AMIP CABLE code with updates to the OASIS coupler:
 
-The compilation configuration file umatmos/cfg/bld-ACCESS_CM2_CABLE.cfg has been updated with the CABLE namelist.
+```
+# 1. Copy CABLE AMIP
+cp -R /short/p66/pbd562/UM_ROUTDIR/pbd562/vaqyb/* /short/p66/hxy599/ACCESS2/submodels/UM8.5_CABLE/*
+# 2. Edit /short/p66/hxy599/ACCESS2/submodels/UM8.5_CABLE/baserepos/UMATMOS/src/UM/control/coupling/
+# Note that the code in /short/p66/hxy599/ACCESS2/submodels/UM8.5_CABLE/umatmos/ppsrc/ is generated at compile time
+# and is subsequently redundant.
+```
+
+The compilation configuration file umatmos/cfg/bld-ACCESS_CM2_CABLE.cfg has been updated with the CABLE namelist:
+
+```
+# 1. Copy UM (coupled) configuration without CABLE
+cp /short/p66/hxy599/access-cm2/submodels/UM8.5/umatmos/cfg/bld-ACCESS_CPL.cfg
+ /short/p66/hxy599/ACCESS2/submodels/UM8.5_CABLE/umatmos/cfg/bld-ACCESS_CM2_CABLE.cfg
+# 2. Edit bld-ACCESS_CM2_CABLE.cfg
+```
 
 The compile script is compile/compile_UM8.5_CABLE_185
 
