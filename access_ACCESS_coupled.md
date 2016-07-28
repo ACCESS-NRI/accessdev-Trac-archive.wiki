@@ -11,28 +11,19 @@ This consists of:
 1. The UM8.5/GA6 AMIP CABLE code
 
 ```
-# UM:
-fcm:um-tr
-fcm:um_br/dev/vn8.5/GlobalAtmos6p0/src
-fcm:um_dev/vn8.5/local_changes/src
-fcm:um_dev/jxs599/ACCESS/ACCESS_CM2/UM8.5_t2/src
-# JULES:
-fcm:jules_br/dev/jxs599/ACCESS_CM2/myJuleSvnUrl
-fcm:jules_br/dev/jxs599/ACCESS_CM2/myGlobalLand
-fcm:jules_br/share/CABLE-JULES-ACCESS_CM2/JULES_t8
+# AMIP CABLE source directory:
+/short/p66/pbd562/UM_ROUTDIR/pbd562/vaqya/umatmos/src/jules/src/CABLE/UM/
+# Coupled destination directory:
+/short/p66/hxy599/ACCESS2/submodels/UM8.5_CABLE/baserepos/JULES/src/jules/src/CABLE/UM
 ```
 
 2. Updates to the OASIS coupler
 
 ```
-# CABLE AMIP:
-/short/p66/pbd562/UM_ROUTDIR/pbd562/vaqyb/
-# CABLE coupled:
-/short/p66/hxy599/ACCESS2/submodels/UM8.5_CABLE/
 # The updates are to:
 /short/p66/hxy599/ACCESS2/submodels/UM8.5_CABLE/baserepos/UMATMOS/src/UM/control/coupling/
-# Note that the code in /short/p66/hxy599/ACCESS2/submodels/UM8.5_CABLE/umatmos/ppsrc/ is automatically generated
-# at compile time and is subsequently redundant.
+# Note that the code in /short/p66/hxy599/ACCESS2/submodels/UM8.5_CABLE/umatmos/ppsrc/ is 
+# automatically generated at compile time and is subsequently redundant.
 ```
 
 The compilation configuration file umatmos/cfg/bld-ACCESS_CM2_CABLE.cfg has been updated with the CABLE namelist:
