@@ -4,7 +4,8 @@
 
 ### ACCESS-CM2: UM8.5/GA6 + CABLE (development)
 
-The UM code is at /short/p66/hxy599/ACCESS2/submodels/UM8.5_CABLE/
+The UM code at /short/p66/hxy599/ACCESS2/submodels/UM8.5_CABLE/ has been imported to \\
+https://access-svn.nci.org.au/svn/access/branches/access-cm2/submodels/UM8.5_CABLE
 
 This consists of:
 
