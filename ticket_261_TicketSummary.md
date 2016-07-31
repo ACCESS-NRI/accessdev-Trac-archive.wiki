@@ -320,3 +320,4 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
 | 2015090412 |  Ops_mtsatcsr | Size of Bufr file zero | reset to succeeded |
 | 2015092900 |  get_amv | Bufr files for AVM's are all of zero size | reset to succeeded |
 | 2015092900 |  Ops_amv | Bufr files for AVM's are all of zero size | reset to succeeded |
+| 2015102012 |  [OPS] family and other subsequent families | Some families seem to be waiting for pre-requites to finish and some pre-requites are not visible on gcylc. To avoid having to do manual triggering decided to warm-start from 2015102012 since the cycle 2015102006 seems to have finished successfully | warm-start from 2015102012 |
