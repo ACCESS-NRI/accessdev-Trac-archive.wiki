@@ -32,10 +32,10 @@ This is the main landing page for all general users and developers of the Austra
 = BoM
 
  * [BoM ACCESS documentation page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation#)
-  * [ACCESS NWP Working Group](http://logan:8011/nwp-wg) (link to Bureau internal wiki page, i.e. Bureau-only access)
-  * [Reanalysis and Hindcast Working Group](http://wiki.bom.gov.au/foswiki/CAWCR/ReanalysisWorkingGroup) (link to Bureau internal wiki page, i.e. Bureau-only access)
-  * [STASH and NWP](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/STASHpage#)
-  * [BOM APS2 NWP Charts](https://accessdev.nci.org.au/~wml548/charts/aps2/nwp/)
+  * [ACCESS NWP Working Group](http://logan:8011/nwp-wg) (Link to Bureau internal wiki page, i.e. Bureau-only access)
+  * [Reanalysis and Hindcast Working Group](http://wiki.bom.gov.au/foswiki/CAWCR/ReanalysisWorkingGroup) (Link to Bureau internal wiki page, i.e. Bureau-only access)
+  * [STASH and NWP](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/STASHpage#) (Lawrie Rikus)
+  * [BOM APS2 NWP Charts](https://accessdev.nci.org.au/~wml548/charts/aps2/nwp/) (Wenming Lu)
 
 
  * [General BoM NCI info and List of Bureau projects at NCI](https://trac.nci.org.au/trac/bom) (ACCESS and non-ACCESS; Robin Bowen et al.)
