@@ -41,7 +41,7 @@ Currently Loaded Modulefiles:
 
 ```
 
-Then did a build using supplied Python script,
+Then did a build using a supplied Python script,
 ```
 python setup.py build
 ```
