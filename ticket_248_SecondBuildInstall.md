@@ -1,12 +1,12 @@
 ## Second Build/Install of the pybufr-ecmwf Python Package
 
-The developer of the software package, Jos de Kloe has updated the code after Jin Lee's request. See the github issue,
+The developer of the software package, Jos de Kloe has updated the code after a request from Jin Lee. For details about the update see the github issue,
 
 https://github.com/jdkloe/pybufr-ecmwf/issues/6
 
 ### Build and install directories
 
-For traceability of build and install following 2 subdirectories are used to build and install (respectively),
+For traceability of build and install following 2 collectively managed subdirectories are used to do the build and install (respectively) of the package,
 
 raijin6:/projects/access/da/utilities/bufr/pybufr-ecmwf/build/pybufr-ecmwf
 
@@ -14,7 +14,7 @@ raijin6:/projects/access/da/utilities/bufr/pybufr-ecmwf/install/pybufr-ecmwf
 
 ### Source code
 
-The package was pulled from the github using following command,
+The package was pulled from github using following command,
 
 ```
 raijin6:/projects/access/da/utilities/bufr/pybufr-ecmwf/build> git clone https://github.com/jdkloe/pybufr-ecmwf
