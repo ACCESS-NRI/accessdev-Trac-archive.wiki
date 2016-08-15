@@ -206,6 +206,8 @@ mslp-precip~sfc~ACCESS_G~20150601T000000~20150602T000000~South_Hemisphere.png
 
 This `NWP_PLOT` app provides 10 standard plotting methods, of which 5 standard plotting methods are based on sfc fields. In addition to mslpPrecip, they are Screen Dewpoint, Screen Temperature, Screen Relative Humidity and 10m Wind.  Note: `conf.aps2g` is the same as in Section 2.
 
+===== Screen level dewpoint
+
 To plot Screen Dewpoint, please run the following command,
 
 ```
@@ -222,6 +224,8 @@ TdScreen~sfc~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 TdScreen~sfc~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
 
+===== Screen level temperature
+
 To plot Screen Temperature, please run the following command,
 ```
 nwp_plot -conf ./conf.aps2g \
@@ -237,7 +241,8 @@ TScreen~sfc~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 TScreen~sfc~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
 
-
+===== Screen level relative humidity
+ 
 To plot Screen Relative Humidity, please run the following command,
 ```
 nwp_plot -conf ./conf.aps2g \
@@ -252,6 +257,8 @@ RHScreen~sfc~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
 RHScreen~sfc~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 RHScreen~sfc~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
+
+===== 10m wind
 
 To plot 10m Wind, please run the following command,
 
@@ -273,6 +280,8 @@ windbarb~10m~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 
 There are 5 pressure level plots: mslpThik, 200/500/700/850hPa Temperature, Relative_Humidity and HtWind, and 200/500/700/850/900hPa wind. We will introduce how to do the plotting one by one.
 
+===== mslpThik
+
 To plot mslpThik, please run the following command,
 
 ```
@@ -283,6 +292,7 @@ nwp_plot -conf ./conf.aps2g \
          -input $DATADIR/G/od_access-g_3002_pl_2016022800_mslpthik.nc
 ```
 
+===== 
 OUTPUT:
 
 ```
@@ -290,6 +300,8 @@ mslp-thick~sfc~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
 mslp-thick~sfc~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 mslp-thick~sfc~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
+
+===== 200/500/700/850hPa Temperature
 
 To plot 200/500/700/850hPa Temperature, please run the following command,
 
@@ -318,6 +330,8 @@ T~850hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 T~850hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
 
+===== 200/500/700/850hPa Relative_Humidity
+
 To plot 200/500/700/850hPa Relative_Humidity, please run the following command,
 
 ```
@@ -345,6 +359,8 @@ RH~850hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 RH~850hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
 
+===== 200/500/700/850hPa HtWind
+
 To plot 200/500/700/850hPa HtWind, please run the following command,
 
 ```
@@ -371,6 +387,8 @@ HtWind~850hPa~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
 HtWind~850hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 HtWind~850hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
+
+===== 200/500/700/850/900hPa Wind
 
 To plot 200/500/700/850/900hPa Wind, please run the following command,
 
