@@ -1,5 +1,6 @@
+[PageOutline]
 
-# NWP Plotting User Manual
+= NWP Plotting User Manual
 
 **Wenming LU**
 
@@ -9,63 +10,39 @@
 
  **Update Record**
 
+== Introduction
 
+NWP_PLOT is a python/matplotlib app that plots UM data in netCDF format. NWP_PLOT produces ten standard plots: mslp_Precip, mslp_Thik, screen_Dewpoint, Screen_Temperature, Screen_Relative_Humidity, 10m_Wind, 200/500/700/850hPa Temperature, Relative_Humidity and HtWind, and 200/500/700/850/900hPa wind.  
 
+NWP_PLOT also plots any field in a netCDF file and also is able to plot the difference of a field between two netCDF files for the same region.
 
+This application was initiated by Gary Dietachmayer, Lawrie Rikus, Peter Steinle. Ilia Bermous was the developer to deliver the first working application, and then Wenming Lu took over the development. Ivor Blockley and Michael Naughton have also contributed to the application. Wenming Lu is the current owner of this application.
 
-## Introduction
-NWP_PLOT is a python/matplotlib app that plots UM data in netCDF format. NWP_PLOT produces ten standard plots,
-
-mslp_Precip, mslp_Thik, screen_Dewpoint, Screen_Temperature, Screen_Relative_Humidity, 10m_Wind, 
-
-and 200/500/700/850hPa Temperature, Relative_Humidity and HtWind, and 200/500/700/850/900hPa wind.
-
-NWP_PLOT also plots the any field in a netCDF file and also is able to plot the difference of a field  
-
-between two netCDF files at the same region.
-
-
-
-
-
-This application was initiated by Gary Dietachmayer, Lawrie Rikus, Peter Steinle. Ilia Bermous was the 
-
-developer to deliver the first working application and then Wenming Lu took over the development. Ivor Blockley
-
-and Michael Naughton have also contributed to the application. Wenming Lu is the current owner of this application.
-
-
-
-
-
-
-## NWP_PLOT Module
+== NWP_PLOT Module
 
 This application NWP_PLOT is provided as a module at `raijin:/projects/access/modules`. To load the module,
 
-`module load nwp_plot/0.0.9`
+```
+module use ~access/modules
+module load nwp_plot/0.0.9
+```
 
+== NWP_PLOT Using Existing Data
 
-
-
-
-## NWP_PLOT Using Existing Data
-The APS2 sample data is TEMPORATILY located at `raijin:/short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/fcst/`.
-
-In this folder, there are sample data for Global, Reginal and City forecast data.
+The APS2 sample data is TEMPORARILY located at `raijin:/short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/fcst/`.  In this folder, there are sample data for ACCESS Global, Regional and City forecasts.
 
 Before trying any plots, 
 
-`export DATADIR=/short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/fcst/`
+```
+export DATADIR=/short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/fcst/
+export MYPLOTDIR=/short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/plot/
+```
 
-`export MYPLOTDIR=/short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/plot/`
+=== Plot Global Forecast Data
 
+==== 1. Plot mslpPrecip 
 
-
-
-### Plot Global Forecast Data
-1. Plot mslpPrecip 
-The command is very complicated and it is as 
+The command is very complicated; it is 
 
 ```
 nwp_plot -plot         mslpprecip    \
@@ -94,25 +71,17 @@ nwp_plot -plot         mslpprecip    \
 ```
 
 This command plots three mslpPrecip of Global forecast in PNG format. The sample plots 
-
 are located at `$MYPLOTDIR/G`
+
 ```
 mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
 mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 mslp-precip~sfc~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
 
+==== 2. Plot mslpPrecip using a conf file
 
-
-
-2. Plot mslpPrecip Using a conf File
-As seen previously, the command of plotting is quite complicated. There is an alternative way, we can define 
-
-most/all those variables in a conf file and feed the conf file to the `nwp_plot`. It is possible to specify 
-
-variables again as arguments for `nwp_plot` and those defined in conf file is overwritten. Here is a conf file 
-
-for APS2 G (This file `conf.aps2g` is located at `$MYPLOTDIR/G/`),
+As seen previously, the command of plotting is quite complicated. There is an alternative way, we can define most/all those variables in a conf file and feed the conf file to the `nwp_plot`. It is possible to specify variables again as arguments for `nwp_plot` and those defined in conf file are overwritten. Here is a sample conf file for APS2 G (This file `conf.aps2g` is located at `$MYPLOTDIR/G/`),
 
 ```
 database="opendap"
@@ -142,72 +111,90 @@ TEMPLATE="Globe"
 ```
 
 Then we can plot the mslpPrecip using the following command,
-`nwp_plot -conf ./conf.aps2g -plot mslpprecip -input $DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc`
 
-Please note that in the `conf.aps2g`, it is defined 
+```
+nwp_plot -conf ./conf.aps2g \
+         -plot mslpprecip   \
+         -input $DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc
+```
 
-`INPUT="NULL"`
+Please note that in the `conf.aps2g`, it is defined `INPUT="NULL"`; however, we specify a new value which overrides this in the argument list for `INPUT` as `$DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc`.  This command produces exactly same three plots as in the previous section.
 
-However, we specify a new value in the argument list for `INPUT` as `$DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc`.
+==== 3. Plot Only Australia Region mslpPrecip Using a conf File
 
-This command produces exactly same three PBG plots as in the previous section.
-
-
-
-
-3. Plot Only Australia Region mslpPrecip Using a conf File
 In the `conf.aps2g`, please modify
+
 ```
 DOMAIN="Full_Domain"
 RANGE="NULL"
 TEMPLATE="Globe"
+
 ```
 to
+
 ```
 DOMAIN=Australia
 RANGE="-55,0,90,180"
 TEMPLATE=REGION
+
 ```
+
 and execute the command
-`nwp_plot -conf ./conf.aps2g -plot mslpprecip -input $DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc`
 
-Since  `DOMAIN` is specified to cover only Australia, `nwp_plot` only produces the plots of mslpPrecip of Australia
+```
+nwp_plot -conf ./conf.aps2g \
+         -plot mslpprecip   \
+         -input $DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc
+```
 
-Region. Three plots are at `$MYPLOTDIR/G` for reference,
+Since `DOMAIN` is specified to cover only Australia, `nwp_plot` only produces the plots of mslpPrecip for the Australian Region. Three plots are at `$MYPLOTDIR/G` for reference,
+
 ```
 mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T120000~Australia.png
 mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T180000~Australia.png
 mslp-precip~sfc~ACCESS_G~20150601T000000~20150602T000000~Australia.png
 ```
 
+==== 4. Plot South Hemisphere mslpPrecip from Polar Perspective Using a conf File
 
-
-
-4. Plot South Hemisphere mslpPrecip from Polar Perspective Using a conf File
 In the `conf.aps2g`, please modify
+
 ```
 DOMAIN="Full_Domain"
 RANGE="NULL"
 TEMPLATE="Globe"
 PERSPECTIVE="NORMAL" 
 ```
+
 to
+
 ```
 DOMAIN="South_Hemisphere"
 RANGE="-90,90,0,360"
 TEMPLATE=POLAR
 PERSPECTIVE="POLAR"     #Note that you need to specify the PLOAR perspective
+
 ```
 and execute the command
-`nwp_plot -conf ./conf.aps2g -plot mslpprecip -input $DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc`
+
+```
+nwp_plot -conf ./conf.aps2g \
+         -plot mslpprecip \
+         -input $DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc
+```
 
 or 
-`nwp_plot -conf ./conf.aps2g -plot mp -input $DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc`
-`mp` is a shorthand for `mslpprecip`.
 
-Three plots for South Hemisphere from polar view are produced from this command. They are located 
+``` 
+nwp_plot -conf ./conf.aps2g \
+         -plot mp \
+         -input $DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc`
+```
 
-at `$MYPLOTDIR/G` for reference,
+where `mp` is a shorthand for `mslpprecip`.
+
+Three plots for South Hemisphere from polar view are produced from this command. They are located at `$MYPLOTDIR/G` for reference,
+
 ```
 mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T120000~South_Hemisphere.png
 mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T180000~South_Hemisphere.png
@@ -383,6 +370,7 @@ Plot ACCESS-R data is same as plotting ACCESS-G data. For example, to plot mslpP
 `nwp_plot -conf ./conf.aps2r -plot mp -input $DATADIR/R/rd_oper_r2t6_sfc_2016010100_mslpprecip.nc`
 
 and OUTPUT are
+
 ```
 mslp-precip~sfc~ACCESS_R~20160101T000000~20160101T120000~Full_Domain.png
 mslp-precip~sfc~ACCESS_R~20160101T000000~20160101T180000~Full_Domain.png
