@@ -42,10 +42,25 @@ Currently Loaded Modulefiles:
 ```
 
 Then did a build using a supplied Python script,
+
 ```
 python setup.py build
 ```
 
 ### Install
 
-ToDo. after receiving a reply from Jos
+The installation of the package was done using following command,
+
+```
+raijin6:/projects/access/da/utilities/bufr/pybufr-ecmwf/build/pybufr-ecmwf> python setup.py install --prefix=/projects/access/da/utilities/bufr/pybufr-ecmwf/install
+```
+
+### Setting PYTHONPATH
+
+To be able to use the pybufr_ecmwf module you will need to set the Python module search path. The easiest way would be to add to the environment variable, PYTHONPATH the installation location,
+
+```
+export PYTHONPATH=~access/da/utilities/bufr/pybufr-ecmwf/install/lib/python2.7/site-packages:$PYTHONPATH
+```
+
+**N.B.** the path added is up to ../site-packages
