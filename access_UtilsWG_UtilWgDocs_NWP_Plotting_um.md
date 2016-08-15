@@ -79,7 +79,7 @@ mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 mslp-precip~sfc~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
 
-==== 2. Plot mslpPrecip using a conf file
+==== 2. Plot mslpPrecip Using a conf File
 
 As seen previously, the command of plotting is quite complicated. There is an alternative way, we can define most/all those variables in a conf file and feed the conf file to the `nwp_plot`. It is possible to specify variables again as arguments for `nwp_plot` and those defined in conf file are overwritten. Here is a sample conf file for APS2 G (This file `conf.aps2g` is located at `$MYPLOTDIR/G/`),
 
