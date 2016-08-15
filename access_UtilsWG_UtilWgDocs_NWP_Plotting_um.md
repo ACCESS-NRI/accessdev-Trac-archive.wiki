@@ -38,7 +38,7 @@ export DATADIR=/short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/fcst/
 export MYPLOTDIR=/short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/plot/
 ```
 
-=== Plot Global Forecast Data
+=== Plot ACCESS-G Global Forecast Data
 
 ==== 1. Plot mslpPrecip 
 
@@ -120,7 +120,7 @@ nwp_plot -conf ./conf.aps2g \
 
 Please note that in the `conf.aps2g`, it is defined `INPUT="NULL"`; however, we specify a new value which overrides this in the argument list for `INPUT` as `$DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc`.  This command produces exactly same three plots as in the previous section.
 
-==== 3. Plot Only Australia Region mslpPrecip Using a conf File
+==== 3. Plot Australia Region
 
 In the `conf.aps2g`, please modify
 
@@ -155,7 +155,7 @@ mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T180000~Australia.png
 mslp-precip~sfc~ACCESS_G~20150601T000000~20150602T000000~Australia.png
 ```
 
-==== 4. Plot South Hemisphere mslpPrecip from Polar Perspective Using a conf File
+==== 4. Plot South Hemisphere Polar Projection
 
 In the `conf.aps2g`, please modify
 
@@ -201,7 +201,7 @@ mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T180000~South_Hemisphere.png
 mslp-precip~sfc~ACCESS_G~20150601T000000~20150602T000000~South_Hemisphere.png
 ```
 
-==== 5. Plot Other sfc Standard Plots
+==== 5. Plot Other Surface Fields Standard Plots
 
 This `NWP_PLOT` app provides 10 standard plotting methods, of which 5 standard plotting methods are based on sfc fields. In addition to mslpPrecip, they are Screen Dewpoint, Screen Temperature, Screen Relative Humidity and 10m Wind.  Note: `conf.aps2g` is the same as in Section 2.
 
@@ -403,7 +403,7 @@ windbarb~900hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 
 For all those sfc and pressure level plot methods, you may modify the domain and perspective described in Sections 3&4 to plot only the Region of Australia or the Southern hemisphere polar projection. You may also define your own domain of interest and produce the plots accordingly.
 
-=== Plot Regional Forecast Data
+=== Plot ACCESS-R Regional Forecast Data
 
 All APS2 ACCESS-R sample data is located at $DATADIR/R/. The conf file `conf.aps2r` and the sample plots are in `$MYPLOTDIR/R`.  Plotting ACCESS-R data is the same as plotting ACCESS-G data. For example, to plot mslpPrecip,
 
@@ -431,7 +431,7 @@ mslp-precip~sfc~ACCESS_R~20160101T000000~20160104T000000~Full_Domain.png
 
 You can refer to the previous chapter on plotting Global data to produce other standard plots.
 
-=== Plot ACCESS City Forecast Data
+=== Plot ACCESS-G City Forecast Data
 
 All APS2 ACCESS-C sample data is located at $DATADIR/C/. The conf file `conf.aps2c` and the sample plots are in `$MYPLOTDIR/C`.  There are 6 domains in ACCESS-C: SY, VT, BN, AD, PH and DN. The conf file `conf.aps2c` is currently set up for the Sydney domain.  To plot ACCESS-SY mslpPrecip, simply run
 
