@@ -1,4 +1,4 @@
-[PageOutline]
+[[PageOutline]]
 
 = NWP Plotting User Manual
 
@@ -188,7 +188,7 @@ or
 ``` 
 nwp_plot -conf ./conf.aps2g \
          -plot mp \
-         -input $DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc`
+         -input $DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc
 ```
 
 where `mp` is a shorthand for `mslpprecip`.
@@ -201,21 +201,21 @@ mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T180000~South_Hemisphere.png
 mslp-precip~sfc~ACCESS_G~20150601T000000~20150602T000000~South_Hemisphere.png
 ```
 
+==== 5. Plot Other sfc Standard Plots
 
-
-
-5. Plot Other sfc Standard Plots
-This `NWP_PLOT` app provides 10 standard plotting methods, of which 5 standard plotting methods are
-
-based on sfc fields. Except for mslpPrecip, they are Screen Dewpoint, Screen Temperature, Screen Relative Humidity
-
-and 10m Wind. Note: `conf.aps2g` is as same as in Section2
+This `NWP_PLOT` app provides 10 standard plotting methods, of which 5 standard plotting methods are based on sfc fields. In addition to mslpPrecip, they are Screen Dewpoint, Screen Temperature, Screen Relative Humidity and 10m Wind.  Note: `conf.aps2g` is the same as in Section 2.
 
 To plot Screen Dewpoint, please run the following command,
+
 ```
-nwp_plot -conf ./conf.aps2g -plot td -input $DATADIR/G/od_access-g_3002_sfc_2016022800_tdscreen.nc
+nwp_plot -conf ./conf.aps2g \
+         -plot td \
+         -input $DATADIR/G/od_access-g_3002_sfc_2016022800_tdscreen.nc
+```
 
 OUTPUT:
+
+```
 TdScreen~sfc~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
 TdScreen~sfc~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 TdScreen~sfc~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
@@ -223,9 +223,14 @@ TdScreen~sfc~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 
 To plot Screen Temperature, please run the following command,
 ```
-nwp_plot -conf ./conf.aps2g -plot ts -input $DATADIR/G/od_access-g_3002_sfc_2016022800_tscreen.nc
+nwp_plot -conf ./conf.aps2g \
+         -plot ts \
+         -input $DATADIR/G/od_access-g_3002_sfc_2016022800_tscreen.nc
+```
 
 OUTPUT:
+
+```
 TScreen~sfc~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
 TScreen~sfc~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 TScreen~sfc~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
@@ -234,47 +239,70 @@ TScreen~sfc~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 
 To plot Screen Relative Humidity, please run the following command,
 ```
-nwp_plot -conf ./conf.aps2g -plot rs -input $DATADIR/G/od_access-g_3002_sfc_2016022800_rhscreen.nc
+nwp_plot -conf ./conf.aps2g \
+         -plot rs \
+         -input $DATADIR/G/od_access-g_3002_sfc_2016022800_rhscreen.nc
+```
 
 OUTPUT:
+
+```
 RHScreen~sfc~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
 RHScreen~sfc~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 RHScreen~sfc~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
 
 To plot 10m Wind, please run the following command,
+
 ```
-nwp_plot -conf ./conf.aps2g -plot w -input $DATADIR/G/od_access-g_3002_sfc_2016022800_wind.nc
+nwp_plot -conf ./conf.aps2g \
+         -plot w \
+         -input $DATADIR/G/od_access-g_3002_sfc_2016022800_wind.nc
+```
 
 OUTPUT:
+
+```
 windbarb~10m~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
 windbarb~10m~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 windbarb~10m~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
 
+==== 6. Plot Pressure Level Standard Plots
 
-
-
-6. Plot Pressure Level Standard Plots
-There are 5 pressure level plots, mslpThik, 200/500/700/850hPa Temperature, Relative_Humidity and HtWind, 
-
-and 200/500/700/850/900hPa wind. We will introduce how to do the plotting one by one.
+There are 5 pressure level plots: mslpThik, 200/500/700/850hPa Temperature, Relative_Humidity and HtWind, and 200/500/700/850/900hPa wind. We will introduce how to do the plotting one by one.
 
 To plot mslpThik, please run the following command,
+
 ```
-nwp_plot -conf ./conf.aps2g -plot mt -input $DATADIR/G/od_access-g_3002_pl_2016022800_mslpthik.nc -levtype pl -levelist 500/1000
+nwp_plot -conf ./conf.aps2g \
+         -plot mt \
+         -levtype pl \
+         -levelist 500/1000 \
+         -input $DATADIR/G/od_access-g_3002_pl_2016022800_mslpthik.nc
+```
 
 OUTPUT:
+
+```
 mslp-thick~sfc~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
 mslp-thick~sfc~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 mslp-thick~sfc~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
 
 To plot 200/500/700/850hPa Temperature, please run the following command,
+
 ```
-nwp_plot -conf ./conf.aps2g -plot tm -input $DATADIR/G/od_access-g_3002_pl_2016022800_tmulti.nc -levtype pl -levelist 200/500/700/850
+nwp_plot -conf ./conf.aps2g \
+         -plot tm \
+         -levtype pl \
+         -levelist 200/500/700/850 \
+         -input $DATADIR/G/od_access-g_3002_pl_2016022800_tmulti.nc
+```
 
 OUTPUT:
+
+```
 T~200hPa~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
 T~200hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 T~200hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
@@ -290,10 +318,18 @@ T~850hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
 
 To plot 200/500/700/850hPa Relative_Humidity, please run the following command,
+
 ```
-nwp_plot -conf ./conf.aps2g -plot rm -input $DATADIR/G/od_access-g_3002_pl_2016022800_rhmulti.nc -levtype pl -levelist 200/500/700/850
+nwp_plot -conf ./conf.aps2g \
+         -plot rm \  
+         -levtype pl \
+         -levelist 200/500/700/850 \
+         -input $DATADIR/G/od_access-g_3002_pl_2016022800_rhmulti.nc 
+```
 
 OUTPUT:
+
+```
 RH~200hPa~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
 RH~200hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 RH~200hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
@@ -309,10 +345,18 @@ RH~850hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
 
 To plot 200/500/700/850hPa HtWind, please run the following command,
+
 ```
-nwp_plot -conf ./conf.aps2g -plot ht -input $DATADIR/G/od_access-g_3002_pl_2016022800_htwind.nc -levtype pl -levelist 200/500/700/850
+nwp_plot -conf ./conf.aps2g \
+         -plot ht \ 
+         -levtype pl \
+         -levelist 200/500/700/850 \
+         -input $DATADIR/G/od_access-g_3002_pl_2016022800_htwind.nc 
+```
 
 OUTPUT:
+
+```
 HtWind~200hPa~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
 HtWind~200hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 HtWind~200hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
@@ -328,10 +372,18 @@ HtWind~850hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
 
 To plot 200/500/700/850/900hPa Wind, please run the following command,
+
 ```
-nwp_plot -conf ./conf.aps2g -plot wm -input $DATADIR/G/od_access-g_3002_pl_2016022800_wmulti.nc -levtype pl -levelist 200/500/700/850/900
+nwp_plot -conf ./conf.aps2g \
+         -plot wm \           
+         -levtype pl \
+         -levelist 200/500/700/850/900 \
+         -input $DATADIR/G/od_access-g_3002_pl_2016022800_wmulti.nc 
+```
 
 OUTPUT:
+
+```
 windbarb~200hPa~ACCESS_G~20150601T000000~20150601T120000~Full_Domain.png
 windbarb~200hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 windbarb~200hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
@@ -349,25 +401,17 @@ windbarb~900hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 windbarb~900hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
 
-For all those sfc and pressure level plot methods, you may modify the domain and perspective described in Section 3&4 
+For all those sfc and pressure level plot methods, you may modify the domain and perspective described in Sections 3&4 to plot only the Region of Australia or the Southern hemisphere polar projection. You may also define your own domain of interest and produce the plots accordingly.
 
-to plot only the Region of Australia or the South Hemisphere from polar view. You may also define your own domain of interest 
+=== Plot Regional Forecast Data
 
-and produce the plots accordingly.
+All APS2 ACCESS-R sample data is located at $DATADIR/R/. The conf file `conf.aps2r` and the sample plots are in `$MYPLOTDIR/R`.  Plotting ACCESS-R data is the same as plotting ACCESS-G data. For example, to plot mslpPrecip,
 
-
-
-
-
-
-### Plot Regional Forecast Data
-All APS2 ACCESS-R sample data is located at $DATADIR/R/. The conf file `conf.aps2r` and the sample plots are in 
-
-`$MYPLOTDIR/R.`
-
-Plot ACCESS-R data is same as plotting ACCESS-G data. For example, to plot mslpPrecip,
-
-`nwp_plot -conf ./conf.aps2r -plot mp -input $DATADIR/R/rd_oper_r2t6_sfc_2016010100_mslpprecip.nc`
+```
+nwp_plot -conf ./conf.aps2r \
+         -plot mp \
+         -input $DATADIR/R/rd_oper_r2t6_sfc_2016010100_mslpprecip.nc
+```
 
 and OUTPUT are
 
@@ -385,28 +429,27 @@ mslp-precip~sfc~ACCESS_R~20160101T000000~20160103T180000~Full_Domain.png
 mslp-precip~sfc~ACCESS_R~20160101T000000~20160104T000000~Full_Domain.png
 ```
 
-You can refer to the previous chapter of plotting Global data to produce other standard plots.
+You can refer to the previous chapter on plotting Global data to produce other standard plots.
 
+=== Plot ACCESS City Forecast Data
 
+All APS2 ACCESS-C sample data is located at $DATADIR/C/. The conf file `conf.aps2c` and the sample plots are in `$MYPLOTDIR/C`.  There are 6 domains in ACCESS-C: SY, VT, BN, AD, PH and DN. The conf file `conf.aps2c` is currently set up for the Sydney domain.  To plot ACCESS-SY mslpPrecip, simply run
 
+```
+nwp_plot -conf ./conf.aps2c \
+         -plot mp \
+         -step 12 \
+         -input $DATADIR/C/rd_access-ff_bnms_sfc_2016051400_mslpprecip.nc
+```
 
+Note: We specify `-step` to be 12 for avoiding producing many plots.  OUTPUT is 
 
-### Plot City Forecast Data
-All APS2 ACCESS-C sample data is located at $DATADIR/C/. The conf file `conf.aps2c` and the sample plots are in 
-
-`$MYPLOTDIR/C.`
-
-There are 6 domains in ACCESS-C, SY, VT, BN, AD, PH and DN. The conf file `conf.aps2c` is currently set up for SY.
-
-To plot ACCESS-C SY mslpPrecip, simply run
-`nwp_plot -conf ./conf.aps2c -plot mp -input $DATADIR/C/rd_access-ff_bnms_sfc_2016051400_mslpprecip.nc -step 12`
-
-Note: We specify `-step` to be 12 for avoiding to produce so many plots. 
-
-OUTPUT is
-`mslp-precip~sfc~ACCESS_C~20160516T000000~20160516T120000~SY.png`
+```
+mslp-precip~sfc~ACCESS_C~20160516T000000~20160516T120000~SY.png
+```
 
 If you plan to plot other domain, you need to modify the `conf.aps2c`
+
 ```
 ...
 EXPVER="bnms"   #bnmv, bnmb, bnma, bnmp, bnmd
@@ -415,15 +458,18 @@ DOMAIN="SY"     #VT, BN, AD, PH, DN
 ...
 ```
 
-You alos need to check the input data
-`rd_access-ff_bnms_sfc_2016051400_mslpprecip.nc`
+You also need to check the input data
+
+```
+rd_access-ff_bnms_sfc_2016051400_mslpprecip.nc
+```
 
 to be
-`rd_access-ff_bnm[svbapd]_sfc_2016051400_mslpprecip.nc`
 
-Please refer to the chapter of plotting Global forecast data to produce other plots.
+```
+rd_access-ff_bnm[svbapd]_sfc_2016051400_mslpprecip.nc
+```
 
+Please refer to the chapter on plotting Global forecast data to produce other plots.
 
-
-
-# END
+= END
