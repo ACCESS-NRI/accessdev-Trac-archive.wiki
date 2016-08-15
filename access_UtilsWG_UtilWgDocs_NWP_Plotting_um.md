@@ -120,7 +120,7 @@ nwp_plot -conf ./conf.aps2g \
 
 Please note that in the `conf.aps2g`, it is defined `INPUT="NULL"`; however, we specify a new value which overrides this in the argument list for `INPUT` as `$DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc`.  This command produces exactly same three plots as in the previous section.
 
-==== 3. Plot Australia Region
+==== 3. Plot Australian Region
 
 In the `conf.aps2g`, please modify
 
@@ -172,9 +172,10 @@ to
 DOMAIN="South_Hemisphere"
 RANGE="-90,90,0,360"
 TEMPLATE=POLAR
-PERSPECTIVE="POLAR"     #Note that you need to specify the PLOAR perspective
+PERSPECTIVE="POLAR"     #Note that you need to specify the POLAR perspective
 
 ```
+
 and execute the command
 
 ```
