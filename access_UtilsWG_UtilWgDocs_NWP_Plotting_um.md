@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 
 = NWP Plotting User Manual
 
@@ -9,6 +9,8 @@
  **Created 23 May 2016 based on NWP_PLOT vn0.0.9**
 
  **Update Record**
+
+[[PageOutline(2-8,Contents,inline,unnumbered)]]
 
 == Introduction
 
@@ -491,4 +493,4 @@ rd_access-ff_bnm[svbapd]_sfc_2016051400_mslpprecip.nc
 
 Please refer to the chapter on plotting Global forecast data to produce other plots.
 
-= END
+== END
