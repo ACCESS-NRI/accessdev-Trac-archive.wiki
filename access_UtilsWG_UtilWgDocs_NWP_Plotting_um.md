@@ -494,6 +494,14 @@ rd_access-ff_bnm[svbapd]_sfc_2016051400_mslpprecip.nc
 Please refer to the chapter on plotting Global forecast data to produce other plots.
 
 ### Plot Difference Between Dataset
+On `raijin` at a working folder, run,
+```
+nwp_plot -conf /short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/plot/G/conf.aps2g_diff \
+          -plot diff \
+          -input $DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc,$DATADIR/R/rd_oper_r2t6_sfc_2016010100_mslpprecip.nc -field accum_prcp \
+          -step 6
+```
+This produces the difference between two input netCDF file for `mslp` (in this case Global and Reginal models).
 
 
 == END
