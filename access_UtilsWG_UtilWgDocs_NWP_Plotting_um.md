@@ -501,6 +501,15 @@ nwp_plot -conf /short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/plot/G/conf
           -input $DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc,$DATADIR/R/rd_oper_r2t6_sfc_2016010100_mslpprecip.nc -field accum_prcp \
           -step 6
 ```
+or
+```
+nwp_plot -conf /short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/plot/R/conf.aps2r_diff \
+         -plot diff \
+         -input $DATADIR/R/rd_oper_r2t6_sfc_2016010100_mslpprecip.nc,$DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc \
+         -field accum_prcp \
+         -step 6
+```
+
 This produces the difference between two input netCDF file for `mslp` (in this case Global and Reginal models).
 
 
