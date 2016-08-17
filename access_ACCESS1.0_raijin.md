@@ -75,6 +75,8 @@ All necessary input files for the historical simulation are in directories ~acce
 
 The coupled model control scripts for the original ACCESS 1.0 CMIP5 run are saved at https://access-svn.nci.org.au/trac/cmip5/browser/trunk/exp/hg2-r11Mhd?rev=75. These have been modified to use the files under ~access. The init script has also been modified to allow starting a new run from any year of an existing run (provided the appropriate restart files are in ~access/data/ACCESS_CMIP5/restart/ (this restriction can likely be removed when the /g/data filesystem is available on raijin). At the moment the files for starting the historical run at 1951 are there.
 
+### Historical
+
 To set up the model run,
 ``` 
 mkdir -p $HOME/ACCESS/exp
@@ -111,3 +113,25 @@ Note that to change the experiment name, the directory and the 3 files must have
 
 The experiment setup will have to be modified further to go past 2005.
 
+### Pre-Industrial Control
+
+The pre-industrial control experiment works much the same as the Historical version
+```
+mkdir -p $HOME/ACCESS/exp
+cd $HOME/ACCESS/exp
+svn co https://access-svn.nci.org.au/svn/cmip5/branches/dev/saw562/a10_piControl
+cd a10_piControl
+```
+
+In `a10_piControl` set ACCESS_BINDIR, and in `a10_piControl.init` set the executable build dates as above.
+
+The model starts from archived CSIRO restart files stored on Raijin at 
+`/g/data1/p66/ACCESSDIR/har599/ACCESS/output/hg2-r11Mpd/restart`. You can set the file to start from by changing the `iniyear` variable in the file `a10_piControl.init`.
+
+Submit the run with
+
+```
+qsub a10_piControl
+```
+
+By default the run will progress in three-month segments, automatically resubmitting itself after a segment has completed, until it reaches the year given in the `finalyear` variable.
