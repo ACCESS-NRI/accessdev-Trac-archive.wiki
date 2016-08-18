@@ -95,5 +95,5 @@ Adam Clayton (the person who works on Hybrid VAR for UKMO but has been in KMA fo
 
 Xudong Sun tested various Verpy plots at Raijin:
 /g/data/dp9/xds548/verpy for APS3
-Presentation:  ​http://logan:8011/nwp-wg/wiki/WG20160811
+Presentation and some plot in http://logan:8011/nwp-wg/wiki/NWPTNotes_20160818#no1
 Discussions and plots at (APS3) Suite Working Group Wiki
