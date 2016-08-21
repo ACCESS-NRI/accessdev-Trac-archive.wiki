@@ -52,7 +52,6 @@ This is the main landing page for all general users and developers of the Austra
 
 = ACCESS Technical Infrastructure Projects
 
- * [Access Technical Infrastructure Working Group](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessTechnicalInfrastructureWorking#) (Jan 2014 onwards)
  * [ACCESS UM Building page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUmBuild#)
    * Including [ACCESS UM versions page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UMVersion_Status#) (Martin Dix et al.)
  * [ACCESS-Opt Project](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessOpt#) (Jul 2015 onwards; Ben Evans et al.)
@@ -60,6 +59,12 @@ This is the main landing page for all general users and developers of the Austra
    * Including [SMOCS Statistical Model Output Collection System](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/SMOCS#) (Lawrie Rikus)
  * [IRIS graphics package](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/iris#) (Links to IRIS documentation)
  * [Automated Rose-Stem Tests using Jenkins](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./Jenkins#) (Scott Wales)
+
+= Old pages 
+
+For reference only
+
+ * [Access Technical Infrastructure Working Group](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessTechnicalInfrastructureWorking#) (Jan 2014 onwards)
  * [ACCESS user information bulletins](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserBulletins#) (Most recent June 2014; Robin Bowen et al.)
 
 # Links
