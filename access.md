@@ -38,9 +38,10 @@ This is the main landing page for all general users and developers of the Austra
 
  * [ACCESS Research Leaders Group main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessResearchLeadersGroup#) (April 2015 onwards)
 
-= UM Partners Technical Infrastructure Collaboration Programme
+= UM Partners Technical and Scientific Collaborations 
 
- * [ACCESS UMTIP main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UmPartnersTechnicalInfrastructureProject#) (2013 onwards)
+ * [ACCESS UM Technical Infrastructure Programme main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UmPartnersTechnicalInfrastructureProject#) (2013 onwards)
+ * [ACCESS RMED Page](https://code.metoffice.gov.uk/trac/rmed/wiki/RMED_BoM_Sci) (from Aug-2016) 
 
 = Model Evaluation Workshop and Projects
 
