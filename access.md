@@ -41,7 +41,7 @@ This is the main landing page for all general users and developers of the Austra
 = UM Partners Technical and Scientific Collaborations 
 
  * [ACCESS UM Technical Infrastructure Programme main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UmPartnersTechnicalInfrastructureProject#) (2013 onwards)
- * [ACCESS RMED Page](https://code.metoffice.gov.uk/trac/rmed/wiki/RMED_BoM_Sci) (from Aug-2016) 
+ * [ACCESS RMED front page](https://code.metoffice.gov.uk/trac/rmed/wiki/RMED_BoM_Front) (from Aug-2016) 
 
 = Model Evaluation Workshop and Projects
 
