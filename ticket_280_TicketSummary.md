@@ -21,6 +21,96 @@ Then the updated installation may go into,
 
    raijin6:/projects/access/da/utilities/var/varstats/varstats
 
+### Modifications to the source code
+
+The following modifications have been introduced to the source code  
+
+1. In run_varstats.sh 
+PYTHONPATH variable was renamed to become VARSTATSPATH_SRC
+In fact, PYTHONPATH it an environment variable, 
+set by the account configuration.
+Using it as a variable overwrites the account settings and creates confusion.
+Basically, it prevents code from running and must be corrected
+
+2. In run_varstats.sh 
+hardcoded paths to python2.7 (in two places), which are clearly UK MO's paths, 
+were ryplced with the 'python' command.
+This command points to the default python's installation on everybody's account.
+Lack of this change prevents code from running and must be corrected
+
+3. In run_varstats.sh 
+python netCDF4 module needs to be loded. 
+A relevant line was intorduced right under the header of the form
+module load pythonlib/netCDF4/1.0.4
+Lack of this change produces an informative error message, which allows
+to identify the problem easily. It must be correcred for the code to run
+
+
+### Few remarks on how to run it
+
+The way to run it is to execute the run_varstats.sh script with an argument 
+
+run_varstats.sh setupfiles/my_setup_dat.py
+in .../varstats/
+
+On its first run the software will create .../varstats/plotsdir,
+and put the outputs there, under a sub-directory with a meaningful name. 
+The name of the sub-directory will refer to the names of the trials that were analysed,
+i.e. the experiment and the control simulation.
+
+I think my_setup_dat.py can be located pretty anywhere but I did not check it.
+
+In my_setup_dat.py you need to define 
+
+a) trial_dictionary
+This requires trialid and 3 descriptive variables, as named in my_setup_dat.py
+Trialid can be suiteid. 
+The important variable is the 4th one, i.e. directory_containing_stats
+Software understands the structure of rose-cylc-created outputs. 
+The path needs to point up from the root down to log sub-directory created by rose.
+
+b) trials_to_process_dictionary
+This requires three variables, as named in my_setup_dat
+First and second variable are important.
+'experid' refers to the experimental simulation 
+'cntrlid' refers to the control simulation 
+Both ids refer to trialids defined in trial_dictionary for the two simulations in question
+
+In my_setup_dat.py you need to specify which experiment-control couple you will run.
+This is set via a number in the processtriallist.
+By default, the script sets processtriallist = [2] so that it can run, without modifications, 
+on trial datasets provided with the software distribution.
+
+c) satinstidlist
+satinstidlist accepts dictionary entries, which are either 
+pre-defined lists of satellite instruments ids or satellite instrumnets ids.
+  
+By default it is set up to 'example_baseline'. 
+All the pre-defined lists of satellite instruments are words/dictionary entries.
+Each dictionary entry is defined in ...src/varstats/info/satinstrlists.py under PS_satinst_dictionary.
+In fact they correspond to baseline suites. The entries currently coded are:
+'example_baseline' - two satellite instruments: amsua_ma and amsubhr_n18
+'PS34_baseline'
+'PS37_baseline'
+'PS37_UKV_baseline'
+
+Furthermore, in .../src/varstats/info/satinstrdict.py under
+satinst_dictionary
+we find information associated with each satellite instrument id (which comprise
+the abovementioned lists of instruments for baseline suites) expanded
+into a platform and instrument. 
+
+The following dictionaries need not be specified as defaults are set up for them in the code:
+a) my_channel_selection_dictionary for which a default can be found in
+...src/varstats/runplotting/readandplotvarstats.py
+b) my_statistics_to_plot_list for which a defaults can be found in
+...src/varstats/info/plottingoptions.py
+c) my_types_of_plots_list for which the defaults can be found in
+...src/varstats/info/plottingdict.py
+d) my_plotting_options_dict for which the defaults can be found in
+...src/varstats/info/plottingoptions.py
+
+
 ## Documentation
 
 As VARstats is not available yet on the MOSRS repository its documentation is not browserable either. As a temporary solution I have put a copy of Anna Booton's User Guide on my accessdev 'public_html' location. So it's URL is,
