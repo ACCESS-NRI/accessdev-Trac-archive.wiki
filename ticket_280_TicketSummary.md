@@ -6,6 +6,10 @@ The VARstats source was imported into the following location of access-svn utils
 
 https://access-svn.nci.org.au/svn/utils/trunk/varstats
 
+The source with local modifications, explained below, can be found in
+
+https://access-svn.nci.org.au/svn/utils/branches/varstats
+
 ## Installing VARstats on Raijin
 
 Location of installation,
