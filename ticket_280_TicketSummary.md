@@ -114,6 +114,9 @@ c) my_types_of_plots_list for which the defaults can be found in
 d) my_plotting_options_dict for which the defaults can be found in
 ...src/varstats/info/plottingoptions.py
 
+run_varstats.sh can run with both VAR and OPS statistics. 
+The log files (job.stats) is needed and best is using  
+
 
 ## Documentation
 
