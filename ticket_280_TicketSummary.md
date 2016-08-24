@@ -115,7 +115,11 @@ d) my_plotting_options_dict for which the defaults can be found in
 ...src/varstats/info/plottingoptions.py
 
 run_varstats.sh can run with both VAR and OPS statistics. 
-The log files (job.stats) is needed and best is using  
+The log files (job.stats) is needed and the best is using the log files located at Accessdev-->cylc-run-->suite-job-id (i.g.: aa670)-->log. 
+One need to copy this directory to RAIJIN since one cannot run under Accessdev.
+In "my_setup_dat.py", One only link is pointing this directory, no unzip or ungzip is necessary. That the handy characters of VARSTATS.
+
+Also the data read from log file stored in *.pkl file.  It’s a binary file.
 
 
 ## Documentation
