@@ -29,7 +29,7 @@ Then the updated installation may go into,
 
 The following modifications have been introduced to the source code  
 
-1. In run_varstats.sh 
+1. In run_varstats.sh
 PYTHONPATH variable was renamed to become VARSTATSPATH_SRC
 In fact, PYTHONPATH it an environment variable, 
 set by the account configuration.
@@ -37,17 +37,17 @@ Using it as a variable overwrites the account settings and creates confusion.
 Basically, it prevents code from running and must be corrected
 
 2. In run_varstats.sh 
-hardcoded paths to python2.7 (in two places), which are clearly UK MO's paths, 
-were ryplced with the 'python' command.
+Hardcoded paths to python2.7 (in two places), which are clearly UK MO's paths, 
+were replaced with the 'python' command.
 This command points to the default python's installation on everybody's account.
 Lack of this change prevents code from running and must be corrected
 
 3. In run_varstats.sh 
-python netCDF4 module needs to be loded. 
-A relevant line was intorduced right under the header of the form
-module load pythonlib/netCDF4/1.0.4
+Python netCDF4 module needs to be loaded. 
+A relevant line was introduced right under the header of the form, 
+"module load pythonlib/netCDF4/1.0.4". 
 Lack of this change produces an informative error message, which allows
-to identify the problem easily. It must be correcred for the code to run
+to identify the problem easily. It must be corrected for the code to run
 
 
 ### Few remarks on how to run it
