@@ -150,6 +150,10 @@ Minor Bureau contibutions of 0.1 FTE are also are proposed in TIAV, TICM, TIDS, 
  * [BoM Contributions Work Table](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UPTIPBoMWorkingTable#) (Apr2016)
  * [TI-2016-17.xlsx](https://code.metoffice.gov.uk/trac/TI/attachment/wiki/TIAG/ProgrammePlan/TI-2016-17.xlsx) -- Draft spreadsheet of 2016-17 initial proposed plans (Apr2016)
 
+== Progress reports
+
+ * [BoM progress reports Jun-Aug 2016](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPBoMProgressAug2016#)
+
 == Previous years 
 
  * [2014-2015](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject?version=3#) March 2015 version of this page
