@@ -152,7 +152,7 @@ Minor Bureau contibutions of 0.1 FTE are also are proposed in TIAV, TICM, TIDS, 
 
 == Progress reports
 
- * [BoM progress reports Jun-Aug 2016](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPBoMProgressAug2016#)
+ * [BoM progress reports Jun-Aug 2016](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPProgressAug2016#) *(work-in-progress, mjn-2-sep)*
 
 == Previous years 
 
