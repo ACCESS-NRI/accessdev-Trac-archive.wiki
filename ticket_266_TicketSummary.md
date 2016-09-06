@@ -19,8 +19,10 @@ https://access-svn.nci.org.au/trac/utils/browser/trunk/verpy/verpy1.1
 * Pre-requisite Python modules needed on Raijin,
   1. docutils
 
-* Location of installation,
-  1. ~access/????/????
+* Location of temporary installation,
+  1. /g/data/dp9/jtl548/source/verpy/verpy1.1
+
+  **ToDo** VerPy should be installed under a more general location: preferably under raijin:~access
 
 ## Testing VerPy on Raijin
 
