@@ -48,6 +48,8 @@ Two suites are used: a control (au-aa427) and a trial run without IASI observati
 
 * Levels: 1000, 950, 900, 850, 800, 700, 600, 500, 400, 300, 250, 200, 150, 100, 70, 50, 30, 20, 10, 7, 5, 3, 2, 1 hPa
 
+* Output in the Grib format on 0.5 deg x 0.5 deg grid
+
 * Aditional statistics:
   1. Turn on SatRad NetCDF writefiles for o-b statistics
   2. **NOT** turned on o-a statistics from VAR
