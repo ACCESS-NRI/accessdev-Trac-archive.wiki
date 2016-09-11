@@ -35,7 +35,6 @@ Two suites are used: a control (au-aa427) and a trial run without IASI observati
 
   
 
-  Note 1. 
 
 * Experiment period: 00Z 1 August 2015 until 18Z 31 October 2015
 
