@@ -50,8 +50,8 @@ Two suites are used: a control (au-aa427) and a trial run without IASI observati
 * Levels: 1000, 950, 900, 850, 800, 700, 600, 500, 400, 300, 250, 200, 150, 100, 70, 50, 30, 20, 10, 7, 5, 3, 2, 1 hPa
 
 * Aditional statistics:
-  1. ???? need to turn on SatRad NetCDF writefiles for o-b statistics
-  2. ???? need to turn on o-a statistics from VAR
+  1. Turn on SatRad NetCDF writefiles for o-b statistics
+  2. **NOT** turned on o-a statistics from VAR
 
 **Note 1.** ReconSST task fails because (I guess) somehow Cylc does not receive the completion of UM job. So I decided to use older Cylc and Rose versions under which this task worked. Following line was used to allow the use of old Cylc and Rose versions,
 
