@@ -44,15 +44,15 @@ Two suites are used: a control (au-aa427) and a trial run without IASI observati
 
 * Analysis frequency: 00Z and 12Z
 
-* Fields to output: T, q, u, v, Z, MSLP
+* Fields to output: Vincent suggested T, q, u, v, Z, MSLP but from our runs instead of q relative humidity is written out
 
-* Levels: 1000, 950, 900, 850, 800, 700, 600, 500, 400, 300, 250, 200, 150, 100, 70, 50, 30, 20, 10, 7, 5, 3, 2, 1 hPa
+* Levels: Vincent suggested 1000, 950, 900, 850, 800, 700, 600, 500, 400, 300, 250, 200, 150, 100, 70, 50, 30, 20, 10, 7, 5, 3, 2, 1 hPa but from our run 7, 5, 3, 2, 1 hPa are not available
 
 * Output in the Grib format on 0.5 deg x 0.5 deg grid
 
 * Aditional statistics:
-  1. Turn on SatRad NetCDF writefiles for o-b statistics
-  2. **NOT** turned on o-a statistics from VAR
+  1. SatRad NetCDF writefiles for o-b statistics turned on
+  2. o-a statistics from VAR **not** turned on
 
 **Note 1.** ReconSST task fails because (I guess) somehow Cylc does not receive the completion of UM job. So I decided to use older Cylc and Rose versions under which this task worked. Following line was used to allow the use of old Cylc and Rose versions,
 
