@@ -40,7 +40,7 @@ Two suites are used: a control (au-aa427) and a trial run without IASI observati
 
 * Spin-up period: 00Z 18 July 2015 until 18Z 31 July 2015
 
-* Forecast lengths: 12-hour steps up to 5 days
+* Forecast lengths: 12-hour steps up to 5 days (only 00Z-based forecasts are verified)
 
 * Analysis frequency: 00Z and 12Z
 
