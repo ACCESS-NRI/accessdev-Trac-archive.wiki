@@ -41,7 +41,7 @@ module load fcm
 
 Note that no version specific cylc module is required.
 
-See https://accessdev.nci.org.au/trac/ticket/199#comment:7 for some other minor changes required with cylc 6.7.0 and 6.7.1.
+See https://accessdev.nci.org.au/trac/ticket/199#comment:7 for some other minor changes required with cylc versions 6.7.0 and later.
 
 ### rose
 
