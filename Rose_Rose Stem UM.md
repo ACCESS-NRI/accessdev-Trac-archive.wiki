@@ -9,8 +9,6 @@ At 10.5 the tests include (see `rose-stem/site/nci/graph-standard.rc`)
  * nci_n96_amip_eg
  * nci_n96_amip_eg_drhook
  * nci_ukca_eg_strattrop
- * nci_n48_nd_noomp
- * nci_n48_nd_omp_ios_comp_check (compiler bounds checking)
  * nci_n48_eg_omp_noios
  * nci_n48_eg_omp_ios
  * nci_n48_eg_noomp
@@ -29,7 +27,7 @@ There is also an optional runtime variable NCI_EXPRESS_LIMIT (default 16). Jobs 
 ```
 rose stem --group=nightly -S NCI_EXPRESS_LIMIT=32
 ```
-if you want this group including the 32 core ga7_amip jobs to all run in the express queue. The available groups are defined in `rose-stem/site/nci/graph-group.rc`. We're in hte process of setting up a more appropriate [{nci_developer] group of tests https://code.metoffice.gov.uk/trac/um/ticket/1889.
+if you want this group including the 32 core ga7_amip jobs to all run in the express queue. The available groups are defined in `rose-stem/site/nci/graph-group.rc`. We're in the process of setting up a more appropriate `nci_developer` group of tests https://code.metoffice.gov.uk/trac/um/ticket/1889.
 
 ## Compiler and MPI versions
 
