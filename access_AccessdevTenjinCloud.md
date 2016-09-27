@@ -1,12 +1,13 @@
 # User information regarding the migration of accessdev to the NCI Tenjin cloud infrastructure
 
-Accessdev is currently running in an out of date cloud environment and needs to move to the better supported NCI Tenjin cloud infrastructure. We hope to do this migration in October 2016.
+Accessdev is currently running in an out of date cloud environment and needs to move to the better supported NCI Tenjin cloud infrastructure (http://nci.org.au/systems-services/national-facility/cloud-computing/tenjin/). We hope to do this migration in October 2016.
 
 Our intention is that the core functionality provided by accessdev: 
  * rose (and rosie, rose bush etc)
  * cylc
  * fcm
  * UMUI
+ * /g/data file system mounts
 will work identically on the new system.
 
 In addition all home directories will be copied to the new environment.
