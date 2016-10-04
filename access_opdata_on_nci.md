@@ -189,3 +189,12 @@ are running roughly an hour after the model finished,
 
 
 where nci_data.sh is the driving script to loop over the model output pX (X=a..g) files in parallel, it calls the main script nci_send_data.sh to convert/send ACCESS-G/R data to raijin
+
+-----
+
+## Bureau archives of ACCESS-G2 start files
+
+More information regarding the location of ACCESS-G2 start-files archived on 
+**Bureau of Meteorology** filesystems is available here:
+[G2_data_at_BoM](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/G2_data_at_BoM#).
+
