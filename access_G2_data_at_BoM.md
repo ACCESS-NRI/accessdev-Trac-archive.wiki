@@ -1,8 +1,8 @@
-# ACCESS-G2 input files located on Bureau of Meteorology filesystems
+# ACCESS-G2 input (start) files located on Bureau of Meteorology filesystems
 
-All pre-operational and operational ACCESS-G2 start files are archived in bureau databases and, if you want to run for any date, the best option might be to push the files from within the bureau to Raijin. (It's not possible to pull the files from NCI.)
+All pre-operational and operational ACCESS-G2 start files are archived in bureau databases and, if you want to run for any date, the best option might be to push the required start files from within the bureau to Raijin. (It's not possible to pull the files from NCI.)
 
-Dates: prior to June 2015, R&D ran an extended trial of the ACCESS-G2 system (it began early in 2014). Start files are available from that via sam. BNOC began their pre-operational trial of ACCESS-G2 in June 2015 and so their ACCESS-G2 start files are available from June 2015 onwards, various locations as below.
+Dates: prior to June 2015, R&D ran an extended trial of the ACCESS-G2 system (it began early in 2014). Start files are available from that via **sam**. BNOC began their pre-operational trial of ACCESS-G2 in June 2015 and so their ACCESS-G2 start files are available from June 2015 onwards, various locations as below.
 
 Locations: 
 
