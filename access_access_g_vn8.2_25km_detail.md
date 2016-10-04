@@ -131,6 +131,10 @@ Ancillary data is found in the directory defined by ANCILDIR variable in bin/env
 
 export ANCILDIR=~access/AccessModelExperimentLibrary/access_g_vn8.2_25km/data/um/ancil
 
+\\
+
+Information regarding the location of ACCESS-G2 start-files archived on **Bureau of Meteorology** filesystems is available here: [G2_data_at_BoM](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/G2_data_at_BoM#).
+
 
 
 
