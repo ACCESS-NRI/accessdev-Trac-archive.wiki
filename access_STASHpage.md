@@ -2,16 +2,30 @@
 
 == Philosophy
  * STASH needs to be modular to allow sets of requests (packages) to be inserted and removed.
-   - This means that the package label becomes paramount; if a request belongs to an important suite function (e.g. etkf, background errors etc) it MUST BE LABELLED as such.
+   - **This means that the package label becomes paramount**; if a request belongs to an important suite function (e.g. etkf, background errors etc) it MUST BE LABELLED as such. I don't really care much whether different functional aspects of user STASH are labelled as different packages (although it would aid extraction/manipulation of user stash if they had 'user' in the package name. 
    - The hash ID needs to be de-emphasised; the user should not need to know them or have to deliberately change them (it should be a background task done by the modifying script when saving changes).
    - When saving packages the profiles need to be saved as well - preferably with modified names so that conflicts don't arise when reading them back in.
 
  * Although it is possible to turn off stash requests individually it is probably better to remove unused stash requests and profiles to avoid extra clutter in the rose files.
+
  * STASH should be as similar as possible across the model suites to streamline downstream processing, facilitate modification, insertion and deletion of fields across models and make it easier to keep users informed. 
+
  * Where possible it is better to leverage existing stash/rose macros to process stash. (This is complicated by the fact that I didn't find the relevant macros until I was well into the process and by the fact that they seem to be based on a different philosophy to mine.)
+
  * We need a STASH editor which allows group edits where collections of requests can be moved from package to package, have common properties edited etc.
 
+ * It would also be useful if essential non-user STASH used a Model Output Stream file name which did not use any of the conventional streams pp0-pp9. Different centres could have specific streams that they use for user STASH and it would be easier if they didn't have to adjust the stream names between suites (e.g. some essential reanalysis fields are written to pp0 and pp4 which overlap with some of my user STASH streams - they could be written to base names using 'errmod' or 'snowsfc' instead).
 
+== My Current Strategy for Moving Forward
+
+Some of this will need some modification when I move to UM 10.4 but the gist of it and the implications for suite design should still be valid.
+
+
+ A. All non-user STASH essential to the full functioning of the suite has to be in a labelled package. Currently I follow a trial and error process to identify the essential STASH groups which are not labelled and relabel them before I extract the proper user STASH.
+ A. Real user STASH is extracted to a separate file (opt/rose-app-[STASH_ID].conf where STASH_ID is a suite variable set for the site (e.g. UKMO, BOM etc).
+ A. The option for STASH_ID has to be added to the options for the sub-suites which use the um_fcst STASH.
+ A. STASH settings for other options in opt need to be labelled in a similar fashion if they contain interactions with the site specific user STASH (e.g. opt/rose-app-[key_name][STASH_ID].conf) with appropriate modifications to the options statements in the suite task configuration files.
+ A. An effort is required to keep STASH hash based names in sync across the opt files and the basic rose-app.conf file and with the site specific split suggested above that might be easier deal with.
 
 == The original plan to move from the UMUI style files to the rose/cylc era.
 
