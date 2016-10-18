@@ -56,10 +56,10 @@ I checked err.* and out.* that there weren't any problems. I then double-checked
 Before running "make" the same compile-time environment as that used in the CMake config was set up. I then ran "make" ('-j' for a parallel build):
 
 ```
-make -j > out.make.txt 2>err.make.txt
+make -j > out.make.txt 2>err.make.txt  # compile and link using Makefile produced by CMake
 ```
 
-Finally I ran "make install" from the subdirectory, "../build/production".
+Finally I ran "make install" from the subdirectory, "../build/production" to install the software to "/home/548/jtl548/apps/odb_api/0.10.3"
 
 #### 2. To build shared library and ODB migrator
 
