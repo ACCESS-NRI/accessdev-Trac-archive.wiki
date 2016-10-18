@@ -12,15 +12,7 @@ https://access-svn.nci.org.au/svn/odb/branches/dev/jtl548/odb_api/r69_OdbAPI-0.1
 
 ### Compile-time environment
 
-Following module load's are used to set up compile-time environment for building OdbAPI-0.10.3
-
-```
-module load intel-cc/14.2.144
-module load intel-fc/14.2.144
-module load python/2.7.6
-module load cmake/3.0.0
-. /projects/access/da/utilities/odb/scripts/odb.ksh default  # to use UKMO-modified ODB 1.0.0 - temporary
-```
+Compile-time environment for building OdbAPI-0.10.3 is in `configure_nci_static.sh` and `configure_nci_shared.sh`.
 
 Note that the ODB API build does not require MPI compiler wrappers such as "mpicc" and "mpif90" (or "mpifort") since none of the C, C++ or Fortran routines makes MPI calls. However if the Fortran90 application which interfaces to the ODB API library makes use of MPI then you will need to compile/link the Fortran90 application using the MPI compiler wrappers (???? check ????).
 
@@ -53,7 +45,7 @@ out.configure_nci_static.sh.txt 2>err.configure_nci_static.sh.txt
 
 I checked err.* and out.* that there weren't any problems. I then double-checked using ccmake (see #215 for ccmake usage) to check that all the required libraries were found.
 
-Before running "make" the same compile-time environment as that used in the CMake config was set up. I then ran "make" ('-j' for a parallel build):
+Before running "make" the same compile-time environment as that used in the CMake config was set up (see `configure_nci_static.sh` and `configure_nci_shared.sh`). I then ran "make" ('-j' for a parallel build):
 
 ```
 make -j > out.make.txt 2>err.make.txt  # compile and link using Makefile produced by CMake
