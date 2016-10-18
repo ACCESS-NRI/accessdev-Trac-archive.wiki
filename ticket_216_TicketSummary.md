@@ -75,6 +75,12 @@ Mark Curtis offered a solution. Create a CMake file "cmake/FindIntelFortran.cmak
 
 **Note 1.** Intel Fortran compiler should be called CMAKE_Fortran_COMPILER=intel
 
+
+### CMake
+
+For a brief introduction to how CMake works and its use in building ODB see [ticket/215/TicketSummary](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket/215/TicketSummary#)
+
+ 
 ### ToDo
 
 * After a successful 'make' and 'make install' the 2 files, '_pyodbapi.so' and 'pyodbapi.py' end up under,
