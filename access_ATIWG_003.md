@@ -19,7 +19,7 @@
  * Ian/Wenming: Rosebush using webnm as a webserver.  Action: Needs rose-bush installed on webnm (Ian).  Robin to grant access to Ian/Wenming to webnm.  https://accessdev.nci.org.au/trac/ticket/108
  * Ian: Wrong log file path when viewing other users' suites.  Action: Follow up with Cylc development group.  https://accessdev.nci.org.au/trac/ticket/109
  * Ian/Wenming: Rose/Cylc FAQ wiki page; report Rose/Cylc problems https://trac.nci.org.au/trac/access/wiki/RoseCylcFAQ
- * Documention: 
+ * Documentation: 
      * rose monitor for viewing other users running suites
      * rosie expt DB
 
