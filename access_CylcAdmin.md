@@ -1,3 +1,5 @@
+# This page superseded by [[Admin Guides/UpdatingRoseCylc]]
+
 # Cylc Administration
 
 ## New Versions
