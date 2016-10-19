@@ -12,7 +12,7 @@
 
 ### 1. Rose-Cylc installation
  
- * **Ongoing[Rose/Cylc update]**: To install Cylc6 before Hilary's vist-> NCI: Peter/Martin, BOM: Xiao          
+ * **Ongoing[!Rose/Cylc update]**: To install Cylc6 before Hilary's vist-> NCI: Peter/Martin, BOM: Xiao          
  * **Working[Tools on accessdev]**: Robin/Ben to discuss further about module on accessdev->**no updates**
    * Ben: tools on raijin can be made available on accessdev upon request
  * **Working[accesscollab]**: Scott/Ben to discuss accesscollab decommissioning 
