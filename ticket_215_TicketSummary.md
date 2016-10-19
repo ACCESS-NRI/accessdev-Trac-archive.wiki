@@ -67,7 +67,7 @@ CMake is used to do the build so a new script, "config.nci-intel.sh" was created
 The config script was executed from build/ directory (N.B. '..' as a commandline argument to config.nci-intel.sh):
 
 ```
-raijin5:/home/548/jtl548/source/odb/r64_Odb-1.0.0-Source-meto_tools_on/build> ../config.nci-intel.sh .. \
+raijin5:/home/548/jtl548/source/odb/r64_Odb-1.0.0-Source-meto_nci/build> ../config.nci-intel.sh .. \
 > out.config.nci-intel.sh.txt 2>err.config.nci-intel.sh.txt &
 ```
 
