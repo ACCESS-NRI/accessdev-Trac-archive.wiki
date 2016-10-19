@@ -117,7 +117,8 @@
 | --- | --- | --- | --- |
 
 | **19** | Porting/Migration website | * Use NCI access trac.
- * Need NCI userid for everyone.[[BR] * Need more disk space & proper backup regime for nci.trac server.
+ * Need NCI userid for everyone.
+ * Need more disk space & proper backup regime for nci.trac server.
  **ACTION:** Monitor status. | azs,rab,mjn |
 | --- | --- | --- | --- |
 
@@ -135,7 +136,7 @@
 
 | **26** | APS1 suites | * **Xiao has working ngamai AG1 NWP suite based on NMOC SCS components; using v12 UM/VAR/OPS executables from **17'''.  Has successfully run 2 cycles from 21 July.  Results are different from solar, based on residuals in first VAR step; don't have convenient diagnostic for OPS step.  Concerned that VAR residual differences are bit larger than expected.
  * Planning to start one-month test .'''
- **ACTION:** **Chris/Xiao/Zhihong to look at OPS/VAR component assessments.** | xiao,joan |
+ **ACTION:** **!Chris/Xiao/Zhihong to look at OPS/VAR component assessments.** | xiao,joan |
 | --- | --- | --- | --- |
 
 | **27** | APS2 suite | APS2 porting is of secondary importance since it is not operational yet.
