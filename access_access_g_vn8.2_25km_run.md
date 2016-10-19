@@ -17,7 +17,7 @@
 
 
 ## Rose/Cylc environment
-The global model run described here runs under the **Rose/Cylc** framework on NCI machines **accessdev** and **Raijin**. 
+The global model run described here runs under the **!Rose/Cylc** framework on NCI machines **accessdev** and **Raijin**. 
 
 
 
