@@ -110,7 +110,7 @@ http://ngamai.bom.gov.au/~rto/scs/out/APS1/samvg.2014111618/tagIndex.html
    * Programming environment (Compiler and openMPI version etc) is defined by PRG_ENV environment variable set within the job.
    * GCOM library used is defined by GCOM_PATH environment variable also set within the job
    * Both environment GCOM_PATH and PRG_ENV are set in UMUI Panel:
-     *  ** *"Input/Output Control and Resources" -- "Time Convention and SCRIPT Environment Variables".* **
+     *  ** *"!Input/Output Control and Resources" -- "Time Convention and SCRIPT Environment Variables".* **
 
        * the GCOM_PATH must be updated - a different GCOM library was used than indicated in the umui job
          * /g/sc/fs1/home/iliab/GCOM/GCOM3.5_12.1.8.273_1.6.5/linux_ifort9.0_mpich2
@@ -125,7 +125,7 @@ http://ngamai.bom.gov.au/~rto/scs/out/APS1/samvg.2014111618/tagIndex.html
    * Prior to opening the umui ensure that you have set DATADIR: ensure DATADIR set the same within the umui.
      * export DATADIR=/g/sc/ophome/ashare/APS1/um/build/gl
    * Open the UMUI panel 
-     *  ** *"Input/Output Control and Resources" -- "Time Convention and SCRIPT Environment Variables".* **
+     *  ** *"!Input/Output Control and Resources" -- "Time Convention and SCRIPT Environment Variables".* **
 
        * Update DATADIR        
       * rto does not have a login on nci machines hence must use replicated svn repository on ngamai  
