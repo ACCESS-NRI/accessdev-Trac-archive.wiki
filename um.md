@@ -19,7 +19,7 @@ Before UM10 the model was configured through UMUI
 ### Post-UM10
 
 After UM10 the model is configured through Rose
- * [Running Rose on Acessdev](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/RunningRoseAcessdev#)
+ * [Rose on Accessdev" Running Rose on Accessdev](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/"Rose/Running#)
  * [Rose/UM Tutorial](https://code.metoffice.gov.uk/doc/um/vn10.2/um-training/index.html)
 
 ## Local Development
