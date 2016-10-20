@@ -14,7 +14,7 @@
    
 better administration, maintenance and management
  * **Done**: Rose upgraded to 2014-04 and Cylc updated to 5.4.13 on BoM and NCI machines
- * **Done**: Ian has completed "rose task-hook2" to retrieve log file; https://accessdev.nci.org.au/trac/ticket/19; documentation added to [RoseCylcFAQ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/RoseCylcFAQ#); needs to also be added to RunningRoseAcessdev 
+ * **Done**: Ian has completed "rose task-hook2" to retrieve log file; https://accessdev.nci.org.au/trac/ticket/19; documentation added to [RoseCylcFAQ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/RoseCylcFAQ#); needs to also be added to [Rose on Accessdev"](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/"Rose/Running#) 
  * **Done**: Ian has increased the default number of jobs per page for Rosebush from 15 to 80 by request from Jin Lee
  * **Done**: Rose/Cylc FAQ (Q&A) wiki available; https://trac.nci.org.au/trac/access/wiki/RoseCylcFAQ
  * **Done**: Scott has tidied up the accessdev trac; https://trac.nci.org/trac/access/wiki/accessdev
