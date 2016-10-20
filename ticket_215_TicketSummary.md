@@ -79,7 +79,7 @@ raijin5:/home/548/jtl548/source/odb/r64_Odb-1.0.0-Source-meto_nci/build> ../conf
 > out.config.nci-intel.sh.txt 2>err.config.nci-intel.sh.txt &
 ```
 
-After a successful completion of the config script I ran 'make'. Note that before running 'make' you will need to provide the paths for the C, C++ and Fortran compilers by loading modulefiles of appropriate compiler versions.
+After a successful completion of the config script I ran 'make' (**N.B. use of the switch, `'j'` causes make to fail**). Note that before running 'make' you will need to provide the paths for the C, C++ and Fortran compilers by loading modulefiles of appropriate compiler versions.
 
 'make' was completed successfully so the last step I ran was 'make install'.
 
