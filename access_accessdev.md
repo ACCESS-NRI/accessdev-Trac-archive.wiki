@@ -27,7 +27,7 @@ You may also want to look at setting up [VNC access](https://github.com/ACCESS-N
 The following links go into more detail about the various components of *accessdev*:
 
  - Rose & Cylc
-  - [Getting Started with Rose](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/RunningRoseAcessdev#)
+  - [Rose on Accessdev" Getting Started with Rose](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/"Rose/Running#)
   - [Cylc](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/cylcUserGuide#)
   - [Rose/Cylc FAQ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/RoseCylcFAQ#)
   - [roses svn repository trac browser (au)](https://accessdev.nci.org.au/trac/browser/roses)
