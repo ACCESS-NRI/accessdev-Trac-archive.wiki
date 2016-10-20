@@ -159,3 +159,5 @@ The commandline argument to cmake is '..' which is the source code directory. No
 * rearrange installation directory so that the directory tree looks like `/home/548/jtl548/apps/odb/linux/1.0.0`
 
 * Modify `~jtl548/odb/scripts/odb.ksh` to enable setting of ODB environment for my ODB build
+
+* change installation directory so that it conforms with the standard installation of ODB
