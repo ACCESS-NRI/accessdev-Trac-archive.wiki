@@ -30,7 +30,7 @@ If you are a new user of Rose and Cylc the following wiki pages have information
 
 [ssh Guide for accessdev](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/sshUserGuide#)
 
-[Guide to Rose on accessdev](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/RunningRoseAcessdev#)
+[Rose on Accessdev" Guide to Rose on accessdev](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/"Rose/Running#)
 
 
 
