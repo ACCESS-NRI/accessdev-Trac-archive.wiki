@@ -101,3 +101,5 @@ For some additional CMake configuration files see [here](https://github.com/ACCE
 * In configure_nci_shared.sh is the CMake option, CMAKE_PREFIX_PATH used?
 
 * Once Tan has installed the new ODB 1.0.0 package in raijin:/projects/access/apps/odb/linux/1.0.0 and a modulefile is written modify config script so that the script does proper 'module load odb/1.0.0'
+
+* put compile-time environment in a separate file which gets sourced by CMake config file and which can be sourced prior to `make`
