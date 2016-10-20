@@ -12,6 +12,13 @@ https://access-svn.nci.org.au/svn/odb/branches/dev/jtl548/odb_api/r69_OdbAPI-0.1
 
 ### Compile-time environment
 
+Before doing the build it's important to start in a clean module environment. So following minimalist module environment was used,
+
+```
+module purge
+module load subversion
+```
+
 Compile-time environment for building OdbAPI-0.10.3 is in `configure_nci_static.sh` and `configure_nci_shared.sh`.
 
 Note that the ODB API build does not require MPI compiler wrappers such as "mpicc" and "mpif90" (or "mpifort") since none of the C, C++ or Fortran routines makes MPI calls. However if the Fortran90 application which interfaces to the ODB API library makes use of MPI then you will need to compile/link the Fortran90 application using the MPI compiler wrappers (???? check ????).
@@ -35,6 +42,7 @@ Starting from a sample script provided by ECMWF ("configure_example.sh") I creat
 | CMAKE_CXX_COMPILER | our Intel C++ compiler is icpc | |
 | CMAKE_Fortran_COMPILER | our Intel Fortran compiler is ifort | |
 | CMAKE_INSTALL_PREFIX | our installation directory is different | |
+| CMAKE_VERBOSE_MAKEFILE:BOOL=YES | this creates verbose Makefile which in turn will give verbose output during make |
 
 The config script was executed from build/production directory (N.B. '../..' as a commandline argument to config.nci_static.sh): 
 
