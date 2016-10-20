@@ -22,6 +22,13 @@ In this ODB 1.0.0 build the ODB source from UKMO (Odb-1.0.0-Source-meto) was use
 
 ### Compile-time environment
 
+Before doing the build it's important to start in a clean module environment. So following minimalist module environment was used,
+
+```
+module purge
+module load subversion
+```
+
 Following module load's are used to set up compile-time environment for building Odb-1.0.0-Source-meto
 
 ```
@@ -30,8 +37,8 @@ module load intel-cc/14.2.144
 module load intel-fc/14.2.144
 module load python/2.7.6
 module load cmake/3.0.0
-module load odb/30.0
-module load odbapi/30.0
+module load odb/30.0 ????
+module load odbapi/30.0 ???
 module load netcdf/4.3.0
 ```
 
@@ -63,6 +70,7 @@ CMake is used to do the build so a new script, "config.nci-intel.sh" was created
 | CMAKE_Fortran_FLAGS | '-dynamic' and '-fpp' are removed as these are not valid Intel Fortran compiler options; added '-fpic'; the others are retained following the recommendation in README file | |
 | NETCDF_PATH | the path to our NetCDF library is different | |
 | ODB_API_PATH | the path to our ODB API library is different | |
+| CMAKE_VERBOSE_MAKEFILE:BOOL=YES | this creates verbose Makefile which in turn will give verbose output during make |  |
 
 The config script was executed from build/ directory (N.B. '..' as a commandline argument to config.nci-intel.sh):
 
