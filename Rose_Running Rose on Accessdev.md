@@ -91,13 +91,7 @@ Log files should be !http://accessdev.nci.org.au/~<USERID>/cylc-run/<SUITENAME>/
 
 Alternatively, log files can be viewed on the web through Rose Bush by entering your user id. See https://accessdev.nci.org.au/rose-bush/
 
-
-**NOTE**: Currently there is an issue with pulling log files from raijin back to accessdev.  The commands for a manual update are
-``` 
-rose suite-log --update --name SUITE '*'
-chmod a+r ~/cylc-run/SUITE/log/job/*
-```
-where SUITE is the name of the suite. Alternative you can replace the event handlers `rose suite-hook` or `rose task-hook` with `rose task-hook2` in your suite.rc file. `rose task-hook2` is a wrapper script that will pull log files back to accessdev correctly.
+With rose 2016.03.0 and cylc 6.9.1 log files are automatically returned to accessdev and permissions are set so that they are viewable with rose-bush. It's no longer necessary to use the special local event handler `rose task-hook2`. Currently there's a size limit so log files (`job.err` and `job.out`) are only automatically returned if they are less than 2 MB but this can be overridden in your suite if necessary.
 
 ## Viewing Log files in Rose Bush
 
