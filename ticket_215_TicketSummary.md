@@ -155,3 +155,5 @@ The commandline argument to cmake is '..' which is the source code directory. No
   . ask ECMWF what part of config script needs changing
 
 * config script for producing extra tools doesn't seem quite right. During a linking step linker doesn't seem to find libOdb.a which is under ODB API library (linker option of '-lOdb'). I had to do manually 'module load odbapi/3.0' to make LD_RUN_PATH variable available to the linker. Change config script so that it produces correct Makefiles.
+
+* rearrange installation directory so that the directory tree looks like `/home/548/jtl548/apps/odb/linux/1.0.0`
