@@ -163,3 +163,5 @@ The commandline argument to cmake is '..' which is the source code directory. No
 * change installation directory so that it conforms with the standard installation of ODB
 
 * put compile-time environment in a separate file which gets sourced by CMake config file and which can be sourced prior to `make`
+
+* `config.nci-intel-tools.sh` wasn't updated as ODB API library is not quite stable yet: whether to use the build that uses 64-bit integer or 32-bit integer. Once this is decided `config.nci-intel-tools.sh` should be modified a la `config.nci-intel.sh`.
