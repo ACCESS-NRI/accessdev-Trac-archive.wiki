@@ -75,6 +75,9 @@ Mark Curtis offered a solution. Create a CMake file "cmake/FindIntelFortran.cmak
 
 **Note 1.** Intel Fortran compiler should be called CMAKE_Fortran_COMPILER=intel
 
+### Dependence of ODB API on ODB build
+
+ODB API needs to be built afresh if a new build of ODB is done. See #215.
 
 ### Useful information
 
