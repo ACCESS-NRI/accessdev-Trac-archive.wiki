@@ -21,6 +21,7 @@ Links to Bureau internal wiki page, i.e. Bureau-only access.
  * [BOM APS2 NWP Charts](https://accessdev.nci.org.au/~wml548/charts/aps2/nwp/) (Wenming Lu)
 
  * [General BoM NCI info and List of Bureau projects at NCI](https://trac.nci.org.au/trac/bom) (ACCESS and non-ACCESS; Robin Bowen et al.)
+ * [Utilities Working Group](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UtilsWG#)
 
 
 
