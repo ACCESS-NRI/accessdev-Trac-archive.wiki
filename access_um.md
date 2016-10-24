@@ -1,12 +1,12 @@
 ----
 ```
 #!html
-<h1 style="text-align: center; color: blue"> um Documentation Wiki Page </h1>
+<h1 style="text-align: center; color: blue"> UM Documentation Wiki Page </h1>
 <h4 style="text-align: right; color: blue"> 
 ```
 
 
-[UM Repository Browser ](https://access-svn.nci.org.au/trac/um/browser)
+[Local UM Code Repository Browser (versions < UM vn10.0)](https://access-svn.nci.org.au/trac/um/browser)
 
 
 ```
