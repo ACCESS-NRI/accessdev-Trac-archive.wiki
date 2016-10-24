@@ -103,7 +103,11 @@ This builds additional tools such as odbsql, odbless, etc. Similar changes as "1
 
 **Note 2.** There is a bug in this version of the script "odbsql":
    * if the path name of ODB is too long then odbsql query fails. This was fixed by manually applying the change suggested by ECMWF.
-  
+
+### Building ODB API libraries
+
+Once ODB is built you need to rebuild ODB API so that the ODB API libraries can properly link to the new ODB. E.g. one of the ODB API dynamic libraries, `libOdbmigrator.so` contains .o files of ODB. 
+
 ### CMake and its use during ODB build
 
 #### CMake
