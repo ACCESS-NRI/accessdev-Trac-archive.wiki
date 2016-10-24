@@ -15,6 +15,9 @@ This is the main landing page for all general users and developers of the Austra
  * [Reporting problems and asking for help](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/ReportingProblems#)
  * [GettingConnected](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/GettingConnected#) covers the principal connection aspects required for ACCESS modelling
 
+# User Guides
+ * [User Guides index](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UserGuides#)
+
 = Events
 
 = Training
