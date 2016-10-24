@@ -18,7 +18,7 @@
 
 
 ----
- * [mrd 3013-11-20] Generating ancillaries on raijin [CAP_raijin](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/CAP_raijin#)
+ * [mrd 2013-11-20] Generating ancillaries on raijin [CAP_raijin](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/CAP_raijin#)
  * [mrd 2013-05-08] Climate model automatic resubmission and restarting after errors [UMResubmission](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMResubmission#)
  * [mjn 18/07/2012] UM8.2 PS30 global jobs [PS30GlobalPrelim](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/PS30GlobalPrelim#)
  * [saw 22/02/2012] Layout of standard AMIP runs [StandardAMIP](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/StandardAMIP#)
