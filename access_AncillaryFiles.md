@@ -31,11 +31,9 @@ Ticket for adding ACCESS ancillary namelists to repository https://code.metoffic
 Local repository
 https://access-svn.nci.org.au/trac/cap/browser
 
-Running CAP 8.3
-https://accessdev.nci.org.au/trac/wiki/access/CAP_raijin
+Running CAP 8.3 [CAP_raijin](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/CAP_raijin#)
 
-Building older CAP versions on raijin
-https://accessdev.nci.org.au/trac/wiki/access/CentralAncillaryProgram
+Building older CAP versions on raijin CentralAncillaryProgram
 
 ## Various issues
 
