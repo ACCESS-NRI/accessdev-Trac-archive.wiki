@@ -179,3 +179,7 @@ This creates `build/bin/central_ancillary.exe`.
 ### Running
 
 The options for creating ancillary files are now in XML files. This is read by a wrapper script and used to set up the job that creates the file. See [CAP_raijin](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/CAP_raijin#)
+
+## CAP 9.1
+
+CAP is now built as part of a rose stem test.
