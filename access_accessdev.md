@@ -29,7 +29,7 @@ The following links go into more detail about the various components of *accessd
  - Rose & Cylc
   - [Rose on Accessdev" Getting Started with Rose](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/"Rose/Running#)
   - [Cylc](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/cylcUserGuide#)
-  - [Rose/Cylc FAQ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/RoseCylcFAQ#)
+  - [and Cylc FAQ" Rose/Cylc FAQ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/"Rose/Rose#)
   - [roses svn repository trac browser (au)](https://accessdev.nci.org.au/trac/browser/roses)
   - [Additional Rose and Cylc documentation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/rose#)
  - UMUI
