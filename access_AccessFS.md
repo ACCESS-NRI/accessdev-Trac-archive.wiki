@@ -14,13 +14,18 @@ The shared file system is administered by members of BoM, CSIRO & the CoE. To re
 
 ### /projects/access (~access)
 
-The access administration home directory, used to hold scripts for running the UM & other models. It is backed up.
+The access administration home directory, used to hold scripts and data for running the UM & other models. It is backed up.
 
-### /data/projects/access
-
-Used to store larger files, e.g. ancillary data sets. It is backed up.
+### /g/data/access
+This is also mounted on accessdev so is used for files that are useful on both systems like model prebuilds.
+Not backed up so only files that can be regenerated or re-downloaded should be stored here.
 
 ## Useful paths
+
+### ~access/modules
+### ~access/data
+
+Used to store larger files, e.g. ancillary data sets. Historically this was on a different filesystem but there's no no real distinction between it and the main ~access directory.
 
 ### ~access/bin
 
@@ -30,9 +35,15 @@ Helpful scripts for working with the UM
 
 Holds settings files and small executables for different UM versions.
 
-### /data/projects/access/ancil
+### ~access/data/ancil
 
-Ancillary data for different UM configurations
+Ancillary data for different UM configurations (mainly older versions)
+
+### ~access/umdir/ancil/atmos
+
+New location for ancillary files. Many Met Office suites expect these to be in `$UMDIR/ancil/atmos`.
+
+# File access control lists
 
 # User file system 
 
