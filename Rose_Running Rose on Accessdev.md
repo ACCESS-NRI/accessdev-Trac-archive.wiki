@@ -87,11 +87,38 @@ mkdir ~/public_html
 ln -s  ~/cylc-run ~/public_html/cylc-run
 ```
 
-Log files should be !http://accessdev.nci.org.au/~<USERID>/cylc-run/<SUITENAME>/log/" where USERID is your NCI login id and SUITENAME is the name of the suite.
+Log files should be `http://accessdev.nci.org.au/~<USERID>/cylc-run/<SUITENAME>/log/` where `USERID` is your NCI login id and `SUITENAME` is the name of the suite.
 
 Alternatively, log files can be viewed on the web through Rose Bush by entering your user id. See https://accessdev.nci.org.au/rose-bush/
 
-With rose 2016.03.0 and cylc 6.9.1 log files are automatically returned to accessdev and permissions are set so that they are viewable with rose-bush. It's no longer necessary to use the special local event handler `rose task-hook2`. Currently there's a size limit so log files (`job.err` and `job.out`) are only automatically returned if they are less than 2 MB but this can be overridden in your suite if necessary.
+With rose 2016.03.0 and cylc 6.9.1 log files are automatically returned to accessdev and permissions are set so that they are viewable with rose-bush. It's no longer necessary to use the special local event handler `rose task-hook2`. Currently there's a size limit so log files (`job.err` and `job.out`) are only automatically returned if they are less than 2 MB but this can be overridden if necessary.
+
+You can reset this limit for all your suites in `$HOME/.cylc/global.rc` with for example
+
+```
+[hosts]
+     [[localhost]]
+         retrieve job logs size limit = 5M
+```
+
+You can also turn off the retrieval completely with
+
+```
+[hosts]
+     [[localhost]]
+         retrieve job logs = False
+```
+
+This can also be set in the suite.rc file for individual suites, e.g.
+
+```
+[runtime]
+   [[root]]
+     [[[remote]]]
+     host=raijin
+     # retrieve job logs  = False
+     retrieve job logs max size = 5M
+```
 
 ## Viewing Log files in Rose Bush
 
