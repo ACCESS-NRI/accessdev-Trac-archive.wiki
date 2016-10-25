@@ -45,6 +45,35 @@ New location for ancillary files. Many Met Office suites expect these to be in `
 
 # File access control lists
 
+File access control lists allow finer grained control than the normal unix user, group and other permissions. They're used here to ensure that all access users (members of the access group at NCI) can use files in ~access and that the several members of the access.admin group can maintain the directories.
+
+As an example for a particular file
+```
+% ls -l ~access/data/ancil/access_v2/qrparm.mask 
+-rw-rw-r--+ 1 saw562 access.admin 245760 Apr 20  2011 /projects/access/data/ancil/access_v2/qrparm.mask
+
+% getfacl ~access/data/ancil/access_v2/qrparm.mask getfacl: Removing leading '/' from absolute path names
+# file: projects/access/data/ancil/access_v2/qrparm.mask
+# owner: saw562
+# group: access.admin
+user::rw-
+group::rwx			#effective:rw-
+group:access:r-x		#effective:r--
+group:access.admin:rwx		#effective:rw-
+mask::rw-
+other::r--
+```
+
+Default FACL settings for directories should mean that all files created in ~access have read/write permission for the access.admin group and read permission for the access group.
+
+If you have problems with file permissions send a message to access_help.
+
+## FACLs and /short/PROJECT and /home
+
+The /short/$PROJECT directories normally have read permission only for project members which can make wider collaboration difficult. The CSIRO p66 and BOM dp9 projects have used FACLs so that all access members can see the top level directories. Individual users then have the option of making their /short/PROJECT/USER directories more open.
+
+Note that this doesn't affect permissions of directories that have more restrictive file permissions like `$HOME/.ssh`. **CHECK HOW THIS WORKS.**
+
 # User file system 
 
 To ensure that simulations can be easily run by different users we encourage the use of a few standard directories for model runs and outputs. Users have access to two main file systems, /home & /short.
