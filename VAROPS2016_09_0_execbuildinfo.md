@@ -1,0 +1,9 @@
+The following table has the build info for the four executables, including the build configurations and local directory paths of the builds. Please copy all four exectuables to `~access/nwpdir/share/APS3/`. 
+
+## Executable build info table
+| **Build config** | **Local executable path** | **Repository source** | **build command** | *'branch changes* |   |
+| --- | --- | --- | --- | --- | --- |
+| OPS opt | `/short/dp9/nwe548/cylc-run/ops-2016.09.0_ops-2016.09.0_nci_bld/share/fcm_make_ops_x86_64_ifort_opt_mirror` | [https://code.metoffice.gov.uk/trac/ops/browser/main/trunk?rev=3338](https://code.metoffice.gov.uk/trac/ops/browser/main/trunk?rev=3338) | `rose stem -vv --task=fcm_make:ops_x86_64_ifort_opt_mirror` | None |  |
+| OPS debug | `/short/dp9/nwe548/cylc-run/ops-2016.09.0_ops-2016.09.0_nci_bld/share/fcm_make_ops_x86_64_ifort_debug_mirror`| [https://code.metoffice.gov.uk/trac/ops/browser/main/trunk?rev=3338](https://code.metoffice.gov.uk/trac/ops/browser/main/trunk?rev=3338) | `rose stem -vv --task=fcm_make:ops_x86_64_ifort_opt_mirror` | None |
+| VAR opt | `/short/dp9/nwe548/cylc-run/var-2016.09.0_VAR_NCI_build_branch/share/fcm_make_var_x86_64_ifort_opt_mirror` | [https://code.metoffice.gov.uk/trac/var/browser/main/trunk?rev=1543](https://code.metoffice.gov.uk/trac/var/browser/main/trunk?rev=1543) | `rose stem -vv --task=fcm_make:var_x86_64_ifort_opt_mirror` | Updated intel-mpi libraries `module load intel-mpi/5.1.3.210` in var build environment script |
+| VAR debug | `/short/dp9/nwe548/cylc-run/var-2016.09.0_VAR_NCI_build_branch/share/fcm_make_var_x86_64_ifort_debug_mirror` | [https://code.metoffice.gov.uk/trac/var/browser/main/trunk?rev=1543](https://code.metoffice.gov.uk/trac/var/browser/main/trunk?rev=1543) | `rose stem -vv --task=fcm_make:var_x86_64_ifort_debug_mirror` | Updated intel-mpi libraries `module load intel-mpi/5.1.3.210` in var build environment script |
