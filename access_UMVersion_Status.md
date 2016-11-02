@@ -7,6 +7,21 @@ See also NCI section in MOSRS [StandardJobs](https://code.metoffice.gov.uk/trac/
 
 See also related [AccessUmBuild](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUmBuild#) Building and Managing UM Executables page.
 
+## vn10.6
+Met Office release notes at https://code.metoffice.gov.uk/trac/um/wiki/ReleaseNotes10.6
+
+NCI rose stem now includes two jobs using rigorous compiler options including bounds checking and NaN initialisation. These use intel-fc/16.0.3.210. All others use intel-fc/15.0.1.133. The v16 compiler has better checking for uninitialised variables but has problems with OpenMP so isn't recommended for general use. See https://code.metoffice.gov.uk/trac/um/ticket/2209.
+
+The GCOM 6.1 module was also built with intel-fc/15.0.1.133. There are versions using openmpi/1.8.5 and intel-mpi/5.1.3.210.
+
+## vn10.5
+Met Office release notes at https://code.metoffice.gov.uk/trac/um/wiki/ReleaseNotes10.5
+
+Added nci_n48_ga7_amip tests to rose stem.
+
+## vn10.4
+Met Office release notes at https://code.metoffice.gov.uk/trac/um/wiki/ReleaseNotes10.4
+
 ## vn10.3
 
 NCI rose stem now includes extra tests
