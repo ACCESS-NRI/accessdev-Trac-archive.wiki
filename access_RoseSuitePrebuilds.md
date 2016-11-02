@@ -1,5 +1,37 @@
 # Using prebuilds with rose suites
 
+## Using prebuilds
+
+UM prebuilds are a way for multiple UM jobs to share the same files when building. If a job is using a prebuild, the build job will check each file being compiled (& its build settings) against the prebuild and only recompile if the source or options have changed. This can greatly speed up builds if only a few settings have been changed. It also greatly reduces the number of files created in the build output directories.
+
+This is described in the FCM documentation at http://metomi.github.io/fcm/doc/user_guide/make.html#concept.use.
+
+Prebuilds are in `/g/data/access/cylc_run/vnX.Y_prebuilds` so that they're accessible for both the extract step on accessdev and the build on raijin/. At the moment we create 6 different configurations
+
+ * fcm_make_nci_um_high_noomp
+ * fcm_make_nci_um_high_omp
+ * fcm_make_nci_um_high_omp_drhook
+ * **fcm_make_nci_um_high_omp_single_precis**
+ * fcm_make_nci_um_rigorous_noomp
+ * **fcm_make_nci_um_safe_omp**
+
+In practice it's likely that NWP configurations will use `fcm_make_nci_um_high_omp_single_precis`  and climate configurations will use `fcm_make_nci_um_safe_omp`. The others are used by [Stem UM" rose stem](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/"Rose/Rose#).
+
+To use a prebuild, simply specify the appropriate directory for `prebuild` in `app/fcm_make/rose-app,conf`. E.g.
+```
+prebuild=/g/data/access/cylc_run/vn10.6_prebuilds/fcm_make_nci_um_safe_omp
+```
+
+The `fcm-make.cfg` file created by the build will have a line like
+```
+use = /g/data/access/cylc-run/vn10.6_prebuilds/fcm_make_nci_um_safe_omp
+```
+
+Many Met Office suites have a PREBUILD environment variable in rose-suite.conf that can be set to the appropriate directory.
+
+### Warning about compiler versions
+FCM checks for changes in code and compiler options but can't check whether you're using the same compiler version as originally used to create the prebuild. You should be careful to use the same compiler and MPI modules as in the NCI rose stem configuration for that model version. See [access/UMVersion_Status](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UMVersion_Status#).
+
 
 ## Creating prebuilds 
 
