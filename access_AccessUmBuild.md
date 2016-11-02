@@ -4,21 +4,20 @@
 
 This page aims to provide a top-level list of use cases and links to documentation about building and managing ACCESS UM executables.
 
-[MichaelNaughton, Mar2014, Mar2016 ]
- 
 ## UM Versions
 
- * [UMVersion_Status Status of local implementation of UM versions](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMVersion_Status#) (MartinDix et al.)
+ * [Status of local implementation of UM versions](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMVersion_Status#) (MartinDix et al.)
  
 == ACCESS NWP build jobs 
 
  * [ACCESS NWP Build Documentation Page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Access_NWP_Build_Procedures#) (AsriSulaiman et al.)
-  * [APS1 Build Documentation Page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/APS1_Build_Documentation#)
-  * [APS2 Build Documentation Page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/APS2_Build_Documentation#)
+ * [APS1 Build Documentation Page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/APS1_Build_Documentation#)
+ * [APS2 Build Documentation Page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/APS2_Build_Documentation#)
 
-## Building UM small executables
+## Using Prebuilds
 
- * [Building UM small executables](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMSmallExecs#) (MartinDix)
+ * [Using prebuilds with rose suites](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/RoseSuitePrebuilds#)
+
 
 == Interactive debugging
 
@@ -26,6 +25,10 @@ This page aims to provide a top-level list of use cases and links to documentati
 
 ----
 = ''Older material from this point onwards  
+
+## Building UM small executables
+
+ * [Building UM small executables (UM 8.2 and earlier)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMSmallExecs#) (MartinDix)
 
 ## Rose build jobs
  
@@ -41,7 +44,6 @@ This page aims to provide a top-level list of use cases and links to documentati
 ## Pre-builds vs full builds
 
  * ScottWales UMUI pre-builds
- * Pre-builds with Rose ?
 
 ## Compiler settings and versions
 
