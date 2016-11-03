@@ -68,6 +68,8 @@ Talking to Peter the stdev's in R for satellite observations may be larger than 
 * cycle time: 20150615T12
 * resolution of PFM: N108
 
+Gordon Inverarity and Marek Wlasak commented on the plots (see [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketSummary/CommentFromGordonAndMarek#)).
+
 ### Single observation test
 
 #### Background information
