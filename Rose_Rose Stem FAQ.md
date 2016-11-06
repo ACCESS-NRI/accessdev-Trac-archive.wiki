@@ -50,17 +50,54 @@ To avoid running rose-ana tasks, you can use the following
 rose stem --task=... -S DEP_TASKS_COMPARE_EXTERNAL=false
 ```
 
-=== Q: How do I run stem tests to test code changes for a component, ?
+=== Q: How do I run stem tests to test code changes for a component like OPS?
 **A** Stem testing is intended to make sure you haven't broken anything when you modify the source code. You should always run all the relevant stem tests after any code changes, and check that the outputs haven't changed (unless they are supposed to). The outputs are tested against KGOs using rose-ana tasks, which exist along side the stem tests.
 
 For UM testing, see [The UM rose-stem Suite for External Users](https://code.metoffice.gov.uk/doc/um/vn10.1/papers/umdp_X09.pdf)
 
-For OPS stem testing, there are a range of apps to test ODB creation, and OPS processing of all the various observation types that are in use. These stem tests are run by the Met Office as well as by NCI, and include almost all stem tests with _bom_ in the name, as well as tasks with access_c in the name.
+For **OPS** stem testing, there are a range of apps to test ODB creation, and OPS processing of all the various observation types that are in use. These stem tests are run by the Met Office as well as by NCI, and include almost all stem tests with _bom_ in the name, as well as tasks with access_c in the name.
 You can run the full array of OPS stem tests by typing
 ` rose stem --task=bomall `
 This will compile the code using the default config `ops_x86_64_ifort_opt_mirror` and run all the stem tests, comparing against KGOs. N.B. the KGOs are not always updated in sync with the trunk, so it's a good idea to check if the tests fail before making any code changes.
 
-For SURF and VAR, stem tests are not set up and controlled. However, it is probably possible to run some of the existing stem tests as the input files usually exist on jasmin (if not in the jasmin mirror at NCI).
+For **SURF** and **VAR**, stem tests are not set up and controlled. However, it is probably possible to run some of the existing stem tests as the input files usually exist on jasmin (if not in the jasmin mirror at NCI). Some modification of the source code might be required to run the stem tests.
+
+=== Q: How do I make a new stem test to go with my source code changes?
+**A** When you add to the source code, sometimes you need to create a stem test to exercise that new part of the code. In that case, there should be a stem test to go with your code changes, when you submit them for review. Here's how to create a stem test.
+
+- Create  a branch off the trunk.
+- Compile and run the stem tests to see which ones fail rose-ana (the controls need to be updated but no one is assigned to it).
+- Check the stdout in the logs (or in the control logs) to pick which ones should fail the odb migration
+- If necessary, update the control for the test (this requires a new ticket, copying the controls to the control directory, changing the path to the controls in rose-stem/site/nci/ops/suite-controls.rc, retest, submit for review. Once committed to trunk, take a new branch for your stem test. In theory, this whole process only takes a day minimum).
+- Take a look at the ops_createodb2_<obtype>_global_small test and see if that is the kind of thing you are doing
+- Create your test
+- Run your test
+- Copy results to a control dir and set up suite-controls
+- set up rose_ana task
+- retest branch
+- submit to review
+
+
+=== Q: The stem test controls are failing at the head of the trunk
+Often, code changes are made without information us that they will alter the KGOs for some stem tests. If it is known that they are tests run by specific partners, ideally the person making the changes will notify the partners, and a new control can be organized to be added at the same time as the changes are committed to the trunk. However for OPS the stem tests were only recently introduced and VAR and SURF are not set up, so this hasn't been happening. The end result is that our KGOs become out of date, and need to be updated. This is a description of how to update the controls once they start to fail.
+
+- Create a ticket and cc at least one code owner, plus appropriate ITO (if you aren't one).
+- Create  a branch off the trunk.
+- Compile and run the stem tests to see which ones fail rose-ana.
+- At this point you might want to check why the tests are failing. 
+ - If you go to <your_branch>/rose-stem/site/meto/<component>/suite-controls.rc you can see which controls have been updated since the last release.
+ - You may need to flick back through previous revisions to find all relevant changes
+ - The Met Office controls include the ticket number for which the controls were updated, and you can check the ticket to see why the controls changed.
+ - Alternatively, if you click on 'blame' at the top of the page, you can see the revision when the control changed. If you click on the revision number (right columm) you will get the change set, which usually includes the ticket number as well.
+- Once you're satisfied which controls need to be updated, you need to copy the control files to the shared location. For OPS this is "/g/data/access/OPS/KGO/"
+ - Create a new directory for the controls, which for example is named "control-t<ticket_number>", either the ticket number which altered the code, or your ticket to update the controls.
+ - Into this directory copy the log and work directories, i.e. `cp $CYLC_SUITE_DIR/log <your_control_dir>; cp $CYLC_SUITE_DIR/work <your_control_dir>`
+- Modify the <your_branch>/rose-stem/site/nci/<component>/suite-controls.rc to point to your control dir for the relevant tasks.
+- Rerun the stem tests and check that no rose-anas fail.
+- If necessary, get an ITO to copy the new controls to the correct directory, then repeat the above two steps, with the correct path.
+- Commit your changes to the repository
+- Update your ticket with changeset info and anything else
+- Submit your ticket for review and assign to a code owner.
 
 ### Q: How do I have a look at a processed suite definition which was produced using 'meto' as the value of SITE
 **A** Sometimes during the development of rose-stem suites and tasks for our site it's useful to examine processed rose-stem suite definitions ('suite.rc.processed') which are produced as if 'meto' was used for SITE.
