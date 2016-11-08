@@ -35,8 +35,18 @@ For very high resolution Australian grids you should use the -m a option which u
 
 Note that this also works with rotated and variable grids.
 
-Example view showing several points altered at Kangaroo Island in the APS2 AD domain.
+Example view showing several points altered at Kangaroo Island in the APS2 AD domain. Boxes changed from land to ocean are dark blue and boxes changed from ocean to land are dark green.
 ![mask_edit.png](/access/AncillaryFileModification/mask_edit.png)
+
+Output in this case is
+```
+Number of points changed 4
+&DATAC FIELD_NO=1, POINT_NO=377503, DATA_NEW=.FALSE. /
+&DATAC FIELD_NO=1, POINT_NO=378319, DATA_NEW=.FALSE. /
+&DATAC FIELD_NO=1, POINT_NO=382388, DATA_NEW=.TRUE. /
+&DATAC FIELD_NO=1, POINT_NO=383204, DATA_NEW=.TRUE. /
+```
+
 # Attachments
 
 - [mask_edit.png](https://accessdev.nci.org.au/trac/attachment/access/AncillaryFileModification/mask_edit.png)
