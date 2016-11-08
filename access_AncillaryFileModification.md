@@ -29,14 +29,14 @@ The program displays a matplotlib window which can be panned and zoomed using th
 
 Clicking on the map will flip the status of a grid box. A changed box will be shown as slightly darker than the original land or ocean. Undo by clicking again to flip it back. If nothing happens, you've probably still got the zoom tool selected ("zoom rect" is displayed in bottom RH corner of the window). When done, simply close the window and a list of changed points will be created. For sample output for adding Fiji to N512 see https://accessdev.nci.org.au/trac/ticket/165#comment:3. 
 
-Example view showing several points altered at Kangaroo Island in the APS2 AD domain.
-![mask_edit.png](/access/AncillaryFileModification/mask_edit.png)
-
 The land sea mask is calculated from the IGBP 1 km land cover dataset. This has navigation problems and may be up to a couple of km off in some regions (and the offset varies geographically). There are also problems with the GSHHS coastline dataset (​http://www.ngdc.noaa.gov/mgg/shorelines/gshhs.html) that iris and basemap use. This also has errors of up to 1 km around Australia (not simply a datum error because it isn't consistent). https://accessdev.nci.org.au/trac/wiki/access/IrisExamples#Usingalternatecoastlines. 
 
 For very high resolution Australian grids you should use the -m a option which uses the GA coastline data. Note that this may be very slow on anything larger than an ACCESS-C scale region.
 
 Note that this also works with rotated and variable grids.
+
+Example view showing several points altered at Kangaroo Island in the APS2 AD domain.
+![mask_edit.png](/access/AncillaryFileModification/mask_edit.png)
 # Attachments
 
 - [mask_edit.png](https://accessdev.nci.org.au/trac/attachment/access/AncillaryFileModification/mask_edit.png)
