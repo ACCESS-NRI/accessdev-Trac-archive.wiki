@@ -561,6 +561,11 @@ At NCI
 ```
 #!htmlcomment
 ======================================================######              ############   010 OLD URLs  ############====================================================## ``` OLD LINKS ==
+  * [https://sysweb.bom.gov.au/toolbox/login.php](https://sysweb.bom.gov.au/toolbox/login.php) ldap password chsh etc.
+
+  * [http://sysweb.bom.gov.au/wiki/Flurry_cluster](http://sysweb.bom.gov.au/wiki/Flurry_cluster) Old sysweb
+
+  * [https://wiki.bom.gov.au/foswiki/Main/WebHome](https://wiki.bom.gov.au/foswiki/Main/WebHome) Bom Wiki (Foswiki
 
   * [APS2_Agreps_G_Handover_Documentation](http://ngamai04.bom.gov.au:8011/APS1/wiki/APS2_Agreps_G_Handover_Documentation) (ngamai)
 
