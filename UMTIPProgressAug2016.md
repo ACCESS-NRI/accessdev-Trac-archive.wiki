@@ -2,7 +2,9 @@
 
 = ACCESS UMTIP Jun-Aug 2016 Highlight Reports
 
-Highlight reports for UM Partners activities were requested to be provided.  Here are responses for !BoM, CSIRO, ARCCSS contributions.
+Highlight reports for UM Partners activities were requested to be provided.  Here are responses for BoM, CSIRO, ARCCSS contributions, collated from the indidual report pages in https://code.metoffice.gov.uk/trac/TI/wiki/TIAG/TAG/highlightReports/0816 
+
+Please add to 
 
 == TIAG: Advisory Group
 
@@ -34,7 +36,7 @@ Highlight reports for UM Partners activities were requested to be provided.  Her
 
 == TIDA: Data assimilation
 
- * !BoM (Peter Steinle)
+ * BoM (Peter Steinle)
    * No progress due to porting and APS3 support activities.
    * Tan expects to commence full time work on exploring obstat integration next week. 
 
@@ -42,12 +44,10 @@ Highlight reports for UM Partners activities were requested to be provided.  Her
 
 == TIVE: Verification
 
-== TISU: Small utilities for model diagnosis, monitoring, optimisation
-
-== TICD: 
+== TISU: Small utilities for model diagnosis, monitoring, optimisation 
 
 
-## Links
+== Links
 
  * [UM Consortium Technical Infrastructure Trac wiki main page](https://code.metoffice.gov.uk/trac/TI)
  * Back to [ACCESS UMTIP main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#)
