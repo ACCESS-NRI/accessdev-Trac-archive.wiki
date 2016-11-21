@@ -18,6 +18,9 @@ Highlight reports for UM Partners activities were requested to be provided.  Her
  
 == TICD: Collaboration facilities
 
+ * BoM
+   * Completed BOM APS3 global Rose suite (equivalent to PS37 global suite) using control and data files available through Jasmin/TIDS. There are still control/data files used in the suite, which we don't have a direct access to (reported in TIDS meeting of 18th August). We are keen to see expanded use of Jasmin/TIDS for improving suite portability. 
+
 == TICT: UM versions and configuration testing
  
 == TIAN: Ancillary files software
@@ -30,6 +33,10 @@ Highlight reports for UM Partners activities were requested to be provided.  Her
 == TIHP: HPC benchmarking and optimisation
 
 == TIDA: Data assimilation
+
+ * !BoM (Peter Steinle)
+   * No progress due to porting and APS3 support activities.
+   * Tan expects to commence full time work on exploring obstat integration next week. 
 
 == TILS: Land surface modelling
 
