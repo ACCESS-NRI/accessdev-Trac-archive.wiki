@@ -10,6 +10,8 @@ Please advise me if there's any items that were missed here.
 
  * Peter May represented ACCESS in UM Partner Board meetings and discussions.
  * Michael Naughton, Martin Dix and Scott Wales participated in TAG meetings and discussions.
+ * Jon Petch visited ARCCSS, BoM and CSIRO in November for collaboration discussions.
+ * Keir Bovis will visit BoM from 28 November to 9 December for the Reanalysis and DA Workshops and UMTIP discussions. 
 
 == TISD: Suite Design
 
