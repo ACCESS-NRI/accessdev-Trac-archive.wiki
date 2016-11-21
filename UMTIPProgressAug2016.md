@@ -2,11 +2,14 @@
 
 = ACCESS UMTIP Jun-Aug 2016 Highlight Reports
 
-Highlight reports for UM Partners activities were requested to be provided.  Here are responses for BoM, CSIRO, ARCCSS contributions, collated from the indidual report pages in https://code.metoffice.gov.uk/trac/TI/wiki/TIAG/TAG/highlightReports/0816 
+Highlight reports for UM Partners activities were requested to be provided.  Here are ACCESS responses for BoM, CSIRO, ARCCSS contributions, collated from the individual highlight report pages in https://code.metoffice.gov.uk/trac/TI/wiki/TIAG/TAG/highlightReports/0816 
 
-Please add to 
+Please advise me if there's any items that were missed here.
 
 == TIAG: Advisory Group
+
+ * Peter May represented ACCESS in UM Partner Board meetings and discussions.
+ * Michael Naughton, Martin Dix and Scott Wales participated in TAG meetings and discussions.
 
 == TISD: Suite Design
 
