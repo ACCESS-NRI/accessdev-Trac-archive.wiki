@@ -39,6 +39,13 @@ Please advise me if there's any items that were missed here.
 
 == TIHP: HPC benchmarking and optimisation
 
+ * BoM
+  * Ilia has continued to work on extending OMP coverage in UM
+    * Mods have gone into UM7.6 release; see [UM10.6 release notes](https://code.metoffice.gov.uk/trac/um/wiki/ReleaseNotes10.6)
+ * NCI
+  * Ben Evans has completed ACCESS-Opt project Apr-Sep 2016 progress report (to be added)
+  * Ben Evans and Rui Yang (?) attended ECMWF HPC Workshop
+
 == TIDA: Data assimilation
 
  * Met Office
