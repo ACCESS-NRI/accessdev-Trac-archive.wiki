@@ -8,13 +8,15 @@ The ACCESS ecosystem uses a number of UNIX groups to provide access control to o
 
 ## access
 
-All users of the ACCESS systems need to be members of the access group. It provides access to the UM code, accessdev & accesscollab servers and ~access directory. Membership is set by NCI sysadmins, send email to access_help@nf.nci.org.au .
+All users of the ACCESS systems need to be members of the access group. It provides access to the UM code, accessdev & accesscollab servers and ~access directory. You can request this at https://my.nci.org.au/mancini/project/access/join.
 
 ## access.admin
 
-Access technical support members are part of this group. It allows write access to the shared directories like ~access
+Access technical support members are part of this group. It allows write access to the shared directories like ~access.
 
 ## access.dev
+
+accessdev administrators
 
 ## NCI projects
 
@@ -32,21 +34,19 @@ Project-specific scratch storage. Quotas are managed on a per-project basis, to 
 
 **/short is not backed up, do not use for long-term storage**
 
-## /projects/accesss
+## /projects/access
 
-Shared storage for special projects like ACCESS to store common scripts & libraries. /projects/access is also mounted at ~access. Not for storage of large files, instead use /data or /g/data.
+Shared storage for special projects like ACCESS to store common scripts & libraries. /projects/access is also mounted at ~access. Not for storage of large files, instead use /g/data.
 
 ## /projects/access/data
 
 Local storage for long-term files (e.g. ancillaries)
 
-**Note** - This has changed from Vayu, old path was /data/projects/access
-
-## Other
-
 ### /g/data/access
 
-Cross-platform storage, not yet available
+This is also mounted on accessdev so used for prebuilds and rose-metadata which need to be visible there. This is not backed up so should only be used for files that can be recreated.
+
+## Other
 
 ### MDSS
 
@@ -62,7 +62,7 @@ Temporary storage for running jobs, located on the compute nodes
 
 ## Permissions for shared storage
 
-Shared storage like ~access and /data/projects/access must be writable by members of the access.admin group, readable by members of the access group and hidden to anyone else (due to licensing). This is somewhat doable using ACLs, however there are limitations.
+Shared storage like ~access and //g/data/access must be writable by members of the access.admin group, readable by members of the access group and hidden to anyone else (due to licensing). This is somewhat doable using ACLs, however there are limitations.
 
 The ACLs for shared storage look like:
 
@@ -86,7 +86,7 @@ default:other::---
 
 This does several things
 
- * Firstly the group sticky bit is set, meaning files created under this directory have the 'access.admin' group, regardless of the current group of the creator. 
+ * Firstly the set-group-id bit is set, meaning files created under this directory have the 'access.admin' group, regardless of the current group of the creator. 
  * The user and the group have full rwx permissions
  * Additionally, the access group has rx permissions
  * Any new files created in this directory will have the same permissions as this one
@@ -112,6 +112,19 @@ There are two possible ways to get around this:
 
  * '`chmod g+w`' newly created files
  * '`umask 0002`' before working in the shared filespace (be sure to go back to `umask 0022` once you're done)
+
+### Setting FACLs
+To set the permissions on an existing directory
+```
+chgrp access.admin dir
+chmod g+s dir
+setfacl -R -d -m g:access:rx dir
+setfacl -R -d -m g:access.admin:rwx dir
+setfacl -R -m g:access:rx dir
+setfacl -R -m g:access.admin:rwx dir
+```
+
+If the directory is empty, the last two lines aren't required because no existing files need permissions changed.
 
 # Applications
 
@@ -153,7 +166,7 @@ source /projects/access/modules/common
 
 The `conflict` command says the module can't be loaded twice, the `common` file automatically sets up PATH, CPATH etc. for you.
 
-If you wish to load a dependancy (e.g. python) add to the module file:
+If you wish to load a dependency (e.g. python) add to the module file:
 ```
 if [ is-loaded python ] {
     module load python
