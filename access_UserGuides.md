@@ -20,6 +20,8 @@ The following links go into more detail about the various components of access a
   - [Using SSH](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Guides/SSH#)
 
   
-# Attachments
+### Presentations
+[attachment:NCI_rose_cylc.ppt NCI rose/cylc configuration]
+Martin Dix and Scott Wales presentation to BOM August 2016# Attachments
 
 - [NCI_rose_cylc.ppt](https://accessdev.nci.org.au/trac/attachment/access/UserGuides/NCI_rose_cylc.ppt)
