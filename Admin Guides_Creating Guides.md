@@ -2,6 +2,6 @@
 
 The list of userguides on the wiki front page is automatically generated from the names of pages on the wiki.
 
-The user guide list is created from pages named like UserGuides/ExampleGuide, similarly the admin guide list is created from pages named AdminGuides/ExampleGuide.
+The user guide list is created from pages named like `UserGuides/ExampleGuide`, similarly the admin guide list is created from pages named `Admin Guides/ExampleGuide` (note the space).
 
 To create a new page just go to the URL where it should be, e.g. http://accessdev.nci.org.au/trac/wiki/UserGuides/ExampleGuide.
