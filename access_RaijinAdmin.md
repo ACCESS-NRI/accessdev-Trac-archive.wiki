@@ -62,7 +62,7 @@ Temporary storage for running jobs, located on the compute nodes
 
 ## Permissions for shared storage
 
-Shared storage like ~access and //g/data/access must be writable by members of the access.admin group, readable by members of the access group and hidden to anyone else (due to licensing). This is somewhat doable using ACLs, however there are limitations.
+Shared storage like `~access` and `/g/data/access` must be writable by members of the access.admin group, readable by members of the access group and hidden to anyone else (due to UM licensing). This is somewhat doable using ACLs, however there are limitations.
 
 The ACLs for shared storage look like:
 
