@@ -302,7 +302,7 @@ Build scripts:   ngamai:access/nwpdir/share/APS/scripts/build_scripts
  * FAQ/Getting Started https://code.metoffice.gov.uk/trac/home/wiki/FAQ
    *  How to cache your password https://code.metoffice.gov.uk/trac/home/wiki/AuthenticationCaching Authentication Caching
 
- * access svn page on accessdev https://accessdev.nci.org.au/trac/wiki/access/access-svn 
+ * access svn page on accessdev https://accessdev.nci.org.au/trac/wiki/access/access-svn  (include list of svn repository admins)
    * trac projects (nci) - https://access-svn.nci.org.au/trac/ access-svn 
    * Repositories at access-svn (nci) https://access-svn.nci.org.au/svn/ 
  * On nci repositories with ngamai mirror - https://accessdev.nci.org.au/trac/wiki/access/BoM_ngamai_mirror  
