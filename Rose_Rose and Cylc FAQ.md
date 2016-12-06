@@ -67,6 +67,10 @@ is to run the suite in a simulation mode without really sending jobs to super co
 #### Q: How do I run the model under the totalview debugger
 **A:** See [[access/TotalviewCylc]]
 
+#### Q: How do I reduce my suite's disk usage
+**A:** See [[access/MinimisingDiskUse]]
+
+
 ## Rose and cylc version updates
 
 See [access/RoseCylcVersions](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/RoseCylcVersions#) for information on what happens when versions are updated and how to run with specific versions. 
