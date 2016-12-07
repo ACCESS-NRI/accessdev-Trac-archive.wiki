@@ -16,6 +16,12 @@ In archive mode, intermediate files will be put into TAR-GZIP archives on comple
 
 If the make is rerun the archives are unpacked before rebuilding anything so the time penalty is negligible.
 
+To use this add the line 
+```
+args=--archive
+```
+to your suite `fcm_name/rose-app.conf` file at the top **before** the `[env]` section. For a typical full build (no prebuild used), disk space is reduced from 150 MB accessdev and 355 MB raijin to 60 MB accessdev and 256 MB raijin. Builds that include a lot of branches will benefit even more.
+
 ## Log files and work directories
 
 Rose has a builtin app `rose_prune` which can delete or archive old suite log files and remove old work directories, http://metomi.github.io/rose/doc/rose-rug-task-run.html#rose-task-run.util.rose_prune
