@@ -18,6 +18,8 @@
    - [Instruction on ACCESS Utility Documentation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UtilsWG/UtilWgDocInstruction#)
    - [ACCESS Utility Documentation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UtilsWG/UtilWgDocs#)
 
+== Other Docs
+  - [HOW TO FIX APS2 CITY LAND-SEA_MASK AND PRODUCE ALL ANCILLARIES](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/APS2_ANCIL_LSM#)
 
 
 
