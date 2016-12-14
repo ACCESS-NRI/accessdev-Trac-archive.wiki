@@ -10,4 +10,13 @@ There was an earlier version, which was superseded due to a minor fix to allow t
 The code has been put into a repository at https://access-svn.nci.org.au/trac/ops/browser/branches/local/extras/RTTOV/rttov113_ops_branch_2121.
 
 === Build
+The RTTOV code was built using a script based on one by David Davies. The script copies itself to the build installation.
 
+It was chosen to build using the configuration file rttov113_ops_branch_2121/build/arch/ifort-ops to specify flags.
+
+The OPS environment was loaded to build RTTOV.
+
+=== Module
+The RTTOV build was installed in /projects/access/apps/rttov/rttov-11.3-x86_64-ifort-opt.
+
+The RTTOV module is 11.3_ifort15
