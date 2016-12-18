@@ -11,9 +11,9 @@ smocs
 
 2.
 ```
-   version=0.0.9
+   version=1.0.0
    cd /projects/access/apps/smocs
-   mkdir 0.0.9
-   cd 0.0.9
+   mkdir $version
+   cd $version
    svn checkout https://code.metoffice.gov.uk/svn/utils/smocs/trunk/
 ```
