@@ -325,5 +325,5 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
 
 ## Results
 
-### Preparing analysis and forecast files for Vicent Guidard
+### Preparing analysis and forecast files for Vincent Guidard
 
