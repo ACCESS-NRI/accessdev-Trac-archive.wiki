@@ -28,6 +28,7 @@ This workflow explains the process for building the OPS version [ops-2016.09.0](
 3. Make source code changes to accommodate local NCI compiler settings and versions (this step is subject to change with each version - check with Susan or Tomasz)
  - For example, for ops-2016.09.0, we need to update the intel-mpi versions in the Ops_Build_Specific script 
 ```
+[nwe548@accessdev]$ cd /path/to/trunk
 [nwe548@accessdev]$ vim src/scripts/Ops_Build_Specific/nci-x86_64-ifort
 ```
  - Ensure that *module unload intel-mpi* and *module load intel-mpi/5.1.3.210* for this version
@@ -35,8 +36,6 @@ This workflow explains the process for building the OPS version [ops-2016.09.0](
 4. Run the rose-stem fcm_make task specifying the configurations using the right optional strings (see ../rose-stem/app/fcm_make/suite-app.rc and ../rose-stem/app/fcm_make/opt/nci.rc for info)
 ```
 [nwe548@accessdev]$ cd /path/to/trunk
-```
-```
 [nwe548@accessdev]$ rose stem -vv --task=fcm_make:ops_x86_64_ifort_opt_mirror
 ```
 
