@@ -34,7 +34,7 @@ This workflow explains the process for building the OPS version [ops-2016.09.0](
 
 4. Run the rose-stem fcm_make task specifying the configurations using the right optional strings (see ../rose-stem/app/fcm_make/suite-app.rc and ../rose-stem/app/fcm_make/opt/nci.rc for info)
 ```
-cd /path/to/trunk
+[nwe548@accessdev]$ cd /path/to/trunk
 ```
 ```
 [nwe548@accessdev]$ rose stem -vv --task=fcm_make:ops_x86_64_ifort_opt_mirror
