@@ -20,6 +20,7 @@
 
 == Other Docs
   - [HOW TO FIX APS2 CITY LAND-SEA_MASK AND PRODUCE ALL ANCILLARIES](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/APS2_ANCIL_LSM#)
+  - [APS3 raijin Building Documentation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/raijin_build_docs#)
 
 
 
