@@ -1,0 +1,49 @@
+# Building OPS software on Raijin using the rose-stem framework
+
+This is a guide / worked example for building OPS - the Met Office Observational Processing System on the Raijin machine at NCI using the rose-stem software. Walk-through thanks to Susan Rennie in the first instance.
+
+## Requirements:
+- Have rose and account on accessdev. For more information on getting set up on the accessdev machine see [https://accessdev.nci.org.au/trac/wiki/Rose/Running%20Rose%20on%20Accessdev](https://accessdev.nci.org.au/trac/wiki/Rose/Running%20Rose%20on%20Accessdev).
+- Authentication on accessdev
+``` 
+mosrs-auth
+```
+- [=#permissions1] Permissions to access the access-svn repositories with the source code (contact access_help@nf.nci.org.au) for each of these:
+  - OPS
+  - NEMO
+  - ODB
+
+## Workflow example:
+This workflow explains the process for building the OPS version [ops-2016.09.0](https://code.metoffice.gov.uk/trac/ops/wiki/ReleasedVersions#ops-2016.09). Examples are shown in dot points under each step.
+
+1. Go to the [MOSRS OPS trac page](https://code.metoffice.gov.uk/trac/ops) and decide which version of OPS you want to build. Note the **revision number** and the **svn *trunk* repository URL path**.
+ - For example, were interested in version ops-2016.09.0, which is at revision [3338](https://code.metoffice.gov.uk/trac/ops/browser/main/trunk?rev=3338)
+ - The OPS trunk svn repository is found at [https://code.metoffice.gov.uk/svn/ops/main/trunk/](https://code.metoffice.gov.uk/svn/ops/main/trunk/)
+
+2. FCM checkout the OPS repository on accessdev specifying the correct revision number
+```
+[nwe548@accessdev]$ fcm checkout https://code.metoffice.gov.uk/svn/ops/main/trunk@3338 path/to/working/copy
+```
+
+3. Make source code changes to accommodate local NCI compiler settings and versions (this step is subject to change with each version - check with Susan or Tomasz)
+ - For example, for ops-2016.09.0, we need to update the intel-mpi versions in the Ops_Build_Specific script 
+```
+[nwe548@accessdev]$ vim src/scripts/Ops_Build_Specific/nci-x86_64-ifort
+```
+ - Ensure that *module unload intel-mpi* and *module load intel-mpi/5.1.3.210* for this version
+
+4. Run the rose-stem fcm_make task specifying the configurations using the right optional strings (see ../rose-stem/app/fcm_make/suite-app.rc and ../rose-stem/app/fcm_make/opt/nci.rc for info)
+```
+cd /path/to/trunk
+```
+```
+[nwe548@accessdev]$ rose stem -vv --task=fcm_make:ops_x86_64_ifort_opt_mirror
+```
+
+5. If the job fails with authentication errors, you may need to get permissions granted to access the access-svn.nci.org.au repositories ([#permissions1 see above]). Once you have access you will need to manually cache the password fir each of these repositories by issuing some sort of svn query to each of the trunks and then entering your password manually, this should be the last time you have to do this
+ - For example 
+```
+[nwe548@accessdev]$ fcm ls https://access-scn.nci.org.au/svn/nemo/trunk
+```
+
+Any questions, please email nathan.eizenberg@bom.gov.au
