@@ -45,4 +45,12 @@ This workflow explains the process for building the OPS version [ops-2016.09.0](
 [nwe548@accessdev]$ fcm ls https://access-svn.nci.org.au/svn/nemo/trunk
 ```
 
+
+6. After a successful building, you should be able to find your built binaries 
+```
+raijin:$HOME/cylc-run/$SUITE/share/fcm_make_ops_x86_64_ifort_opt_mirror/build/bin
+
+$SUITE is as same as the name you specify your checkout copy on accessdev.
+``` 
+
 Any questions, please email nathan.eizenberg@bom.gov.au
