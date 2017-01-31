@@ -44,22 +44,7 @@ Libraries can be requested to be added to the ACCESS environment by emailing acc
 
 The environments are defined by [environment files](http://conda.pydata.org/docs/using/envs.html#create-environment-file-by-hand), which are a list of packages to install in YAML format.
 
-The current environment file can be accessed by running e.g.:
-
-```
-anaconda download accessdev/python27
-```
-
-which will save the environment in the file `environment.yml`.
-
-After adding any desired libraries, the new file can be uploaded with
-
-```
-anaconda login
-anaconda upload -u accessdev environment.yml
-```
-
-Note you will need an account at https://anaconda.org and be a member of the `accessdev` group (contact Scott)
+The environment files are stored in the git repository https://github.com/ScottWales/conda-envs, let Scott know if you'd like commit access. Changes to the environment files in the repository are automatically uploaded to Anaconda by travis-ci.org.
 
 The environment can then be updated manually with
 
