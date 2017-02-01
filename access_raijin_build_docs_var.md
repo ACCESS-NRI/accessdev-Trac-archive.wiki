@@ -28,3 +28,9 @@ See VAR ticket 235 at https://code.metoffice.gov.uk/trac/var/ticket/235
 1. Take branch from trunk at release revision. (Ideally this should be a shared branch.)
 2. Make changes required to build. (Normally should build from the trunk, but we don't always keep up with the changes necessary to ensure this.)
 3. Compile with `rose stem --task=fcm_make`. Optionally provide a config like var_x86_64_ifort_opt_mirror.
+
+
+== Upgrade to ROSE and CYLC versions
+VAR trunk has recently (end Jan 2017) been upgraded to use rose 2016.11.1 and cylc 6.11.2. If these are not the default versions, then the following changes are necessary to build VAR off the head of the trunk:
+- in src/scripts/Var_Build_Specific/nci-x86-ifort-env-init add fcm to list of modules to delete
+- to build run `ROSE_VERSION=2016.11.1 CYLC_VERSION=6.11.2 rose stem --task=fcm_make`
