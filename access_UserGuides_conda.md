@@ -62,7 +62,7 @@ conda create -n my-env python netcdf4
 source activate my-env
 ```
 
-If a package is already available in the central environments then it will be symlinked, otherwise it will get downloaded into `/short/$PROJECT/$USER/conda`.
+If a package is already available in the central environments then it will be symlinked, otherwise it will get downloaded into `/short/$PROJECT/$USER/conda` (`/local/$PROJECT/$USER/conda` on Accessdev).
 
 ```div style="background: #ffd; border: 3px ridge"
 **Note**: Conda environments can become really big. Consider asking access_help to install packages centrally
