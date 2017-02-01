@@ -4,41 +4,67 @@ Accessdev provides Python libraries to users using [Miniconda](http://conda.pyda
 
 The environments used by ACCESS are available on the [Anaconda cloud](https://anaconda.org/accessdev). 
 
-On Accessdev these environments are available as modules, under the `conda` name:
+=== Using Conda environments
 
-```
-module load conda/python27
-```
-
-There are also modules `python/2.7-access` and `python3/3.5-access` which provide aliases to `conda/python27` and `conda/python35` respectively. This means that `module load python` will still work on Accessdev.
-
-Anyone is also able to download a copy of the ACCESS environments to their own workstation using `conda`:
-
-```
-conda env create -n my-python27 accessdev/python27
-source activate my-python27
-```
+The ACCESS Anaconda environments are available on Raijin and the NCI virtual desktops as well as Accessdev.
 
 ```div style="background: #ffd; border: 3px ridge"
-**Warning**: Conda environments can be large (several hundred megabytes), avoid installing them into your home directory at NCI
+**Note**: Please use the [virtual desktops](https://training.nci.org.au/course/view.php?id=3) instead of Accessdev for data analysis
 
+```
+
+```
+module use /g/data1/access/anaconda/modules
+module load conda/analysis3
 ```
 
 === ACCESS environments
 
 The current list of environments can be found at https://anaconda.org/accessdev
 
-==== python27
+==== [analysis3](https://github.com/ScottWales/conda-envs/blob/master/analysis3.yml)
 
-A basic environment with Python 2.7
+Python 3 libraries for analysing climate and weather data, including
 
-==== python35
+ * numpy
+ * scipy
+ * xarray
+ * iris
+ * matplotlib
+ * cartopy
+ * seaborn
 
-A basic environment with Python 3.5
+==== [analysis2](https://github.com/ScottWales/conda-envs/blob/master/analysis2.yml)
+
+As 'analysis3', but for Python2.7
+
+==== [python3](https://github.com/ScottWales/conda-envs/blob/master/python3.yml)
+
+A basic environment with Python 3, including
+
+ * numpy
+ * scipy
+
+==== [python2](https://github.com/ScottWales/conda-envs/blob/master/python2.yml)
+
+As 'python3', but for Python2.7
+
+=== Creating personal environments
+
+You can create your own Conda environments by using '`conda create`'
+
+```
+module load conda
+
+conda create -n my-env python netcdf4
+source activate my-env
+```
+
+If a package is already available in the central environments then it will be symlinked, otherwise it will get downloaded into `/short/$PROJECT/$USER/conda`.
 
 === Requesting libraries
 
-Libraries can be requested to be added to the ACCESS environment by emailing access_help@nci.org.au. Data analysis libraries will not be installed on Accessdev, we expect analysis to be performed on Raijin or the [Virtual Desktops](https://training.nci.org.au/course/index.php?categoryid=5)
+Libraries can be requested to be added to the ACCESS environment by emailing access_help@nci.org.au. 
 
 === Managing Environments
 
