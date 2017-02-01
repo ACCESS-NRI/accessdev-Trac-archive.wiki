@@ -1,3 +1,5 @@
+```
+#!div style="max-width: 800px; margin: 0 auto;"
 == Miniconda
 
 Accessdev provides Python libraries to users using [Miniconda](http://conda.pydata.org/miniconda.html). Conda has the advantage that it provides a sophisticated dependency resolution mechanism for libraries, avoiding the need to create modules and track dependencies for individual libraries.
@@ -13,7 +15,7 @@ The ACCESS Anaconda environments are available on Raijin and the NCI virtual des
 
 ```
 
-```
+[{
 module use /g/data1/access/anaconda/modules
 module load conda/analysis3
 ```
@@ -36,7 +38,7 @@ Python 3 libraries for analysing climate and weather data, including
 
 ==== [analysis2](https://github.com/ScottWales/conda-envs/blob/master/analysis2.yml)
 
-As 'analysis3', but for Python2.7
+As 'analysis3', but for Python 2.7
 
 ==== [python3](https://github.com/ScottWales/conda-envs/blob/master/python3.yml)
 
@@ -47,7 +49,7 @@ A basic environment with Python 3, including
 
 ==== [python2](https://github.com/ScottWales/conda-envs/blob/master/python2.yml)
 
-As 'python3', but for Python2.7
+As 'python3', but for Python 2.7
 
 === Creating personal environments
 
@@ -62,6 +64,11 @@ source activate my-env
 
 If a package is already available in the central environments then it will be symlinked, otherwise it will get downloaded into `/short/$PROJECT/$USER/conda`.
 
+```div style="background: #ffd; border: 3px ridge"
+**Note**: Conda environments can become really big. Consider asking access_help to install packages centrally
+
+```
+
 === Requesting libraries
 
 Libraries can be requested to be added to the ACCESS environment by emailing access_help@nci.org.au. 
@@ -72,10 +79,12 @@ The environments are defined by [environment files](http://conda.pydata.org/docs
 
 The environment files are stored in the git repository https://github.com/ScottWales/conda-envs, let Scott know if you'd like commit access. Changes to the environment files in the repository are automatically uploaded to Anaconda by travis-ci.org.
 
-The environment can then be updated manually with
+The environment can then be updated manually with e.g.
 
 ```
-sudo -u conda /opt/miniconda/bin/conda env update -n python27 accessdev/python27
+sudo -u access /g/data1/access/anaconda/bin/conda env update accessdev/python2
 ```
 
 or by waiting overnight for the update cron job.
+
+]}
