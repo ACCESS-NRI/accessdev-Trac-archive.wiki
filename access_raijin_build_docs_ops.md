@@ -13,6 +13,23 @@ mosrs-auth
   - NEMO
   - ODB
 
+## Release version locations= ops-2016.03.0
+```
+https://code.metoffice.gov.uk/svn/ops/main/branches/dev/Share/ops-2016.03.0_nci_rls_bld@3192
+```
+
+=== ops-2106.09.0
+Superceded - do not use.
+
+
+=== ops-2016.11.0
+```
+https://code.metoffice.gov.uk/svn/ops/main/branches/dev/susanrennie/ops-2016.11.0_rls_rttov_bld@3889
+```
+This branch is the official release of ops-2016.11.0 plus modifications to handle using an external RTTOV library.
+See OPS ticket 699 at https://code.metoffice.gov.uk/trac/ops/ticket/699
+
+
 ## Workflow example:
 This workflow explains the process for building the OPS version [ops-2016.09.0](https://code.metoffice.gov.uk/trac/ops/wiki/ReleasedVersions#ops-2016.09). Examples are shown in dot points under each step.
 
