@@ -24,6 +24,8 @@ module load conda/analysis3
 
 The current list of environments can be found at https://anaconda.org/accessdev
 
+For the full list of packages available in an environment run '`conda list`'
+
 ==== [analysis3](https://github.com/ScottWales/conda-envs/blob/master/analysis3.yml)
 
 Python 3 libraries for analysing climate and weather data, including
@@ -35,6 +37,7 @@ Python 3 libraries for analysing climate and weather data, including
  * matplotlib
  * cartopy
  * seaborn
+ * netcdf4
 
 ==== [analysis2](https://github.com/ScottWales/conda-envs/blob/master/analysis2.yml)
 
@@ -68,6 +71,12 @@ It's good practice to download from the '`conda-forge`' channel, since that is w
 **Note**: Conda environments can become really big. Consider asking access_help to install packages centrally
 
 ```
+
+At the time of writing Conda 4.2 prints out errors like
+```
+Failed to create lock, do not run conda in parallel processes [errno 13]
+```
+This is a [known issue](https://github.com/conda/conda/issues/3469) and can be safely ignored
 
 === Requesting libraries
 
