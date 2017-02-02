@@ -26,7 +26,7 @@ The current list of environments can be found at https://anaconda.org/accessdev
 
 For the full list of packages available in an environment run '`conda list`'
 
-==== [analysis3](https://github.com/ScottWales/conda-envs/blob/master/analysis3.yml)
+==== [analysis3](https://github.com/ScottWales/conda-envs/blob/master/analysis3.yml) (default)
 
 Python 3 libraries for analysing climate and weather data, including
 
