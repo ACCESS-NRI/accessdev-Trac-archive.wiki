@@ -54,8 +54,9 @@ At least one program wasn't a valid executable: /projects/access/apps/rose/2016.
 ```
 Instead, remove this option and add `ulimit -s unlimited` to `raijin:$HOME/.bashrc`.
 
-With newer versions of openmpi, the mpirun wrapper script interferes with launching the debugger.
-The work-around is to use
+In the past, with some versions of openmpi, the mpirun wrapper script interfered with launching the debugger. However this doesn't seem to be an issue now so please report any problems with mpirun to access_help.
+
+For reference, the work-around was to use
 ```
 [[environment]]]
    ROSE_LAUNCHER = mpiexec
