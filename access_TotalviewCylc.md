@@ -1,15 +1,14 @@
 # Using the Totalview debugger from cylc
 
-These instructions are for cylc6. For cylc 5 see the earlier version https://accessdev.nci.org.au/trac/wiki/access/TotalviewCylc?version=2
-
 It's quite simple to modify a suite to run the model with the debugger. See u-aa243 for an example that runs the GA6 N48 test with totalview. 
 
 In the suite.rc file, add
 ```
-        pre-command scripting = """
+        pre-script = """
            .... 
            module load totalview
 ```
+(note this might be `pre-command scripting` in older suites.
 ``` 
 [[[environment]]]
           ROSE_LAUNCHER_PREOPTS = --debug
@@ -39,9 +38,9 @@ This script checks for the line
 ```
 ROSE_LAUNCHER_PREOPTS="--debug"
 ```
-in the suite.rc file before running xmessage so other non-debug suites should keep running without being affected. Unfortunately it's not possible to check this on a task level so every task in the suite will create a message window, even if that task isn't using the debugger. These have to be manually closed on task completion before the next task will run.
+in the job file before running xmessage so other non-debug suites should keep running without being affected. 
 
-cylc seems to show the debug job in the "ready submitting now" state rather than picking up that it is actually submitted. However it does detect when it starts to run and everything seems to work.
+cylc shows the debug job in the "ready submitting now" state rather than picking up that it is actually submitted. However it does detect when it starts to run and everything seems to work.
 
 ## Issues
 There is one unfortunate complication from the way rose implements the ulimit option. Many suites have
