@@ -19,7 +19,7 @@ ROSE_VERSION=2016.03.0 CYLC_VERSION=6.9.1 rose suite-run
 
 Note that matching versions of rose and cylc should be used (see following table for compatible versions). 
 
-If you simply restart a stopped suite it will use the new default versions which may work (except for the cylc5 to cylc6 change which was incompatible). However it's safer to specify the original versions explicitly (whether you're using `rose suite-run --restart` or starting from the cylc GUI).
+If you simply restart a stopped suite it will use the new default versions which may work (except for the cylc5 to cylc6 and cylc6 to cylc7 changes which were incompatible). However it's safer to specify the original versions explicitly (whether you're using `rose suite-run --restart` or starting from the cylc GUI).
 
 
 ## Version history
