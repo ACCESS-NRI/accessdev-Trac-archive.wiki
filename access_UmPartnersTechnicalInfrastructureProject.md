@@ -8,11 +8,11 @@
 
 ## Overview
 
-The UM Consortium Technical Infrastructure Project (UMTIP) is a collaborative project involving the core and associate UM Consortium members.  Project documentation is available on the [Technical Infrastructure TRAC wiki](https://code.metoffice.gov.uk/trac/TI) ([registration required](https://code.metoffice.gov.uk)), in particular, in the [Advisory Group](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG) sub-page.  The project [vision statement](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG/ProgrammeVisionStatement) therein gives the context, purpose, scope and goals of the project.
+The UM Consortium Technical Infrastructure Project (UMTIP) is a collaborative project involving the core and associate UM Consortium members.  Project documentation is available on the [Technical Infrastructure TRAC wiki](https://code.metoffice.gov.uk/trac/TI), which contains a list of the UMTIP Work Packages.  Further top-level programme information is contined in the [Advisory Group](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG) sub-page.  The project [vision statement](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG/ProgrammeVisionStatement) therein gives the context, purpose, scope and goals of the project.
 
 Participation of core members (UK Met Office, Bureau-CSIRO, KMA, NCMRWF and NIWA) is part of the UM Licence Agreement.  Under the terms of the UM Licence Agreement, the UM core partners have each agreed to 4 Full Time Equivalent (FTE) staff commitment to this programme.  In the ACCESS case, the commitment is 2 FTEs each for BoM and CSIRO.  The ARCCSS is not required to have a formal resource commitment to the partnership, but they are also involved in the project as UM associate members.
 
-**Bureau planned 2016-17 activities are provided below.  As far as possible, these contributions have been discussed and agreed with relevant managers in each of the work areas.**
+'''Bureau planned 2017-18 activities are provided below.  As far as possible, these contributions have been discussed and agreed with relevant managers in each of the work areas.
 
 == Progress reports
 
@@ -20,38 +20,7 @@ Participation of core members (UK Met Office, Bureau-CSIRO, KMA, NCMRWF and NIWA
  * [Progress reports Sep-Nov 2016](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPProgressNov2016#)
  * [Progress reports Jun-Aug 2016](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPProgressAug2016#)
 
-## ACCESS 2016-2017 contributions
-
-*Work-in-progress*
-
-Work Packages, leads and ACCESS points of contact.
-
-| **WP** | **WP description**                             | **WP lead**                 | **ACCESS points of contact; ACCESS contributors**            | BoM | CSIRO (*) |
-| --- | --- | --- | --- | --- | --- |
-| TIAG | *Advisory Group (and other management contributions)*                                   | Keir Bovis, **Michael Naughton**                    | Michael Naughton, Martin Dix, Scott Wales; Peter May, Gary Dietachmayer, Robin Bowen and others         | 0.3 | 0.1  |
-| TIRS | *Rose development and migration*                   | Dave Matthews, Keir Bovis     | none                                      |     |      |
-| TISD | *Suite Development*                                | Dave Matthews, Hilary Oliver  | Yi Xiao, Martin Dix, Scott Wales; Michael Naughton, Peter Steinle, Jin Lee, Susan Rennie | 0.3 | 0.5  |
-| TICM | *Common shared repositories and Trac environments* | Dave Matthews, Keir Bovis     | Martin Dix, Scott Wales                   | 0.1 | 0.1  |
-| TICT | *UM Configuration testing and system refresh*      | **Michael Naughton**, Glenn Greed | Michael Naughton, Scott Wales; Martin Dix, Lawrie Rikus and others | 0.2   |      |
-| TIFF | *File Formats – STASH, NetCDF and GRIB2*           | Mark Hedley                   | Martin Dix                                |     | 0.3  |
-| TIAN | *Stabilising and re-engineering ancillary file system* |Jamie Kettleborough        | Martin Dix, Peter Dobrohotoff             |     | 0.2  |
-| TICF | *Coupling Frameworks OASIS-MCT*                    | TBC                         | Dave Bi, Scott Wales                      |     | 0.2  |
-| TIAV | *Data Processing & Visualisation*                  | Mark Hedley                   | Martin Dix, Lawrie Rikus                  | 0.1 | 0.1  |
-| TIHP | *HPC Optimisation*                                 | **Ben Evans (NCI)**, Paul Selwood | Ilia Bermous, Milton Woods, ACCESS-Opt project members                                      | 0.5 |      |
-| TIDA | *Data Assimilation*                                | **Peter Steinle**, Adam Maycock | Peter Steinle, Tan Le             | 0.3 |      |
-| TILS | *Land-surface model interoperability*              | **Rachel Law**              | Rachel Law, Jhan Srbinovsky               |     | 0.55 |
-| TISU | *Small Utilities*                                  | **Lawrie Rikus** | Peter Steinle, Martin Dix, Wenming Lu, Gary Dietachmayer, Tan Le, Jin Lee | 0.2 |      |
-| TIVE | *Verification     *                                | Adam Clayton, Phil Gill | Chris Bridge; Jin Lee, Yi Xiao               | 0.1 |      |
-| TIDS | *Data Sharing -- Jasmin*                           | Keir Bovis | Martin Dix, Jin Lee, Scott Wales                             | 0.1 |      |
-| TIRA | *Reanalysis*                                       | | Peter Steinle, Chun-Hsu Su                                           | 0.2 |      |
-| TIOP | *Operational systems*                                | | Tennessee Leeuwenburg, Tim Pugh                                  | 0.2 |      |
-|Total |                                                      |                               |                                           | 2.6 | 2.05 |
-
-Notes:
- * *(*) CSIRO figures are 2015-16 numbers until they are updated for 2016-17.*\\
- * Nominal contributions are rounded up to 0.1, since we are not aiming to track contibutions to finer than this scale.
-
-== Summary of 2017-2018 contributions
+## ACCESS 2017-2018 contributions
 
 *Work-in-progress*
 
@@ -60,6 +29,12 @@ Notes:
 ''From 2015-16 onwards, each of the UM Partners was asked to nominate work packages where they would take lead role, and work packages where they would be devoting a significant part of a single staff member's effort.  Partners have also been asked to classify the work into Consortium Development (CD) and Local Implementation (LI) components. 
 
 ''For 2016-17, significant Bureau contributions (at least 0.2 FTE's) are proposed in TIAG, TISD, TICT, TIHP, TIDA, TISU, TIRA, TIOP work packages as follows.  
+
+''This version does not currently include CSIRO figures.
+
+''Nominal contributions are rounded up to 0.1, since we are not aiming to track contibutions to finer than this scale.
+
+== Summary of 2017-2018 contributions
 
  | **WP** | **WP description**                             | **WP lead**                 | **ACCESS points of contact; ACCESS contributors**            | BoM | CSIRO (*) |
 | --- | --- | --- | --- | --- | --- |
