@@ -8,7 +8,7 @@
 
 ## Overview
 
-The UM Consortium Technical Infrastructure Project (UMTIP) is a collaborative project involving the core and associate UM Consortium members.  Project documentation is available on the [Technical Infrastructure TRAC wiki](https://code.metoffice.gov.uk/trac/TI), which contains a list of the UMTIP Work Packages.  Further top-level programme information is contined in the [Advisory Group](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG) sub-page.  The project [vision statement](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG/ProgrammeVisionStatement) therein gives the context, purpose, scope and goals of the project.
+The UM Consortium Technical Infrastructure Project (UMTIP) is a collaborative project involving the core and associate UM Consortium members.  Project documentation is available on the [Technical Infrastructure TRAC wiki](https://code.metoffice.gov.uk/trac/TI), which contains a list of the UMTIP Work Packages.  Further top-level programme information is contined in the [Technical Advisory Group (TAG)](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG) sub-page.  The project [vision statement](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG/ProgrammeVisionStatement) therein gives the context, purpose, scope and goals of the project.
 
 Participation of core members (UK Met Office, Bureau-CSIRO, KMA, NCMRWF and NIWA) is part of the UM Licence Agreement.  Under the terms of the UM Licence Agreement, the UM core partners have each agreed to 4 Full Time Equivalent (FTE) staff commitment to this programme.  In the ACCESS case, the commitment is 2 FTEs each for BoM and CSIRO.  The ARCCSS is not required to have a formal resource commitment to the partnership, but they are also involved in the project as UM associate members.
 
@@ -24,88 +24,127 @@ Participation of core members (UK Met Office, Bureau-CSIRO, KMA, NCMRWF and NIWA
 
 *Work-in-progress*
 
-''Rose-Cylc and shared repository developments have formed a large part of activities for the last couple of years.  These are now well established, only require a small effort to keep updating to latest versions.  
+''For 2017-18, the partnership has identified two keynote projects to be major focus of UMTIP activities, in addition to the continuing work in the other work packages.  These focus project areas are observations capability, and ancillary file generation, within the [UmPartnersTechnicalInfrastructureProject](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#tida) and [[wiki:UmPartnersTechnicalInfrastructureProject#TIAN]work packages, respectively.  The following lists the proposed ACCESS contributions to each of the wok packages, arranged in the same alphabetical order as in the main table in the [Technical Infrastructure TRAC wiki](https://code.metoffice.gov.uk/trac/TI).  In addition, proposed [TIOP](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#tiop), [TIRA](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#tira) work packages have been added below to capture work that is not currently covered by the present work packages.  The initial version only includes Bureau contributions; CSIRO contributions can also be recorded here, in the same format, if desired.
 
-''From 2015-16 onwards, each of the UM Partners was asked to nominate work packages where they would take lead role, and work packages where they would be devoting a significant part of a single staff member's effort.  Partners have also been asked to classify the work into Consortium Development (CD) and Local Implementation (LI) components. 
+UM Partners have been asked to nominate work packages where they would take lead role, and work packages where they would be devoting a significant part of a single staff member's effort.  For 2017-18, significant Bureau contributions (at least 0.2 FTE's) are proposed in TIAG, TICT, TIDA, TIHP, TISD, TISU, TIRA, TIOP work packages below.
 
-''For 2016-17, significant Bureau contributions (at least 0.2 FTE's) are proposed in TIAG, TISD, TICT, TIHP, TIDA, TISU, TIRA, TIOP work packages as follows.  
+Partners have also been asked to classify the work into Consortium Development (CD) and Local Implementation (LI) components; this breakdown is included below. 
 
-''This version does not currently include CSIRO figures.
-
-''Nominal contributions are rounded up to 0.1, since we are not aiming to track contibutions to finer than this scale.
+Nominal contributions are rounded up to 0.1, since we are not trying to track contibutions to finer than this scale.
 
 == Summary of 2017-2018 contributions
 
- | **WP** | **WP description**                             | **WP lead**                 | **ACCESS points of contact; ACCESS contributors**            | BoM | CSIRO (*) |
-| --- | --- | --- | --- | --- | --- |
-
 === TIAG: Advisory Group (and other management contributions)
 
+ * [MOSRS TIAG link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG)
  * WP leads: Keir Bovis, Michael Naughton
- * ACCESS points of contact; ACCESS contributors: Michael Naughton, Martin Dix, Scott Wales; Peter May, Gary Dietachmayer, Robin Bowen and others
- * FTE's: BoM 0.3 (*) (CD: 0.2, LI: 0.1); CSIRO 0.1 (*)
- * BOM
+ * ACCESS contacts and contributors: Michael Naughton, Martin Dix, Scott Wales; Peter May, Gary Dietachmayer, Robin Bowen and others
+ * BOM FTE's: 0.3 (*) (CD: 0.2, LI: 0.1)
    * CD: Michael Naughton perform role as TAG chair. (0.1)
    * CD: Peter May handle ACCESS TI aspects on UM Consortium Board. (0.1)
    * LI: Michael Naughton, Peter May, Robin Bowen, Gary Dietachmayer engage in management activites to plan and deliver Bureau TIP contribution. (0.1)
 
-=== TISD: Suite Development and Design
+=== TIAN: Stabilising and re-engineering ancillary file system
 
- * WP leads: Dave Matthews, Hilary Oliver
- * ACCES points of contact: Yi Xiao, Martin Dix, Scott Wales; Michael Naughton, Peter Steinle, Jin Lee, Susan Rennie
+ * [MOSRS TIAN link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAN)
+ * WP leads: Jamie Kettleborough, Keir Bovis
+ * ACCESS contacts and contributors: Martin Dix, Imtiaz Dharssi
+ * BOM FTE's:
+   * CD 
+   * LI
 
- * FTE's: BoM 0.3 (*) (CD: 0.1, LI: 0.2); CSIRO 0.5 (*)
- * BOM
-   * CD: Collaborate on design, implementation and testing of shared portable versions of the main global and regional NWP and Seasonal Prediction suites. (0.1)
-   * LI: Keep in step with latest versions of Met Office NWP and Seasonal suites. (0.2)
-   * Yi Xiao, Jin Lee, Susan Rennie, Michael Naughton, Peter Steinle and other Bureau NWP and Seasonal Prediction staff are involved in aspects of suites development and design work.
+=== TIAV: Data processing and visualisation
+
+ * [MOSRS TIAV link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAV)
+ * WP lead: Raghav Sreevathsa
+ * ACCESS contacts and contributors: Martin Dix, Lawrie Rikus
+ * BOM FTE's: 0.1 (CD: 0.1; LI: 0.0) 
+   * CD: Bureau to implement, test and review IRIS tools and GUI developments. 
+   * CD: Bueau to participate in discussions and meetings on operational technical infrastructure aspects. (0.1)
+   * Lawrie Rikus to be primary Bureau contact point for TIAV work.
+
+=== TICD: Collaborative sharing of science codes and data
+
+ * [MOSRS TICD link](https://code.metoffice.gov.uk/trac/TI/wiki/TICD)
+ * WP leads: Keir Bovis, David Matthews
+ * ACCESS contacts and contributors: Martin Dix, Jin Lee, Scott Wales
+ * BoM FTE's: 0.1 (CD: 0.1; LI: 0.0) 
+ * BoM 
+   * LI: Identify files to be added to Jasmin data server; maintain Bureau TIDS mirror. (0.1)
+   * Jin Lee to be primary Bureau contact points for Jasmin.
 
 === TICT: UM Configuration Testing and system refresh
 
+ * [MOSRS TICT link](https://code.metoffice.gov.uk/trac/TI/wiki/TICT)
  * WP leads: Michael Naughton, Glenn Greed
- * ACCESS points of contact: Michael Naughton, Scott Wales; Martin Dix, Lawrie Rikus and others
- * FTE's: BoM 0.2 (*) (CD: 0.1, LI: 0.1)
- * BoM 
+ * ACCESS contacts and contributors: Michael Naughton, Scott Wales; Martin Dix, Lawrie Rikus and others
+ * BoM FTE's: BoM 0.2 (CD: 0.1, LI: 0.1)
    * CD: Lawrie Rikus working on ACCESS NWP STASH specification and procedures and tools for maintaining STASH settings in shared NWP suites.  This will involve engagement with MO developers and partners on STASH practices. (0.1)
    * LI: Keep up with cycle of UM releases. (0.1)
    * Lawrie Rikus, Asri Sulaiman, Ilia Bermous, Milton Woods, Yi Xiao, Wenming Lu all contributing.
 
+=== TIDA: Data Assimilation and observations capability
+
+ * [MOSRS TIDA link](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA)
+ * WP leads: Peter Steinle, Adam Maycock
+ * ACCESS points of contact and contributors: Peter Steinle, Tan Le
+ * BoM FTE's: 0.3 (CD: 0.2, LI: 0.1) 
+   * *Peter to provide further details.*'
+   * Work on aspects of obs monitoring and obs processing software components.
+   * Ref. Peter's 18-Apr email "DA Technical Infrastructure" and [0216-bom](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA/checkPoints/0216-bom) wiki notes.
+
+=== TIFF: File Formats - STASH, NetCDF and GRIB2
+
+ * [MOSRS TIFF link](https://code.metoffice.gov.uk/trac/TI/wiki/TIFF)
+ * WP lead: Mark Hedley
+ * ACCESS contacts and contributors: Martin Dix
+ * BOM FTE's:
+   * CD 
+   * LI
+ 
+=== TILS: Land surface model interoperability
+
+ * [MOSRS TILS link](https://code.metoffice.gov.uk/trac/TI/wiki/TILS)
+ * WP lead: Rachel Law
+ * ACCESS contacts and contributors: Rachel Law
+ * BOM FTE's:
+   * CD 
+   * LI
+
 === TIHP: High Performance Optimisation and Benchmarking
+
+ * [MOSRS TIHP link](https://code.metoffice.gov.uk/trac/TI/wiki/TIHP)
  * WP leads: Ben Evans (NCI), Paul Selwood
- * ACCESS points of contact and contributors: Ilia Bermous, Milton Woods, ACCESS-Opt project members
- * FTE's: BoM 0.5 (CD: 0.3, LI: 0.2)
- * BoM 
+ * ACCESS contacts and contributors: Ilia Bermous, Milton Woods, ACCESS-Opt project members
+ * BoM FTE's: BoM 0.5 (CD: 0.3, LI: 0.2)
   * CD: Contribute Bureau / ACCESS-Opt developments to UM partnership. (0.2)
   * LI: Implement and test latest MO optimisations in ACCESS models. (0.2)
   * CD: Collaborate on benchmark development, testing, sharing. (0.1)
   * Ilia Bermous, Milton Woods are principal staff allocated; Robin Bowen, Justin Freeman, Michael Naughton, Peter Steinle all contributing.
   * Ben Evans and other NCI ACCESS-Opt staff have major involvement in this work package.
 
-=== TIDA: Data Assimilation (Peter Steinle)
+=== TISD: Suite Development and Design
 
- * WP leads: Peter Steinle, Adam Maycock
- * ACCESS points of contact and contributors: Peter Steinle, Tan Le
- * FTE's: BoM 0.3 (CD: 0.2, LI: 0.1) 
- * BoM
-   * *Peter to provide details.*'
-   * Work on aspects of obs monitoring and obs processing software components.
-   * Ref. Peter's 18-Apr email "DA Technical Infrastructure" and [0216-bom](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA/checkPoints/0216-bom) wiki notes.
-   * Tan Le, Peter Steinle will be staff involved.
+ * [MOSRS TISD link](https://code.metoffice.gov.uk/trac/TI/wiki/TISD)
+ * WP leads: Dave Matthews, Hilary Oliver
+ * ACCES points of contact: Yi Xiao, Martin Dix, Scott Wales; Michael Naughton, Peter Steinle, Jin Lee, Susan Rennie
+ * BOM FTE's: BoM 0.3 (*) (CD: 0.1, LI: 0.2)
+   * CD: Collaborate on design, implementation and testing of shared portable versions of the main global and regional NWP and Seasonal Prediction suites. (0.1)
+   * LI: Keep in step with latest versions of Met Office NWP and Seasonal suites. (0.2)
+   * Yi Xiao, Jin Lee, Susan Rennie, Michael Naughton, Peter Steinle and other Bureau NWP and Seasonal Prediction staff are involved in aspects of suites development and design work.
 
 === TISU: Small Utilities
 
+ * [MOSRS TISU link](https://code.metoffice.gov.uk/trac/TI/wiki/TISU)
  * WP lead: Lawrie Rikus
  * ACCESS points of contact and contributors: Peter Steinle, Martin Dix, Wenming Lu, Gary Dietachmayer, Tan Le, Jin Lee
-
- * FTE's: BoM 0.2 (CD: 0.1; LI: 0.1) 
- * *Lawrie to provide details.*
- * BoM
+ * BoM FTE's: 0.2 (CD: 0.1; LI: 0.1) 
+   * *Lawrie to provide details.*
    * CD: ACCESS to create and manage projects in MOSRS utils svn repository ([trac](https://code.metoffice.gov.uk/trac/utils), [svn](https://code.metoffice.gov.uk/svn/utils/)). (0.1)
    * LI: Evaluate Met Office model asessment software (AutoAssess, TRUI, VER, VerPy) with recommendations for next steps in collaboration; overlaps with TIVE work package. (0.1) 
    * Lawrie Rikus, Susan Rennie, Peter Steinle, Tan Le, Gary Dietachmayer, Wenming Lu, Jin Lee contributors.
 
 === TIRA: Reanalysis (Peter Steinle)
-
 
  * 0.2 FTE's; (CD: 0.1; LI: 0.1) 
  * *These items from Keir's spreadsheet -- Peter to check.*
@@ -125,12 +164,6 @@ Participation of core members (UK Met Office, Bureau-CSIRO, KMA, NCMRWF and NIWA
 
 Minor Bureau contibutions of 0.1 FTE are also are proposed in TIAV, TICM, TIDS, TIVE work packages
 
-=== TIAV: IRIS -- Diagnostics and visualisation (Lawrie Rikus)
-
- * 0.1 FTE's; (CD: 0.1; LI: 0.0) 
- * CD: Bureau to implement, test and review IRIS tools and GUI developments. (0.1)
- * CD: Bueau to participate in discussions and meetings on operational technical infratructure aspects. (0.1)
- * Lawrie Rikus to be primary Bureau contact point for TIAV work.
 
 === TICM: Common shared repositories and Trac environments
 
@@ -140,16 +173,6 @@ Minor Bureau contibutions of 0.1 FTE are also are proposed in TIAV, TICM, TIDS, 
  * BoM 
    * LI: Maintain Bureau mirroring of MOSRS repositories and Bureau ACCESS TRAC systems. (0.1)
    * Asri Sulaiman to be primary Bureau contact point for TICM work.
-
-=== TIDS: Data Server (Jin Lee)
-| TIDS | *Data Sharing -- Jasmin*                           |  |
-| --- | --- | --- |
- * WP lead: Keir Bovis || 
- * ACCESS points of contact: Martin Dix, Jin Lee, Scott Wales
- * FTE's: BoM 0.1 (CD: 0.1; LI: 0.0) 
- * BoM 
-   * LI: Identify files to be added to Jasmin data server; maintain Bureau TIDS mirror. (0.1)
-   * Jin Lee to be primary Bureau contact points for Jasmin.
 
 === TIVE: Verification
 
