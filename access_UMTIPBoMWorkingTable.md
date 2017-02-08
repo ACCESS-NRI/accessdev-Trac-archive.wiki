@@ -4,7 +4,7 @@
 
 == Revision status
 
-[Michael Naughton] **Work in progress:** This page is currently being updated for 2017-18 plans.  Information below is subject to change.  In particular, sections of last year's text have been changed to *italics* where they have been kept as a placeholder for updating information.  When these sections are updated they should be put back to normal font.
+[Michael Naughton 09/02/2017] **Work in progress:** This page is currently being updated for 2017-18 plans.  Information below is subject to change.  
 
 == 2017-18 BoM Contribution Working Table
 
