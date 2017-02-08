@@ -2,6 +2,10 @@
 
 # UM Consortium Technical Infrastructure Collaboration Project
 
+== Revision status
+
+[Michael Naughton] **Work in progress:** This page is currently being updated for 2017-18 plans.  Information below is subject to change.  In particular, sections of last year's text have been changed to *italics* where they have been kept as a placeholder for updating information.  When these sections are updated they should be put back to normal font.
+
 ## Overview
 
 The UM Consortium Technical Infrastructure Project is a collaborative project involving the core and associate UM Consortium members.  Project documentation is available on the [Technical Infrastructure TRAC wiki](https://code.metoffice.gov.uk/trac/TI) ([registration required](https://code.metoffice.gov.uk)), in particular, in the [Advisory Group](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG) sub-page.  The project [vision statement](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG/ProgrammeVisionStatement) therein gives the context, purpose, scope and goals of the project.
@@ -12,10 +16,13 @@ Participation of core members (UK Met Office, Bureau-CSIRO, KMA, NCMRWF and NIWA
 
 == Progress reports
 
+ * [Progress reports Dec-Jan 2017](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPProgressJan2017#)
  * [Progress reports Sep-Nov 2016](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPProgressNov2016#)
  * [Progress reports Jun-Aug 2016](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPProgressAug2016#)
 
 ## ACCESS 2016-2017 contributions
+
+*Work-in-progress*
 
 Work Packages, leads and ACCESS points of contact.
 
@@ -46,11 +53,13 @@ Notes:
 
 ## Summary of Bureau 2016-2017 contributions
 
-Rose-Cylc and shared repository developments have formed a large part of activities for the last couple of years.  These are now well established, only require a small effort to keep updating to latest versions.  
+*Work-in-progress*
 
-From 2015-16 onwards, each of the UM Partners was asked to nominate work packages where they would take lead role, and work packages where they would be devoting a significant part of a single staff member's effort.  Partners have also been asked to classify the work into Consortium Development (CD) and Local Implementation components. 
+''Rose-Cylc and shared repository developments have formed a large part of activities for the last couple of years.  These are now well established, only require a small effort to keep updating to latest versions.  
 
-For 2016-17, significant Bureau contributions (at least 0.2 FTE's) are proposed in TIAG, TISD, TICT, TIHP, TIDA, TISU, TIRA, TIOP work packages as follows.  
+''From 2015-16 onwards, each of the UM Partners was asked to nominate work packages where they would take lead role, and work packages where they would be devoting a significant part of a single staff member's effort.  Partners have also been asked to classify the work into Consortium Development (CD) and Local Implementation components. 
+
+''For 2016-17, significant Bureau contributions (at least 0.2 FTE's) are proposed in TIAG, TISD, TICT, TIHP, TIDA, TISU, TIRA, TIOP work packages as follows.  
 
 === TIAG: Advisory Group (Michael Naughton)
 
