@@ -4,7 +4,7 @@
 
 == Revision status
 
-[Michael Naughton] **Work in progress:** This page is currently being updated.  Information below is subject to change.  In particular, sections of text from last report have been changed to *italics* where they have been kept as a placeholder for updating information.  When these sections are updated they should be put back to normal font.
+[Michael Naughton 09/02/2017] **Work in progress:** This page is currently being updated.  Information below is subject to change.  
 
 Highlight reports for UM Partners activities were requested to be provided.  Here are ACCESS responses for BoM, CSIRO, ARCCSS contributions, and additional ACCESS-related comments collated from the individual highlight report pages in https://code.metoffice.gov.uk/trac/TI/wiki/TIAG/TAG/highlightReports/1116 
 
