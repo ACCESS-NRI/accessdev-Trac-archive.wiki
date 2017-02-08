@@ -4,7 +4,7 @@
 
 == Revision status
 
-[Michael Naughton] **Work in progress:** This page is currently being updated for 2017-18 plans.  Information below is subject to change.  In particular, sections of last year's text have been changed to *italics* where they have been kept as a placeholder for updating information.  When these sections are updated they should be put back to normal font.
+[Michael Naughton 09/02/2017] **Work in progress:** This page is currently being updated for 2017-18 plans.  Information below is subject to change.  
 
 ## Overview
 
@@ -143,11 +143,22 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 
 === TIVE: Verification
 
+ * [MOSRS TIVE link](https://code.metoffice.gov.uk/trac/TI/wiki/TIVE)
  * WP leads: Adam Clayton, Phil Gill 
  * ACCESS contacts: Chris Bridge; Jin Lee, Yi Xiao
  * BoM FTE's: 0.1 (CD: 0.0; LI: 0.1) 
    * LI: Explore Bureau use of VER/VerPy verification packages in NWP suites. (0.1)
    * Jin Lee to be primary Bureau contact point, with several other Bureau NWP suite developers also participating.
+
+'''Proposed new projects
+
+=== TIOP: Operational Systems
+
+ * WP lead: Tennessee Leeuwenburg
+ * BoM FTE's: 0.2 (CD: 0.2; LI: 0.0) 
+   * CD: Bureau to take lead on security enhancement of UM TI components. (0.1)
+   * CD: Bueau to participate in discussions and meetings on operational technical infratructure aspects. (0.1)
+   * Tennessee Leeuwenburg and other ISS experts will be involved in this area, which follows on from visits and contacts since 2015.
 
 === TIRA: Regional reanalysis
 
@@ -161,13 +172,6 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * Report to TAG summarising progress and capability.
    * Aligned with Bureau Reanalysis project.
 
-=== TIOP: Operational Systems
-
- * WP lead: Tennessee Leeuwenburg
- * 0.2 FTE's; (CD: 0.2; LI: 0.0) 
- * CD: Bureau to take lead on security enhancement of UM TI components. (0.1)
- * CD: Bueau to participate in discussions and meetings on operational technical infratructure aspects. (0.1)
- * Tennessee Leeuwenburg and other ISS experts will be involved in this area, which follows on from 2015 visits and contacts.
 
 Minor Bureau contibutions of 0.1 FTE are also are proposed in TIAV, TICM, TIDS, TIVE work packages
 
@@ -180,25 +184,11 @@ Minor Bureau contibutions of 0.1 FTE are also are proposed in TIAV, TICM, TIDS, 
    * LI: Maintain Bureau mirroring of MOSRS repositories and Bureau ACCESS TRAC systems. (0.1)
    * Asri Sulaiman to be primary Bureau contact point for TICM work.
 
-=== TIVE: Verification
-
- * WP leads: Adam Clayton, Phil Gill 
- * ACCESS contacts: Chris Bridge; Jin Lee, Yi Xiao
- * BoM FTE's: 0.1 (CD: 0.0; LI: 0.1) 
-   * LI: Explore Bureau use of VER/VerPy verification packages in NWP suites. (0.1)
-   * Jin Lee to be primary Bureau contact point, with several other Bureau NWP suite developers also participating.
-
-## Summary of CSIRO 2016-2017 contributions
-
- * *To be added.*
- * *Currently postponed pending more information re CSIRO changes.* 
-
 == Working tables
 
  * [BoM Contributions Work Table](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPBoMWorkingTable#) (Feb2017)
  * [First revision of 2016-17 TI Programme Plan](https://code.metoffice.gov.uk/trac/TI/attachment/wiki/TIAG/ProgrammePlan/UM_Partner_Tech_WP2016-17_v1.0.docx) (19-May-2016) Excludes Advisory Group and Local Implementation programme components.
  * [TI-2016_17_FINAL.pdf](https://code.metoffice.gov.uk/trac/TI/attachment/wiki/TIAG/TAG_20160511/TI-2016_17_FINAL.pdf) Table of 2016-17 plans (May2106)
- * [BoM Contributions Work Table](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UPTIPBoMWorkingTable#) (Apr2016)
  * [TI-2016-17.xlsx](https://code.metoffice.gov.uk/trac/TI/attachment/wiki/TIAG/ProgrammePlan/TI-2016-17.xlsx) -- Draft spreadsheet of 2016-17 initial proposed plans (Apr2016)
 
 == Previous years 
