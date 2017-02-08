@@ -66,29 +66,39 @@ Notes:
 
 === TIAG: Advisory Group (and other management contributions)
 
- * WP Leads: Keir Bovis, **Michael Naughton**
+ * WP leads: Keir Bovis, Michael Naughton
  * ACCESS points of contact; ACCESS contributors: Michael Naughton, Martin Dix, Scott Wales; Peter May, Gary Dietachmayer, Robin Bowen and others
-         | 0.3 | 0.1  | (Michael Naughton) |
-| --- | --- | --- |
- * FTE's: BoM 0.3 (CD: 0.2, LI: 0.1); CSIRO 0.1
-  * BOM
+ * FTE's: BoM 0.3 (*) (CD: 0.2, LI: 0.1); CSIRO 0.1 (*)
+ * BOM
    * CD: Michael Naughton perform role as TAG chair. (0.1)
    * CD: Peter May handle ACCESS TI aspects on UM Consortium Board. (0.1)
    * LI: Michael Naughton, Peter May, Robin Bowen, Gary Dietachmayer engage in management activites to plan and deliver Bureau TIP contribution. (0.1)
 
-=== TISD: Suite Development and Design (Yi Xiao)
+=== TISD: Suite Development and Design
 
- * 0.3 FTE's; (CD: 0.1, LI: 0.2)
- * CD: Collaborate on design, implementation and testing of shared portable versions of the main global and regional NWP and Seasonal Prediction suites. (0.1)
- * LI: Keep in step with latest versions of Met Office NWP and Seasonal suites. (0.2)
- * Yi Xiao, Jin Lee, Susan Rennie, Michael Naughton, Peter Steinle and other Bureau NWP and Seasonal Prediction staff are involved in aspects of suites development and design work.
+ * WP leads: Dave Matthews, Hilary Oliver
+ * ACCES points of contact: Yi Xiao, Martin Dix, Scott Wales; Michael Naughton, Peter Steinle, Jin Lee, Susan Rennie
 
-=== TICT: UM Configuration Testing (Michael Naughton)
+ * FTE's: BoM 0.3 (*) (CD: 0.1, LI: 0.2); CSIRO 0.5 (*)
+ * BOM
+   * CD: Collaborate on design, implementation and testing of shared portable versions of the main global and regional NWP and Seasonal Prediction suites. (0.1)
+   * LI: Keep in step with latest versions of Met Office NWP and Seasonal suites. (0.2)
+   * Yi Xiao, Jin Lee, Susan Rennie, Michael Naughton, Peter Steinle and other Bureau NWP and Seasonal Prediction staff are involved in aspects of suites development and design work.
 
- * 0.2 FTE's; (CD: 0.1, LI: 0.1)
- * CD: Lawrie Rikus working on ACCESS NWP STASH specification and procedures and tools for maintaining STASH settings in shared NWP suites.  This will involve engagement with MO developers and partners on STASH practices. (0.1)
- * LI: Keep up with cycle of UM releases. (0.1)
- * Lawrie Rikus, Asri Sulaiman, Ilia Bermous, Milton Woods, Yi Xiao, Wenming Lu all contributing.
+
+
+| TICM | *Common shared repositories and Trac environments* | Dave Matthews, Keir Bovis     | Martin Dix, Scott Wales                   | 0.1 | 0.1  |
+| --- | --- | --- | --- | --- | --- |
+
+=== TICT: UM Configuration Testing and system refresh
+
+ * WP leads: Michael Naughton, Glenn Greed
+ * ACCESS points of contact: Michael Naughton, Scott Wales; Martin Dix, Lawrie Rikus and others || 0.2   ||      ||
+ * FTE's: BoM 0.2 (*) (CD: 0.1, LI: 0.1)
+ * BoM 
+  * CD: Lawrie Rikus working on ACCESS NWP STASH specification and procedures and tools for maintaining STASH settings in shared NWP suites.  This will involve engagement with MO developers and partners on STASH practices. (0.1)
+  * LI: Keep up with cycle of UM releases. (0.1)
+  * Lawrie Rikus, Asri Sulaiman, Ilia Bermous, Milton Woods, Yi Xiao, Wenming Lu all contributing.
 
 === TIHP: High Performance Optimisation and Benchmarking (Ben Evans; NCI)
 
