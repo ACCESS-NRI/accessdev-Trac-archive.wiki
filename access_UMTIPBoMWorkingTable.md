@@ -2,11 +2,15 @@
 
 = UM Consortium Technical Infrastructure Collaboration Project
 
-**(20 May 2016) THIS PAGE SUMMARISES 2016-17 BUREAU PLANNED CONTRIBUTIONS**
+== Revision status
 
-== BoM Contribution Working Table
+[Michael Naughton] **Work in progress:** This page is currently being updated for 2017-18 plans.  Information below is subject to change.  In particular, sections of last year's text have been changed to *italics* where they have been kept as a placeholder for updating information.  When these sections are updated they should be put back to normal font.
+
+== 2017-18 BoM Contribution Working Table
 
 Bureau contributions for each work package, and division into Consortium Development and Local Implementation components.
+
+'''Not yet updated
 
 | **WP** | **WP description**            | BoM | CD  | LI  |
 | --- | --- | --- | --- | --- |
