@@ -61,12 +61,20 @@ Notes:
 
 ''For 2016-17, significant Bureau contributions (at least 0.2 FTE's) are proposed in TIAG, TISD, TICT, TIHP, TIDA, TISU, TIRA, TIOP work packages as follows.  
 
-=== TIAG: Advisory Group (Michael Naughton)
+ | **WP** | **WP description**                             | **WP lead**                 | **ACCESS points of contact; ACCESS contributors**            | BoM | CSIRO (*) |
+| --- | --- | --- | --- | --- | --- |
 
- * 0.3 FTE's; (CD: 0.2, LI: 0.1)
- * CD: Michael Naughton perform role as TAG chair. (0.1)
- * CD: Peter May handle ACCESS TI aspects on UM Consortium Board. (0.1)
- * LI: Michael Naughton, Peter May, Robin Bowen, Gary Dietachmayer engage in management activites to plan and deliver Bureau TIP contribution. (0.1)
+=== TIAG: Advisory Group (and other management contributions)
+
+ * WP Leads: Keir Bovis, **Michael Naughton**
+ * ACCESS points of contact; ACCESS contributors: Michael Naughton, Martin Dix, Scott Wales; Peter May, Gary Dietachmayer, Robin Bowen and others
+         | 0.3 | 0.1  | (Michael Naughton) |
+| --- | --- | --- |
+ * FTE's: BoM 0.3 (CD: 0.2, LI: 0.1); CSIRO 0.1
+  * BOM
+   * CD: Michael Naughton perform role as TAG chair. (0.1)
+   * CD: Peter May handle ACCESS TI aspects on UM Consortium Board. (0.1)
+   * LI: Michael Naughton, Peter May, Robin Bowen, Gary Dietachmayer engage in management activites to plan and deliver Bureau TIP contribution. (0.1)
 
 === TISD: Suite Development and Design (Yi Xiao)
 
