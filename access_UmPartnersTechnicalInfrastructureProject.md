@@ -31,8 +31,6 @@ Partners have also been asked to classify the work into Consortium Development (
 
 Nominal contributions are rounded up to 0.1, since we are not trying to track contibutions to finer than this scale.
 
-== Summary of 2017-2018 contributions
-
 === TIAG: Advisory Group (and other management contributions)
 
  * [MOSRS TIAG link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG)
@@ -143,26 +141,35 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * LI: Evaluate Met Office model asessment software (AutoAssess, TRUI, VER, VerPy) with recommendations for next steps in collaboration; overlaps with TIVE work package. (0.1) 
    * Lawrie Rikus, Susan Rennie, Peter Steinle, Tan Le, Gary Dietachmayer, Wenming Lu, Jin Lee contributors.
 
-=== TIRA: Reanalysis (Peter Steinle)
+=== TIVE: Verification
 
- * 0.2 FTE's; (CD: 0.1; LI: 0.1) 
- * *These items from Keir's spreadsheet -- Peter to check.*
- * Development and delivery of reanalysis suite in roses-u.
- * Perform short parallel trial to validate suite installation c.f. standard reference reanalysis suite.
- * Run reanalysis.
- * Report to TAG summarising progress and capability.
- * Peter Steinle, Chun-Hsu Su, Greg Kociuba, Nathan Eizenberg all contributing.
- * Aligned with Bureau Reanalysis project.
+ * WP leads: Adam Clayton, Phil Gill 
+ * ACCESS contacts: Chris Bridge; Jin Lee, Yi Xiao
+ * BoM FTE's: 0.1 (CD: 0.0; LI: 0.1) 
+   * LI: Explore Bureau use of VER/VerPy verification packages in NWP suites. (0.1)
+   * Jin Lee to be primary Bureau contact point, with several other Bureau NWP suite developers also participating.
 
-=== TIOP: Operational Systems (Tennessee Leeuwenburg)
+=== TIRA: Reanalysis
 
+ * WP lead: Chun-Hsu Su
+ * ACCESS contacts and contributors: Peter Steinle, Greg Kociuba, Nathan Eizenberg
+ * BoM FTE's: 0.2 (CD: 0.1; LI: 0.1) 
+   * ''Peter Steinle and Chun-Hsu Su top provide details.
+   * Development and delivery of reanalysis suite in roses-u.
+   * Perform short parallel trial to validate suite installation c.f. standard reference reanalysis suite.
+   * Run reanalysis.
+   * Report to TAG summarising progress and capability.
+   * Aligned with Bureau Reanalysis project.
+
+=== TIOP: Operational Systems
+
+ * WP lead: Tennessee Leeuwenburg
  * 0.2 FTE's; (CD: 0.2; LI: 0.0) 
  * CD: Bureau to take lead on security enhancement of UM TI components. (0.1)
  * CD: Bueau to participate in discussions and meetings on operational technical infratructure aspects. (0.1)
  * Tennessee Leeuwenburg and other ISS experts will be involved in this area, which follows on from 2015 visits and contacts.
 
 Minor Bureau contibutions of 0.1 FTE are also are proposed in TIAV, TICM, TIDS, TIVE work packages
-
 
 === TICM: Common shared repositories and Trac environments
 
@@ -176,9 +183,8 @@ Minor Bureau contibutions of 0.1 FTE are also are proposed in TIAV, TICM, TIDS, 
 === TIVE: Verification
 
  * WP leads: Adam Clayton, Phil Gill 
- * ACCESS points of contac: Chris Bridge; Jin Lee, Yi Xiao
-
- * FTE's: BoM 0.1 (CD: 0.0; LI: 0.1) 
+ * ACCESS contacts: Chris Bridge; Jin Lee, Yi Xiao
+ * BoM FTE's: 0.1 (CD: 0.0; LI: 0.1) 
    * LI: Explore Bureau use of VER/VerPy verification packages in NWP suites. (0.1)
    * Jin Lee to be primary Bureau contact point, with several other Bureau NWP suite developers also participating.
 
