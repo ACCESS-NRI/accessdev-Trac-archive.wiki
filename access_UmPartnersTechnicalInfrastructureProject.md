@@ -64,11 +64,11 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 
  * [MOSRS TICD link](https://code.metoffice.gov.uk/trac/TI/wiki/TICD)
  * WP leads: Keir Bovis, David Matthews
- * ACCESS contacts and contributors: Martin Dix, Jin Lee, Scott Wales
- * BoM FTE's: 0.1 (CD: 0.1; LI: 0.0) 
- * BoM 
-   * LI: Identify files to be added to Jasmin data server; maintain Bureau TIDS mirror. (0.1)
-   * Jin Lee to be primary Bureau contact points for Jasmin.
+ * ACCESS contacts and contributors: Martin Dix, Jin Lee, Scott Wales, Asri Sulaiman
+ * BoM FTE's: 0.2 (CD: 0.1; LI: 0.1) 
+   * CD: Identify files to be added to Jasmin data server; maintain Bureau TIDS mirror. (0.1)
+   * LI: Maintain Bureau mirroring of MOSRS repositories and Bureau ACCESS TRAC systems. (0.1)
+   * Jin Lee, Asri Sulaiman to be primary Bureau contact points for Jasmin.
 
 === TICT: UM Configuration Testing and system refresh
 
@@ -173,16 +173,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * Aligned with Bureau Reanalysis project.
 
 
-Minor Bureau contibutions of 0.1 FTE are also are proposed in TIAV, TICM, TIDS, TIVE work packages
 
-=== TICM: Common shared repositories and Trac environments
-
- * WP leads: Dave Matthews, Keir Bovis  
- * ACCESS points of contact: Martin Dix, Scott Wales
- * FTE's: BoM 0.1 (CD: 0.0; LI: 0.1); CSIRO 0.1 (*) 
- * BoM 
-   * LI: Maintain Bureau mirroring of MOSRS repositories and Bureau ACCESS TRAC systems. (0.1)
-   * Asri Sulaiman to be primary Bureau contact point for TICM work.
 
 == Working tables
 
