@@ -176,7 +176,7 @@ Note: The solutions here may apply in the general cases when a suite cannot be r
  * Run `ps -ef | grep $suite` and kill the job related to $suite by `kill -9 $JOBNO`.
 
 #### Q: My log files from raijin don't appear on accessdev
-**A:** There is a delay in the generation of  STDOUT and STDERR log files created from a PBS job. Event hooks should call the wrapper script `rose task-hook2` instead of `rose task-hook` to ensure log files are pulled back from raijin to accessdev. Note this isn't ncessary with cylc 6.9.1 and newer where the retrieval is automatic.
+**A:** There may be a delay in the generation of STDOUT and STDERR log files created from a PBS job. Cylc is configured to retry several times after a delay. Note that files larger than 2 MB will not be automatically retrieved, though this can be overridden in your suite. If you're using a version of cylc earlier than 6.9.1, event hooks should call the wrapper script `rose task-hook2` instead of `rose task-hook` to ensure log files are pulled back from raijin to accessdev. 
 
 #### Q: I'm receiving an error about not finding the rose or cylc command
 **A:** Check to see if your suite.rc file contains the following lines in the initial scripting section
