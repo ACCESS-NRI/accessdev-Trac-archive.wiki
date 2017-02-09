@@ -44,8 +44,11 @@ Please advise me if there's any items that were missed here.
 == TIHP: HPC benchmarking and optimisation
 
  * BoM
-  * Ilia has continued to work on extending OMP coverage in UM
-    * Mods have gone into UM7.6 release; see [UM10.6 release notes](https://code.metoffice.gov.uk/trac/um/wiki/ReleaseNotes10.6)
+   * Ilia's work
+    - Continued work on the OpenMP coverage improvement in the UM and JULES sources; see following tickets:
+      - um (15):UM: 1960, 2023, 2370, 2404, 2512, 2516, 2540, 2551, 2595, 2614, 2617, 2620, 2630, 2641, 2683
+      - jules: 433
+    - Successfully ran 10km PS39 job on NCI Raijin machine (Fujitsu), ported to BoM Terra machine (Cray) using Cray compiler.
  * NCI
   * Ben Evans has completed ACCESS-Opt project Apr-Sep 2016 progress report (to be added)
   * Ben Evans and Rui Yang (?) attended ECMWF HPC Workshop
