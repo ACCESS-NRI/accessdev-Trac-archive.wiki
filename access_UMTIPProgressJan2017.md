@@ -6,25 +6,24 @@
 
 [Michael Naughton 09/02/2017] **Work in progress:** This page is currently being updated.  Information below is subject to change.  
 
-Highlight reports for UM Partners activities were requested to be provided.  Here are ACCESS responses for BoM, CSIRO, ARCCSS contributions, and additional ACCESS-related comments collated from the individual highlight report pages in https://code.metoffice.gov.uk/trac/TI/wiki/TIAG/TAG/highlightReports/1116 
+Highlight reports for UM Partners activities were requested to be provided.  Here are ACCESS responses for BoM, CSIRO, ARCCSS and NCI contributions, and additional ACCESS-related comments collated from the individual highlight report pages in https://code.metoffice.gov.uk/trac/TI/wiki/TIAG/TAG/highlightReports/1116 ''(MN: change to 0117 when ready).
 
-Please advise me if there's any items that were missed here.
+Please advise me if there's any items missed here.
 
 == TIAG: Advisory Group
 
  * Peter May represented ACCESS in UM Partner Board meetings and discussions.
  * Michael Naughton, Martin Dix and Scott Wales participated in TAG meetings and discussions.
- * Jon Petch visited ARCCSS, BoM and CSIRO in November for collaboration discussions.
- * Keir Bovis will visit BoM from 28 November to 9 December for the Reanalysis and DA Workshops and UMTIP discussions. 
-
-== TISD: Suite Design
-
- * Met Office
-   * [TISD videoconference took place in October and was well attended.](https://code.metoffice.gov.uk/trac/TI/wiki/TISD/checkPoints/1016)
-   * Concerns from partners about improving Global research suite portability and improvements to the handling of STASH are being considered within the Met Office.
-   * Availability of key Met Office resource to help coordinate these activities is being reviewed.
-   * Met Office model owners continue to provide advice and support over a range of model suite configurations.
+ * BoM hosted CAWCR Workshop and Reanalysis Workshops at start of December, with large number of Australian and overseas UM Partnership participants.
+ * Keir Bovis visited BoM from 28 November to 9 December for the Reanalysis and DA Workshops and UMTIP discussions. 
+ * Peter May visited Met Office in January for collaboration discussions.
+ * Tony Hirst, Oscar Alves and Harry Hendon will attend Wellington GMED meeting in February.
  
+== TIAN: Ancillary files software
+
+ * CSIRO
+   * Development towards reading NetCDF Ancillary Files in the UM. Prototype code tested on wider range of input files and further integrated into replanca-rcf_replanca. 
+
 == TICD: Collaboration facilities
 
  * BoM
@@ -33,25 +32,8 @@ Please advise me if there's any items that were missed here.
    * Use of IP address range white-listing to be expanded at partner sites to allow Trac page viewing without requiring authenticated sign-in is under discussion for BoM. 
 
 == TICT: UM versions and configuration testing
- 
-== TIAN: Ancillary files software
-
- * CSIRO
-   * Development towards reading NetCDF Ancillary Files in the UM. Prototype code tested on wider range of input files and further integrated into replanca-rcf_replanca. 
 
 == TIAV: Data processing and visulalisation
-
-== TIHP: HPC benchmarking and optimisation
-
- * BoM
-   * Ilia's work
-    - Continued work on the OpenMP coverage improvement in the UM and JULES sources; see following tickets:
-      - um (15):UM: 1960, 2023, 2370, 2404, 2512, 2516, 2540, 2551, 2595, 2614, 2617, 2620, 2630, 2641, 2683
-      - jules: 433
-    - Successfully ran 10km PS39 job on NCI Raijin machine (Fujitsu), ported to BoM Terra machine (Cray) using Cray compiler.
- * NCI
-  * Ben Evans has completed ACCESS-Opt project Apr-Sep 2016 progress report (to be added)
-  * Ben Evans and Rui Yang (?) attended ECMWF HPC Workshop
 
 == TIDA: Data assimilation
 
@@ -66,6 +48,18 @@ Please advise me if there's any items that were missed here.
  * BoM
    * BoM progress to-date can be found [found here](https://code.metoffice.gov.uk/trac/TI/ticket/68)
 
+== TIHP: HPC benchmarking and optimisation
+
+ * BoM
+   * Ilia's work
+    - Continued work on the OpenMP coverage improvement in the UM and JULES sources; see following tickets:
+      - um (15):UM: 1960, 2023, 2370, 2404, 2512, 2516, 2540, 2551, 2595, 2614, 2617, 2620, 2630, 2641, 2683
+      - jules: 433
+    - Successfully ran 10km PS39 job on NCI Raijin machine (Fujitsu), ported to BoM Terra machine (Cray) using Cray compiler.
+ * NCI
+  * Ben Evans has completed ACCESS-Opt project Apr-Sep 2016 progress report (to be added)
+  * Ben Evans and Rui Yang (?) attended ECMWF HPC Workshop
+
 == TILS: Land surface modelling
 
   * CSIRO
@@ -76,9 +70,17 @@ Please advise me if there's any items that were missed here.
    * Collaborative meetings were held via video conference in [August](https://code.metoffice.gov.uk/trac/TI/wiki/TILS/checkpoints/0816) and [September](https://code.metoffice.gov.uk/trac/TI/wiki/TILS/checkpoints/0916) to update on current status and discuss future direction of project. Agenda, participants, actionable items resulting from these meetings are described in the links.
    * Ian Harman (CSIRO) visiting the Met Office for 1 week during November 2016
 
-== TIVE: Verification
+== TISD: Suite Design
+
+ * Met Office
+   * [TISD videoconference took place in October and was well attended.](https://code.metoffice.gov.uk/trac/TI/wiki/TISD/checkPoints/1016)
+   * Concerns from partners about improving Global research suite portability and improvements to the handling of STASH are being considered within the Met Office.
+   * Availability of key Met Office resource to help coordinate these activities is being reviewed.
+   * Met Office model owners continue to provide advice and support over a range of model suite configurations.
 
 == TISU: Small utilities for model diagnosis, monitoring, optimisation 
+
+== TIVE: Verification
 
 == Links
 
