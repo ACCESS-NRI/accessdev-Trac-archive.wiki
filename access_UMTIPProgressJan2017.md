@@ -12,6 +12,7 @@ Please advise me if there's any items missed here.
 
 == TIAG: Advisory Group
 
+ * ''[Michael Naughton: updated 10/02/2017]
  * Peter May represented ACCESS in UM Partner Board meetings and discussions.
  * Michael Naughton, Martin Dix and Scott Wales participated in TAG meetings and discussions.
  * BoM hosted CAWCR Workshop and Reanalysis Workshops at start of December, with large number of Australian and overseas UM Partnership participants.
@@ -21,16 +22,19 @@ Please advise me if there's any items missed here.
  
 == TIAN: Ancillary files software
 
+ * ''f5689c5fa3e8f040c24ab6cdbf9a3a86f2212ad1
  * [MOSRS TIAN highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAN/highlightReports/0217)
  * CSIRO
    * Development towards reading NetCDF Ancillary Files in the UM. Prototype code tested on wider range of input files and further integrated into replanca-rcf_replanca. 
 
 == TIAV: Data processing and visulalisation
 
+ * ''f5689c5fa3e8f040c24ab6cdbf9a3a86f2212ad1
  * [MOSRS TIAV highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAV/highlightReports/0217)
 
 == TICD: Collaboration facilities
 
+ * ''f5689c5fa3e8f040c24ab6cdbf9a3a86f2212ad1
  * [MOSRS TICD highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TICD/highlightReports/0217)
  * BoM
    * Jin Lee, Martin Dix and Michael Naughton attended November TICD video-conference.
@@ -39,10 +43,12 @@ Please advise me if there's any items missed here.
 
 == TICT: UM versions and configuration testing
 
+ * ''f5689c5fa3e8f040c24ab6cdbf9a3a86f2212ad1
  * [MOSRS TICT highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TICT/highlightReports/0217)
 
 == TIDA: Data assimilation
 
+ * ''f5689c5fa3e8f040c24ab6cdbf9a3a86f2212ad1
  * [MOSRS TIDA highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA/highlightReports/0217)
  * Met Office
    * TIDA videoconference took place in November.
@@ -57,6 +63,7 @@ Please advise me if there's any items missed here.
 
 == TIHP: HPC benchmarking and optimisation
 
+ * ''[Michael Naughton: BoM section updated 10/02/2017]
  * [MOSRS TIHP highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TIHP/highlightReports/0217)
  * BoM
    * Ilia's work
@@ -70,6 +77,7 @@ Please advise me if there's any items missed here.
 
 == TILS: Land surface modelling
 
+ * ''f5689c5fa3e8f040c24ab6cdbf9a3a86f2212ad1
  * [MOSRS TILS highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TILS/highlightReports/0217)
   * CSIRO
    * The interoperability between CABLE and JULES Land-Surface Schemes (LSSs) was introduced in the [JULES(35)](https://code.metoffice.gov.uk/trac/jules/ticket/35#ticket) and the [UM(264)](https://code.metoffice.gov.uk/trac/um/ticket/264) ticketing, management systems . A staged approach has been adopted to implement the use of CABLE, via coupling to JULES, as an alternative Land-Surface Scheme. The above tickets have been updated to reflect this staged approach. [JULES(393)](https://code.metoffice.gov.uk/trac/jules/ticket/393#ticket) and [UM(2433)](https://code.metoffice.gov.uk/trac/um/ticket/2433#ticket) tickets have been submitted to specifically address the implementation of stage 1. 
@@ -81,6 +89,7 @@ Please advise me if there's any items missed here.
 
 == TISD: Suite Design
 
+ * ''f5689c5fa3e8f040c24ab6cdbf9a3a86f2212ad1
  * [MOSRS TISD highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TISD/highlightReports/0217)
  * Met Office
    * [TISD videoconference took place in October and was well attended.](https://code.metoffice.gov.uk/trac/TI/wiki/TISD/checkPoints/1016)
@@ -90,10 +99,12 @@ Please advise me if there's any items missed here.
 
 == TISU: Small utilities for model diagnosis, monitoring, optimisation 
 
+ * ''f5689c5fa3e8f040c24ab6cdbf9a3a86f2212ad1
  * [MOSRS TISU highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TISU/highlightReports/0217)
 
 == TIVE: Verification
 
+ * ''f5689c5fa3e8f040c24ab6cdbf9a3a86f2212ad1
  * [MOSRS TIVE highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TIVE/highlightReports/0217)
 
 == Links
