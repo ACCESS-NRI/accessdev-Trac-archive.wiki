@@ -24,6 +24,8 @@ Please advise me if there's any items missed here.
  * CSIRO
    * Development towards reading NetCDF Ancillary Files in the UM. Prototype code tested on wider range of input files and further integrated into replanca-rcf_replanca. 
 
+== TIAV: Data processing and visulalisation
+
 == TICD: Collaboration facilities
 
  * BoM
@@ -32,8 +34,6 @@ Please advise me if there's any items missed here.
    * Use of IP address range white-listing to be expanded at partner sites to allow Trac page viewing without requiring authenticated sign-in is under discussion for BoM. 
 
 == TICT: UM versions and configuration testing
-
-== TIAV: Data processing and visulalisation
 
 == TIDA: Data assimilation
 
