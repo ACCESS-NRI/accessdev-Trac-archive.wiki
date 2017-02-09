@@ -6,7 +6,7 @@
 
 [Michael Naughton 09/02/2017] **Work in progress:** This page is currently being updated.  Information below is subject to change.  
 
-Highlight reports for UM Partners activities were requested to be provided.  Here are ACCESS responses for BoM, CSIRO, ARCCSS and NCI contributions, and additional ACCESS-related comments collated from the individual highlight report pages in https://code.metoffice.gov.uk/trac/TI/wiki/TIAG/TAG/highlightReports/1116 ''(MN: change to 0117 when ready).
+Highlight reports for UM Partners activities were requested to be provided.  Here are ACCESS responses for BoM, CSIRO, ARCCSS and NCI contributions, and additional ACCESS-related comments collated from the individual highlight report pages in https://code.metoffice.gov.uk/trac/TI/wiki/TIAG/TAG/highlightReports/0217.
 
 Please advise me if there's any items missed here.
 
@@ -21,13 +21,17 @@ Please advise me if there's any items missed here.
  
 == TIAN: Ancillary files software
 
+ * [MOSRS TIAN highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAN/highlightReports/0217)
  * CSIRO
    * Development towards reading NetCDF Ancillary Files in the UM. Prototype code tested on wider range of input files and further integrated into replanca-rcf_replanca. 
 
 == TIAV: Data processing and visulalisation
 
+ * [MOSRS TIAV highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAV/highlightReports/0217)
+
 == TICD: Collaboration facilities
 
+ * [MOSRS TICD highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TICD/highlightReports/0217)
  * BoM
    * Jin Lee, Martin Dix and Michael Naughton attended November TICD video-conference.
    * Intermittent connectivity problems from Australia and New Zealand were discussed.
@@ -35,8 +39,11 @@ Please advise me if there's any items missed here.
 
 == TICT: UM versions and configuration testing
 
+ * [MOSRS TICT highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TICT/highlightReports/0217)
+
 == TIDA: Data assimilation
 
+ * [MOSRS TIDA highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA/highlightReports/0217)
  * Met Office
    * TIDA videoconference took place in November.
      * Focus of discussion centred on paper outlining scope for the development of an observation capability covering:
@@ -50,6 +57,7 @@ Please advise me if there's any items missed here.
 
 == TIHP: HPC benchmarking and optimisation
 
+ * [MOSRS TIHP highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TIHP/highlightReports/0217)
  * BoM
    * Ilia's work
     - Continued work on the OpenMP coverage improvement in the UM and JULES sources; see following tickets:
@@ -62,6 +70,7 @@ Please advise me if there's any items missed here.
 
 == TILS: Land surface modelling
 
+ * [MOSRS TILS highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TILS/highlightReports/0217)
   * CSIRO
    * The interoperability between CABLE and JULES Land-Surface Schemes (LSSs) was introduced in the [JULES(35)](https://code.metoffice.gov.uk/trac/jules/ticket/35#ticket) and the [UM(264)](https://code.metoffice.gov.uk/trac/um/ticket/264) ticketing, management systems . A staged approach has been adopted to implement the use of CABLE, via coupling to JULES, as an alternative Land-Surface Scheme. The above tickets have been updated to reflect this staged approach. [JULES(393)](https://code.metoffice.gov.uk/trac/jules/ticket/393#ticket) and [UM(2433)](https://code.metoffice.gov.uk/trac/um/ticket/2433#ticket) tickets have been submitted to specifically address the implementation of stage 1. 
    * In addition to the more official, ticketed, development of the CABLE-JULES interoperability, we have also coupled CABLE to the UM via JULES for UM8.5 and UM10.1.  We have a long coupled (atmosphere/ocean) run with UM8.5 now and are reasonably happy with the results. 
@@ -72,6 +81,7 @@ Please advise me if there's any items missed here.
 
 == TISD: Suite Design
 
+ * [MOSRS TISD highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TISD/highlightReports/0217)
  * Met Office
    * [TISD videoconference took place in October and was well attended.](https://code.metoffice.gov.uk/trac/TI/wiki/TISD/checkPoints/1016)
    * Concerns from partners about improving Global research suite portability and improvements to the handling of STASH are being considered within the Met Office.
@@ -80,7 +90,11 @@ Please advise me if there's any items missed here.
 
 == TISU: Small utilities for model diagnosis, monitoring, optimisation 
 
+ * [MOSRS TISU highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TISU/highlightReports/0217)
+
 == TIVE: Verification
+
+ * [MOSRS TIVE highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TIVE/highlightReports/0217)
 
 == Links
 
