@@ -89,9 +89,11 @@ Please advise me if there's any items missed here.
 
 == TISD: Suite Design
 
-  * Dec. 2016 to Feb. 2017  Yi Xiao
+ * ''[Yi Xiao, 11/02/2017]
+ * [MOSRS TISD highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TISD/highlightReports/0217)
+ * Dec. 2016 to Feb. 2017
+ * The focus in the past three months is implementing PS38 suites, global, UKV and MOGREPS-UK at NCI, replacing UK STASH with BOM STASH, and associated archiving tasks. We also worked with Marek Wlasak on the CVT suite, and it is now can support both sites, UK and NCI.
 
-  The focus in the past three months is implementing PS38 suites, global, UKV and MOGREPS-UK at NCI, replacing UK STASH with BOM STASH, and associated archiving tasks. We also worked with Marek Wlasak on the CVT suite, and it is now can support both sites, UK and NCI.
     1.	Global Suite - Completed upgrade to PS38, trailed at N320/N216 for about 6 weeks at NCI. In the process of moving the suite to Terra, BOM small Cray machine, where UM will be upgraded to 10.6. Operational implementation is being planned. It is recommended that our global suite will be running with deterministic at 12km. The planed ensemble resolution was N400. However, it is not finalised. The operational implementation will soon start on our Cray HPC in the Bureau.
     1.	City and City Ensemble suite - It is proven rather challenging to generate correct ancillary files for high resolution city systems. Much of time has been spent on this activity, and we are now much better in generating ancillaries. However not fully resolved yet. The city suite is based on UKV-PS38, with updated OPS (to version 2016.11.0), to accommodate our radar observations, and UM to 10.6. The suite is tested on our APS3 Sydney domain. Domain grids are handled via a dictionary. The city ensemble suite is based on PS38 MOGREPS-UK.  The suite is adapted to one version of Sydney domain, which was used in a forecast demonstration project in 2013. It has run a couple of cycles, with dummy VER and archiving steps. Work is currently underway to move the domain to the APS3 ACCESS-SYE domain. We have had an issue with the Stomatal Conductance field that has recently been solved, which resulted from the Bureau attempting to run the single tile urban scheme rather than the 2-tile urban scheme. Some preliminary work has begun to look at the potential to upgrade to UM10.6. The plan is to extend testing to the rest city domains. We will start to work on generating covariance files, and other control data, such as stationlists.
     1.	Other activities
@@ -108,13 +110,7 @@ Please advise me if there's any items missed here.
      * Convective scale: hopefully, portability design aspects will be included in the new regional NWP trial suites (being developed for PS40?).
      * Modular suites: we're interested in planning for using modular Cylc functionality in suite deign, to increase flexibility in our internal suites, and between research and operations, and between partners.
 
- * ''f5689c5fa3e8f040c24ab6cdbf9a3a86f2212ad1
- * [MOSRS TISD highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TISD/highlightReports/0217)
- * Met Office
-   * [TISD videoconference took place in October and was well attended.](https://code.metoffice.gov.uk/trac/TI/wiki/TISD/checkPoints/1016)
-   * Concerns from partners about improving Global research suite portability and improvements to the handling of STASH are being considered within the Met Office.
-   * Availability of key Met Office resource to help coordinate these activities is being reviewed.
-   * Met Office model owners continue to provide advice and support over a range of model suite configurations.
+
 
 == TISU: Small utilities for model diagnosis, monitoring, optimisation 
 
