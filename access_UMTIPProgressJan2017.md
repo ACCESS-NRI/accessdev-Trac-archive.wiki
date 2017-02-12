@@ -89,6 +89,25 @@ Please advise me if there's any items missed here.
 
 == TISD: Suite Design
 
+  * Dec. 2016 to Feb. 2017  Yi Xiao
+
+  The focus in the past three months is implementing PS38 suites, global, UKV and MOGREPS-UK at NCI, replacing UK STASH with BOM STASH, and associated archiving tasks. We also worked with Marek Wlasak on the CVT suite, and it is now can support both sites, UK and NCI.
+    1.	Global Suite - Completed upgrade to PS38, trailed at N320/N216 for about 6 weeks at NCI. In the process of moving the suite to Terra, BOM small Cray machine, where UM will be upgraded to 10.6. Operational implementation is being planned. It is recommended that our global suite will be running with deterministic at 12km. The planed ensemble resolution was N400. However, it is not finalised. The operational implementation will soon start on our Cray HPC in the Bureau.
+    1.	City and City Ensemble suite - It is proven rather challenging to generate correct ancillary files for high resolution city systems. Much of time has been spent on this activity, and we are now much better in generating ancillaries. However not fully resolved yet. The city suite is based on UKV-PS38, with updated OPS (to version 2016.11.0), to accommodate our radar observations, and UM to 10.6. The suite is tested on our APS3 Sydney domain. Domain grids are handled via a dictionary. The city ensemble suite is based on PS38 MOGREPS-UK.  The suite is adapted to one version of Sydney domain, which was used in a forecast demonstration project in 2013. It has run a couple of cycles, with dummy VER and archiving steps. Work is currently underway to move the domain to the APS3 ACCESS-SYE domain. We have had an issue with the Stomatal Conductance field that has recently been solved, which resulted from the Bureau attempting to run the single tile urban scheme rather than the 2-tile urban scheme. Some preliminary work has begun to look at the potential to upgrade to UM10.6. The plan is to extend testing to the rest city domains. We will start to work on generating covariance files, and other control data, such as stationlists.
+    1.	Other activities
+     * Early this month, the Bureau has invited Dr. Hilary Oliver to attend a cylc workshop, which aims to gather requirements on cylc -- a potential operational scheduler. 
+     * The Bureau will invite Dr. Mike Thurlow to working in the Bureau for four weeks, assisting the operational global suite implementation.
+    1. Suite Portability - It is great to hear that the portability will be formally addressed across UM partners. We are very keen to contribute. We believe that Mike’s visit will boost the progress on this important activity, through our operational implementation. Our experience and approaches to the portability is not entirely consistency, and we are looking forward to some assistance from Mike’s visit. Here are a few examples:
+     * Research global suite We adopted a two-stage approach to producing our suite to run at NCI. 
+      * The first stage was to run the suite with minimal changes, by adding extra NCI config files etc. to the suite. This allows us to more-or-less run the suite in an identical manner to the Met Office. The first stage suite is u-ag312.
+      * The second stage involved implementing BoM components including STASH and new archiving tasks. The second stage suite is u-ah862.
+     * Research City suites - We factored out site dependent elements from the runtime.rc file, such as HPC directives and resources, they are put into separate include files, and get included back into the suite.rc file. We also replaced hard-wired domain in apps with domain specific variables, these domain specific variables are defined in a separate include file, or through a dictionary variable. 
+     * The CVT suite - A branch is created from the suite owner’s suite, and modifications are explained, reviewed, and adjusted, eventually changes are merged back into the suite owner’s trunk after some testing.
+     * Operational Implementation - Approach is like our city suite approach, but we have gone a bit further to address additional dependencies between different operational systems. The work is at its early stage; Mike’s visit will help us to finalize it, to create a truly portable global suite.
+    1. Further comments 
+     * Convective scale: hopefully, portability design aspects will be included in the new regional NWP trial suites (being developed for PS40?).
+     * Modular suites: we're interested in planning for using modular Cylc functionality in suite deign, to increase flexibility in our internal suites, and between research and operations, and between partners.
+
  * ''f5689c5fa3e8f040c24ab6cdbf9a3a86f2212ad1
  * [MOSRS TISD highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TISD/highlightReports/0217)
  * Met Office
