@@ -1,30 +1,7 @@
 ----
-[[PageOutline,azwiki]]
-```
-#!html
-<h1 style="text-align: left; color: blue">azwiki AZS TEST</h1>
-<h1 style="text-align: left; color: blue">   ------------------------</h1>
-<font face="verdana" color="green">
-```
-[[PageOutline]]
 
-
-
-
-
-# ---- AZS TEST PAGE ---
-
-
-
-
-
-
-
-
-
-
-
-
+# --- AZWIKI ---
+[[PageOutline(2-8,Page Contents,inline,unnumbered)]]
 
 
 
