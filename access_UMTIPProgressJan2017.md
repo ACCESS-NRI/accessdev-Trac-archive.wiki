@@ -60,6 +60,7 @@ Please advise me if there's any items missed here.
      * Paper to be presented at next TAG meeting
  * BoM
    * BoM progress to-date can be found [found here](https://code.metoffice.gov.uk/trac/TI/ticket/68)
+   * Also endeavouring to arrange secondment to provide extra assistance and come up with a more complete solution
 
 == TIHP: HPC benchmarking and optimisation
 
