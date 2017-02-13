@@ -1,5 +1,5 @@
 ----
-# azwiki
+[[PageOutline,azwiki]]
 ```
 #!html
 <h1 style="text-align: left; color: blue">azwiki AZS TEST</h1>
