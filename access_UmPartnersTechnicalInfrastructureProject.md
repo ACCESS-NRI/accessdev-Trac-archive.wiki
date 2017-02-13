@@ -98,15 +98,6 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * BOM FTE's:
    * CD 
    * LI
- 
-=== TILS: Land surface model interoperability
-
- * [MOSRS TILS link](https://code.metoffice.gov.uk/trac/TI/wiki/TILS)
- * WP lead: Rachel Law
- * ACCESS contacts and contributors: Rachel Law
- * BOM FTE's:
-   * CD 
-   * LI
 
 === TIHP: High Performance Optimisation and Benchmarking
 
@@ -119,6 +110,15 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
   * CD: Collaborate on benchmark development, testing, sharing. (0.1)
   * Ilia Bermous, Milton Woods are principal staff allocated; Robin Bowen, Justin Freeman, Michael Naughton, Peter Steinle all contributing.
   * Ben Evans and other NCI ACCESS-Opt staff have major involvement in this work package.
+
+=== TILS: Land surface model interoperability
+
+ * [MOSRS TILS link](https://code.metoffice.gov.uk/trac/TI/wiki/TILS)
+ * WP lead: Rachel Law
+ * ACCESS contacts and contributors: Rachel Law
+ * BOM FTE's:
+   * CD 
+   * LI
 
 === TISD: Suite Development and Design
 
