@@ -39,7 +39,7 @@ Python 3 libraries for analysing climate and weather data, including
  * seaborn
  * netcdf4
 
-==== [analysis2](https://github.com/ScottWales/conda-envs/blob/master/analysis2.yml)
+==== [analysis27](https://github.com/ScottWales/conda-envs/blob/master/analysis27.yml)
 
 As 'analysis3', but for Python 2.7
 
@@ -50,7 +50,7 @@ A basic environment with Python 3, including
  * numpy
  * scipy
 
-==== [python2](https://github.com/ScottWales/conda-envs/blob/master/python2.yml)
+==== [python27](https://github.com/ScottWales/conda-envs/blob/master/python27.yml)
 
 As 'python3', but for Python 2.7
 
