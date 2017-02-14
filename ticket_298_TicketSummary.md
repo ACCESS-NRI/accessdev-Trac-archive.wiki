@@ -22,6 +22,9 @@
 
    **Note 2.** u-ag312 differs from PS38 suite, u-ad365: see rose-suite.conf
 
+### Turning on gl_ops_process_ahiclear app and related apps
+
+
 ### Impact of a Single Observation
 
 * Create a Bufr file which contains a single observation
@@ -31,3 +34,8 @@
 ### Impact of a Single Observation
 
 
+## ToDo
+
+### gl_get_bufr_nci app
+
+* Rename ahiclear Bufr file to HIMCSR_1.bufr
