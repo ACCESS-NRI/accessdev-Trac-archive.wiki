@@ -36,6 +36,8 @@
 
 ## ToDo
 
-### gl_get_bufr_nci app
+1. Need to modify "gl_get_bufr_nci" app
+   * Rename ahiclear Bufr file to HIMCSR_1.bufr
 
-* Rename ahiclear Bufr file to HIMCSR_1.bufr
+2. In "gl[um]_ops_process_background_ahiclear" tasks may need to modify MetDB elements file
+   * the repetition may not match what's in ODB
