@@ -54,7 +54,7 @@ A basic environment with Python 3, including
 
 As 'python3', but for Python 2.7
 
-=== Jupyter
+=== Jupyter/Ipython notebooks
 
 The NCI [virtual desktops](https://training.nci.org.au/course/view.php?id=3) are the best place to run Jupyter Notebooks from - they have access to the /g/data filesystem and are not as heavily used as the Raijin login nodes.
 
