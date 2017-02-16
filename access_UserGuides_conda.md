@@ -54,6 +54,17 @@ A basic environment with Python 3, including
 
 As 'python3', but for Python 2.7
 
+=== Jupyter
+
+The NCI [virtual desktops](https://training.nci.org.au/course/view.php?id=3) are the best place to run Jupyter Notebooks from - they have access to the /g/data filesystem and are not as heavily used as the Raijin login nodes.
+
+To run Jupyter notebooks on VDI:
+```
+module use /g/data1/access/anaconda/modules
+module load conda
+jupyter notebook
+```
+
 === Creating personal environments
 
 You can create your own Conda environments by using '`conda create`'
