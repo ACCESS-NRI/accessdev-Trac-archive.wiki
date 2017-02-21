@@ -36,7 +36,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * [MOSRS TIAG link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG)
  * WP leads: Keir Bovis, Michael Naughton
  * ACCESS contacts and contributors: Michael Naughton, Martin Dix, Scott Wales; Peter May, Gary Dietachmayer, Robin Bowen and others
- * BOM FTE's: 0.3 (*) (CD: 0.2, LI: 0.1)
+ * BOM FTE's: 0.3 (CD: 0.2, LI: 0.1)
    * CD: Michael Naughton perform role as TAG chair. (0.1)
    * CD: Peter May handle ACCESS TI aspects on UM Consortium Board. (0.1)
    * LI: Michael Naughton, Peter May, Robin Bowen, Gary Dietachmayer engage in management activites to plan and deliver Bureau TIP contribution. (0.1)
