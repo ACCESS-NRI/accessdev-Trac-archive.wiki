@@ -23,7 +23,7 @@ Bureau contributions for each work package, and division into Consortium Develop
 | TICD | Collaboration code and data sharing | 0.2 | 0.1 | 0.1 |
 | TICT | UM Configuration Testing            | 0.2 | 0.1 | 0.1 |
 | TIDA | Data Assimilation                   | 0.9 | 0.6 | 0.3 |
-| TIHP | HPC Optimisation & Benchmarking     | 0.5 | 0.3 | 0.2 |  |
+| TIHP | HPC Optimisation & Benchmarking     | 0.3 | 0.1 | 0.2 |  |
 | TILS | Land-surface                        |     |     |     |
 | TISD | Suite Design                        | 0.3 | 0.1 | 0.2 |  |
 | TISU | Small Utilities                     | 0.2 | 0.1 | 0.1 |
@@ -32,7 +32,7 @@ Bureau contributions for each work package, and division into Consortium Develop
 | TIRA | Reanalysis                          | 0.2 | 0.1 | 0.1 |  |
 | TIOP | Operational systems                 | 0.2 | 0.2 |     |
 |      |                                     |     |     |     |
-| **Total** |                              | 3.2 | 1.9 | 1.3 |  |
+| **Total** |                              | 3.0 | 1.7 | 1.3 |  |
 
 == Previous BoM Contribution Working Table (2016-17)
 
