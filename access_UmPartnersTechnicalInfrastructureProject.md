@@ -31,7 +31,7 @@ Partners have also been asked to classify the work into Consortium Development (
 
 Nominal contributions are rounded up to 0.1, since we are not trying to track contibutions to finer than this scale.
 
-=== TIAG: Advisory Group (and other management contributions)
+=== TIAG: Advisory Group (and other management contributions) [UPDATED]
 
  * [MOSRS TIAG link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG)
  * WP leads: Keir Bovis, Michael Naughton
@@ -41,7 +41,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * CD: Peter May handle ACCESS TI aspects on UM Consortium Board. (0.1)
    * LI: Michael Naughton, Peter May, Robin Bowen, Gary Dietachmayer engage in management activites to plan and deliver Bureau TIP contribution. (0.1)
 
-=== TIAN: Stabilising and re-engineering ancillary file system
+=== TIAN: Stabilising and re-engineering ancillary file system [BoM UPDATING NEEDED]
 
  * [MOSRS TIAN link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAN)
  * WP leads: Jamie Kettleborough, Keir Bovis
@@ -50,7 +50,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * CD 
    * LI
 
-=== TIAV: Data processing and visualisation
+=== TIAV: Data processing and visualisation [BoM UPDATING NEEDED]
 
  * [MOSRS TIAV link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAV)
  * WP lead: Raghav Sreevathsa
@@ -60,7 +60,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * CD: Bueau to participate in discussions and meetings on operational technical infrastructure aspects. (0.1)
    * Lawrie Rikus to be primary Bureau contact point for TIAV work.
 
-=== TICD: Collaborative sharing of science codes and data
+=== TICD: Collaborative sharing of science codes and data  [BoM UPDATING NEEDED]
 
  * [MOSRS TICD link](https://code.metoffice.gov.uk/trac/TI/wiki/TICD)
  * WP leads: Keir Bovis, David Matthews
@@ -70,7 +70,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * LI: Maintain Bureau mirroring of MOSRS repositories and Bureau ACCESS TRAC systems. (0.1)
    * Jin Lee, Asri Sulaiman to be primary Bureau contact points for Jasmin.
 
-=== TICT: UM Configuration Testing and system refresh
+=== TICT: UM Configuration Testing and system refresh [UPDATED]
 
  * [MOSRS TICT link](https://code.metoffice.gov.uk/trac/TI/wiki/TICT)
  * WP leads: Michael Naughton, Glenn Greed
@@ -80,7 +80,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * LI: Keep up with cycle of UM releases. (0.1)
    * Lawrie Rikus, Asri Sulaiman, Ilia Bermous, Milton Woods, Yi Xiao, Wenming Lu all contributing.
 
-=== TIDA: Data Assimilation and observations capability
+=== TIDA: Data Assimilation and observations capability [UPDATED]
 
  * [MOSRS TIDA link](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA)
  * WP leads: Peter Steinle, Adam Maycock
@@ -99,7 +99,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * CD 
    * LI
 
-=== TIHP: High Performance Optimisation and Benchmarking
+=== TIHP: High Performance Optimisation and Benchmarking [BoM UPDATING NEEDED]
 
  * [MOSRS TIHP link](https://code.metoffice.gov.uk/trac/TI/wiki/TIHP)
  * WP leads: Ben Evans (NCI), Paul Selwood
@@ -120,7 +120,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * CD 
    * LI
 
-=== TISD: Suite Development and Design
+=== TISD: Suite Development and Design [BoM UPDATING NEEDED]
 
  * [MOSRS TISD link](https://code.metoffice.gov.uk/trac/TI/wiki/TISD)
  * WP leads: Dave Matthews, Hilary Oliver
@@ -130,7 +130,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * LI: Keep in step with latest versions of Met Office NWP and Seasonal suites. (0.2)
    * Yi Xiao, Jin Lee, Susan Rennie, Michael Naughton, Peter Steinle and other Bureau NWP and Seasonal Prediction staff are involved in aspects of suites development and design work.
 
-=== TISU: Small Utilities
+=== TISU: Small Utilities [BoM UPDATING NEEDED]
 
  * [MOSRS TISU link](https://code.metoffice.gov.uk/trac/TI/wiki/TISU)
  * WP lead: Lawrie Rikus
@@ -141,7 +141,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * LI: Evaluate Met Office model asessment software (AutoAssess, TRUI, VER, VerPy) with recommendations for next steps in collaboration; overlaps with TIVE work package. (0.1) 
    * Lawrie Rikus, Susan Rennie, Peter Steinle, Tan Le, Gary Dietachmayer, Wenming Lu, Jin Lee contributors.
 
-=== TIVE: Verification
+=== TIVE: Verification [BoM UPDATING NEEDED]
 
  * [MOSRS TIVE link](https://code.metoffice.gov.uk/trac/TI/wiki/TIVE)
  * WP leads: Adam Clayton, Phil Gill 
@@ -152,7 +152,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 
 '''Proposed new projects
 
-=== TIOP: Operational Systems
+=== TIOP: Operational Systems [BoM UPDATING NEEDED]
 
  * WP lead: Tennessee Leeuwenburg
  * BoM FTE's: 0.2 (CD: 0.2; LI: 0.0) 
@@ -160,7 +160,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * CD: Bueau to participate in discussions and meetings on operational technical infratructure aspects. (0.1)
    * Tennessee Leeuwenburg and other ISS experts will be involved in this area, which follows on from visits and contacts since 2015.
 
-=== TIRA: Regional reanalysis
+=== TIRA: Regional reanalysis [BoM UPDATING NEEDED]
 
  * WP lead: Chun-Hsu Su
  * ACCESS contacts and contributors: Peter Steinle, Greg Kociuba, Nathan Eizenberg
