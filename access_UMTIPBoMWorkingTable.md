@@ -8,32 +8,31 @@
 
 == 2017-18 BoM Contribution Working Table
 
-Bureau contributions for each work package, and division into Consortium Development and Local Implementation components.
+Bureau contributions for each work package, and division into Consortium Development (CI) and Local Implementation (LI) components.
 
-'''Not yet updated
+'''Updating in progress
+
+2016-17 Bureau contributions
 
 | **WP** | **WP description**            | BoM | CD  | LI  |
 | --- | --- | --- | --- | --- |
-|      |                                     |     |     |     |   |
+|      |                                     |     |     |     |
 | TIAG | Advisory Group                      | 0.3 | 0.2 | 0.1 |
-| TIRS | Rose development                    |     |     |     |
-| TISD | Suite Design                        | 0.3 | 0.1 | 0.2 |  |
-| TICM | Config Mgmt (Shared repositories)   | 0.1 |     | 0.1 |
-| TICT | UM Configuration Testing            | 0.2 | 0.1 | 0.1 |
-| TIFF | File Formats                        |     |     |     |    |
 | TIAN | Ancillaries                         |     |     |     |
-| TICF | Coupling Frameworks                 |     |     |     |
 | TIAV | IRIS -- Diagnostics & visualisation | 0.1 | 0.1 |     |
+| TICD | Collaboration code and data sharing | 0.2 | 0.1 | 0.1 |
+| TICT | UM Configuration Testing            | 0.2 | 0.1 | 0.1 |
+| TIDA | Data Assimilation                   | 0.9 | 0.6 | 0.3 |
 | TIHP | HPC Optimisation & Benchmarking     | 0.5 | 0.3 | 0.2 |  |
-| TIDA | Data Assimilation                   | 0.3 | 0.2 | 0.1 |
-| TILS | Land-surface                        |     |     |     |  |
-| TISU | Small Utilities                     | 0.2 | 0.1 | 0.1 |   |
+| TILS | Land-surface                        |     |     |     |
+| TISD | Suite Design                        | 0.3 | 0.1 | 0.2 |  |
+| TISU | Small Utilities                     | 0.2 | 0.1 | 0.1 |
 | TIVE | Verification                        | 0.1 |     | 0.1 |  |
-| TIDS | Data Sharing -- Jasmin              | 0.1 | 0.1 |     |  |
+|      |                                     |     |     |     |
 | TIRA | Reanalysis                          | 0.2 | 0.1 | 0.1 |  |
 | TIOP | Operational systems                 | 0.2 | 0.2 |     |
-|      |                                     |     |     |     |   |
-| **Total** |                              | 2.6 | 1.5 | 1.1 |  |
+|      |                                     |     |     |     |
+| **Total** |                              | 3.2 | 1.9 | 1.3 |  |
 
 == Previous BoM Contribution Working Table (2016-17)
 
@@ -41,25 +40,26 @@ Bureau contributions for each work package, and division into Consortium Develop
 
 | **WP** | **WP description**            | BoM | CD  | LI  |
 | --- | --- | --- | --- | --- |
-|      |                                     |     |     |     |   |
+|      |                                     |     |     |     |
 | TIAG | Advisory Group                      | 0.3 | 0.2 | 0.1 |
-| TIRS | Rose development                    |     |     |     |
-| TISD | Suite Design                        | 0.3 | 0.1 | 0.2 |  |
+| TIAN | Ancillaries                         |     |     |     |
+| TIAV | IRIS -- Diagnostics & visualisation | 0.1 | 0.1 |     |
+| TICF | Coupling Frameworks                 |     |     |     |
 | TICM | Config Mgmt (Shared repositories)   | 0.1 |     | 0.1 |
 | TICT | UM Configuration Testing            | 0.2 | 0.1 | 0.1 |
-| TIFF | File Formats                        |     |     |     |    |
-| TIAN | Ancillaries                         |     |     |     |
-| TICF | Coupling Frameworks                 |     |     |     |
-| TIAV | IRIS -- Diagnostics & visualisation | 0.1 | 0.1 |     |
-| TIHP | HPC Optimisation & Benchmarking     | 0.5 | 0.3 | 0.2 |  |
 | TIDA | Data Assimilation                   | 0.3 | 0.2 | 0.1 |
-| TILS | Land-surface                        |     |     |     |  |
-| TISU | Small Utilities                     | 0.2 | 0.1 | 0.1 |   |
-| TIVE | Verification                        | 0.1 |     | 0.1 |  |
 | TIDS | Data Sharing -- Jasmin              | 0.1 | 0.1 |     |  |
+| TIFF | File Formats                        |     |     |     |
+| TIHP | HPC Optimisation & Benchmarking     | 0.5 | 0.3 | 0.2 |  |
+| TILS | Land-surface                        |     |     |     |
+| TIRS | Rose development                    |     |     |     |
+| TISD | Suite Design                        | 0.3 | 0.1 | 0.2 |  |
+| TISU | Small Utilities                     | 0.2 | 0.1 | 0.1 |
+| TIVE | Verification                        | 0.1 |     | 0.1 |  |
+|      |                                     |     |     |     |
 | TIRA | Reanalysis                          | 0.2 | 0.1 | 0.1 |  |
 | TIOP | Operational systems                 | 0.2 | 0.2 |     |
-|      |                                     |     |     |     |   |
+|      |                                     |     |     |     |
 | **Total** |                              | 2.6 | 1.5 | 1.1 |  |
 
 == Previous versions of this page
