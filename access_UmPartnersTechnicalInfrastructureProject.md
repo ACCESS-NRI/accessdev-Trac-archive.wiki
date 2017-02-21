@@ -99,7 +99,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * CD 
    * LI
 
-=== TIHP: High Performance Optimisation and Benchmarking [BoM UPDATING NEEDED]
+=== TIHP: High Performance Optimisation and Benchmarking [UPDATED]
 
  * [MOSRS TIHP link](https://code.metoffice.gov.uk/trac/TI/wiki/TIHP)
  * WP leads: Ben Evans (NCI), Paul Selwood
