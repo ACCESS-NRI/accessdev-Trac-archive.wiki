@@ -84,10 +84,10 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 
  * [MOSRS TIDA link](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA)
  * WP leads: Peter Steinle, Adam Maycock
- * ACCESS points of contact and contributors: Peter Steinle, Tan Le
- * BoM FTE's: 0.3 (CD: 0.2, LI: 0.1) 
-   * *Peter to provide further details.*'
-   * Work on aspects of obs monitoring and obs processing software components.
+ * ACCESS points of contact and contributors: Peter Steinle(0.1), Tan Le(0.2), + secondment(0.8)
+ * BoM FTE's: 1.1 (CD: 0.7, LI: 0.4) 
+   * CD: Develop a observation monitoring system that is suitable for use across the Partnership and provides the functionality of EMWF obstat monitoring and the provides advanced satellite monitoring that satisfies UMS needs
+   * LI: Local tailoring of above system
    * Ref. Peter's 18-Apr email "DA Technical Infrastructure" and [0216-bom](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA/checkPoints/0216-bom) wiki notes.
 
 === TIFF: File Formats - STASH, NetCDF and GRIB2
