@@ -103,7 +103,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 
  * [MOSRS TIHP link](https://code.metoffice.gov.uk/trac/TI/wiki/TIHP)
  * WP leads: Ben Evans (NCI), Paul Selwood
- * ACCESS contacts and contributors: Ilia Bermous, Milton Woods, ACCESS-Opt project members
+ * ACCESS contacts and contributors: Ilia Bermous, Milton Woods, ACCESS-Opt project members.
  * BoM FTE's: BoM 0.3 (CD: 0.1, LI: 0.2)
   * CD: Contribute Bureau / ACCESS-Opt developments to UM partnership. (0.1)
   * LI: Implement and test latest MO optimisations in ACCESS models. (0.2)
