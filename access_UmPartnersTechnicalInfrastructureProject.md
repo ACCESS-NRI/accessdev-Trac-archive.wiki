@@ -108,6 +108,11 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
   * CD: Contribute Bureau / ACCESS-Opt developments to UM partnership. (0.1)
   * LI: Implement and test latest MO optimisations in ACCESS models. (0.2)
   * CD: Collaborate on benchmark development, testing, sharing. (0.0)
+  * OpenMP coverage improvement if something significant is found in the latest sources.
+  * Performance improvements in handling transcendental functions.
+  * Tune building procedure with the Intel compiler for Raijin/Terra/Australis.
+  * Performance tuning of UM models for the APS3 operational upgrade.
+  * Investigate performance of the most expensive loops.
   * Ilia Bermous, Milton Woods are principal staff allocated; Robin Bowen, Justin Freeman, Michael Naughton, Peter Steinle all contributing.
   * Ben Evans and other NCI ACCESS-Opt staff have major involvement in this work package.
 
