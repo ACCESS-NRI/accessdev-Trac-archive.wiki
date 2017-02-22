@@ -83,7 +83,7 @@ to save your Met Office password for 12 hours.
 
 To check your configuration is working correctly, and that Rose will be able to submit model runs to the Raijin supercomputer, you can run the command:
 ```
-check-accessdev-setup
+check-access-setup
 ```
 
 This will perform a variety of checks, with suggestions on how to best fix any issues:
