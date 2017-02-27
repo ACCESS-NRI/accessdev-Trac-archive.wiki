@@ -27,7 +27,7 @@ For 2017-18, the partnership has identified two keynote projects to be major foc
 
 UM Partners have been asked to nominate work packages where they would take lead role, and work packages where they would be devoting a significant part of a single staff member's effort.  For 2017-18, significant Bureau contributions (at least 0.2 FTE's) are proposed in TIAG, TICT, TIDA, TIHP, TISD, TISU, TIRA, TIOP work packages below.
 
-Partners have also been asked to classify the work into Consortium Development (CD) and Local Implementation (LI) components; this breakdown is included below. 
+**Partners have also been asked to classify the work into Consortium Development (CD) and Local Implementation (LI) components; this breakdown is included below.** 
 
 Nominal contributions are rounded up to 0.1, since we are not trying to track contibutions to finer than this scale.
 
@@ -135,15 +135,16 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * LI: Keep in step with latest versions of Met Office NWP and Seasonal suites. (0.2)
    * Yi Xiao, Jin Lee, Susan Rennie, Michael Naughton, Peter Steinle and other Bureau NWP and Seasonal Prediction staff are involved in aspects of suites development and design work.
 
-=== TISU: Small Utilities [BoM UPDATING NEEDED]
+=== TISU: Small Utilities 
 
  * [MOSRS TISU link](https://code.metoffice.gov.uk/trac/TI/wiki/TISU)
  * WP lead: Lawrie Rikus
  * ACCESS points of contact and contributors: Peter Steinle, Martin Dix, Wenming Lu, Gary Dietachmayer, Tan Le, Jin Lee
  * BoM FTE's: 0.2 (CD: 0.1; LI: 0.1) 
-   * *Lawrie to provide details.*
+   * CD: implementation of SMOCS into local NWP suites (0.05)
+   * LI: Small collection of scripts to manipulate the STASH in rose suites to facilitate local implementation. (0.05)
    * CD: ACCESS to create and manage projects in MOSRS utils svn repository ([trac](https://code.metoffice.gov.uk/trac/utils), [svn](https://code.metoffice.gov.uk/svn/utils/)). (0.1)
-   * LI: Evaluate Met Office model asessment software (AutoAssess, TRUI, VER, VerPy) with recommendations for next steps in collaboration; overlaps with TIVE work package. (0.1) 
+   * LI: Evaluate Met Office model asessment software (AutoAssess, TRUI, VER, VerPy) with recommendations for next steps in collaboration; overlaps with TIVE work package (when available). 
    * Lawrie Rikus, Susan Rennie, Peter Steinle, Tan Le, Gary Dietachmayer, Wenming Lu, Jin Lee contributors.
 
 === TIVE: Verification [UPDATED]
