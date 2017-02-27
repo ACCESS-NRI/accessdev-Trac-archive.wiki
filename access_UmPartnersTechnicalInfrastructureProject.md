@@ -146,13 +146,14 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * LI: Evaluate Met Office model asessment software (AutoAssess, TRUI, VER, VerPy) with recommendations for next steps in collaboration; overlaps with TIVE work package. (0.1) 
    * Lawrie Rikus, Susan Rennie, Peter Steinle, Tan Le, Gary Dietachmayer, Wenming Lu, Jin Lee contributors.
 
-=== TIVE: Verification [BoM UPDATING NEEDED]
+=== TIVE: Verification [UPDATED]
 
  * [MOSRS TIVE link](https://code.metoffice.gov.uk/trac/TI/wiki/TIVE)
  * WP leads: Adam Clayton, Phil Gill 
  * ACCESS contacts: Chris Bridge; Jin Lee, Yi Xiao
- * BoM FTE's: 0.1 (CD: 0.0; LI: 0.1) 
+ * BoM FTE's: 0.1 (CD: 0.0; LI: 0.2) 
    * LI: Explore Bureau use of VER/VerPy verification packages in NWP suites. (0.1)
+   * LI: Identify Bureau needs for ensemble verification and map to VER/VerPy/other capabilities. (0.1)
    * Jin Lee to be primary Bureau contact point, with several other Bureau NWP suite developers also participating.
 
 '''Proposed new projects
