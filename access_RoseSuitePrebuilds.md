@@ -84,3 +84,9 @@ rather than the specific directory a normal rose-stem build would have
 ```
 extract.location{diff}[um] = /home/599/mrd599/vn10.5_prebuilds
 ```
+
+From vn10.7 on, also set
+```
+MAKE_PREBUILDS=true
+```
+in `rose-stem/rose-suite.conf`.
