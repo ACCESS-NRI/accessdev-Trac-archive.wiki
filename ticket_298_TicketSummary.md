@@ -22,6 +22,9 @@
 
    **Note 2.** u-ag312 differs from PS38 suite, u-ad365: see rose-suite.conf
 
+* My development OPS branch is r3192_810_ahicsr_bom_bufr
+  * Built this and did a quick test to see if it produces same Aircraft varobs 
+
 ### Turning on gl_ops_process_ahiclear app and related apps
 
 
