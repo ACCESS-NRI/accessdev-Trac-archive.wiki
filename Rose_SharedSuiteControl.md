@@ -62,3 +62,40 @@ This just gives control access to the cylc server. Jobs are still submitted to r
 If the suite is stopped, the port is closed and only the original owner can restart it.
 
 Note that the passphrase changes when the suite is reprocessed by rose (or reregistered by cylc). Stopping and restarting the suite doesn't change it.
+
+# Even more control
+For some long running suites it may be necessary to allow several users to be able to stop the suite, modify the configuration and restart.
+
+This is possible by changing the cylc root-dir to be a shared directory. E.g. in suite au-aa585, rose.conf specifies
+```
+root-dir=localhost=/home/599/mrd599/cylc-run-share
+            =raijin*=/home/599/mrd599/cylc-run-share
+```
+
+Before running anything, create these directories on accessdev and raijin and set the FACLs
+```
+setfacl -d -m u:accesstester:rwx ~/cylc-run-share
+setfacl -m u:accesstester:rwx ~/cylc-run-share
+```
+
+For the owner the suite runs as normal, except that the normal directory in cylc-run is a link to the shared one
+```
+% ls -ld ~/cylc-run/au-aa585
+lrwxrwxrwx 1 mrd599 p66 49 Mar  3 15:35 /home/599/mrd599/cylc-run/au-aa585 -> /home/599/mrd599/cylc-run-share/cylc-run/au-aa585
+```
+
+accesstester creates a similar link
+```
+$ cd ~/cylc-run/
+$ ln -s /home/599/mrd599/cylc-run-share/cylc-run/au-aa585 .
+```
+
+However since the passphrase is creates with only read permission for the owner, this overrides the FACLs.
+Therefore the owner still has to do 
+```
+% setfacl -m u:accesstester:rw ~/cylc-run/au-aa585/.service/*
+```
+Note now **rw**, not just **r** and for all files. This needs to be done after the suite starts so that the db is created.
+
+
+
