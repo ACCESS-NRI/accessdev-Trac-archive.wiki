@@ -41,14 +41,14 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * CD: Peter May handle ACCESS TI aspects on UM Consortium Board. (0.1)
    * LI: Michael Naughton, Peter May, Robin Bowen, Gary Dietachmayer engage in management activites to plan and deliver Bureau TIP contribution. (0.1)
 
-=== TIAN: Stabilising and re-engineering ancillary file system [BoM UPDATING NEEDED]
+=== TIAN: Stabilising and re-engineering ancillary file system [UPDATED]
 
  * [MOSRS TIAN link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAN)
  * WP leads: Jamie Kettleborough, Keir Bovis
  * ACCESS contacts and contributors: Martin Dix, Imtiaz Dharssi
- * BOM FTE's:
-   * CD 
-   * LI
+ * BOM FTE's: 0.2 (CD: 0.1; LI: 0.1)
+   * CD: Review and provide scientific comment on ANTS work
+   * LI: Implement and test ANTS software for Bureau applications
 
 === TIAV: Data processing and visualisation [BoM UPDATING NEEDED]
 
