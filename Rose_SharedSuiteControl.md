@@ -78,7 +78,7 @@ setfacl -d -m u:accesstester:rwx ~/cylc-run-share
 setfacl -m u:accesstester:rwx ~/cylc-run-share
 ```
 
-For the owner the suite runs as normal, except that the normal directory in cylc-run is a link to the shared one
+For the owner the suite runs as normal, except that the suite directory in cylc-run is a link to the shared one
 ```
 % ls -ld ~/cylc-run/au-aa585
 lrwxrwxrwx 1 mrd599 p66 49 Mar  3 15:35 /home/599/mrd599/cylc-run/au-aa585 -> /home/599/mrd599/cylc-run-share/cylc-run/au-aa585
@@ -93,9 +93,11 @@ $ ln -s /home/599/mrd599/cylc-run-share/cylc-run/au-aa585 .
 However since the passphrase is creates with only read permission for the owner, this overrides the FACLs.
 Therefore the owner still has to do 
 ```
-% setfacl -m u:accesstester:rw ~/cylc-run/au-aa585/.service/*
+% setfacl -m u:accesstester:rwx ~/cylc-run/au-aa585/.service/*
 ```
-Note now **rw**, not just **r** and for all files. This needs to be done after the suite starts so that the db is created.
+Note now **rwx**, not just **r** and for all files (only actually need rw but using this messes up higher level directory permissions). This needs to be done after the suite starts so that the db is created.
 
+If the suite needs to be modified, accesstester can copy the passphrase and stop the suite as in the first section.
+Then check out the suite and change it.
 
 
