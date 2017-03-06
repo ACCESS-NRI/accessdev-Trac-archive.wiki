@@ -90,7 +90,7 @@ $ cd ~/cylc-run/
 $ ln -s /home/599/mrd599/cylc-run-share/cylc-run/au-aa585 .
 ```
 
-However since the passphrase is creates with only read permission for the owner, this overrides the FACLs.
+However since the passphrase is created with only read permission for the owner, this overrides the FACLs.
 Therefore the owner still has to do 
 ```
 % setfacl -m u:accesstester:rwx ~/cylc-run/au-aa585/.service/*
