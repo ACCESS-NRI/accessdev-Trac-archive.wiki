@@ -16,7 +16,7 @@ The ACCESS Anaconda environments are available on Raijin and the NCI virtual des
 ```
 
 [{
-module use /g/data1/access/anaconda/modules
+module use /g/data3/hh5/public/modules
 module load conda/analysis3
 ```
 
@@ -60,7 +60,7 @@ The NCI [virtual desktops](https://training.nci.org.au/course/view.php?id=3) are
 
 To run Jupyter notebooks on VDI:
 ```
-module use /g/data1/access/anaconda/modules
+module use /g/data3/hh5/public/modules
 module load conda
 jupyter notebook
 ```
@@ -102,7 +102,7 @@ The environment files are stored in the git repository https://github.com/ScottW
 The environment can then be updated manually with e.g.
 
 ```
-sudo -u access /g/data1/access/anaconda/bin/conda env update accessdev/python2
+conda env update accessdev/python2
 ```
 
 or by waiting overnight for the update cron job.
