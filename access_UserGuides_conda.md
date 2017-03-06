@@ -99,7 +99,7 @@ The environments are defined by [environment files](http://conda.pydata.org/docs
 
 The environment files are stored in the git repository https://github.com/ScottWales/conda-envs, let Scott know if you'd like commit access. Changes to the environment files in the repository are automatically uploaded to Anaconda by travis-ci.org.
 
-The environment can then be updated manually with e.g.
+The environment can then be updated manually by a user with write access with e.g.
 
 ```
 conda env update accessdev/python2
