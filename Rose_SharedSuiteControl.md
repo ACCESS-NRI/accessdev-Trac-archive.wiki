@@ -66,38 +66,47 @@ Note that the passphrase changes when the suite is reprocessed by rose (or rereg
 # Even more control
 For some long running suites it may be necessary to allow several users to be able to stop the suite, modify the configuration and restart.
 
-This is possible by changing the cylc root-dir to be a shared directory. E.g. in suite au-aa585, rose.conf specifies
+This is possible by making the suite's work and share directories shared. E.g. in suite au-aa585, rose.conf sets these as fixed directories rather than the default `/short/$USER/$PROJECT`
 ```
-root-dir=localhost=/home/599/mrd599/cylc-run-share
-            =raijin*=/home/599/mrd599/cylc-run-share
-```
-
-Before running anything, create these directories on accessdev and raijin and set the FACLs
-```
-setfacl -d -m u:accesstester:rwx ~/cylc-run-share
-setfacl -m u:accesstester:rwx ~/cylc-run-share
+root-dir{share}=raijin*=/short/p66/mrd599
+root-dir{share/cycle}=raijin*=/short/p66/mrd599
+root-dir{work}=raijin*=/short/p66/mrd599
 ```
 
-For the owner the suite runs as normal, except that the suite directory in cylc-run is a link to the shared one
+Before running anything, create these directories raijin and set the FACLs
 ```
-% ls -ld ~/cylc-run/au-aa585
-lrwxrwxrwx 1 mrd599 p66 49 Mar  3 15:35 /home/599/mrd599/cylc-run/au-aa585 -> /home/599/mrd599/cylc-run-share/cylc-run/au-aa585
+mkdir -p /short/p66/mrd599/cylc-run/au-aa585/share
+chmod g+s /short/p66/mrd599/cylc-run/au-aa585/share
+setfacl -m u:accesstester:rwx -m d:accesstester:rwx /short/p66/mrd599/cylc-run/au-aa585/share
+setfacl -m u:mrd599:rwx -m d:mrd599:rwx /short/p66/mrd599/cylc-run/au-aa585/share
+mkdir -p /short/p66/mrd599/cylc-run/au-aa585/work
+chmod g+s /short/p66/mrd599/cylc-run/au-aa585/work
+setfacl -m u:accesstester:rwx -m d:accesstester:rwx /short/p66/mrd599/cylc-run/au-aa585/work
+setfacl -m u:mrd599:rwx -m d:mrd599:rwx /short/p66/mrd599/cylc-run/au-aa585/work
+```
+Note that it's also necessary to set permissions for the owner in order for them to be able to run again after the alternate user.
+
+For the owner the suite runs as normal. After the suite has started to run
+```
+accessdev% setfacl -m u:accesstester:r ~/cylc-run/au-aa398/.service/*
 ```
 
-accesstester creates a similar link
-```
-$ cd ~/cylc-run/
-$ ln -s /home/599/mrd599/cylc-run-share/cylc-run/au-aa585 .
-```
-
-However since the passphrase is created with only read permission for the owner, this overrides the FACLs.
-Therefore the owner still has to do 
-```
-% setfacl -m u:accesstester:rwx ~/cylc-run/au-aa585/.service/*
-```
-Note now **rwx**, not just **r** and for all files (only actually need rw but using this messes up higher level directory permissions). This needs to be done after the suite starts so that the db is created.
+Note that this is different to the command in the first section because the alternate user now needs access to both the passphrase and db (which is only created at runtime).
 
 If the suite needs to be modified, accesstester can copy the passphrase and stop the suite as in the first section.
-Then check out the suite and change it.
+Then check out the suite and change it as required. After installing the suite and before running, copy the private db file so that the new run knows the current state
+
+```
+rose suite-run -i
+cp ~mrd599/cylc-run/au-aa585/.service/db ~/cylc-run/au-aa585/.service
+cylc restart au-aa585 (or other command)
+```
+
+After the suite starts again, 
+```
+accessdev% setfacl -m u:accesstester:r ~/cylc-run/au-aa398/.service/*
+```
+so that the original owner can also take control back.
+
 
 
