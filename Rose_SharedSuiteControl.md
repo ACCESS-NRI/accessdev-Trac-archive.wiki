@@ -1,6 +1,8 @@
 # Shared suite control
 
-Note that this description only applies to cylc 7 and later versions. Nothing here has been tested with earlier versions.
+Note that this description only applies to cylc 7 and later versions. Earlier versions used different directories for some of the critical files.
+
+The description assumes a suite owner user1 who wishes to allow user2 suite control. user1 commands are in [[span(style=color:darkred, red)]] and user2 in [[span(style=color:darkblue, blue)]].
 
 The cylc documentation describes how the server authenticates connections in 
 http://cylc.github.io/cylc/html/multi/cug-htmlse13.html#13.6
@@ -15,10 +17,11 @@ The suite itself can define several levels of access,
 
 with the default being state-totals. This means that anyone can run cylc scan and see information about your suite like
 
+```div style="color:darkred;"
 ```
-% cylc scan -o mrd599 -f
+user2@accessdev% cylc scan -o user1 -f
 
-u-aj458-gregorian mrd599@localhost:43076
+u-aj458 user1@localhost:43076
    Title:
       (no title)
    Description:
@@ -27,40 +30,48 @@ u-aj458-gregorian mrd599@localhost:43076
       held:5 succeeded:2
       19880901T0000Z held:4 succeeded:2
       19881001T0000Z held:1
+
+```
 ```
 
-This facility doesn't give any means to distinguish between users.
+This facility doesn't give any means to distinguish between permissions given to different users.
 
-Every suite has a passphrase in `$HOME/cylc-run/SUITE/.service`, normally only readable by the suite owner. Possession of this passphrase gives **full** read and control access to the suite. However file access control lists can be used to allow this for only selected users.
+Every suite has a passphrase in `$HOME/cylc-run/SUITE/.service`, normally only readable by the suite owner. Possession of this passphrase gives **full read and control** access to the suite. However file access control lists can be used to allow this for only selected users.
 
-E.g., if I want the user accesstester to have full control over my suite au-aa398, I start the suite (or just install in with `rose suite-run -i`), then give read access to the passphrase with
+E.g., to give user2 full control over the suite au-aa398, user1 starts the suite (or just installs with `rose suite-run -i`), then gives read access to the passphrase with
 ```div style="color:darkblue;"
 ```
-% setfacl -m u:accesstester:r ~/cylc-run/au-aa398/.service/passphrase 
+user1@accessdev% setfacl -m u:user2:r ~/cylc-run/au-aa398/.service/passphrase 
 
 ```
 ```
 
-Then accesstester creates a directory and copies the passphrase
+Then user2 creates a directory and copies the passphrase
 ```div style="color:darkred;"
 ```
-% mkdir -p /home/548/accesstester/.cylc/auth/mrd599\@accessdev.nci.org.au/au-aa398
-% cp ~mrd599/cylc-run/au-aa398/.service/passphrase /home/548/accesstester/.cylc/auth/mrd599\@accessdev.nci.org.au/au-aa398
+user2@accessdev% mkdir -p $HOME/.cylc/auth/user1@accessdev.nci.org.au/au-aa398
+user2@accessdev% cp ~user1/cylc-run/au-aa398/.service/passphrase $HOME/.cylc/auth/user1@accessdev.nci.org.au/au-aa398
 
 ```
 ```
 
 Interacting with the suite also requires knowing the port number which can be obtained from the cylc scan command,  e.g.
+```div style="color:darkred;"
 ```
-% cylc scan -o mrd599 -n au-aa398
-au-aa398 mrd599@localhost:43051
+user2@accessdev% cylc scan -o user1 -n au-aa398
+au-aa398 user1@localhost:43051
+
+```
 ```
 
-Then accesstester can run all the usual cylc commands on this suite by specifying user and port, e.g.
+Then user2 can run all the usual cylc commands on this suite by specifying user and port, e.g.
+```div style="color:darkred;"
 ```
-cylc monitor --user=mrd599 --port=43051 au-aa398
-gcylc --user=mrd599 --port=43051 au-aa398
-cylc stop --user=mrd599 --port=43051 au-aa398
+user2@accessdev% cylc monitor --user=user1 --port=43051 au-aa398
+user2@accessdev% gcylc --user=user1 --port=43051 au-aa398
+user2@accessdev% cylc stop --user=user1 --port=43051 au-aa398
+
+```
 ```
 
 This just gives control access to the cylc server. Jobs are still submitted to raijin by the original owner, log files still go to the original directory etc.
@@ -72,50 +83,74 @@ Note that the passphrase changes when the suite is reprocessed by rose (or rereg
 # Even more control
 For some long running suites it may be necessary to allow several users to be able to stop the suite, modify the configuration and restart.
 
-This is possible by making the suite's work and share directories shared. E.g. in suite au-aa585, rose.conf sets these as fixed directories rather than the default `/short/$USER/$PROJECT`
+This is possible by making the suite's work and share directories shared. E.g. in suite au-aa585, rose.conf sets these as fixed directories rather than the default `/short/$PROJECT/$USER`
 ```
-root-dir{share}=raijin*=/short/p66/mrd599
-root-dir{share/cycle}=raijin*=/short/p66/mrd599
-root-dir{work}=raijin*=/short/p66/mrd599
+root-dir{share}=raijin*=/short/p66/user1
+root-dir{share/cycle}=raijin*=/short/p66/user1
+root-dir{work}=raijin*=/short/p66/user1
 ```
 
-Before running anything, create these directories raijin and set the FACLs
+Before running anything, create these directories on raijin and set the ACLs
+```div style="color:darkblue;"
 ```
-mkdir -p /short/p66/mrd599/cylc-run/au-aa585
-chmod g+s /short/p66/mrd599/cylc-run/au-aa585
-setfacl -m u:accesstester:rwx -m d:accesstester:rwx /short/p66/mrd599/cylc-run/au-aa585
-setfacl -m u:mrd599:rwx -m d:mrd599:rwx /short/p66/mrd599/cylc-run/au-aa585
+user1@raijin% mkdir -p /short/p66/mrd599/cylc-run/au-aa585
+user1@raijin% setfacl -m u:user2:rwx -m d:user2:rwx /short/p66/mrd599/cylc-run/au-aa585
+user1@raijin% setfacl -m u:user1:rwx -m d:user1:rwx /short/p66/mrd599/cylc-run/au-aa585
+
+```
 ```
 Note that it's also necessary to set permissions for the owner in order for them to be able to run again after the alternate user.
 
-
-For the owner the suite runs as normal. After the suite has started to run
+For the owner the suite runs as normal. After the suite has started to run, give read permission to the suite .service directory
+```div style="color:darkblue;"
 ```
-accessdev% setfacl -m u:accesstester:r ~/cylc-run/au-aa398/.service/*
+user1@accessdev% setfacl -m u:user2:r ~/cylc-run/au-aa398/.service/*
+
+```
 ```
 
-Note that this is different to the command in the first section because the alternate user now needs access to both the passphrase and db (which is only created at runtime).
+Note that this is different to the command in the first section because user2 now needs access to both the passphrase and db (which is only created at runtime).
 
-If the suite needs to be modified, accesstester can copy the passphrase and stop the suite as in the first section.
+If the suite needs to be modified, user2 can copy the passphrase and stop the suite as in the first section.
 Then check out the suite and change it as required. After installing the suite and before running, copy the private db file so that the new run knows the current state.
 
+```div style="color:darkred;"
 ```
-rose suite-run -i
-cp ~mrd599/cylc-run/au-aa585/.service/db ~/cylc-run/au-aa585/.service
-cylc restart au-aa585 (or other command)
+user2@accessdev% rose suite-run -i
+user2@accessdev% cp ~user1/cylc-run/au-aa585/.service/db ~/cylc-run/au-aa585/.service
+user2@accessdev% cylc restart au-aa585 (or other command)
+
+```
 ```
 
-If you simply try rose suite-run --restart ???
+Note that user2 is now running their own copy of the suite so it's not necessary to use the user and port options with the cylc commands.
 
 After the suite starts again, 
+```div style="color:darkred;"
 ```
-accessdev% setfacl -m u:accesstester:r ~/cylc-run/au-aa398/.service/*
+user2@accessdev% setfacl -m u:user1:r ~/cylc-run/au-aa398/.service/*
+
+```
 ```
 so that the original owner can also take control back.
 
 Copying the DB is only necessary if one wants to be able to do a exact restart from within the middle of a cycle. Can do a warm start from a specific date without this.
 
-It seems that this would be sufficient but the interaction between the ACLs and umask is complicated. Any directories created by the alternate user seem to get different permissions and are not readable by the original user. Even more strangely this is different depending on whether the directories are created from a batch job or the command line.
+There is one complication in this. The mkdir manpage on raijin says
+```
+              When  COREUTILS_CHILD_DEFAULT_ACLS  environment variable is set,
+              -p/--parents option respects default umask and ACLs, as it  does
+              in Red Hat Enterprise Linux 7 by default
+```
+
+Without this directory permissions in the share and work directories aren't inherited properly. This should be set in the root section of the suite, e.g.
+```
+[runtime]
+   [[root]]
+     [[[environment]]]
+        COREUTILS_CHILD_DEFAULT_ACLS=true
+```
+
 
 
 
