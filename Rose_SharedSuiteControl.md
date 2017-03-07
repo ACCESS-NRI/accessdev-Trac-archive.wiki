@@ -109,7 +109,7 @@ user1@accessdev% setfacl -m u:user2:r ~/cylc-run/au-aa398/.service/*
 ```
 ```
 
-Note that this is different to the command in the first section because user2 now needs access to both the passphrase and db (which is only created at runtime).
+Note that this is different to the command in the first section because user2 now needs access to both the passphrase and the private copy of the suite status database (which is only created at runtime).
 
 If the suite needs to be modified, user2 can copy the passphrase and stop the suite as in the first section.
 Then check out the suite and change it as required. After installing the suite and before running, copy the private db file so that the new run knows the current state.
@@ -134,9 +134,9 @@ user2@accessdev% setfacl -m u:user1:r ~/cylc-run/au-aa398/.service/*
 ```
 so that the original owner can also take control back.
 
-Copying the DB is only necessary if one wants to be able to do a exact restart from within the middle of a cycle. Can do a warm start from a specific date without this.
+Copying the DB is only necessary if one wants to be able to do a exact restart from within the middle of a cycle. One can do a warm start from a specific date without this.
 
-There is one complication in this. The mkdir manpage on raijin says
+There is one extra complication in this. The mkdir manpage on raijin says
 ```
               When  COREUTILS_CHILD_DEFAULT_ACLS  environment variable is set,
               -p/--parents option respects default umask and ACLs, as it  does
