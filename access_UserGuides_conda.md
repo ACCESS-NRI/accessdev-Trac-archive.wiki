@@ -76,7 +76,7 @@ conda create -c conda-forge -n my-env python netcdf4
 source activate my-env
 ```
 
-It's good practice to download from the '`conda-forge`' channel, since that is what the central environments uses. If a package is already available in the central environments then it will be symlinked, otherwise it will get downloaded into your own space in `/short/$PROJECT/$USER/conda` (`/local/$PROJECT/$USER/conda` on Accessdev).
+It's good practice to download from the '`conda-forge`' channel, since that is what the central environments uses. If a package is already available in the central environments then it will be symlinked, otherwise it will get downloaded into your own space in `/short/$PROJECT/$USER/conda` (`/local/$PROJECT/$USER/conda` on Accessdev). If that directory does not exist it must be created before this step, otherwise any additional packages will be installed under `$HOME`, which has a small disk quota (2GB per user).
 
 ```div style="background: #ffd; border: 3px ridge"
 **Note**: Conda environments can become really big. Consider asking access_help to install packages centrally
