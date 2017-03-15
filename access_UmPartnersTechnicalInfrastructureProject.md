@@ -167,15 +167,13 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * CD: Bueau to participate in discussions and meetings on operational technical infratructure aspects. (0.1)
    * Tennessee Leeuwenburg and other ISS experts will be involved in this area, which follows on from visits and contacts since 2015.
 
-=== TIRA: Regional reanalysis [BoM UPDATING NEEDED]
+=== TIRA: Regional reanalysis [UPDATED]
 
  * WP lead: Chun-Hsu Su
  * ACCESS contacts and contributors: Peter Steinle, Greg Kociuba, Nathan Eizenberg
  * BoM FTE's: 0.2 (CD: 0.1; LI: 0.1) 
-   * ''Peter Steinle and Chun-Hsu Su top provide details.
-   * Development and delivery of reanalysis suite in roses-u.
-   * Perform short parallel trial to validate suite installation c.f. standard reference reanalysis suite.
-   * Run reanalysis.
+   * Development and delivery of reanalysis suite in roses-u; extending UERRA suite with local configuration and tools
+   * Reanalysis production run over the Australian domain for period 2000-2016, and report regional evaluation results for comparisons with other regional reanalysis projects.
    * Report to TAG summarising progress and capability.
    * Aligned with Bureau Reanalysis project.
 
