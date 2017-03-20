@@ -11,7 +11,7 @@ The environments used by ACCESS are available on the [Anaconda cloud](https://an
 The ACCESS Anaconda environments are available on Raijin and the NCI virtual desktops as well as Accessdev.
 
 ```div style="background: #ffd; border: 3px ridge"
-**Note**: Please use the [virtual desktops](https://training.nci.org.au/course/view.php?id=3) instead of Accessdev for data analysis
+**Note**: Please use the [virtual desktops](https://training.nci.org.au/course/view.php?id=3) or Raijin instead of Accessdev for data analysis
 
 ```
 
