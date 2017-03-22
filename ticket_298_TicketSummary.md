@@ -14,17 +14,22 @@
 
 ### Overview
 
-* Control suite: u-aj730, a copy of the standard APS3 global suite, u-ag312@24892 (equivalent to UKMO PS38 suite)
+Following 2 suites were used,
 
-* Trial suite: u-aj977, a copy of u-aj730 with suitable modifications
+| **Type** | **Suite** | **Summary of changes** | **Comment** |
+| --- | --- | --- | --- |
+| | | | |
+| Control | u-aj730 | | A copy of the standard APS3 global suite, u-ag312@24892 (equivalent to UKMO PS38 suite). 
 
-   **Note 1.** at the particular revision when the suite was copied the trial period was 20160515T06 - 20160731T12. This suits my purpose as H8/AHI CSR data are available from marsdev starting from May 2016 (???? when????)
+ **Note.** At the particular revision when the suite was copied the trial period was 20160515T06 - 20160731T12. This suits my purpose as H8/AHI CSR data are available from marsdev starting from May 2016 (???? when????) |
+| Trial | u-aj977 | | a copy of u-aj730 with suitable modifications |
 
-   **Note 2.** u-ag312 differs from PS38 suite, u-ad365: see rose-suite.conf
+**Note.** u-ag312 differs from PS38 suite, u-ad365: see rose-suite.conf
 
-* My development OPS branch is r3192_810_ahicsr_bom_bufr
-  * Built this and did a quick test to see if it produces same Aircraft varobs 
-
+My development OPS branch is r3192_810_ahicsr_bom_bufr
+  * Before making any changes I built this and did a quick test to see if it produces same Aircraft varobs. The Aircraft varobs files from this build is identical to the build, '/projects/access/nwpdir/share/APS3/OPS/ops-2016.03.0'.
+  * See [here](https://code.metoffice.gov.uk/trac/ops/ticket/810) for OPS code changes to make Ops_CreateODB correctly convert the Bufr files which Bureau receive from MSC to ODB.
+ 
 ### Turning on gl_ops_process_ahiclear app and related apps
 
 
@@ -37,6 +42,12 @@
 ### Impact of a Single Observation
 
 
+## Useful information
+
+* MetDB subtype used for AHI CSR is 'HIMCSR'
+* In the suite the task name is 'ahiclear'
+* In Fortran source, 'OpsMod_ObsInfo/OpsMod_ObsGroupInfo.f90' the obsgroup used is 'ObsGroupAHIClr'
+ 
 ## ToDo
 
 1. Need to modify "gl_get_bufr_nci" app
