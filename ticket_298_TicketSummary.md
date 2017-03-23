@@ -28,7 +28,7 @@ Following 2 suites were used,
 
 My development OPS branch is r3192_810_ahicsr_bom_bufr
   * Before making any changes I built this and did a quick test to see if it produces same Aircraft varobs. The Aircraft varobs files from this build is identical to the build, '/projects/access/nwpdir/share/APS3/OPS/ops-2016.03.0'.
-  * See [here](https://code.metoffice.gov.uk/trac/ops/ticket/810) for OPS code changes to make Ops_CreateODB correctly convert the Bufr files which Bureau receive from MSC to ODB.
+  * See [here](https://code.metoffice.gov.uk/trac/ops/ticket/810) for OPS code changes to make Ops_CreateODB correctly do the Bufr-to-ODB conversion of Bufr files received from MSC
  
 ### Turning on gl_ops_process_ahiclear app and related apps
 
