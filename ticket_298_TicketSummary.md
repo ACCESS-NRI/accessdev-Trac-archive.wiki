@@ -14,6 +14,8 @@
 
 ### Overview
 
+#### Suites used
+
 Following 2 suites were used,
 
 | **Type** | **Suite** | **Summary of changes** | **Comment** |
@@ -22,12 +24,17 @@ Following 2 suites were used,
 | Control | u-aj730 | | A copy of the standard APS3 global suite, u-ag312@24892 (equivalent to UKMO PS38 suite). 
 
  **Note.** At the particular revision when the suite was copied the trial period was 20160515T06 - 20160731T12. This suits my purpose as H8/AHI CSR data are available from marsdev starting from May 2016 (???? when????) |
-| Trial | u-aj977 | | a copy of u-aj730 with suitable modifications |
+| Trial | u-aj977 | | a copy of u-aj730 with modifications to make OPS tasks for AHI CSR work |
 
-**Note.** u-ag312 differs from PS38 suite, u-ad365: see rose-suite.conf
+**Note 1.** u-ag312 differs from PS38 suite, u-ad365: see rose-suite.conf
+
+**Note 2.** There was an error introduced to u-ag312, which propagated to all child suites including u-aj730 and u-aj977. The error was the use of PS37 initial VarBC file instead of PS38 one, which meant the coefficients for FY-3B and Himawari-8 were missing. The 2 suites were updated to use PS38 initial VarBC file
+
+#### OPS build used
 
 My development OPS branch is r3192_810_ahicsr_bom_bufr
   * Before making any changes I built this and did a quick test to see if it produces same Aircraft varobs. The Aircraft varobs files from this build is identical to the build, '/projects/access/nwpdir/share/APS3/OPS/ops-2016.03.0'.
+
   * See [here](https://code.metoffice.gov.uk/trac/ops/ticket/810) for OPS code changes to make Ops_CreateODB correctly do the Bufr-to-ODB conversion of Bufr files received from MSC
  
 ### Turning on gl_ops_process_ahiclear app and related apps
