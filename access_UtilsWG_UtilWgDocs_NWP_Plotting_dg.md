@@ -49,11 +49,13 @@ set url https://access-svn.nci.org.au/svn/utils/branches/dev/lwenming/nwp_plot
 
 set prefix "/projects/access/apps/$name/$version"
 
+module load iris/1.12.0
+module load pythonlib/basemap/1.0.7
+
 prepend-path PATH $prefix
-prepend-path PATH $prefix
+prepend-path PYTHONPATH $prefix
 
 # Add line break after docommon to avoid warnings from module switch
-#prepend-path PYTHONPATH 
 
 source /projects/access/modules/common
 ```
