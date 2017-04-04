@@ -31,7 +31,7 @@
 | **Grids** | *mars.sh * | | | |
 | **Grids** | *stash_utils* |[User Manual](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UtilsWG/UtilWgDocs/stash_utils_um#) |[Deployment Guide](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UtilsWG/UtilWgDocs/stash_utils_dg#) |[Development Reference](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UtilsWG/UtilWgDocs/stash_utils_dr#) |
 | **Grids** | *stashc_to_rose* | | | |
-| **Displays** | *NWP plotting* | [User Manual](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UtilsWG/UtilWgDocs/NWP_Plotting_um#) | | |
+| **Displays** | *NWP plotting* | [User Manual](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UtilsWG/UtilWgDocs/NWP_Plotting_um#) |[Deployment Guide](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UtilsWG/UtilWgDocs/NWP_Plotting_dg#) | |
 | **Displays** | *plot_ll.py* | | | |
 | **Displays** | *web_display* | | | |
 | **Verification** | *Verify* | | | |
