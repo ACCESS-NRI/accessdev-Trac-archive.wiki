@@ -17,7 +17,7 @@ In the suite.rc file, add
 [[[job submission]]]
      command template = "qsub -v DISPLAY,PROJECT '%(job)s'"
 ```
-and add software=totalview to the job directives, e.g.
+(for cylc 7 use `[[[job]]]`). Also add software=totalview to the job directives, e.g.
 ```
 [[[directives]]]
             -l walltime=1000
