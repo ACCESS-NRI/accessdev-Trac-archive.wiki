@@ -57,8 +57,7 @@ My development OPS branch is r3192_810_ahicsr_bom_bufr
  
 ## ToDo
 
-1. Need to modify "gl_get_bufr_nci" app
-   * Rename ahiclear Bufr file to HIMCSR_1.bufr
+1. In raijin4:/g/data/dp9/da/access-g/ops/bufr add "ahiclear.*.bufr" to ECMA tarballs
 
 2. In "gl[um]_ops_process_background_ahiclear" tasks may need to modify MetDB elements file
    * the repetition may not match what's in ODB
