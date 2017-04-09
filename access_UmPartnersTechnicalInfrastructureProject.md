@@ -50,17 +50,17 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * CD: Review and provide scientific comment on ANTS work
    * LI: Implement and test ANTS software for Bureau applications
 
-=== TIAV: Data processing and visualisation [BoM UPDATING NEEDED]
+=== TIAV: Data processing and visualisation [UPDATED]
 
  * [MOSRS TIAV link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAV)
  * WP lead: Raghav Sreevathsa
- * ACCESS contacts and contributors: Martin Dix, Lawrie Rikus
+ * ACCESS contacts and contributors: Martin Dix, Weiqing Qu (tentatively)
  * BOM FTE's: 0.1 (CD: 0.1; LI: 0.0) 
-   * CD: Bureau to implement, test and review IRIS tools and GUI developments. 
-   * CD: Bueau to participate in discussions and meetings on operational technical infrastructure aspects. (0.1)
-   * Lawrie Rikus to be primary Bureau contact point for TIAV work.
+   * CD: Bureau to implement, test and review IRIS tools and developments. 
+   * Bureau to coolaborate on IRIS development through Model Data Services (MDS) project, continuing on work commenced during Phil Elson 2016-17 secondment visit.  Weiqing Qu nominated as possible Bureau lead for this collaboration.
+   * FTE figure is nominal at present time, respresenting contribution to IRIS development from IRIS enhancements associated with MDS project work.
 
-=== TICD: Collaborative sharing of science codes and data  [BoM UPDATING NEEDED]
+=== TICD: Collaborative sharing of science codes and data  [UPDATED]
 
  * [MOSRS TICD link](https://code.metoffice.gov.uk/trac/TI/wiki/TICD)
  * WP leads: Keir Bovis, David Matthews
@@ -126,14 +126,15 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * CD 
    * LI
 
-=== TISD: Suite Development and Design [BoM UPDATING NEEDED]
+=== TISD: Suite Development and Design [UPDATED]
 
  * [MOSRS TISD link](https://code.metoffice.gov.uk/trac/TI/wiki/TISD)
  * WP leads: Dave Matthews, Hilary Oliver
- * ACCES points of contact: Yi Xiao, Martin Dix, Scott Wales; Michael Naughton, Peter Steinle, Jin Lee, Susan Rennie
- * BOM FTE's: BoM 0.3 (*) (CD: 0.1, LI: 0.2)
-   * CD: Collaborate on design, implementation and testing of shared portable versions of the main global and regional NWP and Seasonal Prediction suites. (0.1)
+ * ACCESS points of contact: Yi Xiao, Martin Dix, Scott Wales; Michael Naughton, Peter Steinle, Jin Lee, Susan Rennie
+ * BOM FTE's: BoM 0.6 (*) (CD: 0.3, LI: 0.3)
+   * CD: Collaborate on design, implementation and testing of shared portable versions of the main global and regional NWP and Seasonal Prediction suites. (0.2)
    * LI: Keep in step with latest versions of Met Office NWP and Seasonal suites. (0.2)
+   * CD/LI: Host visit by Mike Thurlow for global NWP suite collaboration. (0.2)
    * Yi Xiao, Jin Lee, Susan Rennie, Michael Naughton, Peter Steinle and other Bureau NWP and Seasonal Prediction staff are involved in aspects of suites development and design work.
 
 === TISU: Small Utilities [UPDATED] 
@@ -178,8 +179,13 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * Report to TAG summarising progress and capability.
    * Aligned with Bureau Reanalysis project.
 
+=== TILF: LFRic collaborative engagement [UPDATED]
 
-
+ * WP lead: 
+ * ACCESS contacts and contributors: Tony Hirst, Tim Pugh, Robin Bowen, Milton Woods, Paul Lettieri, Joerg Henrichs
+   * BoM FTE's: 0.2 (CD: 0.1; LI: 0.1) 
+   * Participate in discussions and planned workshop re LFRic UM Partnership collaboration.
+   * Not currently a UMTIP project; placeholder to capture this activity and associated effort.
 
 == Working tables
 
