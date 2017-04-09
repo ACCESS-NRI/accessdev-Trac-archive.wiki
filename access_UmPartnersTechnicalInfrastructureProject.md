@@ -78,6 +78,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * BoM FTE's: BoM 0.2 (CD: 0.1, LI: 0.1)
    * CD: Lawrie Rikus working on ACCESS NWP STASH specification and procedures and tools for maintaining STASH settings in shared NWP suites.  This will involve engagement with MO developers and partners on STASH practices. (0.1)
    * LI: Keep up with cycle of UM releases. (0.1)
+   * Note that Bureau is also engaged in UM optimisation work, which is recorded in the [TIHP](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#tihp:high-performance-optimisationand-benchmarking-updatedtihp) work package. 
    * Lawrie Rikus, Asri Sulaiman, Ilia Bermous, Milton Woods, Yi Xiao, Wenming Lu all contributing.
 
 === TIDA: Data Assimilation and observations capability [UPDATED]
