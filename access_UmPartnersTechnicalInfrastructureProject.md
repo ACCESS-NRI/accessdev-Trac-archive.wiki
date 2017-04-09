@@ -4,7 +4,8 @@
 
 == Revision status
 
-[Michael Naughton 09/02/2017] **Work in progress:** This page is currently being updated for 2017-18 plans.  Information below is subject to change.  
+ * [Michael Naughton 10/04/2017] **Work in progress:** 2017-18 plans have been updated after consultation with parties.  Still subject to BoM management approval.  
+ * [Michael Naughton 09/02/2017] **Work in progress:** This page is currently being updated for 2017-18 plans.  Information below is subject to change.  
 
 ## Overview
 
@@ -162,13 +163,14 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 
 '''Proposed new projects
 
-=== TIOP: Operational Systems [BoM UPDATING NEEDED]
+=== TIOP: Operational Systems [UPDATED]
 
  * WP lead: Tennessee Leeuwenburg
  * BoM FTE's: 0.2 (CD: 0.2; LI: 0.0) 
    * CD: Bureau to take lead on security enhancement of UM TI components. (0.1)
    * CD: Bueau to participate in discussions and meetings on operational technical infratructure aspects. (0.1)
    * Tennessee Leeuwenburg and other ISS experts will be involved in this area, which follows on from visits and contacts since 2015.
+   * Tennessee Leeuwenburg to present on this work package in 2017 UM Users Workshop TI session.
 
 === TIRA: Regional reanalysis [UPDATED]
 
