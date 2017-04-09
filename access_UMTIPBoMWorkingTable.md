@@ -31,8 +31,9 @@ Bureau contributions for each work package, and division into Consortium Develop
 |      |                                     |     |     |     |
 | TIRA | Reanalysis                          | 0.2 | 0.1 | 0.1 |  |
 | TIOP | Operational systems                 | 0.2 | 0.2 |     |
+| TILF | LFRic                               | 0.2 | 0.1 | 0.1 |
 |      |                                     |     |     |     |
-| **Total** |                              | 3.5 | 2.0 | 1.5 |  |
+| **Total** |                              | 3.7 | 2.1 | 1.6 |  |
 
 == Previous BoM Contribution Working Table (2016-17)
 
