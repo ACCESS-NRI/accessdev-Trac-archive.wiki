@@ -147,6 +147,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * LI: Small collection of scripts to manipulate the STASH in rose suites to facilitate local implementation. (0.05)
    * CD: ACCESS to create and manage projects in MOSRS utils svn repository ([trac](https://code.metoffice.gov.uk/trac/utils), [svn](https://code.metoffice.gov.uk/svn/utils/)). (0.1)
    * LI: Evaluate Met Office model asessment software (AutoAssess, TRUI, VER, VerPy) with recommendations for next steps in collaboration; overlaps with TIVE work package (when available). 
+   * This work package is being merged with TIVE work package to reduce reporting and administration.
    * Lawrie Rikus, Susan Rennie, Peter Steinle, Tan Le, Gary Dietachmayer, Wenming Lu, Jin Lee contributors.
 
 === TIVE: Verification [UPDATED]
