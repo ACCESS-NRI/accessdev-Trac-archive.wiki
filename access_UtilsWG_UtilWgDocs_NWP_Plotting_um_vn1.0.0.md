@@ -61,3 +61,26 @@ optional arguments:
   -v VERBOSE, --verbose VERBOSE
                         Print Out Data & Chart Details
 ```
+
+The following table explains all switches in details,
+| **SWITCH**          |** DESCRIPTION**              | **DETAILED EXPLANATION** |
+| --- | --- | --- |
+| -h, --help            | show help message and exit     |  |
+| --plot                | plot type                      |  |
+| --model               | NWP Model Name                 |  |
+| --range               | Plotting Range                 |  |
+| --perspective         | Plot Perspective               |  |
+| --template            | Common Plot Settings           |  |
+| --plotsetting         | User Plot Settings             |  |
+| --inputsfc            | NWP Surface Data File          |  |
+| --inputpres           | NWP Pressure Level Data File   |  |
+| --inputrain           | NWP Rainfall Data file         |  |
+| --output              | Plotted Chart Name             |  |
+| --date                | FCST Base Date                 |  |
+| --time                | FCST Run Time                  |  |
+| --step                | Dataset Step                   |  |
+| --levtype             | Dataset Level Type             |  |
+| --levelist            | Pressure Level                 |  |
+| --raingap             | Precipitation Interval         |  |
+| -v VERBOSE, --verbose | Print Out Data & Chart Details |  |
+
