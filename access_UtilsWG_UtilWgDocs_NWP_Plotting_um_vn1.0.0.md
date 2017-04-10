@@ -10,13 +10,11 @@
 [[PageOutline(2-8,Contents,inline,unnumbered)]]
 
 == Introduction
-
 NWP_PLOT 1.0.0 is a python/matplotlib/iris app in which nwp_plot.py plots UM data in pp, grib2 and netCDF format. NWP_PLOT produces ten standard plots: mslp_Precip, mslp_Thik, screen_Dewpoint, Screen_Temperature, Screen_Relative_Humidity, 10m_Wind, 200/500/700/850hPa Temperature, Relative_Humidity and HtWind, and 200/500/700/850/900hPa wind. Sample plots can be viewed at https://accessdev.nci.org.au/~wml548/charts/aps2/nwp/.
 
 NWP_PLOT any_plot.py plots any field in a pp, grib2 or netCDF file and also is able to plot the difference of a field between two files for the same region (The two forecasts share the same spatial resolution).
 
 == NWP_PLOT Module
-
 This application NWP_PLOT 1.0.0 is provided as a module at `raijin:/projects/access/modules`. To load the module,
 
 ```
@@ -24,7 +22,7 @@ module use /projects/access/modules
 module load nwp_plot/1.0.0
 ```
 
-== NWP_PLOT arguments in details
+== NWP_PLOT Arguments in Details
 After load the module, run nwppot.py
 ```
 wml548@raijin4 ~]$nwpplot.py --help
@@ -147,3 +145,35 @@ The following table explains all switches in details (those repeated in the firs
 | --unit                | Field Unit For Plotting            | unit for plotting; e.g., for temp, using celsius in stead of kelvin  |
 | --tick                | Number Of Ticks For Field Plotting | number of ticks of the bar in the chart |
 | -v VERBOSE, --verbose | Print Out Data & Chart Details     |  |
+
+== NWP_PLOT Howto
+At `raijin:/short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst`, there are some sample data for plotting,
+```
+qwxbjva_pa033_2016082318_utc_fc.um  #ACCESS_G sfc data
+qwxbnka_pa037_2017032000_utc_fc.um  #ACCESS_R sfc data
+xbnmya_pa006  #ACCESS_C SY sfc data
+xbnmya_pa007  #ACCESS_C SY sfc data; for 1 hour rainfall plotting
+xbnmya_pa030  #ACCESS_C SY sfc data; for 24 hour rainfall plotting
+xbnmya_pc006  #ACCESS_C SY pres. lvl data
+xbnmya_pe006  #ACCESS_C SY model lvl data
+```
+
+We will show how to do the plots using `nwpplot.py` and `anyplot.py`.
+
+=== `nwpplot.py`
+```
+plot ACCESS_G sfc temp
+
+  nwpplot.py \
+    --plot temp \
+    --model ACCESS_G \
+    --inputsfc /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst/qwxbjva_pa033_2016082318_utc_fc.um \
+    --output ACCESS-G_temp_sfc.png \
+    --template global
+
+OUTPUT: /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/plot/ACCESS-G_temp_sfc.png
+```
+
+
+=== `anyplot.py`
+
