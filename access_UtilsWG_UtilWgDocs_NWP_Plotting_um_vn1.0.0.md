@@ -270,4 +270,64 @@ OUTPUT: /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/plot/ACCESS-C(SY)
 Other pres. level plots can be produced by just chnaging --plot to `temp`, `wind` or `ht`. You may also change the --levelist to 200, 500 or 700 to get the plots at different pres. level.
 
 === `anyplot.py`
+```
+plot air_temperature from qwxbjva_pa033_2016082318_utc_fc.um
 
+anyplot.py \
+  --input /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst/qwxbjva_pa033_2016082318_utc_fc.um \
+  --field 'air_temperature' \
+  --unit 'celsius' \                #convert temp to celsius whatever 
+  --output anyplot_g_sfctemp.png \
+  --tick 40 \                       #40 ticks for the bar in the chart
+  --template global
+
+OUTPUT: /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/plot/anyplot_g_sfctemp.png
+```
+
+```
+plot 300hPa air_temperature from xbnmya_pc006
+
+anyplot.py \
+  --input/short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst/xbnmya_pc006 \
+  --field 'air_temperature' \
+  --unit 'celsius' \
+  --output anyplot_c_temp_pl.png \
+  --tick 40 \
+  --levtype pl \
+  --levelist 300 \
+  --template city1_5km 
+
+OUTPUT: /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/plot/anyplot_c_temp_pl.png
+```
+
+```
+plot ml lvl 30 air_temperature from xbnmya_pe006
+
+anyplot.py \
+  --input/short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst/xbnmya_pe006 \
+  --field 'air_temperature' \
+  --unit 'celsius' \
+  --outputanyplot_c_temp_ml.png \
+  --tick 40 \
+  --levtype ml \
+  --levelist 30 \
+  --template city1_5km 
+
+OUTPUT: /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/plot/anyplot_c_temp_ml.png
+```
+
+```
+plot air_temperature difference between xbnmya_pa006 & xbnmya_pa007
+
+anyplot.py \
+  --input input/short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst/xbnmya_pa006 \
+  --inputc input/short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst/xbnmya_pa007 \
+  --field 'air_temperature' \
+  --unit 'celsius' \
+  --output anyplot_diff_temp.png \
+  --tick 40 \
+  --plot 'diff' \
+  --template city1_5km 
+
+OUTPUT: /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/plot/anyplot_diff_temp.png
+```
