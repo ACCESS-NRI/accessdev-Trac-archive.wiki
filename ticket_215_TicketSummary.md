@@ -130,9 +130,9 @@ raijin5:.../r64_Odb-1.0.0-Source-meto_nci/build> cmake ..
 The commandline argument to cmake is '..' which is the source code directory. Note in ODB build we use a config script which sets up compile-time environment and calls cmake.
 
 2. After "cmake" is finished - i.e. the config script completes successfuly - you can run ccmake to check settings in more detail: e.g whether all the libraries are available
-  . to run "ccmake" go down to the build directory and then type
+  * to run "ccmake" go down to the build directory and then type
     ccmake <directory where source is> - e.g. ccmake ..
-  . type 't' to toggle to advanced mode
+  * type 't' to toggle to advanced mode
 
 3. If cmake runs successfully Makefiles are created. These Makefiles will enable you to compile ODB source files and then link them to appropriate libraries.
 
