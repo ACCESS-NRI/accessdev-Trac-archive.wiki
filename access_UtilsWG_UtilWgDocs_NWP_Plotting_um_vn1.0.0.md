@@ -25,7 +25,7 @@ module load nwp_plot/1.0.0
 ```
 
 == NWP_PLOT arguments in details
-After load the module, run
+After load the module, run nwppot.py
 ```
 wml548@raijin4 ~]$nwpplot.py --help
 usage: nwpplot.py [-h] --plot PLOT --model MODEL [--range RANGE]
@@ -84,3 +84,66 @@ The following table explains all switches in details,
 | --raingap             | Precipitation Interval         |  |
 | -v VERBOSE, --verbose | Print Out Data & Chart Details |  |
 
+run anyplot.py,
+```
+wml548@raijin4 ~]$anyplot.py -h
+usage: anyplot.py [-h] [--plot PLOT] [--model MODEL] [--range RANGE]
+                  [--perspective PERSPECTIVE] [--template TEMPLATE]
+                  [--plotsetting PLOTSETTING] --input INPUT
+                  [--inputcomp INPUTC] [--output OUTPUT] [--date YYYYMMDD]
+                  [--time HH] [--step STEP] --field FIELD
+                  [--cellmethod METHOD] [--levtype LEVTYPE]
+                  [--levelist LEVELIST] [--unit UNIT] [--tick TICK]
+                  [-v VERBOSE]
+
+Plot NWP Charts
+
+optional arguments:
+  -h, --help            show this help message and exit
+  --plot PLOT           plot type
+  --model MODEL         NWP Model Name
+  --range RANGE         Plotting Range
+  --perspective PERSPECTIVE
+                        Plot Perspective
+  --template TEMPLATE   Common Plot Settings
+  --plotsetting PLOTSETTING
+                        User Plot Settings
+  --input INPUT         NWP Data File
+  --inputcomp INPUTC    NWP Data File For Comparison
+  --output OUTPUT       Plotted Chart Name
+  --date YYYYMMDD       FCST Base Date
+  --time HH             FCST Run Time
+  --step STEP           Dataset Step
+  --field FIELD         Field For Plotting
+  --cellmethod METHOD   Cell Method For Field
+  --levtype LEVTYPE     Dataset Level Type
+  --levelist LEVELIST   Pressure Level
+  --unit UNIT           Field Unit For Plotting
+  --tick TICK           Number Of Ticks For Field Plotting
+  -v VERBOSE, --verbose VERBOSE
+                        Print Out Data & Chart Details
+```
+
+The following table explains all switches in details (those repeated in the first table will not be explained in details),
+| **SWITCH**          |** DESCRIPTION**                  | **DETAILED EXPLANATION** |
+| --- | --- | --- |
+| -h, --help            | show help message and exit         |  |
+| --plot                | plot type                          |  |
+| --model               | NWP Model Name                     |  |
+| --range               | Plotting Range                     |  |
+| --perspective         | Plot Perspective                   |  |
+| --template            | Common Plot Settings               |  |
+| --plotsetting         | User Plot Settings                 |  |
+| --input               | NWP Surface Data File              |  |
+| --inputcomp           | NWP Pressure Level Data File       |  |
+| --output              | Plotted Chart Name                 |  |
+| --date                | FCST Base Date                     |  |
+| --time                | FCST Run Time                      |  |
+| --step                | Dataset Step                       |  |
+| --field               | Field For Plotting                 |  |
+| --cellmethod          | Cell Method For Field              |  |
+| --levtype             | Dataset Level Type                 |  |
+| --levelist            | Pressure Level                     |  |
+| --unit                | Field Unit For Plotting            |  |
+| --tick                | Number Of Ticks For Field Plotting |  |
+| -v VERBOSE, --verbose | Print Out Data & Chart Details     |  |
