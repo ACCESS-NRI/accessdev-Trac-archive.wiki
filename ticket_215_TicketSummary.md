@@ -118,7 +118,7 @@ The “cmake” executable is the CMake command-line interface. It may be used t
 
 CMake is a cross-platform build system generator. Projects specify their build process with platform-independent CMake listfiles included in each directory of a source tree with the name CMakeLists.txt. Users build a project by using CMake to generate a build system for a native tool on their platform.
 
-#### How CMake is used during OBD build 
+#### How CMake is used during ODB build 
 
 You won't need a complete understanding of how CMake works but following points might be helpful during ODB build:
 
