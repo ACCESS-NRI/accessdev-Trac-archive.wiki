@@ -11,7 +11,7 @@
 
 == Introduction
 
-NWP_PLOT 1.0.0 is a python/matplotlib/iris app in which nwp_plot.py plots UM data in pp, grib2 and netCDF format. NWP_PLOT produces ten standard plots: mslp_Precip, mslp_Thik, screen_Dewpoint, Screen_Temperature, Screen_Relative_Humidity, 10m_Wind, 200/500/700/850hPa Temperature, Relative_Humidity and HtWind, and 200/500/700/850/900hPa wind.  
+NWP_PLOT 1.0.0 is a python/matplotlib/iris app in which nwp_plot.py plots UM data in pp, grib2 and netCDF format. NWP_PLOT produces ten standard plots: mslp_Precip, mslp_Thik, screen_Dewpoint, Screen_Temperature, Screen_Relative_Humidity, 10m_Wind, 200/500/700/850hPa Temperature, Relative_Humidity and HtWind, and 200/500/700/850/900hPa wind. Sample plots can be viewed at https://accessdev.nci.org.au/~wml548/charts/aps2/nwp/.
 
 NWP_PLOT any_plot.py plots any field in a pp, grib2 or netCDF file and also is able to plot the difference of a field between two files for the same region (The two forecasts share the same spatial resolution).
 
@@ -66,22 +66,22 @@ The following table explains all switches in details,
 | **SWITCH**          |** DESCRIPTION**              | **DETAILED EXPLANATION** |
 | --- | --- | --- |
 | -h, --help            | show help message and exit     |  |
-| --plot                | plot type                      |  |
-| --model               | NWP Model Name                 |  |
-| --range               | Plotting Range                 |  |
-| --perspective         | Plot Perspective               |  |
-| --template            | Common Plot Settings           |  |
-| --plotsetting         | User Plot Settings             |  |
-| --inputsfc            | NWP Surface Data File          |  |
-| --inputpres           | NWP Pressure Level Data File   |  |
-| --inputrain           | NWP Rainfall Data file         |  |
-| --output              | Plotted Chart Name             |  |
-| --date                | FCST Base Date                 |  |
-| --time                | FCST Run Time                  |  |
-| --step                | Dataset Step                   |  |
-| --levtype             | Dataset Level Type             |  |
-| --levelist            | Pressure Level                 |  |
-| --raingap             | Precipitation Interval         |  |
+| --plot                | plot type                      | must be provided; choices are `mp`, 'mt`, 'temp`, `rh`, `dew`, `wind` and `ht` |
+| --model               | NWP Model Name                 | msut be provided, such as `ACCESS_C`and `ACCESS_G` |
+| --range               | Plotting Range                 | full domain is plotted as default |
+| --perspective         | Plot Perspective               | default `NORMAL`; can be `POLAR` as well |
+| --template            | Common Plot Settings           | usual settings for certain nwp, e.g., city_1.5km for APS2 City models |
+| --plotsetting         | User Plot Settings             | user personal settings for plotting |
+| --inputsfc            | NWP Surface Data File          | sfc input data; needed for `mp`, `dew`, `mt`, screen level `temp`, `rh` and `wind` |
+| --inputpres           | NWP Pressure Level Data File   | pres. lvl input data; needed for `mt`, `ht` and pre. level `temp`, `rh` and `wind` |
+| --inputrain           | NWP Rainfall Data file         | second sfc input data for calculating rainfall  |
+| --output              | Plotted Chart Name             | PNG image name for the output |
+| --date                | FCST Base Date                 | forecast date |
+| --time                | FCST Run Time                  | forecast time |
+| --step                | Dataset Step                   | forecast hour to the forecast time |
+| --levtype             | Dataset Level Type             | default `sfc`; can be `pl` for pres. level plotting |
+| --levelist            | Pressure Level                 | specific pressure level, e.g., 200 for 200hPa |
+| --raingap             | Precipitation Interval         | time difference for precipitation, e.g., 1 for last 1 hour rainfall and 24 for 24 hours rainfall |
 | -v VERBOSE, --verbose | Print Out Data & Chart Details |  |
 
 run anyplot.py,
@@ -128,22 +128,22 @@ The following table explains all switches in details (those repeated in the firs
 | **SWITCH**          |** DESCRIPTION**                  | **DETAILED EXPLANATION** |
 | --- | --- | --- |
 | -h, --help            | show help message and exit         |  |
-| --plot                | plot type                          |  |
-| --model               | NWP Model Name                     |  |
-| --range               | Plotting Range                     |  |
+| --plot                | plot type                          | `any` or `diff`; default `any`  |
+| --model               | NWP Model Name                     | default `ACCESS` |
+| --range               | Plotting Range                     | default the full domain of the field |
 | --perspective         | Plot Perspective                   |  |
 | --template            | Common Plot Settings               |  |
 | --plotsetting         | User Plot Settings                 |  |
-| --input               | NWP Surface Data File              |  |
-| --inputcomp           | NWP Pressure Level Data File       |  |
+| --input               | NWP Surface Data File              | must be provide |
+| --inputcomp           | NWP Pressure Level Data File       | input data for comparison; must be available for `diff` |
 | --output              | Plotted Chart Name                 |  |
 | --date                | FCST Base Date                     |  |
 | --time                | FCST Run Time                      |  |
 | --step                | Dataset Step                       |  |
-| --field               | Field For Plotting                 |  |
-| --cellmethod          | Cell Method For Field              |  |
-| --levtype             | Dataset Level Type                 |  |
-| --levelist            | Pressure Level                     |  |
-| --unit                | Field Unit For Plotting            |  |
-| --tick                | Number Of Ticks For Field Plotting |  |
+| --field               | Field For Plotting                 | field to be plotted |
+| --cellmethod          | Cell Method For Field              | cell method for the field; can be `instantaneous`, `max`, `min` and `mean` |
+| --levtype             | Dataset Level Type                 | default `sfc`; can be `ml` for model level and `pl` for pressure level field |
+| --levelist            | Pressure/Model Level               | level for `ml` or `pl`; 1,2,3... for `ml` and 200, 300... (hPa) for `pl` |
+| --unit                | Field Unit For Plotting            | unit for plotting; e.g., for temp, using celsius in stead of kelvin  |
+| --tick                | Number Of Ticks For Field Plotting | number of ticks of the bar in the chart |
 | -v VERBOSE, --verbose | Print Out Data & Chart Details     |  |
