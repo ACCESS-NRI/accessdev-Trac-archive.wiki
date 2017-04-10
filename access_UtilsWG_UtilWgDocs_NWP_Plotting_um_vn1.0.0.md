@@ -174,6 +174,39 @@ plot ACCESS_G sfc temp
 OUTPUT: /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/plot/ACCESS-G_temp_sfc.png
 ```
 
+```
+plot ACCESS_G sfc temp for only Australia domain
+
+Note: --range "-50 0 90 180" is added and the --template updated as region
+
+  nwpplot.py \
+    --plot temp \
+    --model ACCESS_G \
+    --inputsfc /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst/qwxbjva_pa033_2016082318_utc_fc.um \
+    --output ACCESS-G_temp_sfc_australia.png \
+    --range "-50 0 90 180" \
+    --template region
+
+OUTPUT: /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/plot/ACCESS-G_temp_sfc_australia.png
+```
+
+
+```
+plot ACCESS_G sfc temp for South Hemisphere with POLAR perspective --perspective
+
+Note: changes in --range, --template and new 
+
+  nwpplot.py \
+    --plot temp \
+    --model ACCESS_G \
+    --inputsfc /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst/qwxbjva_pa033_2016082318_utc_fc.um \
+    --output ACCESS-G_temp_sfc_south_hemispere.png  \
+    --range "-90 90 0 360" \
+    --template polar \
+    --perspective "POLAR"
+
+OUTPUT: /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/plot/ACCESS-G_temp_sfc_south_hemispere.png 
+```
 
 === `anyplot.py`
 
