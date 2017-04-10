@@ -208,5 +208,66 @@ Note: changes in --range, --template and new
 OUTPUT: /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/plot/ACCESS-G_temp_sfc_south_hemispere.png 
 ```
 
+For other sfc plots and all sfc plots for ACCESS_R and ACCESS_C, please refer to `raijin:/projects/access/apps/nwp_plot/1.0.0/nwpplot_raijin_test.ksh`.
+
+```
+plot ACCESS_C SY mslp-precip last 1 hour
+
+nwpplot.py \
+  --plot mp \
+  --model ACCESS_C(SY) \
+  --inputsfc /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst/xbnmya_pa007 \
+  --inputrain /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst/xbnmya_pa006 \
+  --output ACCESS-C(SY)_mslpprecip_sfc.png \
+  --raingap 1 \
+  --template city1_5km
+
+OUTPUT: /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/plot/ACCESS-C(SY)_mslpprecip_sfc.png
+
+plot ACCESS_C SY mslp-precip last 24 hour
+
+nwpplot.py \
+  --plot mp \
+  --model ACCESS_C(SY) \
+  --inputsfc /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst/xbnmya_pa030 \
+  --inputrain /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst/xbnmya_pa006 \
+  --output ACCESS-C(SY)_mslpprecip24_sfc.png \
+  --raingap 24 \
+  --template city1_5km
+
+OUTPUT: /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/plot/ACCESS-C(SY)_mslpprecip24_sfc.png
+```
+
+```
+plot ACCESS_C SY mslp-thik
+
+nwpplot.py \
+  --plot mt \
+  --model ACCESS_C(SY) \
+  --inputpres /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst/xbnmya_pc006 \
+  --inputsfc /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst/xbnmya_pa006 \
+  --output ACCESS-C(SY)_mslpthik_pl.png \
+  --template city1_5km
+
+OUTPUT: /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/plot/ACCESS-C(SY)_mslpthik_pl.png
+```
+
+```
+plot ACCESS_C SY pres. lvl relative humidity
+
+  nwpplot.py \
+    --plot rh \
+    --model 'ACCESS_C(SY)' \
+    --inputpres /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst/xbnmya_pc006 \
+    --inputsfc /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst/xbnmya_pa006 \
+    --output ACCESS-C(SY)_rh_pl_850hPa.png \
+    --template city1_5km \
+    --levtype pl \
+    --levelist 850
+
+OUTPUT: /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/plot/ACCESS-C(SY)_rh_pl_850hPa.png
+```
+Other pres. level plots can be produced by just chnaging --plot to `temp`, `wind` or `ht`. You may also change the --levelist to 200, 500 or 700 to get the plots at different pres. level.
+
 === `anyplot.py`
 
