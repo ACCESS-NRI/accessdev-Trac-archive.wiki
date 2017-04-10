@@ -131,7 +131,7 @@ The commandline argument to cmake is '..' which is the source code directory. No
 
 2. After "cmake" is finished - i.e. the config script completes successfuly - you can run ccmake to check settings in more detail: e.g whether all the libraries are available
   * to run "ccmake" go down to the build directory and then type
-    ccmake <directory where source is> - e.g. ccmake ..
+    ccmake <directory where source is>: e.g. `ccmake ..` or `ccmake .`
   * type 't' to toggle to advanced mode
 
 3. If cmake runs successfully Makefiles are created. These Makefiles will enable you to compile ODB source files and then link them to appropriate libraries.
