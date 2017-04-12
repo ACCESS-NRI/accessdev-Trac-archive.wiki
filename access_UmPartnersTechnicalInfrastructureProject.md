@@ -58,7 +58,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * ACCESS contacts and contributors: Martin Dix, Weiqing Qu (tentatively)
  * BOM FTE's: 0.1 (CD: 0.1; LI: 0.0) 
    * CD: Bureau to implement, test and review IRIS tools and developments. 
-   * Bureau to coolaborate on IRIS development through Model Data Services (MDS) project, continuing on work commenced during Phil Elson 2016-17 secondment visit.  Weiqing Qu nominated as possible Bureau lead for this collaboration.
+   * Bureau to collaborate on IRIS development through Model Data Services (MDS) project, continuing on work commenced during Phil Elson 2016-17 secondment visit.  Weiqing Qu nominated as possible Bureau lead for this collaboration.
    * FTE figure is nominal at present time, respresenting contribution to IRIS development from IRIS enhancements associated with MDS project work.
 
 === TICD: Collaborative sharing of science codes and data  [UPDATED]
