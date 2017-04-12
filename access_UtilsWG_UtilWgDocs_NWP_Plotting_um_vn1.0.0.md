@@ -331,3 +331,8 @@ anyplot.py \
 
 OUTPUT: /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/plot/anyplot_diff_temp.png
 ```
+
+== Plot Suite
+There is a Rose/cylc suite that plots all pp files and produce the plots to a designated location. The suite ID is `u-al095`.
+
+The suite is tested on ACCESS_C SY. Since there is no common structure in which the pp files are organised, the `rose-suite.conf` needs to be modified for ACCESS_G and other NWP suites.
