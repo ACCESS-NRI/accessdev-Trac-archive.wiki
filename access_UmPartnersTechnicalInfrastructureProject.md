@@ -59,7 +59,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * BOM FTE's: 0.1 (CD: 0.1; LI: 0.0) 
    * CD: Bureau to implement, test and review IRIS tools and developments. 
    * Bureau to collaborate on IRIS development through Model Data Services (MDS) project, continuing on work commenced during Phil Elson 2016-17 secondment visit.  Weiqing Qu nominated as possible Bureau lead for this collaboration.
-   * FTE figure is nominal at present time, respresenting contribution to IRIS development from IRIS enhancements associated with MDS project work.
+   * FTE figure is nominal at present time, representing contribution to IRIS development from IRIS enhancements associated with Bureau MDS project work.
 
 === TICD: Collaborative sharing of science codes and data  [UPDATED]
 
