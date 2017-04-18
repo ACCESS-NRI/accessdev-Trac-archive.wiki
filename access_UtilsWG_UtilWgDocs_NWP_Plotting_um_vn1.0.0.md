@@ -336,3 +336,7 @@ OUTPUT: /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/plot/anyplot_diff
 There is a Rose/cylc suite that plots all pp files and produce the plots to a designated location. The suite ID is `u-al095`.
 
 The suite is tested on ACCESS_C SY. Since there is no common structure in which the pp files are organised, the `rose-suite.conf` needs to be modified for ACCESS_G and other NWP suites.
+
+
+
+Another suite `u-al586` does the exactly the same job. In stead of all the task related variables being defined in `suite.rc`, each task has a corresponding `rose-app.conf` in the folder `app`. All the relevant variables are specified in this `rose-app.conf`. In addition, the `script= rose task run -v` is defined in `suite.rc`. Please note there is no improvement by this design, it is just another style.
