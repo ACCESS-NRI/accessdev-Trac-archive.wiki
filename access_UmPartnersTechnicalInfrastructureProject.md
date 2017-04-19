@@ -46,7 +46,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 
  * [MOSRS TIAN link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAN)
  * WP leads: Jamie Kettleborough, Keir Bovis
- * ACCESS contacts and contributors: Martin Dix, Imtiaz Dharssi
+ * ACCESS contacts and contributors: Martin Dix, Imtiaz Dharssi, Wenming Lu
  * BOM FTE's: 0.2 (CD: 0.1; LI: 0.1)
    * CD: Review and provide scientific comment on ANTS work
    * LI: Implement and test ANTS software for Bureau applications
@@ -65,11 +65,11 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 
  * [MOSRS TICD link](https://code.metoffice.gov.uk/trac/TI/wiki/TICD)
  * WP leads: Keir Bovis, David Matthews
- * ACCESS contacts and contributors: Martin Dix, Jin Lee, Scott Wales, Asri Sulaiman
+ * ACCESS contacts and contributors: Martin Dix, Jin Lee, Scott Wales, Asri Sulaiman, Jonathan Thomas
  * BoM FTE's: 0.2 (CD: 0.1; LI: 0.1) 
    * CD: Identify files to be added to Jasmin data server; maintain Bureau TIDS mirror. (0.1)
    * LI: Maintain Bureau mirroring of MOSRS repositories and Bureau ACCESS TRAC systems. (0.1)
-   * Jin Lee, Asri Sulaiman to be primary Bureau contact points for Jasmin.
+   * Jin Lee, Jonathan Thomas, Asri Sulaiman to be primary Bureau contact points for Jasmin and BoM MOSRS mirrors.
 
 === TICT: UM Configuration Testing and system refresh [UPDATED]
 
@@ -185,7 +185,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 === TILF: LFRic collaborative engagement [UPDATED]
 
  * WP lead: 
- * ACCESS contacts and contributors: Tony Hirst, Tim Pugh, Robin Bowen, Milton Woods, Paul Lettieri, Joerg Henrichs
+ * ACCESS contacts and contributors: Tony Hirst, Tim Pugh, Robin Bowen, Milton Woods, Paul Leopardi, Joerg Henrichs
    * BoM FTE's: 0.2 (CD: 0.1; LI: 0.1) 
    * Participate in discussions and planned workshop re LFRic UM Partnership collaboration.
    * Not currently a UMTIP project; placeholder to capture this activity and associated effort.
