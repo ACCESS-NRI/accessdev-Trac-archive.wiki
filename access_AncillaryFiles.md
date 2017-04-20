@@ -14,7 +14,7 @@ Code repository, trac, documentation etc https://code.metoffice.gov.uk/trac/anci
 
 The ANTS system will eventually replace CAP (nowhere near complete yet) \\
 https://code.metoffice.gov.uk/trac/ancil/browser/ants \\
-https://code.metoffice.gov.uk/doc/ancil/ants/index.html
+https://code.metoffice.gov.uk/doc/ancil/ants/latest/index.html
 
 Met Office Technical Infrastructure ancillary project
 https://code.metoffice.gov.uk/trac/TI/wiki/TIAN
