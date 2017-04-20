@@ -42,11 +42,11 @@ Building older CAP versions on raijin CentralAncillaryProgram
 HighResolutionAustralianOrography
 
 Smoothing of ACCESS-R orography over PNG to avoid crashes
-http://ngamai04.bom.gov.au:8011/APS1/wiki/R12Orog
+http://logan.bom.gov.au:8011/nwp-wg/wiki/R12Orog
 
 ### Mask issues
 
-Missing Fiji and Australian orography #165, http://ngamai04.bom.gov.au:8011/APS1/wiki/MissingFiji
+Missing Fiji and Australian orography #165, http://logan.bom.gov.au:8011/nwp-wg/wiki/MissingFiji
 
 APS city masks not matching AWS locations #258
 
@@ -59,5 +59,5 @@ Editing land sea masks AncillaryFileModification
 ACCESS TC extracts appropriate sub-region from full region ancillary file with subset_ancillary.py.  
 Problems with this if the sub-region doesn't contain any global model land points 
 
-http://ngamai04.bom.gov.au:8011/APS1/wiki/TCReconfig
+http://logan.bom.gov.au:8011/nwp-wg/wiki/TCReconfig
 
