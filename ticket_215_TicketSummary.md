@@ -153,9 +153,6 @@ The commandline argument to cmake is '..' which is the source code directory. No
 
   . ODB_API_TOOLS is OFF
 
-* restructure ODB installation dir,
-  . the structure should be ../apps/odb/linux/1.0.0
-
 * rebuild ODB using Magics/Magics++ to build ODB plotting tools such as odbviewer, odbxyplot, etc.
   . see raijin6:/home/548/ttl548/odb/odb30.0/make.linux for settings
   . ask ECMWF what part of config script needs changing
@@ -163,6 +160,7 @@ The commandline argument to cmake is '..' which is the source code directory. No
 * config script for producing extra tools doesn't seem quite right. During a linking step linker doesn't seem to find libOdb.a which is under ODB API library (linker option of '-lOdb'). I had to do manually 'module load odbapi/3.0' to make LD_RUN_PATH variable available to the linker. Change config script so that it produces correct Makefiles.
 
 * rearrange installation directory so that the directory tree looks like `/home/548/jtl548/apps/odb/linux/1.0.0`
+  * installation without tools should be 1.0.0.basic
 
 * Modify `~jtl548/odb/scripts/odb.ksh` to enable setting of ODB environment for my ODB build
 
