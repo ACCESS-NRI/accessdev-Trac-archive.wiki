@@ -29,7 +29,7 @@ module purge
 module load subversion
 ```
 
-Following module load's are used to set up compile-time environment for building Odb-1.0.0-Source-meto
+Following module load's are used to set up compile-time environment for building Odb-1.0.0-Source-meto,
 
 ```
 module unload intel-cc intel-fc python python cmake odb odbapi netcdf
@@ -41,6 +41,8 @@ module load odb/30.0 ????
 module load odbapi/30.0 ???
 module load netcdf/4.3.0
 ```
+
+The module load's are put in a standalone script, "compile_time_env.sh".
 
 Note on serial and parallel IO in ODB:
 
