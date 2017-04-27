@@ -51,9 +51,9 @@ My development OPS branch is r3192_810_ahicsr_bom_bufr
 
 ## Useful information
 
-* MetDB subtype used for AHI CSR is 'HIMCSR'
-* In the suite the task name is 'ahiclear'
-* In Fortran source, 'OpsMod_ObsInfo/OpsMod_ObsGroupInfo.f90' the obsgroup used is 'ObsGroupAHIClr'
+* In the suite the OPS tasks for H-8 AHI CSR use the label, 'ahiclear'
+* In the OPS source code the obsgroup used for H-8 AHI CSR is 'ObsGroupAHIClr' - see 'OpsMod_ObsInfo/OpsMod_ObsGroupInfo.f90'
+* In the OPS source code the MetDB subtype used for AHI CSR is 'HIMCSR' - see '../public/Ops_Constants/Ops_SubTypeNameToNum.inc'
  
 ## ToDo
 
