@@ -1,5 +1,8 @@
 = STASH and NWP
 
+== Implementation and STASH Working Group
+  * [BoM Pages](http://logan.bom.gov.au:8011/nwp-wg/wiki/STASHWorkingGroup)
+
 == Philosophy
  * STASH needs to be modular to allow sets of requests (packages) to be inserted and removed.
    - **This means that the package label becomes paramount**; if a request belongs to an important suite function (e.g. etkf, background errors etc) it MUST BE LABELLED as such. I don't really care much whether different functional aspects of user STASH are labelled as different packages (although it would aid extraction/manipulation of user stash if they had 'user' in the package name. 
