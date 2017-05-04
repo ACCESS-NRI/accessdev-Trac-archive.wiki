@@ -47,7 +47,7 @@ NCI optional app config created to replace data extraction from MetDB (used by U
 
 To obtain complete information about each and every "FOV" (JMA/MSC uses the term, "segment" because each channel observation OPS processes is an aggregation of 16x16 pixels) SatRad NetCDF writefile was turned on.
 
-To reduce the amount of data read in by OPS only a single split HIMCSR Bufr file was used.
+To reduce the amount of data read in by OPS only a single split HIMCSR Bufr file for 20160515T06 was used.
 
 From the writefile a single clear FOV was selected based on QCflags and its lat/lon noted,
 
@@ -71,6 +71,12 @@ WestBound=108.0
 I refined the extractcontol namelist to allow a single FOV to be passed to varobs using the following,
 
 ```
+[namelist:extractcontrolnl{ahiclear}(1)]
+...
+NorthBound=-28.04
+SouthBound=-28.05
+EastBound=108.16
+WestBound=108.15
 ```
 
 ## Results
