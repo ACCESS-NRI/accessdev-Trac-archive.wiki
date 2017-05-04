@@ -39,10 +39,19 @@ My development OPS branch is r3192_810_ahicsr_bom_bufr
  
 ### Turning on gl_ops_process_ahiclear app and related apps
 
+NCI optional app config created to replace data extraction from MetDB (used by UKMO) with a direction conversion of HIMCSR Bufr files to ODB databases. 
 
 ### Impact of a Single Observation
 
-* Create a Bufr file which contains a single observation
+#### Selection of clear segments
+
+To reduce the amount of data read in by OPS only a single split HIMCSR Bufr file was used.
+
+To obtain complete information about each and every "FOV" (JMA/MSC uses the term, segment because each channel observation OPS processes is an aggregation of 16x16 pixels) SatRad NetCDF writefile was turned on.
+
+From the writefile a clear FOV was selected.
+
+In "gl_ops_process_ahiclear" app config under "extractcontrolnl{ahiclear}" namelist I specified geographic bounds in order to reduce the number of FOVs input to OPS to about a dozen.
 
 ## Results
 
