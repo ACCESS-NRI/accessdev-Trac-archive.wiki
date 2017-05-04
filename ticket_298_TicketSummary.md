@@ -45,13 +45,33 @@ NCI optional app config created to replace data extraction from MetDB (used by U
 
 #### Selection of clear segments
 
+To obtain complete information about each and every "FOV" (JMA/MSC uses the term, "segment" because each channel observation OPS processes is an aggregation of 16x16 pixels) SatRad NetCDF writefile was turned on.
+
 To reduce the amount of data read in by OPS only a single split HIMCSR Bufr file was used.
 
-To obtain complete information about each and every "FOV" (JMA/MSC uses the term, segment because each channel observation OPS processes is an aggregation of 16x16 pixels) SatRad NetCDF writefile was turned on.
+From the writefile a single clear FOV was selected based on QCflags and its lat/lon noted,
 
-From the writefile a clear FOV was selected.
+```
+idx=6860
+lon[idx]=108.1577
+lat[idx]=-28.04669
+```
 
-In "gl_ops_process_ahiclear" app config under "extractcontrolnl{ahiclear}" namelist I specified geographic bounds in order to reduce the number of FOVs input to OPS to about a dozen.
+Then filtering was applied using "extractcontrolnl{ahiclear}" namelist of "gl_ops_process_ahiclear" app config by specifying geographic bounds in order to reduce the number of FOVs input to OPS to about a dozen. Following setting allowed 4 FOVs to be passed to varobs file,
+
+```
+[namelist:extractcontrolnl{ahiclear}(1)]
+...
+NorthBound=-28.0
+SouthBound=-29.0
+EastBound=109.0
+WestBound=108.0
+```
+
+I refined the extractcontol namelist to allow a single FOV to be passed to varobs using the following,
+
+```
+```
 
 ## Results
 
