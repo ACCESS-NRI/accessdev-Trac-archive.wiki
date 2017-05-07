@@ -81,6 +81,10 @@ WestBound=108.15
 
 Next I modified channel selection file to allow only a single channel observation to be written out to varobs????
 
+### Longer trial
+
+
+
 ## Results
 
 ### Impact of a Single Observation
