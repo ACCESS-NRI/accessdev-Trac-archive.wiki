@@ -117,7 +117,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
   * Investigate performance of the most expensive loops.
   * Ilia Bermous is principal staff member for this work package; Robin Bowen, Milton Woods, Justin Freeman, Michael Naughton, Peter Steinle all contributing.
   * Ben Evans and other NCI ACCESS-Opt staff have major involvement in this work package.
-  * Ref: [ACCESS sectionin MOSRS TIHP page](https://code.metoffice.gov.uk/trac/TI/wiki/TIHP#ACCESSHPCOptimisationandrelatedlinks). 
+  * Ref: [ACCESS section in MOSRS TIHP page](https://code.metoffice.gov.uk/trac/TI/wiki/TIHP#ACCESSHPCOptimisationandrelatedlinks). 
 
 === TILI: Land surface data assimilation
 
