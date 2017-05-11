@@ -6,7 +6,7 @@
 
  * [Michael Naughton 12/05/2017] **Work in progress:** 2017-18 plans: further minor updates with input from Alan Riley, Tony Hirst.  This version being reviewed for approval by BoM ESM Program Manager.
  * [Michael Naughton 10/04/2017] **Work in progress:** 2017-18 plans have been updated after consultation with parties.  Still subject to BoM management approval.  
- * [Michael Naughton 09/02/2017] **Work in progress:** This page is currently being updated for 2017-18 plans.  Information below is subject to change.  
+ * [Michael Naughton 09/02/2017] **Work in progress:** This page is currently being updated for 2017-18 plans.  Information below is subject to change.   
 
 ## Overview
 
