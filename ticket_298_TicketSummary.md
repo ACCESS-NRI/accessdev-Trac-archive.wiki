@@ -90,6 +90,11 @@ Next I modified channel selection file to allow only a single channel observatio
 
 ### Impact of a Single Observation
 
+The vertical levels where the analysis increments are largest do not coincide with the peak heights of weighting. To better understand the relationship between the 2 try following experiments:
+   * 3DVAR - this eliminates the effect of PF and its adjoint
+   * non-hybrid - this tests the spreading of observational information by static covariance
+
+   Note 1. ensemble covariance may not be used at higher levels in UKMO hybrid VAR
 
 ## Useful information
 
