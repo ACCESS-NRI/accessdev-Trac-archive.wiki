@@ -11,7 +11,20 @@ If you make regular use of the modules you can also add this to your `~/.bashrc`
 
 For help with using these libraries at NCI, or to request a library be added, email access_help@nf.nci.org.au
 
-== Python Libraries
+== Anaconda
+
+Anaconda is available on Raijin, Accessdev and the Virtual Desktops using
+
+```
+module use /g/data3/hh5/public/modules
+module load conda/analysis3
+```
+
+The `analysis3` and `analysis27` environments have a wide selection of climate-science related libraries, more can be requested by emailing the helpdesk.
+
+[[User Guides/conda|ACCESS Conda User Guide]]
+
+== Pythonlib Modules
 
 The base Python module at NCI comes with Numpy and Scipy. We also have the following libraries available, which can be loaded using
 ```
@@ -19,6 +32,8 @@ module use ~access/modules
 module load pythonlib/<packagename>
 ```
 (replace `<packagename>` with the name of the package you wish to load from the list below)
+
+Loading multiple libraries at once using modules can cause dependency issues, we recommend using the Anaconda environments.
 
 === Plotting
 
@@ -81,7 +96,7 @@ module load <packagename>
 * cylc
 * drhook
 * dummygrib
-* emos340
+* emos340emailling
 * fcm
 * gapi199
 * gcom
