@@ -4,6 +4,7 @@
 
 == Revision status
 
+ * [Rachel Law and Jhan Srbinovsky 16/05/2017] **Work in progress:** 2017-18 plans: addition of draft CSIRO contributions. 
  * [Michael Naughton 12/05/2017] **Work in progress:** 2017-18 plans: further minor updates with input from Alan Riley, Tony Hirst.  This version being reviewed for approval by BoM ESM Program Manager.
  * [Michael Naughton 10/04/2017] **Work in progress:** 2017-18 plans have been updated after consultation with parties.  Still subject to BoM management approval.  
  * [Michael Naughton 09/02/2017] **Work in progress:** This page is currently being updated for 2017-18 plans.  Information below is subject to change.   
@@ -15,6 +16,7 @@ The UM Consortium Technical Infrastructure Project (UMTIP) is a collaborative pr
 Participation of core members (UK Met Office, Bureau-CSIRO, KMA, NCMRWF and NIWA) is part of the UM Licence Agreement.  Under the terms of the UM Licence Agreement, the UM core partners have each agreed to 4 Full Time Equivalent (FTE) staff commitment to this programme.  In the ACCESS case, the commitment is 2 FTEs each for BoM and CSIRO.  The ARCCSS is not required to have a formal resource commitment to the partnership, but they are also involved in the project as UM associate member.
 
 '''Bureau planned 2017-18 activities are provided below.  As far as possible, these contributions have been discussed and agreed with relevant managers in each of the work areas.
+CSIRO planned 2017-18 activities are also provided, consistent with CSIRO internal project planning.
 
 == Progress reports
 
@@ -26,7 +28,7 @@ Participation of core members (UK Met Office, Bureau-CSIRO, KMA, NCMRWF and NIWA
 
 For 2017-18, the partnership has identified two keynote projects to be major focus of UMTIP activities, in addition to the continuing work in the other work packages.  These focus project areas are observations capability, and ancillary file generation, within the [TIDA](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#tida:data-assimilationandobservationscapability) and [TIAN](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#tian:stabilisingandre-engineeringancillaryfilesystem) work packages, respectively.  The following lists the proposed ACCESS contributions to each of the wok packages, arranged in the same alphabetical order as in the main table in the [Technical Infrastructure TRAC wiki](https://code.metoffice.gov.uk/trac/TI).  In addition, proposed [TIOP](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#tiop:operational-systems), [TIRA](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#tira:regionalreanalysis) operational aspects and regional reanalysis work packages have been added below to capture work that is not currently covered by the present work packages.  The initial version only includes Bureau contributions; CSIRO contributions can also be recorded here, in the same format, if desired.
 
-UM Partners have been asked to nominate work packages where they would take lead role, and work packages where they would be devoting a significant part of a single staff member's effort.  For 2017-18, significant Bureau contributions (at least 0.3 FTE's) are proposed in TIAG, TIDA, TISD, TICT/TIHP, TIOP work packages below.
+UM Partners have been asked to nominate work packages where they would take lead role, and work packages where they would be devoting a significant part of a single staff member's effort.  For 2017-18, significant Bureau contributions (at least 0.3 FTE's) are proposed in TIAG, TIDA, TISD, TICT/TIHP, TIOP work packages below. Significant CSIRO contributions are proposed for TILS.
 
 **Partners have also been asked to classify the work into Consortium Development (CD) and Local Implementation (LI) components; this breakdown is included below.** 
 
@@ -41,15 +43,20 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * CD: Michael Naughton perform role as TAG chair. (0.1)
    * CD: Peter May handle ACCESS TI aspects on UM Consortium Board. (0.1)
    * LI: Michael Naughton, Peter May, Robin Bowen, Gary Dietachmayer engage in management activites to plan and deliver Bureau TIP contribution. (0.1)
+ * CSIRO FTE's: 0.1 (CD: 0.1)
+   * CD: Martin Dix contribution to TAG (0.1)
 
 === TIAN: Stabilising and re-engineering ancillary file system
 
  * [MOSRS TIAN link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAN)
  * WP leads: Jamie Kettleborough, Keir Bovis
- * ACCESS contacts and contributors: Martin Dix, Imtiaz Dharssi, Wenming Lu
+ * ACCESS contacts and contributors: Martin Dix, Imtiaz Dharssi, Wenming Lu, Arnold Sullivan, Peter Dobrohotoff
  * BOM FTE's: 0.2 (CD: 0.1; LI: 0.1)
    * CD: Review and provide scientific comment on ANTS work
    * LI: Implement and test ANTS software for Bureau applications
+ * CSIRO FTE's: 0.2-0.3
+   * CD: Review and provide scientific comment on ANTS work
+   * LI: 
 
 === TIAV: Data processing and visualisation 
 
@@ -131,10 +138,13 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 
  * [MOSRS TILS link](https://code.metoffice.gov.uk/trac/TI/wiki/TILS)
  * WP lead: Rachel Law
- * ACCESS contacts and contributors: Rachel Law
+ * ACCESS contacts and contributors: Rachel Law, Jhan Srbinovsky, Ian Harman, Tilo Ziehn, Bernard Pak
  * BOM FTE's:
    * CD 
    * LI
+ * CSIRO FTE's: 1.5 (CD: 0.6, LI: 0.9)
+   * CD: Coupling meets JULES/UM standards and incorporated into trunk. CABLE in JULES offline as initial case.
+   * LI: Coupling of CABLE to UM10.6+ and testing
 
 === TISD: Suite Development and Design 
 
