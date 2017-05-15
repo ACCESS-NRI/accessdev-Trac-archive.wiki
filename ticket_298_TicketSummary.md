@@ -84,7 +84,7 @@ Next I modified channel selection file to allow only a single channel observatio
 
 ### Longer trial
 
-
+I modified u-am137 to archive ODB2 and SatRad NetCDF writefiles for ahiclear.
 
 ## Results
 
