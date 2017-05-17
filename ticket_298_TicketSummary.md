@@ -93,8 +93,25 @@ I modified u-am137 to archive ODB2 and SatRad NetCDF writefiles for ahiclear.
 The vertical levels where the analysis increments are largest do not coincide with the peak heights of weighting. To better understand the relationship between the 2 try following experiments:
    * 3DVAR - this eliminates the effect of PF and its adjoint
    * non-hybrid - this tests the spreading of observational information by static covariance
+   * Try assimilating channel obs from IASI - weighting functions of IASI channels are sharper so may be easier to interpret
 
    Note 1. ensemble covariance may not be used at higher levels in UKMO hybrid VAR
+
+### Longer trial
+
+#### Diary
+
+##### u-aj730
+
+| Cycle time | Failed task | Reason for failure | Action taken |
+| --- | --- | --- | --- |
+| | | | |
+
+##### u-am137
+
+| Cycle time | Failed task | Reason for failure | Action taken |
+| --- | --- | --- | --- |
+| 20160516T18 | | mu seems negative more often than other cycles during inner loop iteration | |
 
 ## Useful information
 
