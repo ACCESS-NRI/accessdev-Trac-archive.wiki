@@ -111,7 +111,7 @@ The vertical levels where the analysis increments are largest do not coincide wi
 
 | Cycle time | Failed task | Reason for failure | Action taken |
 | --- | --- | --- | --- |
-| 20160516T18 | | mu seems negative more often than other cycles during inner loop iteration | |
+| 20160516T18 | glu_var_anal_n108 | stderr log says `PF_bdy_lyr.f90` failed; at `niter= 25` something went wrong; it appears for this cycle mu seems negative more often than other cycles during inner loop iteration | reran task |
 
 ## Useful information
 
