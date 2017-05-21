@@ -185,11 +185,14 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 === TIOP: Operational Systems
 
  * WP lead: Tennessee Leeuwenburg
+ * BoM Cylc project contact and contributors: Alan Riley, Damian Agius, Hilary Oliver
  * BoM FTE's: 0.2 (CD: 0.2; LI: 0.0) 
    * CD: Bureau to take lead on security enhancement of UM TI components. (0.1)
-   * CD: Bueau to participate in discussions and meetings on operational technical infratructure aspects. (0.1)
+   * CD: Bureau to participate in discussions and meetings on operational technical infratructure aspects. (0.1)
    * Tennessee Leeuwenburg and other ISS experts will be involved in this area, which follows on from visits and contacts since 2015.
    * Tennessee Leeuwenburg to present on this work package in 2017 UM Users Workshop TI session.
+   * Bureau has commenced project with Altair to provide supported Cylc version for Bureau operational and research requirements.  Releavant outcomes from this project will be shared with UM Partnership through UMTIP project Operational and Cylc work packages.  Primary focus is security assurance; development of enhanced capabilities for monitoring and alerting, and generation of reports are also part of this project.
+   * Alan Riley is Bureau Project Manager of Cylc Project; Damian Agius is lead programmer for opertional Cylc deployment; Hilary Oliver is onvoled through Altair contract as specialist Cylc consultant. 
 
 === TIRA: Regional reanalysis
 
