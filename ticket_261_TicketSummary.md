@@ -212,7 +212,7 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
 
 ### Archiving
 
-* Model analysis and forecast files are archived to "raijin1:/short/dp9/jtl548/opendap"
+* Model analysis and forecast files are archived to "raijin1:/short/dp9/jtl548/opendap". These moved to MDSS, `jtl548/opendap`
 
 * SatRad writefiles are archived to "raijin1:/g/data/dp9/jtl548/glb"
 
