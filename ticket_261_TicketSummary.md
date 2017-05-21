@@ -216,6 +216,8 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
 
 * SatRad writefiles are archived to "raijin1:/g/data/dp9/jtl548/glb"
 
+* deleted subdirectories, `au-aa427` and `au-aa461` under `raijin3:/short/dp9/jtl548/data/mdss/glb`
+
 ### Luke-warm start
 
 * "luke-warm" start files come from the BNOC APS2 SCS trial suite, "saneg". The suite's archive location is,
