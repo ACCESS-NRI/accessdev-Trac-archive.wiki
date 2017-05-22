@@ -82,6 +82,8 @@ launcher-preopts.mpirun=-n $NPROC
 ```
 Note that the UK run scripts set NPROC, though PBS sets NCPUS. With openmp NPROC may be different to NCPUS.
 
+Update `~access/apps/rose/bin/rose` with check for appropriate matching versions.
+
 ### fcm
 
 git checkout as above.
