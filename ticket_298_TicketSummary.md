@@ -106,11 +106,13 @@ The vertical levels where the analysis increments are largest do not coincide wi
 | Cycle time | Failed task | Reason for failure | Action taken |
 | --- | --- | --- | --- |
 | | | | |
+| 20160523T0000Z | glm_var_anal_n216 | [stdout](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketSummary/Diary/u-aj730/20160523T0000Z_glm_var_anal_n216/stdout#) and stderr log | |
 
 ##### u-am137
 
 | Cycle time | Failed task | Reason for failure | Action taken |
 | --- | --- | --- | --- |
+| | | | |
 | 20160516T18 | glu_var_anal_n108 | stderr log says `PF_bdy_lyr.f90` failed; at `niter= 25` something went wrong; it appears for this cycle mu seems negative more often than other cycles during inner-loop iteration but not sure if this is the cause of the failure | reran task and it succeeded; compared stdout log outputs from previous, failed job and from the successful run and the numbers are exactly same until niter=25 |
 
 ## Useful information
