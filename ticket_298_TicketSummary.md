@@ -106,7 +106,7 @@ The vertical levels where the analysis increments are largest do not coincide wi
 | Cycle time | Failed task | Reason for failure | Action taken |
 | --- | --- | --- | --- |
 | | | | |
-| 20160523T0000Z | glm_var_anal_n216 | [stdout](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketSummary/Diary/u-aj730/20160523T0000Z_glm_var_anal_n216/stdout#) and stderr log | |
+| 20160523T0000Z | glm_var_anal_n216 | [stdout](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketSummary/Diary/u-aj730/20160523T0000Z_glm_var_anal_n216/stdout#) and [stderr](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketSummary/Diary/u-aj730/20160523T0000Z_glm_var_anal_n216/stderr#) | |
 
 ##### u-am137
 
