@@ -192,7 +192,9 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * Tennessee Leeuwenburg and other ISS experts will be involved in this area, which follows on from visits and contacts since 2015.
    * Tennessee Leeuwenburg to present on this work package in 2017 UM Users Workshop TI session.
    * Bureau has commenced project with Altair to provide supported Cylc version for Bureau operational and research requirements.  Relevant outcomes from this project will be shared with UM Partnership through UMTIP project Operational and Cylc work packages.  Primary focus is security assurance; development of enhanced capabilities for monitoring and alerting, and generation of reports are also part of this project.
-   * Alan Riley is Bureau Project Manager of Cylc Project; Damian Agius is lead programmer for operational Cylc deployment; Hilary Oliver is involved through Altair contract as specialist Cylc consultant. 
+   * Alan Riley is Bureau Project Manager of Cylc Project; Damian Agius is lead programmer for operational Cylc deployment; Hilary Oliver is involved through Altair contract as specialist Cylc consultant.
+     * [BoM Cylc Project -- Roadmap](https://accessdev.nci.org.au/trac/attachment/wiki/access/UmPartnersTechnicalInfrastructureProject/Cylc%20Roadmap%20Timeline%20v1.2.pdf)
+     * [BoM Cylc Project -- Project Brief](https://accessdev.nci.org.au/trac/attachment/wiki/access/UmPartnersTechnicalInfrastructureProject/Project%20Brief%20-%20SMS%20Replacement%20Project%20v0%205.docx)
 
 === TIRA: Regional reanalysis
 
