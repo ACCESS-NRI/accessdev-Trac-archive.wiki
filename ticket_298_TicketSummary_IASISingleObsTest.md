@@ -17,8 +17,8 @@ Following set of configurations were used for this test,
 
 Experiment was done using suite ID u-am568 (copy of u-aj730/trunk@40220). Following modifications were made to arrive at a configuration outlined above,
 
-   * ensemble and hybrid VAR are switched off (job #1)
-   * turned off VarBC (job #2)
+   * ensemble and hybrid VAR are switched off (job !#1)
+   * turned off VarBC (job !#2)
    * copied screen 3DVAR app config file then made following changes
      * changed to use correct LS, varobs and varcx
      * 
