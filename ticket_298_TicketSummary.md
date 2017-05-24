@@ -44,7 +44,7 @@ NCI optional app config created to replace data extraction from MetDB (used by U
 
 ### Impact of a Single Observation
 
-#### Selection of clear segments
+#### Selection of clear AHI CSR segments
 
 To obtain complete information about each and every "FOV" (JMA/MSC uses the term, "segment" because each channel observation OPS processes is an aggregation of 16x16 pixels) SatRad NetCDF writefile was turned on.
 
@@ -81,6 +81,8 @@ WestBound=108.15
 ```
 
 Next I modified channel selection file to allow only a single channel observation to be written out to varobs????
+
+For comparison I did a single-observation test using IASI (see [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketSummary/IASISingleObsTest#))
 
 ### Longer trial
 
