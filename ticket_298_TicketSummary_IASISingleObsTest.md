@@ -9,3 +9,5 @@ This test is a part of the H-8 AHI trial. As the weighting functions of IASI cha
 * 3DVAR
 * non-hybrid
 * Resolution of PFM is N216 - same as screen 3DVAR
+* no VarBC
+* 
