@@ -15,13 +15,14 @@ Following set of configurations were used for this test,
 
    Note 1. N108 PFM resolution differs from the screen 3DVAR resolution 
 
-Experiment was done using suite ID u-am568 (copy of u-aj730/trunk@40220). Following modifications were made to arrive at a configuration outlined above,
+Experiment was done using suite ID u-am568 (copy of u-aj730/trunk@40220). I made following modifications to progressively arrive at the target configuration outlined above,
 
    * ensemble and hybrid VAR are switched off (job !#1)
    * turned off VarBC (job !#2)
    * copied screen 3DVAR app config file then made following changes
-     * changed to use correct LS, varobs and varcx
-     * 
+     * point to locations of LS, varobs and varcx
+     * turned on 3DVAR (job !#3) - it appears all observations are used so this may be 3DVAR FGAT
+   * ToDo. compare with u-aj977 Ops_ExtractAndProcess for AHI CSR select smaller number of IASI observations. Then change VAR so that it only assimilates IASI
 
 ## ToDo
 
