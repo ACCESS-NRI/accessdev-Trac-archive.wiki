@@ -79,7 +79,7 @@ mosrs-auth
 ```
 to save your Met Office password for 12 hours. 
 
-## Checking you Configuration
+## Checking your Configuration
 
 To check your configuration is working correctly, and that Rose will be able to submit model runs to the Raijin supercomputer, you can run the command:
 ```
