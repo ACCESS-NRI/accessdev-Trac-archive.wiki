@@ -22,7 +22,7 @@ Experiment was done using suite ID u-am568 (copy of u-aj730/trunk@40220). I made
    * copied screen 3DVAR app config file then made following changes
      * point to locations of LS, varobs and varcx
      * turned on 3DVAR - it appears all observations supplied are used, so this is FGAT 3DVAR (job !#3)
-   * following the changes in u-aj977 Ops_ExtractAndProcess for AHI CSR select smaller number of IASI observations
+   * following the changes in u-aj977 Ops_ExtractAndProcess for AHI CSR selected smaller number of IASI observations
      * turned on SatRad NetCDF write
      * 
    * ToDo. Then change VAR so that it only assimilates IASI
