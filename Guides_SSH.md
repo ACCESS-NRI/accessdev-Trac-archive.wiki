@@ -65,8 +65,7 @@ Host         access
 HostName     accessdev.nci.org.au
 User         USER
 ForwardX11   true
-ForwardAgent yes
-
+ForwardAgent true
 Host         raijin
 HostName     raijin.nci.org.au
 User         USER
