@@ -66,6 +66,12 @@ In order to create secure connections between Accessdev and Raijin you'll need t
 
   * **[SSH guide](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Guides/SSH#)**
 
+With the SSH configuration set up you can log on to Accessdev with
+
+```
+ssh access
+```
+
 ### GPG Agent
 
 To securely store your Met Office password for the UM code and configuration browsers you need to set up a GPG agent on Accessdev. To set up your account to see the Rose database and UM source code run
