@@ -24,8 +24,9 @@ Experiment was done using suite ID u-am568 (copy of u-aj730/trunk@40220). I made
      * turned on 3DVAR - it appears all observations supplied are used, so this is FGAT 3DVAR (job !#3)
    * following the changes in u-aj977 Ops_ExtractAndProcess for AHI CSR selected smaller number of IASI observations
      * turned on SatRad NetCDF write
-     * 
-   * ToDo. Then change VAR so that it only assimilates IASI
+     * then a single FOV was selected using extractcontrolnl: this passed QC and thinning and was the only FOVS in varobs; 83.77021 degE, -28.4431 degN
+   * following the changes in u-aj977 Var_AnalysePF only assimilated IASI
+      * 
 
 ## ToDo
 
