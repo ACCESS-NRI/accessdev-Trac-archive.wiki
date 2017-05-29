@@ -24,7 +24,7 @@ Experiment was done using suite ID u-am568 (copy of u-aj730/trunk@40220). I made
      * turned on 3DVAR - it appears all observations supplied are used, so this is FGAT 3DVAR (job !#3)
    * following the changes in u-aj977 Ops_ExtractAndProcess for AHI CSR selected smaller number of IASI observations
      * turned on SatRad NetCDF write
-     * then a single FOV was selected using extractcontrolnl: this passed QC and thinning and was the only FOVS in varobs; 83.77021 degE, -28.4431 degN
+     * then a single FOV was selected using extractcontrolnl: this passed QC and thinning and was the only FOVS in varobs; the FOV had a coordinates of 83.77021 degE, -28.4431 degN (N.B. SatRad 1DVAR identified a cloud with CTP=686 hPa)
    * following the changes in the Var_AnalysePF tasks of u-aj977 assimilated a single IASI FOV
       * a gridpoint nearest the FOV was selected: cubes[2].coord('longitude').points[148]=83.53125 and cubes[2].coord('latitude').points[164]=-28.3125
       * the max in the vertical profile of analysis increment for theta and u occurs near the model top; for qT it is below tropopause
