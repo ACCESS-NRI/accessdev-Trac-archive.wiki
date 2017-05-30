@@ -37,7 +37,7 @@ Experiment was done using suite ID u-am568 (copy of u-aj730/trunk@40220). I made
    c. the max in the vertical profile of analysis increment for theta and u occurs near the model top; for qT it is below tropopause
 
 6. Selected a single channel observation
-   a. changed `/home/548/jtl548/da/suite/nwp_input/ops_var/Data/SatRad_coeffs/bom/users/u-am568/aps3_r00_my00.default@38138/IASI_channels.nl` to allow only MetDB channel 70 to be selected
+   a. changed `/home/548/jtl548/da/suite/nwp_input/ops_var/Data/SatRad_coeffs/bom/users/u-am568/aps3_r00_my00.default@38138/IASI_channels.nl` to allow only MetDB channel 70 to be selected (job 14)
 
    **Note** I could have changed `IASI_channels_Var.nl` but decided to change OPS channel selection file as I could make sure that no other channels were selected
 
