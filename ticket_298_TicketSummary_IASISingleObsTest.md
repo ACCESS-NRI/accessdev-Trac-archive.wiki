@@ -2,7 +2,7 @@
 
 ## Aim
 
-This test is a part of the H-8 AHI trial. As the weighting functions of IASI channels peak sharply the analysis increments can be better understood.
+The vertical profile of analysis increments from assimilating a single AHI CSR channel observation had complicated structure. For example when a channel observation whose weighting function was mostly in lower troposphere was assimilated the resulting analysis increments were not confined vertically to the peak of the weighting function. To better understand vertical spreading of analysis increments a single-observation test using IASI channel obs is attempted. As the weighting functions of IASI channels peak sharply the analysis increments should be more confined vertically.
 
 ## Experimental Set-up
 
@@ -17,18 +17,29 @@ Following set of configurations were used for this test,
 
 Experiment was done using suite ID u-am568 (copy of u-aj730/trunk@40220). I made following modifications to progressively arrive at the target configuration outlined above,
 
-   * ensemble and hybrid VAR are switched off (job !#1)
-   * turned off VarBC (job !#2)
-   * copied screen 3DVAR app config file then made following changes
-     * point to locations of LS, varobs and varcx
-     * turned on 3DVAR - it appears all observations supplied are used, so this is FGAT 3DVAR (job !#3)
-   * following the changes in u-aj977 Ops_ExtractAndProcess for AHI CSR selected smaller number of IASI observations
-     * turned on SatRad NetCDF write
-     * then a single FOV was selected using extractcontrolnl: this passed QC and thinning and was the only FOVS in varobs; the FOV had a coordinates of 83.77021 degE, -28.4431 degN (N.B. SatRad 1DVAR identified a cloud with CTP=686 hPa)
-   * following the changes in the Var_AnalysePF tasks of u-aj977 assimilated a single IASI FOV
-      * a gridpoint nearest the FOV was selected: cubes[2].coord('longitude').points[148]=83.53125 and cubes[2].coord('latitude').points[164]=-28.3125
-      * the max in the vertical profile of analysis increment for theta and u occurs near the model top; for qT it is below tropopause
-   * Changed `IASI_channels_Var.nl` to assimilate a single channel obs: MetDB ch70
+1. Ensemble and hybrid VAR are switched off (job 01)
+
+2. Turned off VarBC (job 02)
+
+3. Set up 3DVAR task
+   a. copied screen 3DVAR app config file then made following changes
+      * point to locations of LS, varobs and varcx
+      * turned on 3DVAR - it appears all observations supplied are used, so this is FGAT 3DVAR (job 03)
+
+4. Selected a single FOV which passed to VAR
+   a.following the changes in u-aj977 Ops_ExtractAndProcess for AHI CSR selected smaller number of IASI observations
+   b. turned on SatRad NetCDF write: using this selected a FOV that passed to VAR
+   c. then a single FOV was selected using extractcontrolnl: this passed QC and thinning and was the only FOVS in varobs; the FOV had a coordinates of 83.77021 degE, -28.4431 degN (N.B. SatRad 1DVAR identified a cloud with CTP=686 hPa)
+
+5. Assimlated the single FOV using 3DVAR 
+   a. following the changes in the Var_AnalysePF tasks of u-aj977 assimilated a single IASI FOV
+   b. a gridpoint nearest the FOV was selected: `cubes[2].coord('longitude').points[148]=83.53125` and `cubes[2].coord('latitude').points[164]=-28.3125`
+   c. the max in the vertical profile of analysis increment for theta and u occurs near the model top; for qT it is below tropopause
+
+6. Selected a single channel observation
+   a. changed `/home/548/jtl548/da/suite/nwp_input/ops_var/Data/SatRad_coeffs/bom/users/u-am568/aps3_r00_my00.default@38138/IASI_channels.nl` to allow only MetDB channel 70 to be selected
+
+   **Note** I could have changed `IASI_channels_Var.nl` but decided to change OPS channel selection file as I could make sure that no other channels were selected
 
 ## ToDo
 
