@@ -38,8 +38,12 @@ Experiment was done using suite ID u-am568 (copy of u-aj730/trunk@40220). I made
 
 6. Selected a single channel observation
    a. changed `/home/548/jtl548/da/suite/nwp_input/ops_var/Data/SatRad_coeffs/bom/users/u-am568/aps3_r00_my00.default@38138/IASI_channels.nl` to allow only MetDB channel 70 to be selected (`glu_ops_process_background_iasi` job 14)
+   b. ran 3DVAR: minimsation stopped after only 2 iterations as gradJ was small enough (job 8)
 
-   **Note** I could have changed `IASI_channels_Var.nl` but decided to change OPS channel selection file as I could make sure that no other channels were selected
+7. Selected a single channel observation by adding channel selection in `IASI_channels_Var.nl`
+   a. this is easier as I don't need to run OPS task
+   b. there is a slight difference in resulting anal increment (why?) (glu_var_anal_n108 job 09)
+   c. chose one channel
 
 ## ToDo
 
