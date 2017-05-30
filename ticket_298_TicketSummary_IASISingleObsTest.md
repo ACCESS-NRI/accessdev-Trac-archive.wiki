@@ -17,14 +17,14 @@ Following set of configurations were used for this test,
 
 Experiment was done using suite ID u-am568 (copy of u-aj730/trunk@40220). I made following modifications to progressively arrive at the target configuration outlined above,
 
-1. Ensemble and hybrid VAR are switched off (job 01)
+1. Ensemble and hybrid VAR are switched off (`glu_var_anal_n108` job 01)
 
-2. Turned off VarBC (job 02)
+2. Turned off VarBC (`glu_var_anal_n108` job 02)
 
 3. Set up 3DVAR task
    a. copied screen 3DVAR app config file then made following changes
       * point to locations of LS, varobs and varcx
-      * turned on 3DVAR - it appears all observations supplied are used, so this is FGAT 3DVAR (job 03)
+      * turned on 3DVAR - it appears all observations supplied are used, so this is FGAT 3DVAR (`glu_var_anal_n108` job 03)
 
 4. Selected a single FOV which passed to VAR
    a.following the changes in u-aj977 Ops_ExtractAndProcess for AHI CSR selected smaller number of IASI observations
@@ -37,7 +37,7 @@ Experiment was done using suite ID u-am568 (copy of u-aj730/trunk@40220). I made
    c. the max in the vertical profile of analysis increment for theta and u occurs near the model top; for qT it is below tropopause
 
 6. Selected a single channel observation
-   a. changed `/home/548/jtl548/da/suite/nwp_input/ops_var/Data/SatRad_coeffs/bom/users/u-am568/aps3_r00_my00.default@38138/IASI_channels.nl` to allow only MetDB channel 70 to be selected (job 14)
+   a. changed `/home/548/jtl548/da/suite/nwp_input/ops_var/Data/SatRad_coeffs/bom/users/u-am568/aps3_r00_my00.default@38138/IASI_channels.nl` to allow only MetDB channel 70 to be selected (`glu_ops_process_background_iasi` job 14)
 
    **Note** I could have changed `IASI_channels_Var.nl` but decided to change OPS channel selection file as I could make sure that no other channels were selected
 
