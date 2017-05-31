@@ -65,7 +65,7 @@ source /projects/access/modules/common
 Open a `raijin` xterm and,
 ```
 module load nwp_plot/1.0.0
-nwp_plot.py --help
+nwpplot.py --help
 ```
 
 You should see the output as follows,
