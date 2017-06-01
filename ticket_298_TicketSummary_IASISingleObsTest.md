@@ -46,6 +46,10 @@ Experiment was done using suite ID u-am568 (copy of u-aj730/trunk@40220). I made
    c. chose ch123 (temp Jacobian peaks at 610.60 hPa) (glu_var_anal_n108 job 11); the channel obs was not used (too close
 to the cloudtop?)
 
+8. This FOV has 91 used channels. Decided to pick another FOV with more used channels
+   a. `lon[44340]=82.8507` and `lat[44340]=-32.026001`
+   b. `chanstovar[:,44340]` has 182 used channels
+   c. `cloudfrac[44340]=0.0`
 ## ToDo
 
 * Under [namelist:var_minimisenl] of gl_var_anal_low app maxiterations is 20. Perhpas this needs to be increased to 40 as in 4DVAR (?)
