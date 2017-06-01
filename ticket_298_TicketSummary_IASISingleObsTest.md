@@ -51,7 +51,7 @@ to the cloudtop?)
    b. `chanstovar[:,44340]` has 182 used channels
    c. `cloudfrac[44340]=0.0`
 
-**Use VAR setting to select FOV**
+**Use OPS setting to select FOV - use &FilterObs. See SatRad code, Ops_SatRad_Process**
 
 ## ToDo
 
