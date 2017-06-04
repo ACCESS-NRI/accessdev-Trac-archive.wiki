@@ -22,4 +22,7 @@ and installation on Raijin is,
 
 `raijin5:/projects/access/da/utilities/ops/satrad/combine_pe`
 
-The problem with `combine_pe` is that it reorders the dimension variables used in multi-dimensional fields. This was necessary since NetCDF concatenation was only allowed along a variable which is a record dimension.
+The problem with `combine_pe` is that it reorders the dimension variables used in multi-dimensional fields. This was necessary since NetCDF concatenation was only allowed along a variable which is a record dimension and during the making of record dimension the order of dimension variables need to be swapped. i.e.
+
+   * if the NetCDF files were processed using `combine_pe` then the files will have `obs` as the first dimension variable followed by `channels` as second
+   * the raw, uncombined PE NetCDF files will have `channels` as the first dimension variable followed by `obs`
