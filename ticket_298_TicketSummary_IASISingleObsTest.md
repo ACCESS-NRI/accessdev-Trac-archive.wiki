@@ -43,7 +43,7 @@ Experiment was done using suite ID u-am568 (copy of u-aj730/trunk@40220). I made
 7. Selected a single channel observation by adding channel selection in `IASI_channels_Var.nl`
    a. this is easier as I don't need to run OPS task
    b. chose IASI MetDB ch70 (temp Jacobian peaks at 143.84 hPa); there is a slight difference in resulting anal increment (why?) (glu_var_anal_n108 job 09)
-   c. chose ch123 (temp Jacobian peaks at 610.60 hPa) glu_var_anal_n108 job 11); the channel obs was not used by VAR (too close to the cloudtop?)
+   c. chose ch123 (temp Jacobian peaks at 610.60 hPa) (glu_var_anal_n108 job 11); the channel obs was not used by VAR (too close to the cloudtop?)
 
 8. The chosen FOV has 91 used channels. Decided to pick another FOV with more used channels
    a. `lon[44340]=82.8507` and `lat[44340]=-32.026001`
