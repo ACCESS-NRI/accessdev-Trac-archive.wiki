@@ -1,0 +1,23 @@
+# Source Code and its Installation
+
+The "trunk" version is,
+
+[https://access-svn.nci.org.au/svn/nwp/da/utilities/ops/satrad/satanal](https://access-svn.nci.org.au/svn/nwp/da/utilities/ops/satrad/satanal)
+
+which is installed for a general use on Raijin,
+
+`raijin5:/projects/access/da/utilities/ops/satrad/satanal`
+
+Jin has his development branch which has newer features,
+
+[https://access-svn.nci.org.au/svn/utils/branches/dev/jtl548/da/sat_da/channel_use/scripts/python/satanal](https://access-svn.nci.org.au/svn/utils/branches/dev/jtl548/da/sat_da/channel_use/scripts/python/satanal)
+
+# NetCDF SatRad Writefiles and Their Use
+
+SatRad writefiles are written out by the OPS SatRad code. There is one NetCDF file per PE. In the past we combined those PE files into a single NetCDF file (labelled with base date/time) using "combine_pe" whose source is,
+
+[https://access-svn.nci.org.au/svn/nwp/da/utilities/ops/satrad/combine_pe](https://access-svn.nci.org.au/svn/nwp/da/utilities/ops/satrad/combine_pe)
+
+and installation on Raijin is,
+
+`raijin5:/projects/access/da/utilities/ops/satrad/combine_pe`
