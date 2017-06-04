@@ -29,6 +29,6 @@ The problem with `combine_pe` is that it reorders the dimension variables used i
 
 # How to Handle Ordering of Dimension Variables
 
-The easist solution is to stick with the dimension-variable order used in raw PE NetCDF files. As these files are written out by SatRad as long as SatRad code doesn't change the order will remain unchanged.
+The easist solution is to stick with the dimension-variable order used in raw PE NetCDF files. As these files are written out by SatRad as long as the SatRad code doesn't change the order will remain unchanged. This assumption of a particular order of dimension variables also simplifies code. 
 
-**Q.** Can `combine_pe` re-reorder the dimension variables?
+The solution above raises the question about the use of `combine_pe`. **Q.** Can `combine_pe` re-reorder the dimension variables?
