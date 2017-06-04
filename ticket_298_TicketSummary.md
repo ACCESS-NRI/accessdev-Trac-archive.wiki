@@ -86,7 +86,9 @@ For comparison I did a single-observation test using IASI (see [here](https://gi
 
 ### Longer trial
 
-I modified u-am137 to archive ODB2 and SatRad NetCDF writefiles for ahiclear.
+* I modified u-am137 to archive ODB2 and SatRad NetCDF writefiles for ahiclear.
+
+* Trial period is from 20160515T06 till 20160611T00 (4 weeks; 1 week of spin-up followed by 3 weeks of clean trial)
 
 ## Results
 
