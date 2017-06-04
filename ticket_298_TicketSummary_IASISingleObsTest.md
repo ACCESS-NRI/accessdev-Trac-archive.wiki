@@ -49,8 +49,7 @@ Experiment was done using suite ID u-am568 (copy of u-aj730/trunk@40220). I made
    a. `lon[44340]=82.8507` and `lat[44340]=-32.026001`
    b. `chanstovar[:,44340]` has 182 used channels
    c. `cloudfrac[44340]=0.0`
-
-**Use OPS setting to select FOV - use &FilterObs. See SatRad code, Ops_SatRad_Process**
+   d. now using &FilterObs namelist group to select the FOV above
 
 ## ToDo
 
