@@ -14,21 +14,21 @@ Jin has his development branch which has newer features,
 
 # NetCDF SatRad Writefiles and Their Use
 
-SatRad writefiles are written out by the OPS SatRad code. There is one NetCDF file per PE. In the past we combined those PE files into a single NetCDF file (labelled with base date/time) using `combine_pe` whose source is,
+SatRad writefiles are written out by the OPS SatRad code: one NetCDF file per PE. In the past we combined the NetCDF files from all PE's for a given base date/time into a single NetCDF file, labelling the combined NetCDF file with the base date/time. The utility for doing this is `combine_pe` whose source is,
 
 [https://access-svn.nci.org.au/svn/nwp/da/utilities/ops/satrad/combine_pe](https://access-svn.nci.org.au/svn/nwp/da/utilities/ops/satrad/combine_pe)
 
-and installation on Raijin is,
+Its installation on Raijin is,
 
 `raijin5:/projects/access/da/utilities/ops/satrad/combine_pe`
 
-The problem with `combine_pe` is that it reorders the dimension variables used in multi-dimensional fields. This was necessary since NetCDF concatenation was only allowed along a variable which is a record dimension and during the making of record dimension the order of dimension variables need to be swapped. i.e.
+The problem with `combine_pe` is that it reorders the dimension variables used in multi-dimensional fields. This was necessary since NetCDF concatenation was only allowed along a variable which is a record dimension and during the making of record dimension the order of dimension variables need to be swapped. So the current situation with regard to SatRad NetCDF writefiles is that there can 2 different types depending on how they are processed:
 
    * if the NetCDF files were processed using `combine_pe` then the files will have `obs` as the first dimension variable followed by `channels` as second
    * the raw, uncombined PE NetCDF files will have `channels` as the first dimension variable followed by `obs`
 
 # How to Handle Ordering of Dimension Variables
 
-The easist solution is to stick with the dimension-variable order used in raw PE NetCDF files. As these files are written out by SatRad as long as the SatRad code doesn't change the order will remain unchanged. This assumption of a particular order of dimension variables also simplifies code. 
+The easist solution is to stick with the dimension-variable order used in raw PE NetCDF files. As these files are written out by SatRad as long as the SatRad code doesn't change the order will remain unchanged. This assumption of a particular ordering for dimension variables also simplifies code. 
 
 The solution above raises the question about the use of `combine_pe`. **Q.** Can `combine_pe` re-reorder the dimension variables?
