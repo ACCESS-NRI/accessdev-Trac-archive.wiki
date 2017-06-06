@@ -37,7 +37,7 @@ Bureau contributions for each work package, and division into Consortium Develop
 
 == Previous versions of this page
 
- * [BoM Contributions Work Table](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UPTIPBoMWorkingTable#) (Apr2016)
+ * [BoM 2016-17 Contributions Work Table](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UPTIPBoMWorkingTable#) (Apr2016)
 
 ## Links
 
