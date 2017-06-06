@@ -24,8 +24,7 @@ Bureau contributions for each work package, and division into Consortium Develop
 | TIDA | Data Assimilation                   | 1.6  | 1.3      | 0.3  |
 | TIHP | HPC Optimisation & Benchmarking     | 0.3  | *0.1*  | 0.2  | *Met Office: Request deliverable*  |
 | TILS | Land-surface                        |      |          |      |  |
-| TISD | Suite Design                        | 0.7  | *0.4*  | 0.3  | *Met Office: Lawrie TISU SMOCS 0.15* |
-| TISU | Small Utilities                     | 0.1  | 0.0      | 0.1  |
+| TISD | Suite Design                        | 0.7  | *0.4*  | 0.4  | *Met Office: Lawrie TISU SMOCS 0.15* |
 | TIVE | Verification                        | 0.1  |          | 0.1  |  |
 |      |                                     |      |          |      |
 | TIRA | Reanalysis                          | 0.2  | *0.1*  | 0.1  | *Met Office: Request deliverable*  |
