@@ -8,11 +8,34 @@
 
 == 2017-18 BoM Contribution Working Table
 
-Bureau contributions for each work package, and division into Consortium Development (CI) and Local Implementation (LI) components.
+Bureau contributions for each work package, and division into Consortium Development (CI) and Local Implementation (LI) components.  Items in italics are still under discussion with Met Office colleagues.
 
-'''Updating in progress
+2017-18 Bureau contributions
 
-2016-17 Bureau contributions
+| **WP** | **WP description**            | BoM  |   CD     | LI   |
+| --- | --- | --- | --- | --- |
+|      |                                     |      |          |      |
+| TIAG | Advisory Group                      | 0.3  | *0.2*  | 0.1  |
+| TIAN | Ancillaries                         | 0.3  | 0.15     | 0.15 |
+| TIAV | IRIS -- Diagnostics & visualisation | 0.1  | 0.1      |      |
+| TICD | Collaboration code and data sharing | 0.2  | *0.1*  | 0.1  |
+| TICT | UM Configuration Testing            | 0.25 | *0.15* | 0.1  |
+| TIDA | Data Assimilation                   | 1.6  | 1.3      | 0.3  |
+| TIHP | HPC Optimisation & Benchmarking     | 0.3  | *0.1*  | 0.2  |  |
+| TILS | Land-surface                        |      |          |      |
+| TISD | Suite Design                        | 0.7  | *0.4*  | 0.3  |   |
+| TISU | Small Utilities                     | 0.1  | 0.0      | 0.1  |
+| TIVE | Verification                        | 0.1  |          | 0.1  |  |
+|      |                                     |      |          |      |
+| TIRA | Reanalysis                          | 0.2  | *0.1*  | 0.1  |  |
+| TIOP | Operational systems                 | 0.2  | *0.2*  |      |
+| TILF | LFRic                               | 0.2  | 0.1      | 0.1  |
+|      |                                     |      |          |      |
+| **Total** |                              | 4.55 | *2.9*  | 1.65 |
+|             |                              |      | *1.7*  |      |
+
+
+2017-18 Bureau contributions (Apr version
 
 | **WP** | **WP description**            | BoM | CD  | LI  |
 | --- | --- | --- | --- | --- |
@@ -34,34 +57,6 @@ Bureau contributions for each work package, and division into Consortium Develop
 | TILF | LFRic                               | 0.2 | 0.1 | 0.1 |
 |      |                                     |     |     |     |
 | **Total** |                              | 3.7 | 2.1 | 1.6 |  |
-
-== Previous BoM Contribution Working Table (2016-17)
-
-2016-17 Bureau contributions
-
-| **WP** | **WP description**            | BoM | CD  | LI  |
-| --- | --- | --- | --- | --- |
-|      |                                     |     |     |     |
-| TIAG | Advisory Group                      | 0.3 | 0.2 | 0.1 |
-| TIAN | Ancillaries                         |     |     |     |
-| TIAV | IRIS -- Diagnostics & visualisation | 0.1 | 0.1 |     |
-| TICF | Coupling Frameworks                 |     |     |     |
-| TICM | Config Mgmt (Shared repositories)   | 0.1 |     | 0.1 |
-| TICT | UM Configuration Testing            | 0.2 | 0.1 | 0.1 |
-| TIDA | Data Assimilation                   | 0.3 | 0.2 | 0.1 |
-| TIDS | Data Sharing -- Jasmin              | 0.1 | 0.1 |     |  |
-| TIFF | File Formats                        |     |     |     |
-| TIHP | HPC Optimisation & Benchmarking     | 0.5 | 0.3 | 0.2 |  |
-| TILS | Land-surface                        |     |     |     |
-| TIRS | Rose development                    |     |     |     |
-| TISD | Suite Design                        | 0.3 | 0.1 | 0.2 |  |
-| TISU | Small Utilities                     | 0.2 | 0.1 | 0.1 |
-| TIVE | Verification                        | 0.1 |     | 0.1 |  |
-|      |                                     |     |     |     |
-| TIRA | Reanalysis                          | 0.2 | 0.1 | 0.1 |  |
-| TIOP | Operational systems                 | 0.2 | 0.2 |     |
-|      |                                     |     |     |     |
-| **Total** |                              | 2.6 | 1.5 | 1.1 |  |
 
 == Previous versions of this page
 
