@@ -28,11 +28,11 @@ Bureau contributions for each work package, and division into Consortium Develop
 | TIVE | Verification                        | 0.1  |          | 0.1  |  |
 |      |                                     |      |          |      |
 | TIRA | Reanalysis                          | 0.2  | *0.1*  | 0.1  | *Met Office: Request deliverable*  |
-| TIOP | Operational systems                 | 0.2  | *0.2*  |      |
-| TILF | LFRic                               | 0.2  | 0.1      | 0.1  | *Met Office: Request deliverable* |
+| TIOP | Operational systems                 | 0.2  | *0.2*  |      | *Met Office: Request deliverable* |
+| TILF | LFRic                               | 0.2  | 0.1      | 0.1  |  |
 |      |                                     |      |          |      |
 | **Total** |                              | 4.55 | *2.9*  | 1.65 |
-|             | excluding all italics        |      | 1.7      |      |
+|             |                              |      | 1.7      |      | Excluding all figures in italics |
 
 == Previous versions of this page
 
