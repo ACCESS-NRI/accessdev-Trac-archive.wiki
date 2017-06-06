@@ -19,7 +19,7 @@ This application NWP_PLOT 1.0.0 is provided as a module at `raijin:/projects/acc
 
 ```
 module use /projects/access/modules
-module load nwp_plot/1.0.0
+module load nwp_plot/1.0.0  #or module load nwp_plot/1.1.0 for APS3 plotting
 ```
 
 == NWP_PLOT Arguments in Details
@@ -146,6 +146,71 @@ The following table explains all switches in details (those repeated in the firs
 | --tick                | Number Of Ticks For Field Plotting | number of ticks of the bar in the chart |
 | -v VERBOSE, --verbose | Print Out Data & Chart Details     |  |
 
+run esmplot.py
+```
+wml548@raijin3 ~]$esmplot.py -h
+usage: esmplot.py [-h] --plot PLOT --model MODEL --member MEMBER --threshold
+                  THRESHOLD [--range RANGE] [--perspective PERSPECTIVE]
+                  [--template TEMPLATE] [--plotsetting PLOTSETTING]
+                  [--inputpath INPUT] [--inputsfc INPUTS] [--inputpres INPUTP]
+                  [--inputrain INPUTR] [--output OUTPUT] [--date YYYYMMDD]
+                  [--time HH] [--step STEP] [--levtype LEVTYPE]
+                  [--levelist LEVELIST] [--raingap RAINGAP] [-v VERBOSE]
+
+Plot Ensemble Charts
+
+optional arguments:
+  -h, --help            show this help message and exit
+  --plot PLOT           plot type
+  --model MODEL         Model Name
+  --member MEMBER       Number of Members
+  --threshold THRESHOLD
+                        Threshold
+  --range RANGE         Plotting Range
+  --perspective PERSPECTIVE
+                        Plot Perspective
+  --template TEMPLATE   Common Plot Settings
+  --plotsetting PLOTSETTING
+                        User Plot Settings
+  --inputpath INPUT     Data File Path
+  --inputsfc INPUTS     Surface Data File
+  --inputpres INPUTP    Pressure Level Data File
+  --inputrain INPUTR    Rainfall Data file
+  --output OUTPUT       Plotted Chart Name
+  --date YYYYMMDD       FCST Base Date
+  --time HH             FCST Run Time
+  --step STEP           Dataset Step
+  --levtype LEVTYPE     Dataset Level Type
+  --levelist LEVELIST   Pressure Level
+  --raingap RAINGAP     Precipitation Interval
+  -v VERBOSE, --verbose VERBOSE
+                        Print Out Data & Chart Details
+```
+
+The following table explains all switches in details (those repeated in the first table will not be explained in details),
+| **SWITCH**          |** DESCRIPTION**                  | **DETAILED EXPLANATION** |
+| --- | --- | --- |
+| -h, --help            | show help message and exit         |  |
+| --plot                | plot type                          | `pow` for wind, `pop` for rainfall, `pot` for temp |
+| --model               | NWP Model Name                     | default `ACCESS` |
+| --member              | Ensemble Members                   | total list of all members |
+| --threshold           | Threshold for Prob Plotting        | e.g., 40 for temperature or 5 for 24 hour rainfall |
+| --range               | Plotting Range                     | default the full domain of the field |
+| --perspective         | Plot Perspective                   |  |
+| --template            | Common Plot Settings               |  |
+| --plotsetting         | User Plot Settings                 |  |
+| --input               | NWP Surface Data File              | must be provide |
+| --inputcomp           | NWP Pressure Level Data File       | input data for comparison; must be available for `diff` |
+
+| --output              | Plotted Chart Name                 |  |
+| --- | --- | --- |
+| --date                | FCST Base Date                     |  |
+| --time                | FCST Run Time                      |  |
+| --step                | Dataset Step                       |  |
+| --levtype             | Dataset Level Type                 | default `sfc`; can be `ml` for model level and `pl` for pressure level field |
+| --levelist            | Pressure/Model Level               | level for `ml` or `pl`; 1,2,3... for `ml` and 200, 300... (hPa) for `pl` |
+| -v VERBOSE, --verbose | Print Out Data & Chart Details     |  |
+
 == NWP_PLOT Howto
 At `raijin:/short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst`, there are some sample data for plotting,
 ```
@@ -156,9 +221,11 @@ xbnmya_pa007  #ACCESS_C SY sfc data; for 1 hour rainfall plotting
 xbnmya_pa030  #ACCESS_C SY sfc data; for 24 hour rainfall plotting
 xbnmya_pc006  #ACCESS_C SY pres. lvl data
 xbnmya_pe006  #ACCESS_C SY model lvl data
+access_c3     #APS3 ACCESS_C data for one run
+access_ce3    #APS3 ACCESS-CE data for one run
 ```
 
-We will show how to do the plots using `nwpplot.py` and `anyplot.py`.
+We will show how to do the plots using `nwpplot.py`, `anyplot.py` and `esmplot.py`.
 
 === `nwpplot.py`
 ```
@@ -269,6 +336,9 @@ OUTPUT: /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/plot/ACCESS-C(SY)
 ```
 Other pres. level plots can be produced by just chnaging --plot to `temp`, `wind` or `ht`. You may also change the --levelist to 200, 500 or 700 to get the plots at different pres. level.
 
+ **NOTE: nwpplot.py has no functional differences in vn 1.0.0 and vn1.1.0. However, nwpplot.py in vn1.0.0 works for APS2 data using BOM STASH and nwpplot.py in vn1.1.0 works for APS3 data using BOM APS3 STASH.**
+
+
 === `anyplot.py`
 ```
 plot air_temperature from qwxbjva_pa033_2016082318_utc_fc.um
@@ -332,6 +402,10 @@ anyplot.py \
 OUTPUT: /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/plot/anyplot_diff_temp.png
 ```
 
+=== `esmplot.py`
+
+`esmplot.py` as `EnSeMble` plot does the probabilty plotting for ensemble forecasts.
+
 == Plot Suite
 There is a Rose/cylc suite that plots all pp files and produce the plots to a designated location. The suite ID is `u-al095`.
 
@@ -340,3 +414,7 @@ The suite is tested on ACCESS_C SY. Since there is no common structure in which 
 
 
 Another suite `u-al586` does the exactly the same job. In stead of all the task related variables being defined in `suite.rc`, each task has a corresponding `rose-app.conf` in the folder `app`. All the relevant variables are specified in this `rose-app.conf`. In addition, the `script= rose task run -v` is defined in `suite.rc`. Please note there is no improvement by this design, it is just another style.
+
+There are suites developed for APS3 NWP systems,
+ * u-am854: for APS3 City (1.5km), BOM STASH pp files; sample plots at https://accessdev.nci.org.au/~wml548/charts/aps3/nwp/
+ * u-am898: for APS3 City Ensemble (2.2km), BOM STASH ppfiles; sample plots at https://accessdev.nci.org.au/~wml548/charts/aps3/ensemble/
