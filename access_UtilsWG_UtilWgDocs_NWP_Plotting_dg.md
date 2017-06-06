@@ -8,6 +8,11 @@
 
 ## Installation of nwp_plot ver 1.0.0
 
+
+**Note: For other versions of nwp_plot app, the process is same with checking out different codes from repositories. Please go to the development reference for the svn revision number for versions.**
+
+
+
 ### 1. Installation of nwp_plot at /projects/access/apps/
 
 - Prepare the location for `nwp_plot`
