@@ -199,16 +199,17 @@ The following table explains all switches in details (those repeated in the firs
 | --perspective         | Plot Perspective                   |  |
 | --template            | Common Plot Settings               |  |
 | --plotsetting         | User Plot Settings                 |  |
-| --input               | NWP Surface Data File              | must be provide |
-| --inputcomp           | NWP Pressure Level Data File       | input data for comparison; must be available for `diff` |
-
+| --inputpath           | Data File Path                     | must be provided; path to where all members are located |
+| --inputsfc            | NWP Surface Data File              | only file name, not full path; |
+| --inputpres           | NWP Pressure Level Data File       | only file name, not full path; pow at 250hPa only |
+| --inputrain           | NWP rainfall data                  | only file name, not full path; pop only |
 | --output              | Plotted Chart Name                 |  |
-| --- | --- | --- |
 | --date                | FCST Base Date                     |  |
 | --time                | FCST Run Time                      |  |
 | --step                | Dataset Step                       |  |
-| --levtype             | Dataset Level Type                 | default `sfc`; can be `ml` for model level and `pl` for pressure level field |
-| --levelist            | Pressure/Model Level               | level for `ml` or `pl`; 1,2,3... for `ml` and 200, 300... (hPa) for `pl` |
+| --levtype             | Dataset Level Type                 | default `sfc`; can be `pl` for pressure level field |
+| --levelist            | Pressure Level               | default=250 (standard plots, pow is at sfc and 250hPa) |
+| --raingap             | Precipitation Interval             | default=24 (for standard plots, we are only interested in probability of rainfall in 24 hours) |
 | -v VERBOSE, --verbose | Print Out Data & Chart Details     |  |
 
 == NWP_PLOT Howto
@@ -405,6 +406,17 @@ OUTPUT: /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/plot/anyplot_diff
 === `esmplot.py`
 
 `esmplot.py` as `EnSeMble` plot does the probabilty plotting for ensemble forecasts.
+
+After loading nwp_plot/1.1.0, you may run
+```
+esmplot_raijin_test.ksh
+
+Any 4 PNG will be produced in the current folder,
+
+myprcp.png mytemp.png mypwind.png mywind.png
+
+Please refer to esmplot_raijin_test.ksh on how to plot probability charts.
+```
 
 == Plot Suite
 There is a Rose/cylc suite that plots all pp files and produce the plots to a designated location. The suite ID is `u-al095`.
