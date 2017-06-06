@@ -9,7 +9,7 @@
 
 == 2017-18 BoM Contribution Working Table
 
-Bureau contributions for each work package, and division into Consortium Development (CI) and Local Implementation (LI) components.  Items in italics are still under discussion with Met Office colleagues.
+Bureau contributions for each work package, and division into Consortium Development (CD) and Local Implementation (LI) components.  Items in italics are still under discussion with Met Office colleagues.
 
 2017-18 Bureau contributions
 
