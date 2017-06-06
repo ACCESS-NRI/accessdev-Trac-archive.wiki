@@ -15,7 +15,7 @@ NWP_PLOT 1.0.0 is a python/matplotlib/iris app in which nwp_plot.py plots UM dat
 NWP_PLOT any_plot.py plots any field in a pp, grib2 or netCDF file and also is able to plot the difference of a field between two files for the same region (The two forecasts share the same spatial resolution).
 
 == NWP_PLOT Module
-This application NWP_PLOT 1.0.0 is provided as a module at `raijin:/projects/access/modules`. To load the module,
+This application NWP_PLOT 1.0.0 or 1.1.0 is provided as a module at `raijin:/projects/access/modules`. To load the module,
 
 ```
 module use /projects/access/modules
@@ -405,9 +405,30 @@ OUTPUT: /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/plot/anyplot_diff
 
 === `esmplot.py`
 
-`esmplot.py` as `EnSeMble` plot does the probabilty plotting for ensemble forecasts.
+`esmplot.py` as `EnSeMble` plot does the probabilty plotting for ensemble forecasts. One example,
 
-After loading nwp_plot/1.1.0, you may run
+```
+MODEL=ACCESS_CE
+DATADIR=/short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst/access_ce3/20160621T0900Z/SY/
+MEMBER='enuk_um_000 enuk_um_012 enuk_um_013 enuk_um_014 enuk_um_015 enuk_um_016 enuk_um_017 enuk_um_018 enuk_um_019 enuk_um_020 enuk_um_021 enuk_um_022'
+
+esmplot.py --plot pop \
+           --model $MODEL \
+           --inputpath $DATADIR \
+           --inputsfc enukaa_20160621T09_spec_037 \
+           --output myprcp.png \
+           --member "$MEMBER" \
+           --threshold 5.0 \
+           --template city1_5km \
+           --inputrain enukaa_20160621T09_spec_013 \
+           --date 20160621 \
+           --time 09 \
+           --step 37
+
+This produces the plot of probability of 24 hour rainfall at 37 hour > 5mm.
+```
+
+or you may run
 ```
 esmplot_raijin_test.ksh
 
@@ -415,7 +436,7 @@ Any 4 PNG will be produced in the current folder,
 
 myprcp.png mytemp.png mypwind.png mywind.png
 
-Please refer to esmplot_raijin_test.ksh on how to plot probability charts.
+Please refer to esmplot_raijin_test.ksh on how to plot all probability charts, pop, pot, pow at sfc and 250hPa.
 ```
 
 == Plot Suite
