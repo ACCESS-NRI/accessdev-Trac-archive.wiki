@@ -163,7 +163,7 @@ optional arguments:
   -h, --help            show this help message and exit
   --plot PLOT           plot type
   --model MODEL         Model Name
-  --member MEMBER       Number of Members
+  --member MEMBER       List of Members
   --threshold THRESHOLD
                         Threshold
   --range RANGE         Plotting Range
