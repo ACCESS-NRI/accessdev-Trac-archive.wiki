@@ -106,7 +106,7 @@ The compile script is compile/compile_UM8.5_CABLE_185
 
 The run script is /short/p66/hxy599/access-cm2/exp/b96pi1C/b96pi1C
 
-### ACCESS-CM2: UM10.3
+### ACCESS-CM2 tests: UM10.3
 
 | u-ac330 | ACCESS-CM2 N96O025 | multilayer sea ice |
 | --- | --- | --- |
@@ -114,6 +114,15 @@ The run script is /short/p66/hxy599/access-cm2/exp/b96pi1C/b96pi1C
 | u-aa378 | ACCESS-CM2 N96O1 | multilayer sea ice |
 | u-ae745 | ACCESS-CM2 N96O1 | 0 layer sea ice |
 
+### ACCESS-CM2 GA7 UM10.3 Present Day
+
+| u-ai147 | ACCESS-CM2 N9601 |
+| --- | --- |
+
+### ACCESS-CM2 GA7.1 UM10.6 Present Day
+
+| u-al623 | ACCESS-CM2 N9601 |
+| --- | --- |
 
 ### FAQ
 
