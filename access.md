@@ -24,9 +24,9 @@ This is the main landing page for all general users and developers of the Austra
 
 Some of these will include provision for remote participation, via Video-Conference.  Note that registration is required to get V-C access, through the contacts in the info pages.
 
- * [UM User Tutorial 5-9 June 2017, Exeter](http://collab.metoffice.gov.uk/twiki/bin/view/Support/UMUserTutorial2017)
- * [2nd Convective Scale Modelling Workshop 12-14 June 2017, Exeter](https://code.metoffice.gov.uk/trac/rmed/wiki/2ndRMEDworkshop)
- * [UM User Workshop 14-16 June 2017, Exeter](http://collab.metoffice.gov.uk/twiki/bin/view/Support/UMUserWorkshop2017)
+ * [UM User Tutorial, 5-9 June 2017, Exeter](http://collab.metoffice.gov.uk/twiki/bin/view/Support/UMUserTutorial2017)
+ * [2nd Convective Scale Modelling Workshop, 12-14 June 2017, Exeter](https://code.metoffice.gov.uk/trac/rmed/wiki/2ndRMEDworkshop)
+ * [UM User Workshop, 14-16 June 2017, Exeter](http://collab.metoffice.gov.uk/twiki/bin/view/Support/UMUserWorkshop2017)
 
  * [LFRic Workshop, 4-6 July 2017, Delhi](http://collab.metoffice.gov.uk/twiki/bin/view/Support/LFRicWorkshop2017)
 
