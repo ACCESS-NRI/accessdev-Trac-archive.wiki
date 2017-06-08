@@ -22,7 +22,7 @@ This folder contains all output json files for your reference. It also contains 
 3. Method 1
 Before starting running smocs, we define few variables which are used in commands,
 ```
-export MODELDIR=/short/dp9/aps_test_data/util_accessdev/stash_utils/fcst/
+export MODELDIR=/short/dp9/aps_test_data/util_mosrs/smocs/fcst/
 export PREFIX=xbnmya
 export MODEL=aps2_vt
 export YYYYMMDDZZ=2014050500
