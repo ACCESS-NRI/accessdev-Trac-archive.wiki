@@ -124,6 +124,10 @@ The run script is /short/p66/hxy599/access-cm2/exp/b96pi1C/b96pi1C
 | u-al623 | ACCESS-CM2 N9601 |
 | --- | --- |
 
+### How to run ACCESS-CM2 with Rose/Cylc
+
+https://accessdev.nci.org.au/trac/attachment/wiki/access/ACCESS_coupled/Getting_started_with_ACCESS_rev060617.pdf
+
 ### FAQ
 
 1. **My job fails with an error like: "[[742]:26000] Signal: Bus error (7)"** \\ This indicates a problem on node 742, eg. due to a Lustre error.  Try restarting the job.# Attachments
