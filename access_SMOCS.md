@@ -1,4 +1,4 @@
-# Statistical Model Output Collection System  (nee: Bodo)
+= Statistical Model Output Collection System
 
 = Philosophy and Objectives=
 
@@ -13,6 +13,11 @@
       * Evaluate the differences between models
           - for model upgrades
           - assess physics and resolution effects between g, r, c etc over extended periods
+
+= Documentation 
+ * [The layout of the SVN repository](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/smocsSVNStructure#)
+ * [Running SMOCS on raijin](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/runSMOCSnci#)
+ * [Running SMOCS on terra](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/runSMOCSbom#)
   
 # Implementation 
 
