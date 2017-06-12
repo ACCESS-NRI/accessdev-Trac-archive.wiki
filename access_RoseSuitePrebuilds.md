@@ -6,7 +6,7 @@ UM prebuilds are a way for multiple UM jobs to share the same files when buildin
 
 This is described in the FCM documentation at http://metomi.github.io/fcm/doc/user_guide/make.html#concept.use.
 
-Prebuilds are in `/g/data/access/cylc_run/vnX.Y_prebuilds` so that they're accessible for both the extract step on accessdev and the build on raijin/. At the moment we create 6 different configurations
+Prebuilds are in `/g/data/access/cylc-run/vnX.Y_prebuilds` so that they're accessible for both the extract step on accessdev and the build on raijin/. At the moment we create 6 different configurations
 
  * fcm_make_nci_um_high_noomp
  * fcm_make_nci_um_high_omp
