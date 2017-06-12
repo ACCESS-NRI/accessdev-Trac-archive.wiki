@@ -19,7 +19,7 @@ In practice it's likely that NWP configurations will use `fcm_make_nci_um_high_o
 
 To use a prebuild, simply specify the appropriate directory for `prebuild` in `app/fcm_make/rose-app,conf`. E.g.
 ```
-prebuild=/g/data/access/cylc_run/vn10.6_prebuilds/fcm_make_nci_um_safe_omp
+prebuild=/g/data/access/cylc-run/vn10.6_prebuilds/fcm_make_nci_um_safe_omp
 ```
 
 The `fcm-make.cfg` file created by the build will have a line like
