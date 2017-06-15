@@ -111,7 +111,7 @@ The vertical levels where the analysis increments are largest do not coincide wi
 | --- | --- | --- | --- |
 | | | | |
 | 20160523T0000Z | glm_var_anal_n216 | [stdout](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketSummary/Diary/u-aj730/20160523T0000Z_glm_var_anal_n216/stdout#) and [stderr](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketSummary/Diary/u-aj730/20160523T0000Z_glm_var_anal_n216/stderr#) | |
-| 20160524R1200Z | glm_um_recon_em_n108 and glm_um_recon_em_n216 failed | My disk quota exceeded and the suite was in a strange state; when I reran the tasks ensemble forecast files from previous cycle were cleaned out and these tasks failed. Looking at the archive it looks as though all the cycles up to 20160524T18 ran and the current cycle is 20160525T00 | Reset succeeded all cycles up to 20160524T18 and continued with 20160525T00 |
+| 20160524T1200Z | glm_um_recon_em_n108 and glm_um_recon_em_n216 failed | My disk quota exceeded and the suite was in a strange state; when I reran the tasks ensemble forecast files from previous cycle were cleaned out and these tasks failed. Looking at the archive it looks as though all the cycles up to 20160524T18 ran and the current cycle is 20160525T00 | Reset succeeded all cycles up to 20160524T18 and continued with 20160525T00 |
 
 ##### u-am137
 
