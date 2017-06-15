@@ -1,7 +1,7 @@
 ----
 
 # --- AZWIKI ---
-[[PageOutline(2-8,Page Contents,inline,unnumbered)]]
+[[PageOutline(2-8,Page Contents,unnumbered)]]
 
 
 
@@ -9,6 +9,7 @@
 #!htmlcomment
 OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
 OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+ooo [[PageOutline(2-8,Page Contents,inline,unnumbered)]]
 OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
 OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
 OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
@@ -25,7 +26,18 @@ ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 ```
-----
+
+
+
+
+
+
+
+
+
+
+
+
 
 ```
 #!div class="important" 
@@ -36,7 +48,10 @@ ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 
 # PORTALS 
 
-## *'APS3 Portal  and WGs *
+## ** APS3 Portal, WGs, azdirects **
+
+   * ge2 development log  - http://logan:8011/nwp-wg/wiki/access_ge2_run_and_dev_log
+
    * ACCESS Main Page
       *  https://accessdev.nci.org.au/trac/wiki/access                           
 
