@@ -120,7 +120,7 @@ The vertical levels where the analysis increments are largest do not coincide wi
 
  `/home/548/jtl548/cylc-run/u-aj730/share/fcm_make_var-opt/build-serial/bin/VarScr_UMFileUtils: line 296: 1100: Bus error` 
 
- | triggered task again and it succeeds |
+ | perturbed SST field seems to be in the analysis perturbation so triggered task again and it succeeds |
 
 ##### u-am137
 
