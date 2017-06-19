@@ -128,6 +128,7 @@ The vertical levels where the analysis increments are largest do not coincide wi
 | --- | --- | --- | --- |
 | | | | |
 | 20160516T18 | glu_var_anal_n108 | stderr log says `PF_bdy_lyr.f90` failed; at `niter= 25` something went wrong; it appears for this cycle mu seems negative more often than other cycles during inner-loop iteration but not sure if this is the cause of the failure | reran task and it succeeded; compared stdout log outputs from previous, failed job and from the successful run and the numbers are exactly same until niter=25 |
+| 20160605T1200Z | engl_ens_addssts_014 | No obvious message in stdout/stderr; perturbed SST field seems to have been merged with analysis perturbation | Reset task to succeeded |
 
 ## Useful information
 
