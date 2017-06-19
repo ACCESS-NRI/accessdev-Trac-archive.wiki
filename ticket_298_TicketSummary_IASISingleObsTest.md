@@ -27,7 +27,7 @@ Experiment was done using suite ID u-am568 (copy of u-aj730/trunk@40220). I made
       * turned on 3DVAR - it appears all observations supplied are used, so this is FGAT 3DVAR (`glu_var_anal_n108` job 03)
 
 4. Selected a single FOV which passed to VAR
-   a.following the changes in u-aj977 Ops_ExtractAndProcess for AHI CSR selected smaller number of IASI observations
+   a. following the changes in u-aj977 Ops_ExtractAndProcess for AHI CSR selected smaller number of IASI observations
    b. turned on SatRad NetCDF write: using this selected a FOV that passed to VAR
    c. then a single FOV was selected using extractcontrolnl: this passed QC and thinning and was the only FOVS in varobs; the FOV had a coordinates of 83.77021 degE, -28.4431 degN (N.B. SatRad 1DVAR identified a cloud with CTP=686 hPa)
 
