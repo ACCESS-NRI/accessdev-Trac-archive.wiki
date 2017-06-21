@@ -4,6 +4,19 @@
 = BoM ACCESS Documentation
 ----
 
+
+== On MOSRS
+
+ * [MichaelNaughton 21/06/2017] [bomnwpscience](https://code.metoffice.gov.uk/trac/nwpscience/wiki/bomnwpscience)
+
+Links to Bureau internal wiki page, i.e. Bureau-only access.
+
+=== Current
+
+ * [ChrisTingwell 01/04/2014] [ACCESS NWP Working Group](http://logan:8011/nwp-wg) 
+ * [PeterSteinle 16/04/2016] [Reanalysis and Hindcast Working Group](http://wiki.bom.gov.au/foswiki/CAWCR/ReanalysisWorkingGroup) 
+
+
 == Down in Melbourne
 
 Links to Bureau internal wiki page, i.e. Bureau-only access.
