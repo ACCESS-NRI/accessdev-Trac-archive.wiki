@@ -73,3 +73,16 @@ ROSE_LAUNCHER = mpirun
 ```
 
 Other settings as for OpenMPI.
+
+## Trouble-shooting
+
+* On rare occasions xmessage window may fail to come up. You might see following message in stdout or stderr,
+
+```
+[INFO] exec /apps/intel-mpi/5.1.3.210/intel64/bin/mpirun -n 128 -tv /home/548/jtl548/cylc-run/u-am568/share/fcm_make_ops/build/bin/OpsProg_CreateODB.exe
+Unable to open X display. Please check your $DISPLAY environment
+variable to ensure that it is defined correctly and that you are
+authorized to connect to this X server.
+```
+
+A workaround is to shut down the suite and start the suite again. This seems to fix the problem.
