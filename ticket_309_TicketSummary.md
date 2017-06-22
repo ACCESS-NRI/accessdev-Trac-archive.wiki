@@ -32,3 +32,7 @@ The problem with `combine_pe` is that it reorders the dimension variables used i
 The easist solution is to stick with the dimension-variable order used in raw PE NetCDF files. As these files are written out by SatRad as long as the SatRad code doesn't change the order will remain unchanged. This assumption of a particular ordering for dimension variables also simplifies code. 
 
 The solution above raises the question about the use of `combine_pe`. **Q.** Can `combine_pe` re-reorder the dimension variables?
+
+# Other Aspects of satanal Needing Improvement
+
+* The use of the constant name, `FinalRejectReport` (in `FinalRejectReport = 0b11111111111111111101000000000000` for example) is misleading. `FinalRejectReport` is not one of the QCflags. It is used in `ReportFlags` in `OB_type`. I should come up with a constant name which doesn't conflict with OPS
