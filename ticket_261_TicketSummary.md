@@ -213,8 +213,8 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
 ### Archiving
 
 * Model analysis and forecast files (in Grib) are archived to "raijin1:/short/dp9/jtl548/opendap". These were moved to MDSS, `jtl548/opendap`. The directory structure of the archive follows that of APS2 global: 
-  * control - jtl548/opendap/a427/yyyymmdd/hh00
-  * trial - jtl548/opendap/a461/yyyymmdd/hh00
+  * control (with IASI) - jtl548/opendap/a427/yyyymmdd/hh00
+  * trial (without IASI) - jtl548/opendap/a461/yyyymmdd/hh00
 
 * SatRad writefiles are archived to "raijin1:/g/data/dp9/jtl548/glb"
 
