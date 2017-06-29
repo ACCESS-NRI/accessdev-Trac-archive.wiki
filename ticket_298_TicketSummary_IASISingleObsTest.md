@@ -51,6 +51,8 @@ Experiment was done using suite ID u-am568 (copy of u-aj730/trunk@40220). I made
    c. `cloudfrac[44340]=0.0`
    d. now using &FilterObs namelist group to select the FOV above
 
+      **N.B.** There's bug in Ops_SatRad_FilterObs.f90 - close to finding the bug - see my OPS branch r3192_filterobs
+
 ## ToDo
 
 * Under [namelist:var_minimisenl] of gl_var_anal_low app maxiterations is 20. Perhpas this needs to be increased to 40 as in 4DVAR (?)
