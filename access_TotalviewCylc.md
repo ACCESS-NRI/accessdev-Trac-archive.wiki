@@ -9,10 +9,13 @@ In the suite.rc file, add
            module load totalview
 ```
 (note this might be `pre-command scripting` in older suites.
+
+If the `ROSE_LAUNCHER_PREOPTS` environment variable is already set (likely in a job using OpenMP) add `--debug` to the options, otherwise set the variable
 ``` 
 [[[environment]]]
           ROSE_LAUNCHER_PREOPTS = --debug
 ```
+Add
 ```
 [[[job submission]]]
      command template = "qsub -v DISPLAY,PROJECT '%(job)s'"
