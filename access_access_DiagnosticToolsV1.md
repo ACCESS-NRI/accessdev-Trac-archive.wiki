@@ -12,7 +12,7 @@ This document describes the computer programs published as the NESP milestone# 2
 
 ```
 By using your nci account you can download the scripts and the link is:
-[https://trac.nci.org.au/svn/access_tools/NESP_diagnostics/trunk](https://trac.nci.org.au/svn/access_tools/NESP_diagnostics/trunk)
+https://trac.nci.org.au/svn/access_tools/NESP_diagnostics/trunk
 ```
 
 ```
