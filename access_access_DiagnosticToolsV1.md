@@ -1,4 +1,4 @@
-**Diagnostic Toolkit version 1**
+**NESP Diagnostic Toolkit version 1**
 
 This document describes the computer programs published as the NESP milestone# 2: Diagnostic Toolkit version 1. The programs were written/used for investigating the key systematic errors in a high resolution (60 km grid) version of the current ACCESS atmospheric model (with the GA7 climate configuration). The result of this investigation was documented in the NESP2.5 milestone# 1, which has been published as a NESP ESCC Hub technical report (link?).
 	The computer programs are written mainly using the NCAR Command Language (NCL) and FORTRAN. The NCL programs use its standard library functions, the documentation of which may be found at: http://www.ncl.ucar.edu/Document/Functions/list_alpha.shtml. A brief documentation of the diagnostics and the programs used to calculate the diagnostics is given below. See the tech report mentioned above for a detailed scientific discussion of the diagnostics and of the model systematic errors. The computer programs and some netCDF files containing the intermediate results of the computation are made available through a code repository (link?).
