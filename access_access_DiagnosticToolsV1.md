@@ -12,10 +12,6 @@ The computer programs are written mainly using the NCAR Command Language (NCL; h
 **Diagnostics for surface climate errors.** The main diagnostics used for the surface climate are seasonal mean surface temperatures (tas), sea-level pressures (psl), and the shortwave (rss) and longwave (rsl) radiations (Figs. 1–4 in RZS17). The computer programs used to calculate these diagnostics are:
 
 
-By using your nci account you can download the scripts and the link is:
-
-[https://trac.nci.org.au/svn/access_tools/NESP_diagnostics/trunk](https://trac.nci.org.au/svn/access_tools/NESP_diagnostics/trunk)
-
 ```
 compTimeMean_CGCM-Obs_SurfFlds.ncl 
 compTimeMean_CGCM-Obs_SurfRadFlds.ncl 
