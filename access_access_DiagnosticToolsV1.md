@@ -31,7 +31,7 @@ ObsMods_SurfRadFlds_TimeMean.nc
 These netCDF files are then used as inputs to two plotting programs (the third and fourth program files above) to produce geographical plots of the seasonal mean fields and the associated errors.
 
 
-**Diagnostics for upper-level circulations.** The diagnostics used for examining errors in the upper-level circulations are: the eddy stream function (psi) and velocity potential (chi) at the 200-hPa level, and the storm tracks (vsq) at 500 hPa (Figs. 5–7 in RZS17). The programs that calculate and plot these diagnostics are:
+**Diagnostics for upper-level circulations.** The diagnostics used for examining errors in the upper-level circulations are: the eddy stream function (psi) and velocity potential (chi) at the 200-hPa level, and the storm tracks (v^2) at 500 hPa (Figs. 5–7 in RZS17). The programs that calculate and plot these diagnostics are:
 
 
 ```
