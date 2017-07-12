@@ -40,7 +40,7 @@ comp_StormTracksSyn_ObsMods.ncl
 ```
 
 
-The first program plots the geographical plots of the seasonal mean fields and the associated errors. The inputs to this program are again the three dimensional (longitude, latitude, lev@200/500, time) circulation fields (psi, chi, and vsq). The psi and chi variables were calculated using the NCL function “uv2sfvpF” from the zonal and meridional winds. The second program calculates the storm track diagnostics (squares of the 2-8 day filtered eddy meridional wind anomalies at 500 hPa).
+The first program creates geographical plots of the seasonal mean fields and the associated errors. The inputs to this program are again the three dimensional (longitude, latitude, lev@200/500, time) circulation fields (psi, chi, and vsq). The psi and chi variables were calculated using the NCL function “uv2sfvpF” from the zonal and meridional winds. The second program calculates the storm track diagnostics (squares of the 2-8 day filtered eddy meridional wind anomalies at 500 hPa).
 
 
 **Diagnostics for the Hadley and Walker circulations.**The Hadley and Walker circulations were represented by the meridional and (equatorial) zonal overturning stream functions, respectively (Figs. 8 and 9 in RZS17). The following programs calculate and plot these diagnostics:
