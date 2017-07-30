@@ -391,7 +391,7 @@ OUTPUT: /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/plot/anyplot_c_te
 plot air_temperature difference between xbnmya_pa006 & xbnmya_pa007
 
 anyplot.py \
-  --input input/short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst/xbnmya_pa006 \
+  --input /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst/xbnmya_pa006 \
   --inputc input/short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst/xbnmya_pa007 \
   --field 'air_temperature' \
   --unit 'celsius' \
