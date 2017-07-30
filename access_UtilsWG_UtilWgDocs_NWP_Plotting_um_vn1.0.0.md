@@ -359,7 +359,7 @@ OUTPUT: /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/plot/anyplot_g_sf
 plot 300hPa air_temperature from xbnmya_pc006
 
 anyplot.py \
-  --input/short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst/xbnmya_pc006 \
+  --input /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst/xbnmya_pc006 \
   --field 'air_temperature' \
   --unit 'celsius' \
   --output anyplot_c_temp_pl.png \
@@ -375,7 +375,7 @@ OUTPUT: /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/plot/anyplot_c_te
 plot ml lvl 30 air_temperature from xbnmya_pe006
 
 anyplot.py \
-  --input/short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst/xbnmya_pe006 \
+  --input /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst/xbnmya_pe006 \
   --field 'air_temperature' \
   --unit 'celsius' \
   --outputanyplot_c_temp_ml.png \
