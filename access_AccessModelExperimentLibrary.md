@@ -134,7 +134,7 @@ Please contact us if you're particularly interested in any of these, if you have
 
 ## Model Interoperability Project
 
- * http://climate-cms.unsw.wikispaces.net/High+Res+MIP GA7.1 N216 High Resolution Model Interoperability Project. Main intention is to ensure that we can reproduce the Met Office's model output as closely as possible as a basis for comparisons with CABLE.
+ * http://climate-cms.unsw.wikispaces.net/High+Res+MIP GA7.1 N216 High Resolution Model Interoperability Project. Main intention is to ensure that we can reproduce the Met Office's model output as closely as possible as a basis for comparisons with CABLE. /g/data/access/AccessModelExperimentLibrary/GA7.1_HRMIP belongs to this experiment.
 
 # Training materials
 
