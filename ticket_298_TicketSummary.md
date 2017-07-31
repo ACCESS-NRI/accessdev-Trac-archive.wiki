@@ -122,8 +122,8 @@ The vertical levels where the analysis increments are largest do not coincide wi
 
  | perturbed SST field seems to be in the analysis perturbation so triggered task again and it succeeds (problem with hardware?) |
 | 20160527T0000Z | glu_var_anal_n216 | Looking at stderr, some processes were interrupted while writing out analysis increment file: `Var_WriteAnalPFUM.f90 -> Var_WriteModel.f90`; while others `Var_WriteAnalPFUM.f90 -> Var_PFexner.f90 -> Var_SwapBounds.f90 -> mpl_waitall_ ` | Reran the task and it succeeded |
-| 20160528T0000Z | engl_um_fcst_long_009 | It appears there was an MPI-related problem which forced the job to get stuck and then PBS killed the job as it exceeded walltime request. stderr has following trace: for one process, `um_main.F90 -> um_shell.F90 -> gc_init_thread.F90 -> mpl_init_thread.F90`; for another process, `um_main.F90 -> um_shell.F90 -> um_config.F90 -> umprintmgr.F90 -> gc_ibcast.F90 -> mpl_bcast.F90` | |
-| 20160528T0000Z | engl_um_fcst_long_ss_009 | It looks like the UM history file from the long timestep was deleted. stderr has `Cannot read history file /home/548/jtl548/cylc-run/u-aj730/share/cycle/20160528T0000Z/engl_um_009/engla.xhist` | |
+| 20160528T0000Z | engl_um_fcst_long_009 | It appears there was an MPI-related problem which forced the job to get stuck and then PBS killed the job as it exceeded walltime request. stderr has following trace: for one process, `um_main.F90 -> um_shell.F90 -> gc_init_thread.F90 -> mpl_init_thread.F90`; for another process, `um_main.F90 -> um_shell.F90 -> um_config.F90 -> umprintmgr.F90 -> gc_ibcast.F90 -> mpl_bcast.F90` | Reran and the task worked |
+| 20160528T0000Z | engl_um_fcst_long_ss_009 | It looks like the UM history file from the long timestep was deleted. stderr has `Cannot read history file /home/548/jtl548/cylc-run/u-aj730/share/cycle/20160528T0000Z/engl_um_009/engla.xhist` | As engl_um_fcst_long_009 succeeded this task didn't need to run |
 
 ##### u-am137
 
