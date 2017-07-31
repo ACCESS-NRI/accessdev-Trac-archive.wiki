@@ -132,6 +132,10 @@ Please contact us if you're particularly interested in any of these, if you have
  * [Notes on reproducibility and validation of experiments](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Reproducibility#) (MartinDix)
  * [QC for ACCESS CMIP5 Experiments](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/CMIP5_QC#)
 
+## Model Interoperability Project
+
+ * http://climate-cms.unsw.wikispaces.net/High+Res+MIP GA7.1 N216 High Resolution Model Interoperability Project. Main intention is to ensure that we can reproduce the MetOffice's model output as closely as possible as a basis for comparisons with CABLE.
+
 # Training materials
 
  * [Program and materials for 26 Mar 2014 ACCESS User Training](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTraining26Mar2014#)
