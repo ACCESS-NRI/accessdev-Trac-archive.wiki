@@ -64,8 +64,8 @@ The following table explains all switches in details,
 | **SWITCH**          |** DESCRIPTION**              | **DETAILED EXPLANATION** |
 | --- | --- | --- |
 | -h, --help            | show help message and exit     |  |
-| --plot                | plot type                      | must be provided; choices are `mp`, 'mt`, 'temp`, `rh`, `dew`, `wind` and `ht` |
-| --model               | NWP Model Name                 | msut be provided, such as `ACCESS_C`and `ACCESS_G` |
+| --plot                | plot type                      | must be provided; choices are `mp`, `mt`, `temp`, `rh`, `dew`, `wind` and `ht` |
+| --model               | NWP Model Name                 | msut be provided, such as `ACCESS_C` and `ACCESS_G` |
 | --range               | Plotting Range                 | full domain is plotted as default |
 | --perspective         | Plot Perspective               | default `NORMAL`; can be `POLAR` as well |
 | --template            | Common Plot Settings           | usual settings for certain nwp, e.g., city_1.5km for APS2 City models |
@@ -132,7 +132,7 @@ The following table explains all switches in details (those repeated in the firs
 | --perspective         | Plot Perspective                   |  |
 | --template            | Common Plot Settings               |  |
 | --plotsetting         | User Plot Settings                 |  |
-| --input               | NWP Surface Data File              | must be provide |
+| --input               | NWP Surface Data File              | must be provided |
 | --inputcomp           | NWP Pressure Level Data File       | input data for comparison; must be available for `diff` |
 | --output              | Plotted Chart Name                 |  |
 | --date                | FCST Base Date                     |  |
