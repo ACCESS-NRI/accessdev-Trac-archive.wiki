@@ -57,7 +57,7 @@ Experiment was done using suite ID u-am568 (copy of u-aj730/trunk@40220). I made
 
 * Using a development branch, [r3192_filterobs](https://code.metoffice.gov.uk/svn/ops/main/branches/dev/jinlee/r3192_filterobs)
 
-* Following,
+* the following code segment reports the observation which has minimum angular separation squared from a nominated observation,
 
 ```
 IF (smin(1) == sminsave) THEN
