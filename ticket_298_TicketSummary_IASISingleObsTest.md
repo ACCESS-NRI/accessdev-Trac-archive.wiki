@@ -51,7 +51,39 @@ Experiment was done using suite ID u-am568 (copy of u-aj730/trunk@40220). I made
    c. `cloudfrac[44340]=0.0`
    d. now using &FilterObs namelist group to select the FOV above
 
-      **N.B.** There's bug in Ops_SatRad_FilterObs.f90 - close to finding the bug - see my OPS branch r3192_filterobs
+      **N.B.** There's a bug in Ops_SatRad_FilterObs.f90 which meant incorrect message was written out giving misleading information about a single observation (see Appendix below)
+
+## Appendix: bug in Ops_SatRad_FilterObs.f90
+
+* Using a development branch, [r3192_filterobs](https://code.metoffice.gov.uk/svn/ops/main/branches/dev/jinlee/r3192_filterobs)
+
+* Following,
+
+```
+IF (smin(1) == sminsave) THEN
+  Obs % ReportFlags(closest) = IBCLR (Obs % ReportFlags(closest), FinalRejectReport)
+  Obs % ReportFlags(closest) = IBCLR (Obs % ReportFlags(closest), PermRejectReport)
+  Obs % QCFlags(closest) = IBCLR (Obs % QCFlags(closest), QC_mask)
+END IF
+
+!--
+! 6) Output messages
+!--
+
+IF (ProcessMode >= DiagnosticMode) THEN
+
+  WRITE (Messages(1), '(A)') 'SINGLE OBSERVATION OUTPUT REQUESTED'
+  WRITE (Messages(2), '(A,2F8.2)') 'Requested nearest valid observation to lat,long', Latitude, Longitude
+  WRITE (Messages(3), '(A,2F8.2)') 'Nearest one found is', Obs % Latitude(closest) % value, &
+                                   Obs % Longitude(closest) % value
+  WRITE (Messages(4), '(A,I8)') 'Observation ID of selected ob:', Obs % Id(closest)
+  CALL gen_message (RoutineName, &
+                    Messages(:))
+
+END IF
+```
+
+`sminsave` holds local (i.e. each PE) angular separation squared and `smin(1)` holds the minimum angular separation squared across all PE's. So the code under `! 6) Output messages` is output for each PE and that may not be the minimum in all the PE's resulting in misleading message.
 
 ## ToDo
 
