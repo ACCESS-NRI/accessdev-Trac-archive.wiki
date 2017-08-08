@@ -136,8 +136,7 @@ The vertical levels where the analysis increments are largest do not coincide wi
 | 20160614T0000Z and 20160614T1200Z | gl_ver_obs_satwind | stderr has following lines: 
 
  /home/548/jtl548/cylc-run/u-am137/share/fcm_make_ver/build/bin/VerScr_VerifVsObs: line 443: 24422: Memory fault 
- |
-VerScr_VerifVsObs: VerProg_VerifVsObs.exe failed with rc 267 || It turns out that the default size of stack available is small on Raijin compute nodes. So occasionally when obstore files are big VerProg_VerifVsObs.exe runs out of stack. In VerScr_VerifVsObs added 'ulimit -s unlimited'. See [https://code.metoffice.gov.uk/trac/ver/ticket/25](https://code.metoffice.gov.uk/trac/ver/ticket/25) || 
+ VerScr_VerifVsObs: VerProg_VerifVsObs.exe failed with rc 267 | It turns out that the default size of available stack is small on Raijin's compute nodes. So occasionally when obstore files are slightly bigger than usual VerProg_VerifVsObs.exe runs out of stack. The workaround is that in `VerScr_VerifVsObs` of VER source I added 'ulimit -s unlimited'. See [https://code.metoffice.gov.uk/trac/ver/ticket/25](https://code.metoffice.gov.uk/trac/ver/ticket/25) |  |
 
 ## Useful information
 
