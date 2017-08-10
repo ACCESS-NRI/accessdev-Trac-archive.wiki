@@ -124,7 +124,7 @@ The run script is /short/p66/hxy599/access-cm2/exp/b96pi1C/b96pi1C
 | u-al623 | ACCESS-CM2 N9601 |
 | --- | --- |
 
-### How to run ACCESS-CM2 with Rose/Cylc
+### How to run ACCESS-CM2 with [[../UserGuides|Rose/Cylc]]
 
 https://accessdev.nci.org.au/trac/attachment/wiki/access/ACCESS_coupled/Getting_started_with_ACCESS_rev060617.pdf
 
