@@ -21,6 +21,7 @@ This is the main landing page for all general users and developers of the Austra
 = Events
 
   * Current events
+   * [ACCESS Science Day, September 5th 2017](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ScienceDay#)
 
   * [Previous events](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/PreviousEvents#)
 
