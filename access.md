@@ -20,15 +20,9 @@ This is the main landing page for all general users and developers of the Austra
 
 = Events
 
-[MichaelNaughton, 08/06/17] Here are links to information for several UM Partnership upcoming events.  
+  * Current events
 
-Some of these will include provision for remote participation, via Video-Conference.  Note that registration is required to get V-C access, through the contacts in the info pages.
-
- * [UM User Tutorial, 5-9 June 2017, Exeter](http://collab.metoffice.gov.uk/twiki/bin/view/Support/UMUserTutorial2017)
- * [2nd Convective Scale Modelling Workshop, 12-14 June 2017, Exeter](https://code.metoffice.gov.uk/trac/rmed/wiki/2ndRMEDworkshop)
- * [UM User Workshop, 14-16 June 2017, Exeter](http://collab.metoffice.gov.uk/twiki/bin/view/Support/UMUserWorkshop2017)
-
- * [LFRic Workshop, 4-6 July 2017, Delhi](http://collab.metoffice.gov.uk/twiki/bin/view/Support/LFRicWorkshop2017)
+  * [Previous events](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/PreviousEvents#)
 
 = Training
 
