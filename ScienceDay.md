@@ -52,6 +52,8 @@ If you are interested in attending, please email Reception.Aspendale at csiro.au
 |3:50	|Scott Wales	|GA7.1 at N216 - High Resolution AMIP and Transpose AMIP |
 |4:00	|	|Future meetings and other discussion |
 
+----
+Back to [Events](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
 # Attachments
 
 - [ACCESS-CM2_Performance_RWB_5Sept2017.pptx](https://accessdev.nci.org.au/trac/attachment/ScienceDay/ACCESS-CM2_Performance_RWB_5Sept2017.pptx)
