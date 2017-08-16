@@ -45,7 +45,7 @@ Current repos and administration information are listed in the table below.  Not
 | nemo | Guo Liu, Robin Bowen | Guo Liu, Robin Bowen |
 | nwp | Ashley Sulaiman, Robin Bowen, Zhihong Li | Ashley Sulaiman, Ilia Bermous, Jin Lee, Robin Bowen, Yi Xiao, Zhihong Li |
 | nwpdata | Ashley Sulaiman, Robin Bowen, Zhihong Li | Ashley Sulaiman, Ilia Bermous, Jin Lee, Robin Bowen, Yi Xiao, Zhihong Li |
-| oasis | | xx |
+| oasis | Martin Dix, Scott Wales | xx |
 | access-svn:oasis3 | Dale Roberts, Mark Cheeseman, Robin Bowen, Martin Dix, Scott Wales, Holger Wolff, Guo Liu | xx |
 | odb | Ashley Sulaiman, Robin Bowen, Tan Le | Ashley Sulaiman, Robin Bowen, Tan Le, Yi Xiao, Zhihong Li |
 | ops | Ashley Sulaiman, Robin Bowen, Zhihong Li | Ashley Sulaiman, Ilia Bermous, Jin Lee, Robin Bowen, Yi Xiao, Zhihong Li |
