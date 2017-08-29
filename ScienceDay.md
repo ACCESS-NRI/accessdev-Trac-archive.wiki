@@ -12,6 +12,17 @@ We strongly encourage you to attend in person at your nearest location (lunch pr
  
 If you are interested in attending, please email Reception.Aspendale at csiro.au by Tuesday August 29th with your name, institution and which venue you will be attending (so that we can organize catering).
 
+### Location information
+
+CSIRO Aspendale: 107-121 Station Street, Aspendale (Cnr Robertson Parade). Short walk from Aspendale station or parking available. Please sign in at reception.
+
+CSIRO Hobart:
+
+ANU: Hales Room, Building Jaeger 7 at RSES. Mills Road. The room is on the first floor. For access to the building, please call Claire Carouge (mobile number will be emailed to Canberra participants). See map: http://www.anu.edu.au/maps#search=Jaeger+7 .
+Parking at ANU is horrendous and best avoided unless arriving before 9am. For the CSIRO people, the best option might be to park at CSIRO Black Mountain and walk. 
+Public transport: 2 bus lines come into ANU: No.3 and No.7. There are also lots of bus lines stopping at ANU outskirts, it’s about 15min walk to the building from these bus stops. 
+
+
 ### Draft Program
 
 | **Time** | **Name** | **Title** |
