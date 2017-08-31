@@ -125,6 +125,10 @@ The vertical levels where the analysis increments are largest do not coincide wi
 | 20160528T0000Z | engl_um_fcst_long_009 | It appears there was an MPI-related problem which forced the job to get stuck and then PBS killed the job as it exceeded walltime request. stderr has following trace: for one process, `um_main.F90 -> um_shell.F90 -> gc_init_thread.F90 -> mpl_init_thread.F90`; for another process, `um_main.F90 -> um_shell.F90 -> um_config.F90 -> umprintmgr.F90 -> gc_ibcast.F90 -> mpl_bcast.F90` | Reran and the task worked |
 | 20160528T0000Z | engl_um_fcst_long_ss_009 | It looks like the UM history file from the long timestep was deleted. stderr has `Cannot read history file /home/548/jtl548/cylc-run/u-aj730/share/cycle/20160528T0000Z/engl_um_009/engla.xhist` | As engl_um_fcst_long_009 succeeded this task didn't need to run |
 | 20160528T1200Z and 20160528T1800Z | On average once per cycle engl_ens_addssts_* seem to be stuck in submitted state but the jobs are not in the queue. The 'qstat -f -x' command tells the jobs failed | unknown | Reset the task to failed state and then trigger |
+| 20160606T0000Z | glm_ops_bge_atmos | job.err has following message: 
+
+ ERROR: task messaging failure. 
+ unsupported operand type(s) for +: 'NoneType' and 'str' | Reran the task and it completes successfully. Other tasks failed with identical message in job.err |
 
 ##### u-am137
 
