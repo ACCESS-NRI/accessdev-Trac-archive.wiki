@@ -22,8 +22,8 @@ ANU: Hales Room, Building Jaeger 7 at RSES. Mills Road. The room is on the first
 Parking at ANU is horrendous and best avoided unless arriving before 9am. For the CSIRO people, the best option might be to park at CSIRO Black Mountain and walk. 
 Public transport: 2 bus lines come into ANU: No.3 and No.7. There are also lots of bus lines stopping at ANU outskirts, it’s about 15min walk to the building from these bus stops. 
 
-UNSW: Level 4, Mathews Building [file:Kensingtonin the Climate Change Research Centre board room. Access via gate 11, but
-parking has to be paid for (top level of multi-storey). Public transport: there are express buses from
+UNSW: Level 4, Mathews Building ([attachment:KensingtonCampusMap.pdf F23 on map])in the Climate Change Research Centre board room. Access via gate 11, but
+parking has to be paid for (top level of multi-storey, [attachment:KensingtonCampusMap.pdf H25 on map]). Public transport: there are express buses from
 Central Station but the new light rail system is making this hard. 
 
 
