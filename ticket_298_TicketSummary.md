@@ -128,7 +128,7 @@ The vertical levels where the analysis increments are largest do not coincide wi
 | 20160606T0000Z | glm_ops_bge_atmos | job.err has following message: 
 
  ERROR: task messaging failure. 
- unsupported operand type(s) for +: 'NoneType' and 'str' | Reran the task and it completes successfully. Other tasks failed with identical message in job.err |
+ unsupported operand type(s) for +: 'NoneType' and 'str' | Reran the task and it completes successfully. Other tasks failed with identical message in job.err. Was there problem with PBS or software that handles messaging? |
 
 ##### u-am137
 
