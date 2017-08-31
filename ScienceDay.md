@@ -70,7 +70,7 @@ Central Station but the new light rail system is making this hard.
 |3:30	|Harun Rashid	|Tropical climate variability in a provisional version of the ACCESS-CM2 |
 |3:40	|Huqiang Zhang	|Monsoons in GA7: implication for tropical-extratropical interactions |
 |3:50	|Scott Wales	|
-[GA7.1 at N216 - High Resolution AMIP and Transpose AMIP](https://docs.google.com/presentation/d/1Th7lvHrY6lCCZGDwveAHglvUHU1O2EFCO2LpQlcIB3M/edit?usp=sharing)
+[GA7.1 at N216 - High Resolution AMIP and Transpose AMIP](https://docs.google.com/presentation/d/1Th7lvHrY6lCCZGDwveAHglvUHU1O2EFCO2LpQlcIB3M/edit?usp=sharing) ([[attachment:wales_n216.pptx|pptx]])
 |4:00	|	|Future meetings and other discussion |
 | --- | --- | --- |
 
