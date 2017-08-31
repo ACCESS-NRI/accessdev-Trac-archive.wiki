@@ -60,7 +60,7 @@ Central Station but the new light rail system is making this hard.
 |2:10	|Dave Bi|	Effort of reconfiguring MOM5 to reduce the Southern Ocean warm bias in ACCESS-CM2 |
 |2:20	|Roger Bodman	|ACCESS-CM2 Performance |
 |2:30	|Scott Wales	|
-[arccssive - A database of CMIP5 outputs replicated at NCI](https://docs.google.com/presentation/d/1lK6AXT0UebWJYoohkWnuUELybh9ldWfS5HmZ4-e_Qrw/edit?usp=sharing)
+[arccssive - A database of CMIP5 outputs replicated at NCI](https://docs.google.com/presentation/d/1lK6AXT0UebWJYoohkWnuUELybh9ldWfS5HmZ4-e_Qrw/edit?usp=sharing) ([[attachment:wales_arccssive.pptx|pptx]])
 |2:40	|David Karoly	|An update on C20C simulations with ACCESS AM1.3 |
 | --- | --- | --- |
 |2:50	|Ashok Luhar	|Improved estimates of dry deposition of ozone using ozone reanalysis and ACCESS |
