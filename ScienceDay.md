@@ -41,7 +41,7 @@ Central Station but the new light rail system is making this hard.
 |10:00	|Ying-Ping Wang	|CABLE as a key component of ACCESS: its current status and future |
 |10:10	|Tilo Ziehn|	[attachment:ziehn_access_esm1.pdf Australia's Earth System Model: ACCESS-ESM] |
 |10:20	|Matt Woodhouse	|Preparing an ACCESS chemistry-climate model; potential science applications |
-|10:30	|Charmaine Franklin	|Convective scale modelling – RMED and tropical process studies |
+|10:30	|Charmaine Franklin	|[attachment:charmaine_accessscienceday_september2017.pptx Convective scale modelling – RMED and tropical process studies] |
 |10:40	| |	Discussion |
 |10:50	| |	Morning tea |
 | | | *Presentations from Canberra, Sydney, Hobart* |
