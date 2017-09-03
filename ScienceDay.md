@@ -53,7 +53,7 @@ Central Station but the new light rail system is making this hard.
 | --- | --- | --- |
 |12:00	|Andy Hogg	|Repeat Year Forcing Strategies for ACCESS-OM2 |
 |12:15	|Matt England	|ACCESS model simulations of Antarctic sea-ice expansion and surface ocean cooling over the past four decades |
-|12:25	|Mark Decker	|A cautionary tale about ameliorating parameterizations offline: Improved water fluxes degrades near surface temperature. |
+|12:25	|Mark Decker	|[attachment:Decker.pdf A cautionary tale about ameliorating parameterizations offline: Improved water fluxes degrades near surface temperature.] |
 |12:40	|Stephanie Downes	|Water mass transformation diagnostics in MOM5 |
 |12:50|	|	Discussion |
 |1:00	|	|Lunch |
