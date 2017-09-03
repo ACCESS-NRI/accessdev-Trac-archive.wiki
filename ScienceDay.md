@@ -47,8 +47,10 @@ Central Station but the new light rail system is making this hard.
 | | | *Presentations from Canberra, Sydney, Hobart* |
 |11:20	|Ben Evans	|Climate and Weather HPC and data at NCI |
 |11:30	|Peter Dobrohotoff	|Making the ACCESS climate model suite more robust and user-friendly, with post-processing options |
-|11:40	|Claire Carouge	|ESMValTool - A diagnostic and performance metrics tool for CMIP6 |
+|11:40	|Claire Carouge	|
+[ESMValTool - A diagnostic and performance metrics tool for CMIP6](https://docs.google.com/presentation/d/1dLMbSdJE_yOZEElDl7n6Uq7nw4X-vldSCc0TCQT3u1w/edit?usp=sharing) ([[attachment:carouge_ESMValTool.pdf|pdf]])
 |11:50	|Vanessa Haverd	|Multiple constraints from leaf to globe on land surface impacts on radiative forcing |
+| --- | --- | --- |
 |12:00	|Andy Hogg	|Repeat Year Forcing Strategies for ACCESS-OM2 |
 |12:15	|Matt England	|ACCESS model simulations of Antarctic sea-ice expansion and surface ocean cooling over the past four decades |
 |12:25	|Mark Decker	|A cautionary tale about ameliorating parameterizations offline: Improved water fluxes degrades near surface temperature. |
