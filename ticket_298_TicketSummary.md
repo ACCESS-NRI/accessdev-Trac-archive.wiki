@@ -129,6 +129,12 @@ The vertical levels where the analysis increments are largest do not coincide wi
 
  ERROR: task messaging failure. 
  unsupported operand type(s) for +: 'NoneType' and 'str' | Reran the task and it completes successfully. Other tasks failed with identical message in job.err. Was there problem with PBS or software that handles messaging? |
+| 20160605T1800Z | engl_ens_smcperts | job.err has: 
+
+ /home/548/jtl548/cylc-run/u-aj730/share/fcm_make_um_utils/utilities/bin/um-fieldcalc: line 338: 22520 Killed                  $fieldcalc_exec |
+[FAIL] Problem with Fieldcalc program
+ | Reran task and its succeeds. Cause of the failure unknown. |
+| --- |
 
 ##### u-am137
 
