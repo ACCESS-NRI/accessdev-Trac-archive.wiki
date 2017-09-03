@@ -69,7 +69,7 @@ Central Station but the new light rail system is making this hard.
 |3:00|		|Discussion  / short break |
 |3:10	|Eun-Pa Lim	|[attachment:ACCESSScienceDay_Lim.pptx Seasonal forecast of the stratosphere-troposphere coupling, using ACCESS-S1] |
 |3:20	|Belinda Roux	|Fog and visibility in ACCESS |
-|3:30	|Harun Rashid	|Tropical climate variability in a provisional version of the ACCESS-CM2 |
+|3:30	|Harun Rashid	|[attachment:Rashid_ENSO-ACCESS-CM2_5Sep17.pptx Tropical climate variability in a provisional version of the ACCESS-CM2] |
 |3:40	|Huqiang Zhang	| [attachment:ACCESS_science_HuqiangZhang.pptx Monsoons in GA7: implication for tropical-extratropical interactions] |
 |3:50	|Scott Wales	|
 [GA7.1 at N216 - High Resolution AMIP and Transpose AMIP](https://docs.google.com/presentation/d/1Th7lvHrY6lCCZGDwveAHglvUHU1O2EFCO2LpQlcIB3M/edit?usp=sharing) ([[attachment:wales_n216.pptx|pptx]])
