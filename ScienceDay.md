@@ -39,14 +39,14 @@ Central Station but the new light rail system is making this hard.
 |9:40|Tony Hirst|ACCESS NWP – plans and options for APS4 |
 |9:50|Simon Marsland	|Preparing ACCESS for CMIP6 |
 |10:00	|Ying-Ping Wang	|CABLE as a key component of ACCESS: its current status and future |
-|10:10	|Tilo Ziehn|	Australia's Earth System Model: ACCESS-ESM |
+|10:10	|Tilo Ziehn|	[attachment:ziehn_access_esm1.pdf Australia's Earth System Model: ACCESS-ESM] |
 |10:20	|Matt Woodhouse	|Preparing an ACCESS chemistry-climate model; potential science applications |
 |10:30	|Charmaine Franklin	|Convective scale modelling – RMED and tropical process studies |
 |10:40	| |	Discussion |
 |10:50	| |	Morning tea |
 | | | *Presentations from Canberra, Sydney, Hobart* |
 |11:20	|Ben Evans	|Climate and Weather HPC and data at NCI |
-|11:30	|Peter Dobrohotoff	|Making the ACCESS climate model suite more robust and user-friendly, with post-processing options |
+|11:30	|Peter Dobrohotoff	| [attachment:dobrohotoff_CM2-suite-development.pptx Making the ACCESS climate model suite more robust and user-friendly, with post-processing options] |
 |11:40	|Claire Carouge	|
 [ESMValTool - A diagnostic and performance metrics tool for CMIP6](https://docs.google.com/presentation/d/1dLMbSdJE_yOZEElDl7n6Uq7nw4X-vldSCc0TCQT3u1w/edit?usp=sharing) ([[attachment:carouge_ESMValTool.pdf|pdf]])
 |11:50	|Vanessa Haverd	|Multiple constraints from leaf to globe on land surface impacts on radiative forcing |
@@ -67,10 +67,10 @@ Central Station but the new light rail system is making this hard.
 | --- | --- | --- |
 |2:50	|Ashok Luhar	|Improved estimates of dry deposition of ozone using ozone reanalysis and ACCESS |
 |3:00|		|Discussion  / short break |
-|3:10	|Eun-Pa Lim	|Seasonal forecast of the stratosphere-troposphere coupling, using ACCESS-S1 |
+|3:10	|Eun-Pa Lim	|[attachment:ACCESSScienceDay_Lim.pptx Seasonal forecast of the stratosphere-troposphere coupling, using ACCESS-S1] |
 |3:20	|Belinda Roux	|Fog and visibility in ACCESS |
 |3:30	|Harun Rashid	|Tropical climate variability in a provisional version of the ACCESS-CM2 |
-|3:40	|Huqiang Zhang	|Monsoons in GA7: implication for tropical-extratropical interactions |
+|3:40	|Huqiang Zhang	| [attachment:ACCESS_science_HuqiangZhang.pptx Monsoons in GA7: implication for tropical-extratropical interactions] |
 |3:50	|Scott Wales	|
 [GA7.1 at N216 - High Resolution AMIP and Transpose AMIP](https://docs.google.com/presentation/d/1Th7lvHrY6lCCZGDwveAHglvUHU1O2EFCO2LpQlcIB3M/edit?usp=sharing) ([[attachment:wales_n216.pptx|pptx]])
 |4:00	|	|Future meetings and other discussion |
