@@ -6,7 +6,7 @@ module load ancil-utils
 #use the default TIF file, /projects/access/apps/ancil-utils/1.0.0/canopy_height/Simard_Pinto_3DGlobalVeg_JGR.tif
 ancil_simardCanHT.py $VFUNC $VFRAC -o $CANOPYHT -lsm $LSM --min_height=14.0 --urban_tree=8.0 --urban_crit=0.05
 
-Please note that $VFUNC is veg.func file, $VFRAC is veg.frac file, $CANOPYHT is the output CANOPY_HT file
+Please note that $VFUNC is veg.func file, $VFRAC is veg.frac file, $CANOPYHT is the output CANOPY_HT file and $LSM is the Land/Sea Mask file, qrparm.mask.
 
 #if use your own spcified TIF
 TIF=PATH_TO_TIF
