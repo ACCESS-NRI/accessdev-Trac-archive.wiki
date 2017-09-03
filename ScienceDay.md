@@ -36,7 +36,7 @@ Central Station but the new light rail system is making this hard.
 | --- | --- | --- |
 | | | *Presentations from Aspendale* |
 |9:30| Rachel Law |	Welcome |
-|9:40|Tony Hirst|ACCESS NWP – plans and options for APS4 |
+|9:40|Tony Hirst|[attachment:Hirst-ACCESS-NWP-APS4-options.pptx ACCESS NWP – plans and options for APS4 ] |
 |9:50|Simon Marsland	|Preparing ACCESS for CMIP6 |
 |10:00	|Ying-Ping Wang	|CABLE as a key component of ACCESS: its current status and future |
 |10:10	|Tilo Ziehn|	[attachment:ziehn_access_esm1.pdf Australia's Earth System Model: ACCESS-ESM] |
@@ -58,8 +58,8 @@ Central Station but the new light rail system is making this hard.
 |12:50|	|	Discussion |
 |1:00	|	|Lunch |
 | | | *Presentations from Aspendale* |
-|2:00	|Fabio Boeira Dias	|An Ocean Heat Budget analysis in OGCMs |
-|2:10	|Dave Bi|	Effort of reconfiguring MOM5 to reduce the Southern Ocean warm bias in ACCESS-CM2 |
+|2:00	|Fabio Boeira Dias	|[attachment:ACCESS-day_FabioDias.pdf An Ocean Heat Budget analysis in OGCMs ] |
+|2:10	|Dave Bi| [attachment:Bi-ACCESS-ScienceDay-05092017.pptx Effort of reconfiguring MOM5 to reduce the Southern Ocean warm bias in ACCESS-CM2] |
 |2:20	|Roger Bodman	|[attachment:ACCESS-CM2_Performance_RWB_5Sept2017.pptx ACCESS-CM2 Performance] |
 |2:30	|Scott Wales	|
 [arccssive - A database of CMIP5 outputs replicated at NCI](https://docs.google.com/presentation/d/1lK6AXT0UebWJYoohkWnuUELybh9ldWfS5HmZ4-e_Qrw/edit?usp=sharing) ([[attachment:wales_arccssive.pptx|pptx]])
