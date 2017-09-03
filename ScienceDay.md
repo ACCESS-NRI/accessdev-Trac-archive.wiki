@@ -8,8 +8,9 @@ The meeting will be held by video conference across four sites:
  * Canberra: ANU
  * Sydney: UNSW
  
-We strongly encourage you to attend in person at your nearest location (lunch provided). If this is not possible, video conference details can be provided on request.
- 
+We strongly encourage you to attend in person at your nearest location (lunch provided). If this is not possible, video conference details can be provided on request. For technical reasons, we will be using webex, rather than zoom as was originally planned.
+
+
 If you are interested in attending, please email Reception.Aspendale at csiro.au by Tuesday August 29th with your name, institution and which venue you will be attending (so that we can organize catering).
 
 ### Location information
