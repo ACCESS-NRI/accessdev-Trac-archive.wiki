@@ -48,7 +48,7 @@ Central Station but the new light rail system is making this hard.
 |10:40	| |	Discussion |
 |10:50	| |	Morning tea |
 | | | *Presentations from Canberra, Sydney, Hobart* |
-|11:20	|Ben Evans	|[attachment:NCI Evans v2.pptx​ Climate and Weather HPC and data at NCI] |
+|11:20	|Ben Evans	|[attachment:NCI_Evans_v2.pptx​ Climate and Weather HPC and data at NCI] |
 |11:30	|Peter Dobrohotoff	| [attachment:dobrohotoff_CM2-suite-development.pptx Making the ACCESS climate model suite more robust and user-friendly, with post-processing options] |
 |11:40	|Claire Carouge	|
 [ESMValTool - A diagnostic and performance metrics tool for CMIP6](https://docs.google.com/presentation/d/1dLMbSdJE_yOZEElDl7n6Uq7nw4X-vldSCc0TCQT3u1w/edit?usp=sharing) ([[attachment:carouge_ESMValTool.pdf|pdf]])
