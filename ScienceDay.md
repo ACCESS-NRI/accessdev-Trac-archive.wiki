@@ -38,8 +38,10 @@ Central Station but the new light rail system is making this hard.
 | | | *Presentations from Aspendale* |
 |9:30| Rachel Law |	Welcome |
 |9:40|Tony Hirst|[attachment:Hirst-ACCESS-NWP-APS4-options.pptx ACCESS NWP – plans and options for APS4 ] |
-|9:50|Simon Marsland	|Preparing ACCESS for CMIP6 |
+|9:50|Simon Marsland	|
+[[attachment:Marsland - Preparing ACCESS for CMIP6.pdf|Preparing ACCESS for CMIP6 ]]
 |10:00	|Ying-Ping Wang	|
+| --- | --- |
 [[attachment:CABLE as a key component in ACCESS-CABLE science -YPWANG.pptx|CABLE as a key component of ACCESS: its current status and future]]
 |10:10	|Tilo Ziehn|	[attachment:ziehn_access_esm1.pdf Australia's Earth System Model: ACCESS-ESM] |
 | --- | --- | --- |
