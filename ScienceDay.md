@@ -37,7 +37,7 @@ Central Station but the new light rail system is making this hard.
 | --- | --- | --- |
 | | | *Presentations from Aspendale* |
 |9:30| Rachel Law |	Welcome |
-|9:40|Tony Hirst|[attachment:Hirst-ACCESS-NWP-APS4-options.pptx ACCESS NWP – plans and options for APS4 ] |
+|9:40|Tony Hirst|ACCESS NWP – plans and options for APS4  |
 |9:50|Simon Marsland	|
 [[attachment:Marsland - Preparing ACCESS for CMIP6.pdf|Preparing ACCESS for CMIP6 ]]
 |10:00	|Ying-Ping Wang	|
@@ -59,7 +59,7 @@ Central Station but the new light rail system is making this hard.
 |12:00	|Andy Hogg	|[attachment:ACCESS-OM2.pdf Repeat Year Forcing Strategies for ACCESS-OM2] |
 |12:15	|Matt England	|[attachment:England_ACCESS_Science_Meeting_2017.pptx ACCESS model simulations of Antarctic sea-ice expansion and surface ocean cooling over the past four decades] |
 |12:25	|Mark Decker	|[attachment:Decker.pdf A cautionary tale about ameliorating parameterizations offline: Improved water fluxes degrades near surface temperature.] |
-|12:40	|Stephanie Downes	|Water mass transformation diagnostics in MOM5 |
+|12:40	|Stephanie Downes	|[attachment:Presentation_SDownes.pdf Water mass transformation diagnostics in MOM5] |
 |12:50|	|	Discussion |
 |1:00	|	|Lunch |
 | | | *Presentations from Aspendale* |
@@ -68,9 +68,11 @@ Central Station but the new light rail system is making this hard.
 |2:20	|Roger Bodman	|[attachment:ACCESS-CM2_Performance_RWB_5Sept2017.pptx ACCESS-CM2 Performance] |
 |2:30	|Scott Wales	|
 [arccssive - A database of CMIP5 outputs replicated at NCI](https://docs.google.com/presentation/d/1lK6AXT0UebWJYoohkWnuUELybh9ldWfS5HmZ4-e_Qrw/edit?usp=sharing) ([[attachment:wales_arccssive.pptx|pptx]])
-|2:40	|David Karoly	|An update on C20C simulations with ACCESS AM1.3 |
-| --- | --- | --- |
+|2:40	|David Karoly	|
+| --- | --- |
+[[C20C+ ACCESS.pptx| An update on C20C simulations with ACCESS AM1.3]]
 |2:50	|Ashok Luhar	|Improved estimates of dry deposition of ozone using ozone reanalysis and ACCESS |
+| --- | --- | --- |
 |3:00|		|Discussion  / short break |
 |3:10	|Eun-Pa Lim	|[attachment:ACCESSScienceDay_Lim.pptx Seasonal forecast of the stratosphere-troposphere coupling, using ACCESS-S1] |
 |3:20	|Belinda Roux	|[attachment:ACCESS_ScienceDay_20170905_broux.pptx Fog and visibility in ACCESS] |
