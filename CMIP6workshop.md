@@ -1,6 +1,10 @@
 # ACCESS CMIP6 workshop
 
-A workshop is proposed to share progress on ACCESS CMIP6 preparation particularly around freezing the model version and evaluation of trial simulations. Date to be confirmed.# Attachments
+A workshop is proposed to share progress on ACCESS CMIP6 preparation particularly around freezing the model version and evaluation of trial simulations. Date to be confirmed.
+
+----
+Back to [Events](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
+# Attachments
 
 - [01 Marsland_Preparing_ACCESS_for_CMIP6_20180601.pptx](https://accessdev.nci.org.au/trac/attachment/CMIP6workshop/01 Marsland_Preparing_ACCESS_for_CMIP6_20180601.pptx)
 - [02 BI-ACCESS-CM2-20180514.pptx](https://accessdev.nci.org.au/trac/attachment/CMIP6workshop/02 BI-ACCESS-CM2-20180514.pptx)
