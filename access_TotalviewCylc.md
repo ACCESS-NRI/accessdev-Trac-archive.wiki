@@ -88,4 +88,4 @@ variable to ensure that it is defined correctly and that you are
 authorized to connect to this X server.
 ```
 
-A workaround is to shut down the suite and start the suite again. This seems to fix the problem.
+A workaround is to shut down the suite and restart the suite. This seems to fix the problem.
