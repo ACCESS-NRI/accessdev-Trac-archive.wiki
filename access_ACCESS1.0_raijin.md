@@ -75,6 +75,16 @@ All necessary input files for the historical simulation are in directories ~acce
 
 The coupled model control scripts for the original ACCESS 1.0 CMIP5 run are saved at https://access-svn.nci.org.au/trac/cmip5/browser/trunk/exp/hg2-r11Mhd?rev=75. These have been modified to use the files under ~access. The init script has also been modified to allow starting a new run from any year of an existing run (provided the appropriate restart files are in ~access/data/ACCESS_CMIP5/restart/ (this restriction can likely be removed when the /g/data filesystem is available on raijin). At the moment the files for starting the historical run at 1951 are there.
 
+Experiment IDs for ACCESS-CM 1.0 are as follows:
+
+|# Experiment ID|# Description|
+| --- | --- |
+| hg2-r11M1p | 1% per year CO2 |
+| hg2-r11M4c | 4x CO2 |
+| hg2-r11Mhd | Historical to 2006, then RCP45 |
+| hg2-r11Mpd | Pre-Industrial Control |
+| hg2M-RCP85 | RCP85 |
+
 ### Historical
 
 To set up the model run,
