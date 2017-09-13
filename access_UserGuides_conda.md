@@ -91,6 +91,7 @@ Libraries can be requested to be added to the ACCESS environment by emailing acc
 
 The environments are defined by [environment files](http://conda.pydata.org/docs/using/envs.html#create-environment-file-by-hand), which are a list of packages to install in YAML format.
 
+
 The environment files are stored in the git repository https://github.com/ScottWales/conda-envs, let Scott know if you'd like commit access. Changes to the environment files in the repository are automatically uploaded to Anaconda by travis-ci.org.
 
 The environment can then be updated manually by a user with write access with e.g.
@@ -101,4 +102,17 @@ conda env update accessdev/python2
 
 or by waiting overnight for the update cron job.
 
-]}
+=== Known Issues
+
+The analysis conda environments are tested by importing every installed package. 
+
+There are some issues with this approach. In some cases code in a package is for testing only and will not import cleanly. These imports are flagged as exceptions. 
+
+In other cases there are known issues with some code from a package. If there is still valuable and usable functionality in the rest of the package we will ignore the erroneous imports.
+
+Here are the list of exceptions:
+
+* [analysis27](https://github.com/ScottWales/conda-envs/blob/analysis27/exceptions)
+* [analysis3](https://github.com/ScottWales/conda-envs/blob/analysis3/exceptions)
+
+Currently there is no testing of executables installed by Conda.
