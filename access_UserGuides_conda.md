@@ -100,7 +100,6 @@ The environment can then be updated manually by a user with write access with e.
 conda env update accessdev/python2
 ```
 
-or by waiting overnight for the update cron job.
 
 === Known Issues
 
