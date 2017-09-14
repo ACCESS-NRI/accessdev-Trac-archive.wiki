@@ -131,10 +131,10 @@ The vertical levels where the analysis increments are largest do not coincide wi
  unsupported operand type(s) for +: 'NoneType' and 'str' | Reran the task and it completes successfully. Other tasks failed with identical message in job.err. Was there problem with PBS or software that handles messaging? |
 | 20160605T1800Z | engl_ens_smcperts | job.err has: 
 
- /home/548/jtl548/cylc-run/u-aj730/share/fcm_make_um_utils/utilities/bin/um-fieldcalc: line 338: 22520 Killed                  $fieldcalc_exec |
-[FAIL] Problem with Fieldcalc program
- | Reran task and its succeeds. Cause of the failure unknown. |
-| --- |
+ /home/548/jtl548/cylc-run/u-aj730/share/fcm_make_um_utils/utilities/bin/um-fieldcalc: line 338: 22520 Killed                  $fieldcalc_exec [FAIL] Problem with Fieldcalc program | Reran task and it succeeds. Cause of the failure unknown. |
+| 20160607T1200Z | engl_ver_hk_ard | stdout has: 
+
+ Job 8677782.r-man2 killed due to exceeding jobfs quota. Quota: 200.0MB, Used: 255.92MB, Host: ![2760] | Reran task and it succeeds with size of ARD_EG is bigger than before |
 
 ##### u-am137
 
