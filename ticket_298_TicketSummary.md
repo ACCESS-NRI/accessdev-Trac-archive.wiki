@@ -135,6 +135,11 @@ The vertical levels where the analysis increments are largest do not coincide wi
 | 20160607T1200Z | engl_ver_hk_ard | stdout has: 
 
  Job 8677782.r-man2 killed due to exceeding jobfs quota. Quota: 200.0MB, Used: 255.92MB, Host: ![2760] | Reran task and it succeeds with the size of ARD_EG bigger than before |
+| 20160608T12 | I'm experiencing a number of what appears to be random failures with error message (stderr): 
+
+ ERROR: task messaging failure. unsupported operand type(s) for +: 'NoneType' and 'str' Received signal ERR ERROR: task messaging failure. unsupported operand type(s) for +: 'NoneType' and 'str' 
+
+ It turned out that I'm using CYLC_VERSION=7.1.0 and ROSE_VERSION=2017.05.0 (latest installed versions on Accessdev is 7.4.0 and 2017.05.0). Thinking that this mixing of versions is the cause of the problem I decided to start the suite using latest Cylc and Rose versions. | | Allowed all tasks of cycletime=20160608T12 to finish. |
 
 ##### u-am137
 
