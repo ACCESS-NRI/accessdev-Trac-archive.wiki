@@ -42,7 +42,7 @@ ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 
  * The top directory for access_ge RDS data at NCI/raijin is: **GE_RDS == /g/data3/dev_aps2/access-ge/**
    * **Marked for reduction**
-   * Note: Users need to be in group "na3" to have read access
+   * Note: Users need to apply to be in group "na3" to have read access
 
   * **(1)** DATA FROM 1st July 2016 to present are in $GE_RDS/gef/$YYYY/$MM/$YYYYMMDDHH
    * **Full data for the past 12 months to be kept**
