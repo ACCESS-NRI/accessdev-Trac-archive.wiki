@@ -1,6 +1,6 @@
 ----
 
-# access_ge2 RDSI Information Page
+# ACCESSaccess_ge2 RDSI Information Page
 [[PageOutline]]
 
 
@@ -494,3 +494,8 @@ variables:
 }
 ```
 
+== Links
+
+ * [ACCESS NWP Working Group main page](http://logan:8011/nwp-wg/wiki/WikiStart) (BoM Internal)
+ * [APS2 ACCESS-GE Portal](http://logan:8011/nwp-wg/wiki/APS2_Agreps_G) (BoM Internal)
+ * [RDS home page](https://www.rds.edu.au/)
