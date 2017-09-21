@@ -84,27 +84,27 @@ ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 
 
 
-=== Summary of trimmed data
+=== Summary of reduced data
 
-•	single level 
- o	mslp
- o	accum_prcp
- o	temp_scrn
- o	dewpt_scrn
- o	u10
- o	v10
+* single level 
+ * mslp
+ * accum_prcp
+ * temp_scrn
+ * dewpt_scrn
+ * u10
+ * v10
 
-•	pressure level
- o	zonal_wnd @ 850 hPa
- o	zonal_wnd @ 250 hPa
- o	air_temp @ 850 hPa
- o	relhum @ 700 hPa
- o	geop_ht @ 500 hPa
-
-
+* pressure level
+ * zonal_wnd @ 850 hPa
+ * zonal_wnd @ 250 hPa
+ * air_temp @ 850 hPa
+ * relhum @ 700 hPa
+ * geop_ht @ 500 hPa
 
 
-=== New global attributes
+
+
+=== New global attributes for reduced data files
 
 **EXAMPLE NEW GLOBAL ATTRIBUTES:**
 ```
