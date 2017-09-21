@@ -1,9 +1,7 @@
 ----
 
-# ACCESSaccess_ge2 RDSI Information Page
+# APS2 ACCESS-GE RDS Information Page
 [[PageOutline]]
-
-
 
 ```
 #!htmlcomment
@@ -17,12 +15,16 @@ OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
                                          Comment Block.
  - Can contain <tags> and &entities; that will not be escaped in the output.
 
-            ############    000 access_ge2 RDSI DATA ############
+            ############    000 access_ge2 RDS DATA ############
 
 ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 ```
+
+
+
+
 
 
 
@@ -31,28 +33,27 @@ ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 
 ```
 #!div class="important" 
- ====  NOTE: OLD GE2 DATA WILL BE AGGRESSIVELY TRIMMED (Target Oct 2017)====
+ ====  NOTE: OLD GE2 DATA WILL BE AGGRESSIVELY TRIMMED (Target: end of Oct 2017)====
 ```
 
 
 
-== access_ge2 ensemble data
+== ACCESS-GE2 ensemble data
 
- * The top directory for access_ge RDSI data at NCI/raijin is: **/g/data3/dev_aps2/access-ge/**  ($GE_RDSI)
-   * User (may) need to be in group "na3" to have read access
+ * The top directory for access_ge RDS data at NCI/raijin is: **GE_RDS == /g/data3/dev_aps2/access-ge/**
+   * **Marked for reduction**
+   * Note: Users need to be in group "na3" to have read access
 
-  * **(1)** DATA FROM 1st July 2016 to present are in $GE_RDSI/gef/$YYYY/$MM/$YYYYMMDDHH
-   * **Full data for the past XX month to be kept.**
+  * **(1)** DATA FROM 1st July 2016 to present are in $GE_RDS/gef/$YYYY/$MM/$YYYYMMDDHH
+   * **Full data for the past 12 months to be kept**
 
-
-
-  * **(2)** DATA FROM 10th Sept 2015 to 1st July 2016 are in $GE_RDSI/gef_ngamai/$YYYY/$MM/$YYYYMMDDHH
+  * **(2)** DATA FROM 10th Sept 2015 to 1st July 2016 are in $GE_RDS/gef_ngamai/$YYYY/$MM/$YYYYMMDDHH
    * **Marked for reduction**
 
-  * **(3)** OLD DATA FROM ge2g1 runs (ge2 running using input from APS1 system - G1, rather than APS2 - G2) 
+  * **(3)** OLD DATA FROM ge2g1 runs (i.e. GE2 running using input from APS1 ACCESS-G system - G1, rather than APS2 - G2) 
      * Range from 2013122112 -to- 2015120500
-     * Kept in $GE_RDSI/hide/GF/
-     * Note overlap between data in $GE_RDSI/gef_ngamai and $GE_RDSI/hide/GF
+     * Kept in $GE_RDS/hide/GF/
+     * Note overlap between data in $GE_RDS/gef_ngamai and $GE_RDS/hide/GF; where duplicates occur the later gef_ngamai G2-input-based version is the one which will be kept
      * GF data from 2013122112/ -to-  2014110512/ are in additional subdirectory nc/ within $YYYYMMDDHH/
      * Data are not 100% complete - there are a few missing files
      * **Marked for reduction**
@@ -60,31 +61,24 @@ ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 
 
 
-== GE2 Optimisation Of Netcdf Ensemble Data (GOONED) Project
-
- * a.k.a.  Archival And Rdsi Ge2 History Hindcapping  (AARGHH) project
-
- * DATA FROM **(2)** and **(3)** described above are to be significantly reduced
-
-
-
-
 === New data files (after trimming)
-   * Original single NetCDF file per ensemble member is divided into 5 files
-     * 4 multilevel fields extracted into air_temp.nc geop_ht.nc relhum.nc single_level_fields.nc zonal_wnd.nc
-     * 1 single level fields netCDF file with 5 fields called: single_level_fields.nc  contains:
-        * uwnd10m vwnd10m temp_scrn accum_prcp  dewpt_scrn
-   * Most 3D levels discarded
+   * Original **pd_nnn.nc** single NetCDF file per ensemble member is divided into 5 files
+     * 4 pressure level files containing 5 fields
+       * **air_temp.nc**, **geop_ht.nc**, **relhum.nc**,  **zonal_wnd.nc** (2 levels)
+     * 1 single level fields file with 5 fields:
+       * **single_level_fields.nc**: mslp, uwnd10m, vwnd10m, temp_scrn, accum_prcp, dewpt_scrn
 
-   * Data are now 6hourly rather than 3 hourly in the time dimension.
+   * Other pressure levels and other single level fields are being culled from the archive
+   * Fields are kept at 6-hourly time intervals rather than 3-hourly in the time dimension
+   * Once-daily archives from the 12UTC daily runs are being retained, 00UTC runs are being removed 
 
-   * Note U10/V10 files undergo name change at some stage.
+   * Note that U10/V10 fields undergo name change at some stage.
 
    * Directory structure of data follows ACCESS_G2 convention
-    * $GE_RDSI/gef_reduced/YYYYMMDD/HH/cf
-    * $GE_RDSI/gef_reduced/YYYYMMDD/HH/pf/$ensemble_member_no
+    * $GE_RDS/gef_reduced/YYYYMMDD/HH/cf
+    * $GE_RDS/gef_reduced/YYYYMMDD/HH/pf/$ensemble_member_num
 
-   * All files have been converted to netCDF 4 and relevant global attributes updated.
+   * All files have been converted to netCDF4 and relevant global attributes updated to include metadata identifying which version of GE2 system was run, corresponding to (1), (2), (3) above.
 
 
 
@@ -494,7 +488,7 @@ variables:
 }
 ```
 
-== Links
+= Links
 
  * [ACCESS NWP Working Group main page](http://logan:8011/nwp-wg/wiki/WikiStart) (BoM Internal)
  * [APS2 ACCESS-GE Portal](http://logan:8011/nwp-wg/wiki/APS2_Agreps_G) (BoM Internal)
