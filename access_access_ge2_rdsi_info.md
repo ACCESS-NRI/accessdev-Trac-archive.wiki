@@ -33,7 +33,7 @@ ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 
 ```
 #!div class="important" 
- ====  NOTE: OLD GE2 DATA WILL BE AGGRESSIVELY TRIMMED (Target: end of Oct 2017)====
+ ####  NOTE: OLD GE2 DATA WILL BE AGGRESSIVELY TRIMMED (Target: end of Oct 2017)
 ```
 
 
@@ -62,6 +62,7 @@ ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 
 
 === New data files (after trimming)
+
    * Original **pd_nnn.nc** single NetCDF file per ensemble member is divided into 5 files
      * 4 pressure level files containing 5 fields
        * **air_temp.nc**, **geop_ht.nc**, **relhum.nc**,  **zonal_wnd.nc** (2 levels)
@@ -83,24 +84,23 @@ ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 
 
 
-=== Summary of trimmed data:
+=== Summary of trimmed data
 
-```
 •	single level 
-o	mslp
-o	accum_prcp
-o	temp_scrn
-o	dewpt_scrn
-o	u10
-o	v10
+ o	mslp
+ o	accum_prcp
+ o	temp_scrn
+ o	dewpt_scrn
+ o	u10
+ o	v10
 
 •	pressure level
-o	zonal_wnd @ 850 hPa
-o	zonal_wnd @ 250 hPa
-o	air_temp @ 850 hPa
-o	relhum @ 700 hPa
-o	geop_ht @ 500 hPa
-```
+ o	zonal_wnd @ 850 hPa
+ o	zonal_wnd @ 250 hPa
+ o	air_temp @ 850 hPa
+ o	relhum @ 700 hPa
+ o	geop_ht @ 500 hPa
+
 
 
 
@@ -126,6 +126,7 @@ o	geop_ht @ 500 hPa
 ```
 
 === Full data (NetCDF header summary)
+
 ```
 Single level fields: ( 81x325x432 ):
         float topog(time, lat, lon) ;                float sfc_pres(time, lat, lon) ;
@@ -146,9 +147,8 @@ Multi level fields ( 81x37x325x432)
         float air_temp(time, lvl, lat, lon) ;        float relhum(time, lvl, lat, lon) ;
 ```
 
+=== Full ncdump (header) of untrimmed netCDF file
 
-
-=== Full ncdump (header) of untrimmed netCDF file eg.
 ```
 > ncdump -h  ge2_eg.nc
 netcdf ge2_eg {
