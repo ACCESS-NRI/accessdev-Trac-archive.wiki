@@ -63,17 +63,18 @@ ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 
 === New data files (after trimming)
 
-   * Original **pd_nnn.nc** single NetCDF file per ensemble member is divided into 5 files
+   * Original **pd.nc** single NetCDF file per ensemble member is divided into 5 files
      * 4 pressure level files containing 5 fields
        * **air_temp.nc**, **geop_ht.nc**, **relhum.nc**,  **zonal_wnd.nc** (2 levels)
      * 1 single level fields file with 5 fields:
        * **single_level_fields.nc**: mslp, uwnd10m, vwnd10m, temp_scrn, accum_prcp, dewpt_scrn
+       * Note that uwnd10m/vwnd10m fields undergo name change from yyyymmddhh onwards, to U10/V10
 
    * Other pressure levels and other single level fields are being culled from the archive
    * Fields are kept at 6-hourly time intervals rather than 3-hourly in the time dimension
    * Once-daily archives from the 12UTC daily runs are being retained, 00UTC runs are being removed 
 
-   * Note that U10/V10 fields undergo name change at some stage.
+ 
 
    * Directory structure of data follows ACCESS_G2 convention
     * $GE_RDS/gef_reduced/YYYYMMDD/HH/cf
