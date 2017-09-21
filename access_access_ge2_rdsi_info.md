@@ -494,3 +494,8 @@ variables:
  * [ACCESS NWP Working Group main page](http://logan:8011/nwp-wg/wiki/WikiStart) (BoM Internal)
  * [APS2 ACCESS-GE Portal](http://logan:8011/nwp-wg/wiki/APS2_Agreps_G) (BoM Internal)
  * [RDS home page](https://www.rds.edu.au/)
+
+= Contacts
+
+ * Michael Naughton (michael.naughton at bom.gov.au)
+ * Asri Sulaiman (asri.sulaiman at bom.gov.au)
