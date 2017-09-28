@@ -32,7 +32,7 @@ Current repos and administration information are listed in the table below.  Not
 | access-svn:access-s | [LINK](https://access-svn.nci.org.au/trac/access-s/admin) ???  | xx |
 | access-svn:auscom | [LINK](https://access-svn.nci.org.au/trac/auscom/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
 | [/trac/cable] | Jhan Srbinovsky, Martin Dix, Rachel Law, | xx |
-| cap | Martin Dix | xx |
+| cap | Martin Dix, Wenming Lu | xx |
 | access-svn:cice | [LINK](https://access-svn.nci.org.au/trac/cice/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
 | access-svn:cmip5 | [LINK](https://access-svn.nci.org.au/trac/cmip5/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
 | access-svn:GCOM | [LINK](https://access-svn.nci.org.au/trac/GCOM/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
