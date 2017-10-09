@@ -155,6 +155,9 @@ The vertical levels where the analysis increments are largest do not coincide wi
 | 20160612T1200Z - 20160614T1200Z | All OPS tasks to do with ahiclear failed to run. Even more strange, they do not appear on gcylc (!) May need to start from 20160612T06 to generate warm-runing files for the analysis at 20160612T12. 
 
 **N.B.** it looks like during testing of FASTRUN I have inadvertently overwritten atmanl files from 20160612T00 and 20160612T06 | | FASTRUN using `atmanl` file is more involved than I thought. ~~Here's more [details](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketSummary/FastRunWithAtmAnl#) about how to modify `glu_um_fcst` task to do FASTRUN using `atmanl`.~~ As FASTRUN using `atmanl` file requires changes to time profile of output STASH I decided not to rerun from earlier cycle. Instead I started from the cycle when enough warm-running files are available: 20160614T12 seems to have enough warm-running background files for 20160614T18 so I warm-started the suite from 20160614T18. [[span(style=color:#FF0000, So AHI CSR is not used for cycles 20160612T1200Z - 20160614T1200Z)]] |
+| 20160617T12 | glm_ops_process_background_satwind | stderr has following message: 
+
+ `*** glibc detected *** /home/548/jtl548/cylc-run/u-am137/share/fcm_make_ops/build/bin/OpsProg_CreateODB.exe: double free or corruption (out): 0x00002ab50c2dd010 ***` | |
 
 ## Useful information
 
