@@ -140,6 +140,11 @@ The vertical levels where the analysis increments are largest do not coincide wi
  ERROR: task messaging failure. unsupported operand type(s) for +: 'NoneType' and 'str' Received signal ERR ERROR: task messaging failure. unsupported operand type(s) for +: 'NoneType' and 'str' 
 
  It turned out that I'm using CYLC_VERSION=7.1.0 and ROSE_VERSION=2017.05.0 (latest installed versions on Accessdev is 7.4.0 and 2017.05.0). Thinking that this mixing of versions is the cause of the problem I decided to start the suite using latest Cylc and Rose versions. | | Allowed all tasks of cycletime=20160608T12 to finish. Then warm-started the suite afresh from 20160608T18 |
+| 20160614T1800Z | engl_ens_smcperts | [stderr](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketSummary/FailEnsSmcPerts_stderr#) has: 
+
+ `Job 9630791.r-man2 has exceeded memory allocation on node [38]` 
+
+ | |
 
 ##### u-am137
 
