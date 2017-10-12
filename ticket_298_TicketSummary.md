@@ -145,6 +145,13 @@ The vertical levels where the analysis increments are largest do not coincide wi
  `Job 9630791.r-man2 has exceeded memory allocation on node [38]` 
 
  | Reran task |
+| 20160616T0600Z | engl_ver_hk_ard | stderr has: 
+
+ `Received signal TERM` 
+
+ stdout has: 
+
+ `Job 9705892.r-man2 killed due to exceeding jobfs quota. Quota: 200.0MB, Used: 325.95MB, Host: [2759]` | In PBS resource request jobfs requested is 200MB which in this case was exceeded. The PBS jobfs resource request was increased 500 MB (???? also in u-am137????) |
 
 ##### u-am137
 
