@@ -152,6 +152,11 @@ The vertical levels where the analysis increments are largest do not coincide wi
  stdout has: 
 
  `Job 9705892.r-man2 killed due to exceeding jobfs quota. Quota: 200.0MB, Used: 325.95MB, Host: [2759]` | In PBS resource request jobfs requested is 200MB which in this case was exceeded. The PBS jobfs resource request was increased 500 MB (???? also in u-am137????) |
+| 20160617T12 | glu_ops_process_background_satwind and glm_ops_process_background_satwind | stderr has following message: 
+
+ `*** glibc detected *** /home/548/jtl548/cylc-run/u-am137/share/fcm_make_ops/build/bin/OpsProg_CreateODB.exe: double free or corruption (out): 0x00002ab50c2dd010 ***` 
+
+ This failure is same as the failure at the same cycle for u-am137. Repeated run seems to have same failure but occasionally other errors occur. Decided to run the glu_ops_process_background_satwind task for 20160617T18 to test and it succeeds. So it looks like there's a problem with the AMV Bufr files for the cycle, 20160617T12. | Decided to reset glu_ops_process_background_satwind and glm_ops_process_background_satwind succeeded and let the suite continue |
 
 ##### u-am137
 
@@ -167,9 +172,9 @@ The vertical levels where the analysis increments are largest do not coincide wi
 | 20160612T1200Z - 20160614T1200Z | All OPS tasks to do with ahiclear failed to run. Even more strange, they do not appear on gcylc (!) May need to start from 20160612T06 to generate warm-runing files for the analysis at 20160612T12. 
 
 **N.B.** it looks like during testing of FASTRUN I have inadvertently overwritten atmanl files from 20160612T00 and 20160612T06 | | FASTRUN using `atmanl` file is more involved than I thought. ~~Here's more [details](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketSummary/FastRunWithAtmAnl#) about how to modify `glu_um_fcst` task to do FASTRUN using `atmanl`.~~ As FASTRUN using `atmanl` file requires changes to time profile of output STASH I decided not to rerun from earlier cycle. Instead I started from the cycle when enough warm-running files are available: 20160614T12 seems to have enough warm-running background files for 20160614T18 so I warm-started the suite from 20160614T18. [[span(style=color:#FF0000, So AHI CSR is not used for cycles 20160612T1200Z - 20160614T1200Z)]] |
-| 20160617T12 | glm_ops_process_background_satwind | stderr has following message: 
+| 20160617T12 | gl[mu]_ops_process_background_satwind | stderr has following message: 
 
- `*** glibc detected *** /home/548/jtl548/cylc-run/u-am137/share/fcm_make_ops/build/bin/OpsProg_CreateODB.exe: double free or corruption (out): 0x00002ab50c2dd010 ***` | |
+ `*** glibc detected *** /home/548/jtl548/cylc-run/u-am137/share/fcm_make_ops/build/bin/OpsProg_CreateODB.exe: double free or corruption (out): 0x00002ab50c2dd010 ***` | It looks like there's a problem with the AMV Bufr files (see diary for u-aj730). Reset gl[mu]_ops_process_background_satwind tasks to succeeded and let the suite continue |
 
 ## Useful information
 
