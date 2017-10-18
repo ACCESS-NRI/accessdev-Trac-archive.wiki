@@ -32,7 +32,7 @@ forecast data etc.
 
 # Running ACCESS-C aps2_access_x
 
-We also provide aps2_access_x to let users run variable domain. You need to specify at your `$HOME` two files, `SW1` nad `SW2`, which look like,
+We also provide aps2_access_x to let users run variable domain. You need to specify at your `$HOME@raijin` two files, `SW1` nad `SW2`, which look like,
 
 ```
 # for ancil
