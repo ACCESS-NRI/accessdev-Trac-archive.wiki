@@ -190,6 +190,9 @@ The vertical levels where the analysis increments are largest do not coincide wi
 | 20160617T12 | gl[mu]_ops_process_background_satwind | stderr has following message: 
 
  `*** glibc detected *** /home/548/jtl548/cylc-run/u-am137/share/fcm_make_ops/build/bin/OpsProg_CreateODB.exe: double free or corruption (out): 0x00002ab50c2dd010 ***` | It looks like there's a problem with the AMV Bufr files (see diary for u-aj730). Reset gl[mu]_ops_process_background_satwind tasks to succeeded and let the suite continue |
+| 20160717T12 | gl_ver_obs_satwind | stderr has: 
+
+ `Zero observations found in ODB: "/home/548/jtl548/cylc-run/u-am137/share/data/ver/user/ODB_GM/ODB_20160617T1200Z_Satwind.obstore"` | Decided to reset the task to succeeded and let the suite proceed |
 
 ## Useful information
 
