@@ -160,6 +160,11 @@ The vertical levels where the analysis increments are largest do not coincide wi
 | 20160617T12 | gl_ver_hk_ard | stdout has following message, 
 
  `Job 9880142.r-man2 killed due to exceeding jobfs quota. Quota: 100.0MB, Used: 130.72MB, Host: [47]` | In the family, `[GL_VER_HK_FDB_AND_ARD]` added PBS resource request for jobfs of 500 MB; also added the same to the family, `[GL_VER_HK_FDB_AND_ARD_EC]` |
+| 20160618T1800Z | engl_ens_smcperts | stderr has: 
+
+ `Error from routine: portio2a:flush_unit_buffer` 
+
+ `/home/548/jtl548/cylc-run/u-aj730/share/fcm_make_um_utils/utilities/bin/um-fieldcalc: line 338: 10767 Aborted                 $fieldcalc_exec` | Reran and the task succeeds |
 
 ##### u-am137
 
