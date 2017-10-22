@@ -165,6 +165,13 @@ The vertical levels where the analysis increments are largest do not coincide wi
  `Error from routine: portio2a:flush_unit_buffer` 
 
  `/home/548/jtl548/cylc-run/u-aj730/share/fcm_make_um_utils/utilities/bin/um-fieldcalc: line 338: 10767 Aborted                 $fieldcalc_exec` | Reran and the task succeeds |
+| 20160618T18 | glu_ops_odb_to_odb2_satwind | stdout has: 
+
+ `*** Fatal error; aborting (SIGABRT) ...` 
+
+ stderr has: 
+
+ | Reset task to succeeded and let the suite continue |
 
 ##### u-am137
 
