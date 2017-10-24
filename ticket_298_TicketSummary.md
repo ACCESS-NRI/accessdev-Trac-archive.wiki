@@ -193,6 +193,7 @@ The vertical levels where the analysis increments are largest do not coincide wi
 | 20160717T12 | gl_ver_obs_satwind | stderr has: 
 
  `Zero observations found in ODB: "/home/548/jtl548/cylc-run/u-am137/share/data/ver/user/ODB_GM/ODB_20160617T1200Z_Satwind.obstore"` | Decided to reset the task to succeeded and let the suite proceed |
+| 20160618T18 | glu_ops_odb_to_odb2_satwind | See same failure in u-aj730 | See above |
 
 ## Useful information
 
