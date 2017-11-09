@@ -85,7 +85,7 @@ opts={'start':20150615, 'end':20150616, 'times':[0,600,1200,1800], 'stat':[6051,
 
 ## Documentation
 
-1. UKMO plans to make VerPy sources available through MOSRS shared repository. Until then please use a copy of VerPy documentation I have installed ( [https://accessdev.nci.org.au/~jtl548/verpy/verpy1.1](https://accessdev.nci.org.au/~jtl548/verpy/verpy1.1)).
+1. UKMO made VerPy sources available through the VER MOSRS shared repository, https://code.metoffice.gov.uk/trac/ver/browser/verpy. Various versions of VerPy documentation are viewable through https://code.metoffice.gov.uk/doc/verpy
 
 2. From time to time you may need to refer to the VER documentation. Please use the MOSRS VER documentation page ([https://code.metoffice.gov.uk/doc/ver](https://code.metoffice.gov.uk/doc/ver)).
 
