@@ -40,7 +40,7 @@ My development OPS branch is r3192_810_ahicsr_bom_bufr
  
 ### Turning on gl_ops_process_ahiclear app and related apps
 
-NCI optional app config created to replace data extraction from MetDB (used by UKMO) with a direction conversion of HIMCSR Bufr files to ODB databases. 
+NCI optional app config created to replace data extraction from MetDB (used by UKMO) with a direct conversion of HIMCSR Bufr files to ODB databases. 
 
 ### Impact of a Single Observation
 
