@@ -28,7 +28,7 @@ Skip this step if it is already done.
 - Deploy the scripts and codes
 At the `raijin:/projects/access/apps/ancil-utils/1.0.0/ascat`
 ```
-svn checkout -r 1486 https://access-svn.nci.org.au/svn/utils/branches/dev/lwenming/ancils/ascat/
+svn checkout -r 1487 https://access-svn.nci.org.au/svn/utils/branches/dev/lwenming/ancils/ascat/
 ```
 
 
