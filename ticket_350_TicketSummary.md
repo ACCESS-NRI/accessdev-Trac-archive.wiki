@@ -43,7 +43,7 @@ Averaged over the last 40 days of the runs
 | GA | 5.87 | 8.69 |
 | GA corrected | 5.22 | 9.34 |
 
-In access 1.3 there was a good agreement between the SCM net flux and the soil temperature change, though for some reason the agreement with GA is poorer. In 10.6 CABLE seems to be losing about 5 W/m^2^.# Attachments
+In access 1.3 there was a good agreement between the SCM net flux and the soil temperature change, though for some reason the agreement with GA is poorer (is the soil temperature changing again after stempv?). In 10.6 CABLE seems to be losing about 5 W/m^2^.# Attachments
 
 - [afterburner_timeseries.png](https://accessdev.nci.org.au/trac/attachment/ticket/350/TicketSummary/afterburner_timeseries.png)
 - [apm_m01s00i024_global.png](https://accessdev.nci.org.au/trac/attachment/ticket/350/TicketSummary/apm_m01s00i024_global.png)
