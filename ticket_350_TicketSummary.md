@@ -56,6 +56,16 @@ The UM has a net radiation on tiles diagnostic that was not saved by the SCM for
 
 Therefore it seems that using the radnet_tile diagnostic the energy balance is equally good in JULES and CABLE. However this isn't the flux that the atmosphere uses. Neither JULES nor CABLE alter the grid box mean LW which is what affects the atmosphere.
 
+Comparing the fluxes is simpler if the radiation is called every time step. This has only a small effect on results and doesn't change the CABLE 10.6 imbalance.
+
+| | JULES  | CABLE 10.6| CABLE 7.3 |
+| --- | --- | --- | --- |
+| Grid box net radiation | 95.44 | 73.24 | 33.78 |
+| Tile net radiation | 95.13 | 67.47 | 33.43 |
+| Grid box net flux | 4.69 | 10.91 | 6.84 |
+| Tile net flux | 4.39 | 5.14 | 6.49 |
+| Soil change | 4.39 | 5.23 | 6.58 |
+
 Following plots are the mean diurnal cycle over the last 40 days of the runs# Attachments
 
 - [afterburner_timeseries.png](https://accessdev.nci.org.au/trac/attachment/ticket/350/TicketSummary/afterburner_timeseries.png)
