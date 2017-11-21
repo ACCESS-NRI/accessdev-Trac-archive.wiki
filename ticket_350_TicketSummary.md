@@ -36,14 +36,25 @@ This can be compared with the net surface heat flux calculated from the SCM diag
 The old access 1.3 version of the SCM doesn't have quite the same options for atmospheric relaxation but it's possible to set up a case that has a similarly large diurnal cycle and soil warming.
 
 Averaged over the last 40 days of the runs
-| | 10.6 | 7.3 |
-| --- | --- | --- |
-| SCM net | 10.87 | 6.77 |
-| Soil change | 5.18 | 6.51 |
+| | JULES 10.6 | CABLE 10.6 | CABLE 7.3 |
+| --- | --- | --- | --- |
+| SCM net | 4.41 | 10.87 | 6.77 |
+| Soil change | 4.36 | 5.18 | 6.51 |
 | GA | 5.87 | 8.69 |
 | GA corrected | 5.22 | 9.34 |
 
-In access 1.3 there was a good agreement between the SCM net flux and the soil temperature change, though for some reason the agreement with GA is poorer (is the soil temperature changing again after stempv?). In 10.6 CABLE seems to be losing about 5 W/m^2^.# Attachments
+In access 1.3 there was a good agreement between the SCM net flux and the soil temperature change, though for some reason the agreement with GA is poorer (is the soil temperature changing again after stempv?). In 10.6 CABLE seems to be losing about 5 W/m^2^.
+
+The UM has a net radiation on tiles diagnostic that was not saved by the SCM for some reason so I added it. In both JULES and CABLE this uses the updated surface temperature to calculate the upward LW, so should better match the soil temperature change.
+
+| | JULES  | CABLE |
+| --- | --- | --- |
+| Grid box net radiation | 95.14 | 73.19 |
+| Tile net radiation | 95.12 | 67.45 |  |
+| Tile net flux | 4.40 | 5.13 |
+| Soil change | 4.36 | 5.18 |  |
+
+Therefore it seems that using the radnet_tile diagnostic the energy balance is equally good in JULES and CABLE. However this isn't the flux that the atmosphere uses.  # Attachments
 
 - [afterburner_timeseries.png](https://accessdev.nci.org.au/trac/attachment/ticket/350/TicketSummary/afterburner_timeseries.png)
 - [apm_m01s00i024_global.png](https://accessdev.nci.org.au/trac/attachment/ticket/350/TicketSummary/apm_m01s00i024_global.png)
