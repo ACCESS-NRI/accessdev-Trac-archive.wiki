@@ -40,7 +40,7 @@ Averaged over the last 40 days of the runs
 | --- | --- | --- | --- | --- |
 | SCM net | 4.41 | 10.87 | 6.77 |  6.81 |
 | Soil change | 4.36 | 5.18 | 6.51 | 6.55 |
-| GA | | 5.87 | 8.69 |  5.69 |  6.11 |
+| GA | | 5.87 |  5.69 |  6.11 |
 | GA corrected | | 5.22 | 6.51 | 6.56 |
 
 In access 1.3 there was a good agreement between the SCM net flux and the soil temperature change with the higher frequency radiation making almost no difference. In 10.6 CABLE seems to be losing about 5 W/m^2^. 
