@@ -33,28 +33,30 @@ In routine stempv, added a calculation of the integrated soil heat content and t
 
 This can be compared with the net surface heat flux calculated from the SCM diagnostics `surfsw + surf_lw - sens_ht - lat_ht`.
 
-The old access 1.3 version of the SCM doesn't have quite the same options for atmospheric relaxation but it's possible to set up a case that has a similarly large diurnal cycle and soil warming.
+The old access 1.3 version of the SCM doesn't have quite the same options for atmospheric relaxation but it's possible to set up a case that has a similarly large diurnal cycle and soil warming. The original 7.3 case used a 30 minute time step and 3 hourly radiation. Changed to 20 minutes and hourly radiation to better match other cases 
 
 Averaged over the last 40 days of the runs
-| | JULES 10.6 | CABLE 10.6 | CABLE 7.3 |
+| | JULES 10.6 | CABLE 10.6 | CABLE 7.3 | CABLE 7.3 hourly |
+| --- | --- | --- | --- | --- |
+| SCM net | 4.41 | 10.87 | 6.77 |  6.81 |
+| Soil change | 4.36 | 5.18 | 6.51 | 6.55 |
+| GA | | 5.87 | 8.69 |  5.69 |  6.11 |
+| GA corrected | | 5.22 | 6.51 | 6.56 |
+
+In access 1.3 there was a good agreement between the SCM net flux and the soil temperature change with the higher frequency radiation making almost no difference. In 10.6 CABLE seems to be losing about 5 W/m^2^. 
+
+The UM has a net radiation on tiles diagnostic that was not saved by the SCM for some reason so I added it. In both JULES and CABLE this uses the updated surface temperature to calculate the upward LW, so should better match the soil temperature change. CABLE 7.3 results from here on are using hourly radiation.
+
+| | JULES  | CABLE 10.6| CABLE 7.3 |
 | --- | --- | --- | --- |
-| SCM net | 4.41 | 10.87 | 6.77 |
-| Soil change | 4.36 | 5.18 | 6.51 |
-| GA | 5.87 | 8.69 |
-| GA corrected | 5.22 | 9.34 |
+| Grid box net radiation | 95.14 | 73.19 | 33.60 |
+| Tile net radiation | 95.12 | 67.45 | 33.26 |
+| Tile net flux | 4.40 | 5.13 | 6.47 |
+| Soil change | 4.36 | 5.18 | 6.55 |
 
-In access 1.3 there was a good agreement between the SCM net flux and the soil temperature change, though for some reason the agreement with GA is poorer (is the soil temperature changing again after stempv?). In 10.6 CABLE seems to be losing about 5 W/m^2^.
+Therefore it seems that using the radnet_tile diagnostic the energy balance is equally good in JULES and CABLE. However this isn't the flux that the atmosphere uses. Neither JULES nor CABLE alter the grid box mean LW which is what affects the atmosphere.
 
-The UM has a net radiation on tiles diagnostic that was not saved by the SCM for some reason so I added it. In both JULES and CABLE this uses the updated surface temperature to calculate the upward LW, so should better match the soil temperature change.
-
-| | JULES  | CABLE |
-| --- | --- | --- |
-| Grid box net radiation | 95.14 | 73.19 |
-| Tile net radiation | 95.12 | 67.45 |  |
-| Tile net flux | 4.40 | 5.13 |
-| Soil change | 4.36 | 5.18 |  |
-
-Therefore it seems that using the radnet_tile diagnostic the energy balance is equally good in JULES and CABLE. However this isn't the flux that the atmosphere uses.  # Attachments
+Following plots are the mean diurnal cycle over the last 40 days of the runs# Attachments
 
 - [afterburner_timeseries.png](https://accessdev.nci.org.au/trac/attachment/ticket/350/TicketSummary/afterburner_timeseries.png)
 - [apm_m01s00i024_global.png](https://accessdev.nci.org.au/trac/attachment/ticket/350/TicketSummary/apm_m01s00i024_global.png)
