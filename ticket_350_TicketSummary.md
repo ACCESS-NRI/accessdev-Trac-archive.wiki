@@ -66,7 +66,48 @@ Comparing the fluxes is simpler if the radiation is called every time step. This
 | Tile net flux | 4.39 | 5.14 | 6.49 |
 | Soil change | 4.39 | 5.23 | 6.58 |
 
-Following plots are the mean diurnal cycle over the last 40 days of the runs# Attachments
+Following plots are the mean diurnal cycle over the last 40 days of the runs
+![temp_cycle.png](/ticket/350/TicketSummary/temp_cycle.png)
+![netrad_cycle.png](/ticket/350/TicketSummary/netrad_cycle.png)
+![netrad_diff.png](/ticket/350/TicketSummary/netrad_diff.png)
+
+Checking CABLE fluxes in more detail pointed to inconsistencies in the emissivity. cable_data.F09 has
+```
+     emleaf = 1.0, & ! leaf emissivity
+     emsoil = 1.0, & ! soil emissivity
+```
+but rad_ctl.F90 has code that uses the input emissivities
+```
+       ! Types match tiles here.
+        emis_tiles(1:npft) = emis_pft
+        emis_tiles(npft+1:ntype) = emis_nvg
+```
+
+At the moment these are still set to the JULES values in the model configuration with only a change for the number of PFTs.
+```
+emis_nvg_io=9.70000e-1,9.85000e-1,9.00000e-1,9.90000e-1
+emis_pft_io=13*0.9800
+```
+
+Setting all these to 1 in the SCM tests gives a much better energy balance.
+
+| | CABLE emiss corrected |
+| --- | --- |
+| Grid box net radiation | 67.63 |
+| Tile net radiation | 67.36 |
+| Grid box net flux | 5.42 |
+| Tile net flux | 5.14 |
+| Soil change | 5.23 |
+
+![netrad_diff_corrected.png](/ticket/350/TicketSummary/netrad_diff_corrected.png)
+
+However now there's almost no difference between the CABLE radnet_tile and the grid box net radiation, showing that CABLE isn't updating it for the change in surface temperature. Correction in `cable_soilsnow` is controlled by
+```
+      IF (cable_user%L_REV_CORR) THEN
+```
+
+
+# Attachments
 
 - [afterburner_timeseries.png](https://accessdev.nci.org.au/trac/attachment/ticket/350/TicketSummary/afterburner_timeseries.png)
 - [apm_m01s00i024_global.png](https://accessdev.nci.org.au/trac/attachment/ticket/350/TicketSummary/apm_m01s00i024_global.png)
