@@ -6,6 +6,8 @@ The following links go into more detail about the various components of access a
 ### Rose & Cylc
 [[TitleIndex(Rose/,hideprefix,format=hierarchy)]]
 
+[ACCESS-CM2 with rose/cylc](https://accessdev.nci.org.au/trac/attachment/wiki/access/ACCESS_coupled/Getting_started_with_ACCESS_rev031017c.pdf)
+
 [Rose repository browser](https://accessdev.nci.org.au/rosie/au/search?s=*)
 
 ### UM
