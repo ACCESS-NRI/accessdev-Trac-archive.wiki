@@ -33,15 +33,15 @@ In routine stempv, added a calculation of the integrated soil heat content and t
 
 This can be compared with the net surface heat flux calculated from the SCM diagnostics `surfsw + surf_lw - sens_ht - lat_ht`.
 
-The old access 1.3 version of the SCM doesn't have quite the same options for atmospheric relaxation but it's possible to set up a case that has a similarly large diurnal cycle and soil warming. The original 7.3 case used a 30 minute time step and 3 hourly radiation. Changed to 20 minutes and hourly radiation to better match other cases 
+The old access 1.3 version of the SCM doesn't have quite the same options for atmospheric relaxation but it's possible to set up a case that has a similarly large diurnal cycle and soil warming.
 
 Averaged over the last 40 days of the runs
-| | JULES 10.6 | CABLE 10.6 | CABLE 7.3 | CABLE 7.3 hourly |
-| --- | --- | --- | --- | --- |
-| SCM net | 4.41 | 10.87 | 6.77 |  6.81 |
-| Soil change | 4.36 | 5.18 | 6.51 | 6.55 |
-| GA | | 5.87 |  5.69 |  6.11 |
-| GA corrected | | 5.22 | 6.51 | 6.56 |
+| | JULES 10.6 | CABLE 10.6 | CABLE 7.3 |
+| --- | --- | --- | --- |
+| SCM net | 4.41 | 10.87 | 6.77 |  |
+| Soil change | 4.36 | 5.18 | 6.51 |
+| GA | | 5.87 |  5.69 |  |
+| GA corrected | | 5.22 | 6.51 |
 
 In access 1.3 there was a good agreement between the SCM net flux and the soil temperature change with the higher frequency radiation making almost no difference. In 10.6 CABLE seems to be losing about 5 W/m^2^. 
 
