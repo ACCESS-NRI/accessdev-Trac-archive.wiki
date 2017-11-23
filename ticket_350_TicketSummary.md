@@ -101,10 +101,7 @@ Setting all these to 1 in the SCM tests gives a much better energy balance.
 
 ![netrad_diff_corrected.png](/ticket/350/TicketSummary/netrad_diff_corrected.png)
 
-However now there's almost no difference between the CABLE radnet_tile and the grid box net radiation, showing that CABLE isn't updating it for the change in surface temperature. Correction in `cable_soilsnow` is controlled by
-```
-      IF (cable_user%L_REV_CORR) THEN
-```
+However now there's almost no difference between the CABLE radnet_tile and the grid box net radiation, showing that CABLE isn't updating it for the change in surface temperature. However it used to back in access 1.3.
 
 
 # Attachments
