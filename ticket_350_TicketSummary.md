@@ -2,9 +2,10 @@ I've done a one year CABLE run starting from a Jan 1 initial state from the au-a
 
 My CABLE run is basically a copy of Jhan's u-ap748 with a couple of tweaks to the reconfiguration to enable it to work with the AMIP file.
 
-Time series of various global means at https://accessdev.nci.org.au/~mrd599/cmm_cable/cmm.html (log in with your NCI account).
+Time series of various global means
+![afterburner_timeseries.png,100%](/ticket/350/TicketSummary/afterburner_timeseries.png,100%) 
 
-Maps of annual mean differences attached. NetCDF files with the monthly data are /short/p66/mrd599/am567a.pm0001.nc (JULES) and ao854a.pm0001.nc (CABLE).
+NetCDF files with the monthly data are /short/p66/mrd599/am567a.pm0001.nc (JULES) and ao854a.pm0001.nc (CABLE).
 
 In the annual mean the TOA net flux is 1.2 W/m^2^ with JULES and -2.3 with CABLE, consistent with the cooling.
 
@@ -103,6 +104,7 @@ Setting all these to 1 in the SCM tests gives a much better energy balance.
 
 However now there's almost no difference between the CABLE radnet_tile and the grid box net radiation, showing that CABLE isn't updating it for the change in surface temperature. However it used to back in access 1.3.
 
+Note that this emissivity problem should have also affected the vn8.5 coupled model runs with CABLE because the namelist for that had the same JULES emissivities.
 
 # Attachments
 
