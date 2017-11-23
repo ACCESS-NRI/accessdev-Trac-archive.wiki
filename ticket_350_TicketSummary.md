@@ -102,9 +102,11 @@ Setting all these to 1 in the SCM tests gives a much better energy balance.
 
 ![netrad_diff_corrected.png](/ticket/350/TicketSummary/netrad_diff_corrected.png)
 
-However now there's almost no difference between the CABLE radnet_tile and the grid box net radiation, showing that CABLE isn't updating it for the change in surface temperature. However it used to back in access 1.3.
+There's now almost no difference between the CABLE radnet_tile and the grid box net radiation, showing that CABLE isn't updating it for the change in surface temperature, though it used to back in access 1.3. However as far as I know this only affects diagnostics.
 
 Note that this emissivity problem should have also affected the vn8.5 coupled model runs with CABLE because the namelist for that had the same JULES emissivities.
+
+The immediate effect of change is to increase the upward LW at the surface (and at the TOA), restoring the surface energy balance by reducing the diagnosed net radiation. However this doesn't immediately change the radiation flux into the surface because CABLE was already calculating that using the correct emissivity. Surface changes should only occur as a response to atmospheric warming from the increased upwards LW flux.
 
 # Attachments
 
