@@ -145,3 +145,28 @@ qsub a10_piControl
 ```
 
 By default the run will progress in three-month segments, automatically resubmitting itself after a segment has completed, until it reaches the year given in the `finalyear` variable.
+
+### RCP 45/85
+
+The RCP scenarios can be enabled by swapping out some of the namelist files from the historical experiment.
+
+The CNTLATM and INITHIS UM namelist files need to be replaced with the corresponding RCP versions. The different versions of these files can be found in the directory `/projects/access/data/ACCESS_CMIP5/um_control/hg2-[1].1-M2_Hist`.
+
+The RCP scenarios should use the files (replace RCP45 with RCP85 if required):
+```
+INITHIS.RCP45_ocff_hg2r11_dust
+CNTLATM.template-RCP45_so2_ocff_hg2r11
+```
+
+These two files set the emssions forcings for the model.
+
+To swap them out, change the lines in the `*.init` file:
+```
+cp INITHIS.Hist_ocff_hg2r11_dust   INITHIS
+```
+and
+```
+cp CNTLATM.template-Hist_so2_ocff_hg2r11 CNTLATM
+```
+
+to copy the template files appropriate for your experiment
