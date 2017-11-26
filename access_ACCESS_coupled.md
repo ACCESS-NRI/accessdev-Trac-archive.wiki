@@ -1,5 +1,5 @@
 
-## ACCESS Coupled Model
+## ACCESS-CM2 coupled climate model configurations
 
 Note that the ACCESS-CM2 CMIP6 configuration is not yet finalised. This page describes some example suites that may be useful for testing. Unless otherwise noted all these test suites use JULES rather than CABLE and are all using UM vn10.6 and the GA7.1 atmospheric configuration. N96O1 resolution unless otherwise noted.
 
