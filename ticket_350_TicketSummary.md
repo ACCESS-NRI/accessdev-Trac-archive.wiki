@@ -110,7 +110,7 @@ The immediate effect of change is to increase the upward LW at the surface (and 
 
 u-as614 is a rerun of u-ao854 with the emissivity fixed. There's very little difference to the surface temperature. However the net surface energy flux averaged over the year is generally smaller.
 
-![apm_m01s00i024_global.png,50%](/ticket/350/TicketSummary/apm_m01s00i024_global.png,50%)
+![apm_m01s00i024_global.png,70%](/ticket/350/TicketSummary/apm_m01s00i024_global.png,70%)
 
 ![cable_netrad.png,45%](/ticket/350/TicketSummary/cable_netrad.png,45%) ![cable_netrad_fix.png,45%](/ticket/350/TicketSummary/cable_netrad_fix.png,45%)
 
