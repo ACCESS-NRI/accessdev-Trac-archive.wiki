@@ -108,6 +108,12 @@ Note that this emissivity problem should have also affected the vn8.5 coupled mo
 
 The immediate effect of change is to increase the upward LW at the surface (and at the TOA), restoring the surface energy balance by reducing the diagnosed net radiation. However this doesn't immediately change the radiation flux into the surface because CABLE was already calculating that using the correct emissivity. Surface changes should only occur as a response to atmospheric warming from the increased upwards LW flux.
 
+u-as614 is a rerun of u-ao854 with the emissivity fixed. There's very little difference to the surface temperature. However the net surface energy flux averaged over the year is generally smaller.
+
+![apm_m01s00i024_global.png,50%](/ticket/350/TicketSummary/apm_m01s00i024_global.png,50%)
+
+![cable_netrad.png,45%](/ticket/350/TicketSummary/cable_netrad.png,45%) ![cable_netrad_fix.png,45%](/ticket/350/TicketSummary/cable_netrad_fix.png,45%)
+
 # Attachments
 
 - [afterburner_timeseries.png](https://accessdev.nci.org.au/trac/attachment/ticket/350/TicketSummary/afterburner_timeseries.png)
