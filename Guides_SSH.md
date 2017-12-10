@@ -62,14 +62,14 @@ It is helpful to set up some options in ssh's config file. This allows you to sp
 
 ```
 Host         access
-HostName     accessdev.nci.org.au
-User         USER
-ForwardX11   true
-ForwardAgent true
+    HostName     accessdev.nci.org.au
+    User         USER
+    ForwardX11   true
+    ForwardAgent true
 Host         raijin
-HostName     raijin.nci.org.au
-User         USER
-ForwardX11   true
+    HostName     raijin.nci.org.au
+    User         USER
+    ForwardX11   true
 ```
 
 This defines two shortcuts, `access` and `raijin`, so you can use e.g. '`ssh raijin`' instead of '`ssh -X USER@raijin.nci.org.au`'.
