@@ -134,6 +134,7 @@ Following figures show the mean diurnal cycle over the last 20 days when things 
 ![scm_hfss_cycle.png,size=50%](/ticket/350/TicketSummary/scm_hfss_cycle.png,size=50%) ![scm_hfls_cycle.png,size=50%](/ticket/350/TicketSummary/scm_hfls_cycle.png,size=50%)
 
 Layer soil moisture changes
+
 ![scm_soilm_jules.png,size=50%](/ticket/350/TicketSummary/scm_soilm_jules.png,size=50%) ![scm_soilm_cable.png,size=50%](/ticket/350/TicketSummary/scm_soilm_cable.png,size=50%)
 
 
