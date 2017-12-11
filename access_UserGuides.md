@@ -19,6 +19,7 @@ The following links go into more detail about the various components of access a
 ### SMS
   - [ACCESS SMS documentation (BoM)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/sms#)
 ### Other guides
+  - [Getting Connected](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/GettingConnected#)
   - [Using SSH](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Guides/SSH#)
 
   
