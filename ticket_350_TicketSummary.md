@@ -114,6 +114,24 @@ u-as614 is a rerun of u-ao854 with the emissivity fixed. There's very little dif
 
 ![cable_netrad.png,45%](/ticket/350/TicketSummary/cable_netrad.png,45%) ![cable_netrad_fix.png,45%](/ticket/350/TicketSummary/cable_netrad_fix.png,45%)
 
+## Comparison with vn8.5
+There was a suggestion that the coupled model with CABLE in vn8.5 (GA6 rather than GA7.1 atmospheric configuration) didn't show the same global cooling so I set up SCM tests with vn8.5 as well. UMUI build jobs are vaams (JULES) and vadvs (CABLE).
+
+Results here from 50 day runs with atmospheric relaxation and the GABLS3 surface initialisation (C3 grass with LAI=2). These runs have  almost no precipitation so the soil steadily dries.
+
+The CABLE surface temperature and latent heat flux show several jumps, probably when the soil moisture in various layers reaches the wilting point.
+
+![scm_ts.png](/ticket/350/TicketSummary/scm_ts.png)
+
+![scm_ts_mean.png,size=50%](/ticket/350/TicketSummary/scm_ts_mean.png,size=50%) ![scm_hfls_mean.png,size=50%](/ticket/350/TicketSummary/scm_hfls_mean.png,size=50%)
+
+Following figures show the mean diurnal cycle over the last 20 days when things are reasonably smooth.
+
+![scm_ts_cycle.png,size=50%](/ticket/350/TicketSummary/scm_ts_cycle.png,size=50%) ![scm_net_cycle.png,size=50%](/ticket/350/TicketSummary/scm_net_cycle.png,size=50%)
+
+![scm_rss_cycle.png,size=50%](/ticket/350/TicketSummary/scm_rss_cycle.png,size=50%) ![scm_rls_cycle.png,size=50%](/ticket/350/TicketSummary/scm_rls_cycle.png,size=50%)
+
+![scm_hfss_cycle.png,size=50%](/ticket/350/TicketSummary/scm_hfss_cycle.png,size=50%) ![scm_hfls_cycle.png,size=50%](/ticket/350/TicketSummary/scm_hfls_cycle.png,size=50%)
 # Attachments
 
 - [afterburner_timeseries.png](https://accessdev.nci.org.au/trac/attachment/ticket/350/TicketSummary/afterburner_timeseries.png)
