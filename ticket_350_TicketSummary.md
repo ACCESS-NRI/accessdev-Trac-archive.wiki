@@ -137,6 +137,10 @@ Layer soil moisture changes
 
 ![scm_soilm_jules.png,size=50%](/ticket/350/TicketSummary/scm_soilm_jules.png,size=50%) ![scm_soilm_cable.png,size=50%](/ticket/350/TicketSummary/scm_soilm_cable.png,size=50%)
 
+Soil wetness daily means
+
+![scm_wetfac_jules.png,size=50%](/ticket/350/TicketSummary/scm_wetfac_jules.png,size=50%) ![scm_wetfac_cable.png,size=50%](/ticket/350/TicketSummary/scm_wetfac_cable.png,size=50%)
+
 
 
 # Attachments
