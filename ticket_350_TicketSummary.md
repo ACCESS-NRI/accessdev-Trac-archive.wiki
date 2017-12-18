@@ -141,6 +141,14 @@ Soil wetness daily means
 
 ![scm_wetfac_jules.png,size=50%](/ticket/350/TicketSummary/scm_wetfac_jules.png,size=50%) ![scm_wetfac_cable.png,size=50%](/ticket/350/TicketSummary/scm_wetfac_cable.png,size=50%)
 
+### Haverd2013 soil moisture scheme
+
+Vanessa suggested trying the Haverd2013 soil moisture scheme. Note that this requires the parameter veg%gamma which is not set in the current code. Used suggested value of 0.01. This gives a much smoother evolution of the latent heat flux and soil moisture than the standard scheme.
+
+![hfls_haverd2013_gammafix.png,size=50%](/ticket/350/TicketSummary/hfls_haverd2013_gammafix.png,size=50%)
+
+![scm_soilm_haverd.png,size=50%](/ticket/350/TicketSummary/scm_soilm_haverd.png,size=50%) ![wetfac_haverd2013_gammafix.png,size=50%](/ticket/350/TicketSummary/wetfac_haverd2013_gammafix.png,size=50%)
+
 
 
 # Attachments
