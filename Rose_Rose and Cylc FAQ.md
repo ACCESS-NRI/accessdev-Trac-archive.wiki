@@ -83,7 +83,7 @@ The simplest solution is to stop your suites on in advance with `cylc stop SUITE
 
 If you don't stop your suite beforehand the reboot will kill the controlling cylc process of any suites you have running. When raijin restarts, held jobs will complete but suites will then stop because they can’t communicate with the cylc process on accessdev.
 
-In order to continue the job you will need to remove the file `~/.cylc/ports/SUITEID` on accessdev, then run `cylc restart SUITEID`. This will first check the status of jobs on raijin so won’t rerun anything unnecessarily.
+In order to continue the job run `cylc restart SUITEID`. This will first check the status of jobs on raijin so won’t rerun anything unnecessarily. With cylc6 suites you may also need to remove the file `~/.cylc/ports/SUITEID` on accessdev.
 
 If you have a long running suite that was started with a version of rose/cylc that is no longer the current default, you should specify the original versions, e.g.
 ```
