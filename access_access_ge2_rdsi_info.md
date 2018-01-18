@@ -33,7 +33,7 @@ ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 
 ```
 #!div class="important" 
- ####  NOTE: OLD GE2 DATA WILL BE AGGRESSIVELY TRIMMED (Target: end of Oct 2017)
+ ####  NOTE: GE2 RDSI DATA OLDER THAN 12 MONTHS WILL BE AGGRESSIVELY TRIMMED (Target: February 2017)
 ```
 
 
@@ -106,6 +106,8 @@ ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 
 
 === New global attributes for reduced data files
+
+ * NOTE: Global attributes of "reduced data" will vary to reflect ge2 version changes.
 
 **EXAMPLE NEW GLOBAL ATTRIBUTES:**
 ```
