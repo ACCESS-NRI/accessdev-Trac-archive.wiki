@@ -54,7 +54,7 @@
 
    * All files have been converted to netCDF4 and relevant global attributes updated to include metadata identifying which version of GE2 system was run, corresponding to (1), (2), (3) above.
 
-=== Summary of reduced data
+=== Summary of reduced data fields
 
 * single level 
  * mslp
@@ -93,7 +93,7 @@ NOTE: Global attributes of "reduced data" will vary to reflect GE2 version chang
   * :base_time = "12" ;
   * :ensemble_member = "001" ;
 
-=== Full data (NetCDF header summary)
+=== Full data fields (NetCDF header summary)
 
  * Single level fields: ( 81x325x432 ):
   * float topog(time, lat, lon) ;
