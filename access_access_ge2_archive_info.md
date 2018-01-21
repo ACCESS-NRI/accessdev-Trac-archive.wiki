@@ -6,11 +6,12 @@
  ####  NOTE: GE2 RDS ARCHIVE DATA OLDER THAN 12 MONTHS WILL BE AGGRESSIVELY TRIMMED (Target date: 12 February 2018)
 ```
 
-== ACCESS-GE2 ensemble data
+== ACCESS-GE2 archive data location at NCI
 
- * The top directory for access_ge RDS data at NCI/raijin is: **GE_RDS == /g/data3/dev_aps2/access-ge/** (GE_RDS)
-   * **Scheduled for deletion**
+ * The top directory for access_ge RDS archive at NCI/raijin is: **/g/data3/dev_aps2/access-ge/** (GE_RDS)
    * Note: Users need to apply to be in group "na3" to have read access
+
+== Original full archive locations
 
   * **(1)** Australis Staging Trial period (GE2G2)
    * GE2 with input from ACCESS-G2 system
@@ -37,7 +38,7 @@
 
 === New reduced archive files
 
-   * Original **pd.nc** single NetCDF file per ensemble member is divided into 4 files
+   * Original **pd.nc** single NetCDF file per ensemble member is replaced by 4 files per member
      * 4 pressure level files containing one field each
        * **air_temp.nc**, **geop_ht.nc**, **relhum.nc**,  **zonal_wnd.nc** (2 pressure levels)
      * 1 single level fields file with 6 fields:
