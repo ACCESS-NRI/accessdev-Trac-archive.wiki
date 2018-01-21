@@ -31,8 +31,9 @@
    * Location: $GE_RDS/hide/GF/
    * **Scheduled for deletion**
    * Note overlap between data in (2) and (3) from mid-September to December 2015; for the reduced archive the later gef_ngamai G2-input-based version is the one which will be kept from start of October onwards.
-   * Note that the period from 2013122112/ -to- 2014110512/ are in additional subdirectory nc/ within $YYYYMMDDHH/
-     * For these dates; there are a few missing files.  Available dates will be retained in the reduced archive.
+   * Note that the archive dates for the period from 2013122112/ -to- 2014110512/ is incomplete.
+     * These dates are in additional subdirectory nc/ within $YYYYMMDDHH/
+     * Available dates will be retained in the reduced archive.
 
 === New reduced archive files
 
@@ -78,58 +79,54 @@
  * NOTE: Global attributes of "reduced data" will vary to reflect ge2 version changes.
 
 **EXAMPLE NEW GLOBAL ATTRIBUTES:**
-```
 
-// global attributes:
-  :Conventions = "CF-1.5,ACDD v1.3" ;
-  :title = "BoM APS2 Global Ensemble Forecast data" ;
-  :summary = "Reduced archive of BoM APS2 global ensemble N216 10-day forecasts. This is a research trial system, not an operational Bureau system." ;
-  :institution = "Australian Bureau of Meteorology" ;
-  :expt_id = "ge2_gef_reduced" ;
-  :source = "access_gef sms suite" ;
-  :platform = "ngamai" ;
-  :da_input = "access_g1" ;
-  :modl_vrsn = "APS2 ACCESS-GE" ;
-  :date_created = "2015091012" ;
-  :base_date = "20150910" ;
-  :base_time = "12" ;
-  :ensemble_member = "001" ;
-```
+ * global attributes:
+  * :Conventions = "CF-1.5,ACDD v1.3" ;
+  * :title = "BoM APS2 Global Ensemble Forecast data" ;
+  * :summary = "Reduced archive of BoM APS2 global ensemble N216 10-day forecasts. This is a research trial system, not an operational Bureau system." ;
+  * :institution = "Australian Bureau of Meteorology" ;
+  * :expt_id = "ge2_gef_reduced" ;
+  * :source = "access_gef sms suite" ;
+  * :platform = "ngamai" ;
+  * :da_input = "access_g1" ;
+  * :modl_vrsn = "APS2 ACCESS-GE" ;
+  * :date_created = "2015091012" ;
+  * :base_date = "20150910" ;
+  * :base_time = "12" ;
+  * :ensemble_member = "001" ;
 
 === Full data (NetCDF header summary)
 
-```
-Single level fields: ( 81x325x432 ):
-  float topog(time, lat, lon) ;
-  float sfc_pres(time, lat, lon) ;
-  float accum_ls_prcp(time, lat, lon) ;
-  float accum_ls_snow(time, lat, lon) ;
-  float u10(time, lat2, lon2) ; 
-  float v10(time, lat2, lon2) ; 
-  float temp_scrn(time, lat, lon) ;
-  float tmax_scrn(time, lat, lon) ;
-  float tmin_scrn(time, lat, lon) ;
-  float accum_conv_prcp(time, lat, lon) ;
-  float accum_conv_snow(time, lat, lon) ;
-  float accum_prcp(time, lat, lon) ;
-  float visibility(time, lat, lon) ;
-  float fog_fraction(time, lat, lon) ;
-  float dewpt_scrn(time, lat, lon) ;
-  float conv_cld_amt_2d(time, lat, lon) ;
-  float low_cld(time, lat, lon) ;
-  float mid_cld(time, lat, lon) ;
-  float hi_cld(time, lat, lon) ;
-  float ttl_cld(time, lat, lon) ;
-  float mslp(time, lat, lon) ;
+ * Single level fields: ( 81x325x432 ):
+  * float topog(time, lat, lon) ;
+  * float sfc_pres(time, lat, lon) ;
+  * float accum_ls_prcp(time, lat, lon) ;
+  * float accum_ls_snow(time, lat, lon) ;
+  * float u10(time, lat2, lon2) ; 
+  * float v10(time, lat2, lon2) ; 
+  * float temp_scrn(time, lat, lon) ;
+  * float tmax_scrn(time, lat, lon) ;
+  * float tmin_scrn(time, lat, lon) ;
+  * float accum_conv_prcp(time, lat, lon) ;
+  * float accum_conv_snow(time, lat, lon) ;
+  * float accum_prcp(time, lat, lon) ;
+  * float visibility(time, lat, lon) ;
+  * float fog_fraction(time, lat, lon) ;
+  * float dewpt_scrn(time, lat, lon) ;
+  * float conv_cld_amt_2d(time, lat, lon) ;
+  * float low_cld(time, lat, lon) ;
+  * float mid_cld(time, lat, lon) ;
+  * float hi_cld(time, lat, lon) ;
+  * float ttl_cld(time, lat, lon) ;
+  * float mslp(time, lat, lon) ;
 
-Multi level fields ( 81x37x325x432)
-  float zonal_wnd(time, lvl, lat2, lon2) ;
-  float merid_wnd(time, lvl, lat2, lon2) ; 
-  float omega(time, lvl, lat, lon) ;
-  float geop_ht(time, lvl, lat, lon) ;
-  float air_temp(time, lvl, lat, lon) ;
-  float relhum(time, lvl, lat, lon) ;
-```
+ * Multi level fields ( 81x37x325x432)
+  * float zonal_wnd(time, lvl, lat2, lon2) ;
+  * float merid_wnd(time, lvl, lat2, lon2) ; 
+  * float omega(time, lvl, lat, lon) ;
+  * float geop_ht(time, lvl, lat, lon) ;
+  * float air_temp(time, lvl, lat, lon) ;
+  * float relhum(time, lvl, lat, lon) ;
 
 = Links
 
