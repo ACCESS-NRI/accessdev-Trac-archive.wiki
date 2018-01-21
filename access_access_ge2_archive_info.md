@@ -76,9 +76,7 @@
 
 === New global attributes for reduced data files
 
- * NOTE: Global attributes of "reduced data" will vary to reflect ge2 version changes.
-
-**EXAMPLE NEW GLOBAL ATTRIBUTES:**
+NOTE: Global attributes of "reduced data" will vary to reflect GE2 version changes.
 
  * global attributes:
   * :Conventions = "CF-1.5,ACDD v1.3" ;
