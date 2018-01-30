@@ -133,6 +133,10 @@ NOTE: Global attributes of "reduced data" will vary to reflect GE2 version chang
  * [APS2 ACCESS-GE Portal](http://logan:8011/nwp-wg/wiki/APS2_Agreps_G) (BoM Internal)
  * [RDS home page](https://www.rds.edu.au/)
 
+ * NCI JIRA tickets
+   * [!#4441:Need advise on plan to strip non-essential fields from old netcdf files in RDSI /g/data3/na3/dev_aps2/access-ge  ](https://track.nci.org.au/servicedesk/customer/portal/5/HELP-4441) 
+   * [!#6937: access_ge2 RDSI Archive Reduction notification](https://track.nci.org.au/servicedesk/customer/portal/5/HELP-6937)
+
 = Contacts
 
  * Michael Naughton (michael.naughton at bom.gov.au)
