@@ -4,29 +4,22 @@
 
 == Revision status
 
- * [Rachel Law and Jhan Srbinovsky 16/05/2017] **Work in progress:** 2017-18 plans: addition of draft CSIRO contributions. 
- * [Michael Naughton 12/05/2017] **Work in progress:** 2017-18 plans: further minor updates with input from Alan Riley, Tony Hirst.  This version being reviewed for approval by BoM ESM Program Manager.
- * [Michael Naughton 10/04/2017] **Work in progress:** 2017-18 plans have been updated after consultation with parties.  Still subject to BoM management approval.  
- * [Michael Naughton 09/02/2017] **Work in progress:** This page is currently being updated for 2017-18 plans.  Information below is subject to change.   
+ * [Michael Naughton 01/02/2017] **Work in progress:** This page is currently being updated for 2018-19 plans.  Information below is subject to change.  Initial update is for Bureau parts only; CSIRO parts will not be change, i.e. they will still refer to CSIRO 2017-18 plans until they are updated.
+
+**THIS PAGE IS NOT YET READY FOR VIEWING**  
 
 ## Overview
 
 The UM Consortium Technical Infrastructure Project (UMTIP) is a collaborative project involving the core and associate UM Consortium members.  Project documentation is available on the [Technical Infrastructure TRAC wiki](https://code.metoffice.gov.uk/trac/TI), which contains a list of the UMTIP Work Packages.  Further top-level programme information is contined in the [Technical Advisory Group (TAG)](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG) sub-page.  The project [vision statement](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG/ProgrammeVisionStatement) therein gives the context, purpose, scope and goals of the project.
 
-Participation of core members (UK Met Office, Bureau-CSIRO, KMA, NCMRWF and NIWA) is part of the UM Licence Agreement.  Under the terms of the UM Licence Agreement, the UM core partners have each agreed to 4 Full Time Equivalent (FTE) staff commitment to this programme.  In the ACCESS case, the commitment is 2 FTEs each for BoM and CSIRO.  The ARCCSS is not required to have a formal resource commitment to the partnership, but they are also involved in the project as UM associate member.
+Participation of core members (UK Met Office, Bureau-CSIRO, KMA, NCMRWF and NIWA) is part of the UM Licence Agreement.  Under the terms of the UM Licence Agreement, the UM core partners have each agreed to 4 Full Time Equivalent (FTE) staff commitment to this programme.  In the ACCESS case, the commitment is 2 FTEs each for BoM and CSIRO.  The ARCCSS/CLEX is not required to have a formal resource commitment to the partnership, but they are also involved in the project as UM associate member.
 
-'''Bureau planned 2017-18 activities are provided below.  As far as possible, these contributions have been discussed and agreed with relevant managers in each of the work areas.
-CSIRO planned 2017-18 activities are also provided, consistent with CSIRO internal project planning.
+'''Bureau planned 2018-19 activities are provided below.  As far as possible, these contributions have been discussed and agreed with relevant managers in each of the work areas.
+CSIRO planned 2017-18 activities are also provided, consistent with CSIRO internal project planning. CSIRO  
 
-== Progress reports
+## ACCESS 2018-2019 contributions
 
- * [Progress reports Dec-Jan 2017](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPProgressJan2017#)
- * [Progress reports Sep-Nov 2016](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPProgressNov2016#)
- * [Progress reports Jun-Aug 2016](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPProgressAug2016#)
-
-## ACCESS 2017-2018 contributions
-
-For 2017-18, the partnership has identified two keynote projects to be major focus of UMTIP activities, in addition to the continuing work in the other work packages.  These focus project areas are observations capability, and ancillary file generation, within the [TIDA](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#tida:data-assimilationandobservationscapability) and [TIAN](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#tian:stabilisingandre-engineeringancillaryfilesystem) work packages, respectively.  The following lists the proposed ACCESS contributions to each of the wok packages, arranged in the same alphabetical order as in the main table in the [Technical Infrastructure TRAC wiki](https://code.metoffice.gov.uk/trac/TI).  In addition, proposed [TIOP](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#tiop:operational-systems), [TIRA](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#tira:regionalreanalysis) operational aspects and regional reanalysis work packages have been added below to capture work that is not currently covered by the present work packages.  The initial version only includes Bureau contributions; CSIRO contributions can also be recorded here, in the same format, if desired.
+For 2018-19, work packages have been divided into primary and secondary.  This wiki page follows the same order as in the UM Partner TI Project 2018-19 Work Plan word document (see link below).  : as at     work the partnership has identified two keynote projects to be major focus of UMTIP activities, in addition to the continuing work in the other work packages.  These focus project areas are observations capability, and ancillary file generation, within the [TIDA](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#tida:data-assimilationandobservationscapability) and [TIAN](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#tian:stabilisingandre-engineeringancillaryfilesystem) work packages, respectively.  The following lists the proposed ACCESS contributions to each of the wok packages, arranged in the same alphabetical order as in the main table in the [Technical Infrastructure TRAC wiki](https://code.metoffice.gov.uk/trac/TI).  In addition, proposed [TIOP](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#tiop:operational-systems), [TIRA](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#tira:regionalreanalysis) operational aspects and regional reanalysis work packages have been added below to capture work that is not currently covered by the present work packages.  The initial version only includes Bureau contributions; CSIRO contributions can also be recorded here, in the same format, if desired.
 
 UM Partners have been asked to nominate work packages where they would take lead role, and work packages where they would be devoting a significant part of a single staff member's effort.  For 2017-18, significant Bureau contributions (at least 0.3 FTE's) are proposed in TIAG, TIDA, TISD, TICT/TIHP, TIOP work packages below. Significant CSIRO contributions are proposed for TILS.
 
@@ -221,6 +214,10 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * [First revision of 2016-17 TI Programme Plan](https://code.metoffice.gov.uk/trac/TI/attachment/wiki/TIAG/ProgrammePlan/UM_Partner_Tech_WP2016-17_v1.0.docx) (19-May-2016) Excludes Advisory Group and Local Implementation programme components.
  * [TI-2016_17_FINAL.pdf](https://code.metoffice.gov.uk/trac/TI/attachment/wiki/TIAG/TAG_20160511/TI-2016_17_FINAL.pdf) Table of 2016-17 plans (May2106)
  * [TI-2016-17.xlsx](https://code.metoffice.gov.uk/trac/TI/attachment/wiki/TIAG/ProgrammePlan/TI-2016-17.xlsx) -- Draft spreadsheet of 2016-17 initial proposed plans (Apr2016)
+
+== Partnership Work Plan document links
+
+ * [TAG_20180206/UM_Partner_Tech_WP2018-19_v0.1.docx](https://code.metoffice.gov.uk/trac/TI/attachment/wiki/TIAG/TAG_20180206/UM_Partner_Tech_WP2018-19_v0.1.docx)
 
 == Previous years 
 
