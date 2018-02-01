@@ -4,15 +4,15 @@
 
 == Revision status
 
- * [Michael Naughton 01/02/2017] **Work in progress:** This page is currently being updated for 2018-19 plans.  Information below is subject to change.  Initial update is for Bureau parts only; CSIRO parts will not be change, i.e. they will still refer to CSIRO 2017-18 plans until they are updated.
+ * [Michael Naughton 01/02/2017] **Work in progress:** This page is currently being updated for 2018-19 plans.  Information below is subject to change.  Initial update is for Bureau parts only; CSIRO parts will not be changed; i.e. they will still refer to CSIRO 2017-18 plans until they are updated.
 
 **THIS PAGE IS NOT YET READY FOR VIEWING**  
 
 ## Overview
 
-The UM Consortium Technical Infrastructure Project (UMTIP) is a collaborative project involving the core and associate UM Consortium members.  Project documentation is available on the [Technical Infrastructure TRAC wiki](https://code.metoffice.gov.uk/trac/TI), which contains a list of the UMTIP Work Packages.  Further top-level programme information is contined in the [Technical Advisory Group (TAG)](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG) sub-page.  The project [vision statement](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG/ProgrammeVisionStatement) therein gives the context, purpose, scope and goals of the project.
+The UM Partnership Technical Infrastructure Project (UMTIP) is a collaborative project involving the core and associate UM Partnership members.  Project documentation is available on the [Technical Infrastructure TRAC wiki](https://code.metoffice.gov.uk/trac/TI), which contains a list of the UMTIP Work Packages.  Further top-level programme information is contined in the [Technical Advisory Group (TAG)](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG) sub-page.  The project [vision statement](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG/ProgrammeVisionStatement) therein gives the context, purpose, scope and goals of the project.
 
-Participation of core members (UK Met Office, Bureau-CSIRO, KMA, NCMRWF and NIWA) is part of the UM Licence Agreement.  Under the terms of the UM Licence Agreement, the UM core partners have each agreed to 4 Full Time Equivalent (FTE) staff commitment to this programme.  In the ACCESS case, the commitment is 2 FTEs each for BoM and CSIRO.  The ARCCSS/CLEX is not required to have a formal resource commitment to the partnership, but they are also involved in the project as UM associate member.
+Participation of core members (UK Met Office, Bureau-CSIRO, KMA, NCMRWF and NIWA) is part of the UM Licence Agreement.  Under the terms of the UM Licence Agreement, the UM core partners have each agreed to 4 Full Time Equivalent (FTE) staff commitment to this programme.  In the ACCESS case, the commitment is 2 FTEs each for BoM and CSIRO.  The ARCCSS/CLEX is not required to have a formal resource commitment to the partnership, but they are also involved in the project as an UM associate member.
 
 '''Bureau planned 2018-19 activities are provided below.  As far as possible, these contributions have been discussed and agreed with relevant managers in each of the work areas.
 CSIRO planned 2017-18 activities are also provided, consistent with CSIRO internal project planning.''' 
@@ -62,7 +62,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * BoM FTE's: BoM 0.2 (CD: 0.1, LI: 0.1)
    * CD: Lawrie Rikus working on ACCESS NWP STASH specification and procedures and tools for maintaining STASH settings in shared NWP suites.  This will involve engagement with MO developers and partners on STASH practices. (0.1)
    * LI: Keep up with cycle of UM releases. (0.1)
-   * Note that Bureau is also engaged in UM optimisation work, which is recorded in the [TIHP](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#tihp:high-performance-optimisationand-benchmarking-updatedtihp) work package. 
+   * Note that Bureau is also engaged in UM optimisation work, which is recorded in the [TIHP](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#tihp:high-performance-optimisationand-benchmarking-updatedtihp) work package below. 
    * Lawrie Rikus, Asri Sulaiman, Ilia Bermous, Milton Woods, Yi Xiao, Wenming Lu all contributing.
  * CSIRO contacts and contributors: Martin Dix
  * ARCCSS contacts and contributors: Scott Wales
@@ -76,7 +76,6 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * BoM FTE's: 1.1 (CD: 0.9, LI: 0.2) 
    * CD: Develop an observation monitoring system that is suitable for use across the Partnership and provides the functionality of ECMWF obstats monitoring and provides advanced satellite monitoring that satisfies UM partners needs
    * LI: Local tailoring of above system
-   * Ref. Peter's 18-Apr-2017 email "DA Technical Infrastructure" and [0216-bom](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA/checkPoints/0216-bom) wiki notes.
 
 === TISD: Suite Development and Design 
 
@@ -92,10 +91,11 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 
 === TIEX: Exascale/LFRic activities
 
- * WP lead: TBD
- * BoM contacts and contributors: Justin Freeman, Joerg Henrichs, Milton Woods, Paul Leopardi, 
+ * [MOSRS LFRic link](https://code.metoffice.gov.uk/trac/lfric) (no TIEX WP wiki pages currently exist)
+ * WP lead: 
+ * BoM contacts and contributors: Justin Freeman, Joerg Henrichs, Milton Woods, Mirko Velic 
    * BoM FTE's: TBD (CD: ; LI: ) 
-   * Ref. UM Partnership LFRic investment workshop to discuss work plans.
+   * Ref. Upcoming (Feb 2018) UM Partnership LFRic investment workshop to discuss work plans.
 
 === Secondary Work Packages
 
@@ -129,9 +129,10 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 
 === TIHP: High Performance Optimisation and Benchmarking 
 
- * [MOSRS TIHP link](https://code.metoffice.gov.uk/trac/TI/wiki/TIHP)
+ * [MOSRS TIHP link](https://code.metoffice.gov.uk/trac/TI/wiki/TIHP); See also [MOSRS TICT WP](https://code.metoffice.gov.uk/trac/TI/wiki/TICT).
  * WP leads: Ben Evans (NCI), Paul Selwood
- * ACCESS contacts and contributors: Ilia Bermous, Milton Woods, ACCESS-Opt project members.
+ * BoM contacts and contributors: Ilia Bermous, Milton Woods, Justin Freeman.
+ * NCI contacts and contributors: Ben Evans, Dale Roberts, Rui Yang (ACCESS-Opt project).
  * BoM FTE's: BoM 0.3 (CD: 0.1, LI: 0.2)
   * CD: Contribute Bureau / ACCESS-Opt developments to UM partnership. (0.1)
   * LI: Implement and test latest MO optimisations in ACCESS models. (0.2)
@@ -141,9 +142,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
   * Tune building procedure with the Intel compiler for Raijin/Terra/Australis.
   * Performance tuning of UM models for the APS3 operational upgrade.
   * Investigate performance of the most expensive loops.
-  * Ilia Bermous is principal staff member for this work package; Robin Bowen, Milton Woods, Justin Freeman, Michael Naughton, Peter Steinle all contributing.
-  * Ben Evans and other NCI ACCESS-Opt staff have major involvement in this work package.
-  * Ref: [ACCESS section in MOSRS TIHP page](https://code.metoffice.gov.uk/trac/TI/wiki/TIHP#ACCESSHPCOptimisationandrelatedlinks). 
+  * See [ACCESS section in MOSRS TIHP page](https://code.metoffice.gov.uk/trac/TI/wiki/TIHP#ACCESSHPCOptimisationandrelatedlinks). 
 
 === TILI: Land surface data assimilation
 
@@ -158,7 +157,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * [MOSRS TILS link](https://code.metoffice.gov.uk/trac/TI/wiki/TILS)
  * WP lead: Rachel Law
  * ACCESS contacts and contributors: Rachel Law, Jhan Srbinovsky, Ian Harman, Tilo Ziehn, Bernard Pak
- * BOM FTE's:
+ * BOM FTE's: 0.0
    * CD 
    * LI
  * CSIRO FTE's: 1.5 (CD: 0.6, LI: 0.9)
@@ -188,21 +187,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * LI: Participate in TIVE discussions and activities. (0.1)
    * Chris Bridge to be primary Bureau contact point, with several other Bureau NWP suite developers possibly also participating.
 
-'''Proposed new projects
-
-=== TIOP: Operational Systems
-
- * WP lead: Tennessee Leeuwenburg
- * BoM Cylc project contact and contributors: Alan Riley, Damian Agius, Hilary Oliver (NIWA)
- * BoM FTE's: 0.2 (CD: 0.2; LI: 0.0) 
-   * CD: Bureau to take lead on security enhancement of UM TI components. (0.1)
-   * CD: Bureau to participate in discussions and meetings on operational technical infratructure aspects. (0.1)
-   * Tennessee Leeuwenburg and other ISS experts will be involved in this area, which follows on from visits and contacts since 2015.
-   * Tennessee Leeuwenburg to present on this work package in 2017 UM Users Workshop TI session.
-   * Bureau has commenced project with Altair to provide supported Cylc version for Bureau operational and research requirements.  Relevant outcomes from this project will be shared with UM Partnership through UMTIP project Operational and Cylc work packages.  Primary focus is security assurance; development of enhanced capabilities for monitoring and alerting, and generation of reports are also part of this project.
-     * [BoM Cylc Project -- Roadmap](https://accessdev.nci.org.au/trac/attachment/wiki/access/UmPartnersTechnicalInfrastructureProject/Cylc%20Roadmap%20Timeline%20v1.2.pdf)
-     * [BoM Cylc Project -- Project Brief](https://accessdev.nci.org.au/trac/attachment/wiki/access/UmPartnersTechnicalInfrastructureProject/Project%20Brief%20-%20SMS%20Replacement%20Project%20v0%205.docx)
-   * Alan Riley is Bureau Project Manager of Cylc Project; Damian Agius is lead programmer for operational Cylc deployment; Hilary Oliver is involved through Altair contract as specialist Cylc consultant.
+=== Other TI Collaboration Projects
 
 === TIRA: Regional reanalysis
 
@@ -213,6 +198,19 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * Reanalysis production run over the Australian domain for period 2000-2016, and report regional evaluation results for comparisons with other regional reanalysis projects.
    * Report to TAG summarising progress and capability.
    * Aligned with Bureau Reanalysis project.
+=== TIOP: Operational Systems
+
+ * WP lead: Tennessee Leeuwenburg
+ * BoM Cylc project contact and contributors: Alan Riley, Damian Agius, Hilary Oliver (NIWA)
+ * BoM FTE's: 0.2 (CD: 0.2; LI: 0.0) 
+   * CD: Bureau to take lead on security enhancement of UM TI components. (0.1)
+   * CD: Bureau to participate in discussions and meetings on operational technical infratructure aspects. (0.1)
+   * Tennessee Leeuwenburg and other ISS experts will be involved in this area, which follows on from visits and contacts since 2015.
+   * Tennessee Leeuwenburg to present on this work package in 2017 UM Users Workshop TI session.
+   * Bureau has contract with Altair to provide supported Cylc version for Bureau operational and research requirements.  Relevant outcomes from this project will be shared with UM Partnership through TISD Suite Design work package.  Primary focus is security assurance; development of enhanced capabilities for monitoring and alerting, and generation of reports are also part of this project.
+     * [BoM Cylc Project -- Roadmap](https://accessdev.nci.org.au/trac/attachment/wiki/access/UmPartnersTechnicalInfrastructureProject/Cylc%20Roadmap%20Timeline%20v1.2.pdf)
+     * [BoM Cylc Project -- Project Brief](https://accessdev.nci.org.au/trac/attachment/wiki/access/UmPartnersTechnicalInfrastructureProject/Project%20Brief%20-%20SMS%20Replacement%20Project%20v0%205.docx)
+   * Alan Riley is Bureau Project Manager of Cylc Project; Damian Agius is lead programmer for operational Cylc deployment; Hilary Oliver is involved through Altair contract as specialist Cylc consultant.
 
 
 == Working tables
