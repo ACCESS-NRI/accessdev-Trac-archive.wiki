@@ -4,7 +4,7 @@
 
 == Revision status
 
- * [Michael Naughton 01/02/2017] **Work in progress:** This page is currently being updated for 2018-19 plans.  Information below is subject to change.  Initial update is for Bureau parts only; CSIRO parts will not be changed; i.e. they will still refer to CSIRO 2017-18 plans until they are updated.
+ * [Michael Naughton 01/02/2018] **Work in progress:** This page is currently being updated for 2018-19 plans.  Information below is subject to change.  Initial update is for Bureau parts only; CSIRO parts will not be changed; i.e. they will still refer to CSIRO 2017-18 plans until they are updated.
 
 **THIS PAGE IS NOT YET READY FOR VIEWING**  
 
