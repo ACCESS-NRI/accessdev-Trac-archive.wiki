@@ -25,7 +25,7 @@ Bureau contributions for each work package, and division into Consortium Develop
 | TISD | Suite Design                        | 0.4  | 0.2      | 0.2  |                                                |
 | TILF | LFRic                               | TBD  | TBD      | TBD  |                                                |
 |      |                                     |      |          |      |                                                |
-| **Primary WP Sub-total** |               | *2.5* | *1.6* | *0.9* |                                           |     |
+| **Primary WP Sub-total** |               | **2.5** | **1.6** | **0.9** |                                     |     |
 |      |                                     |      |          |      |                                                |
 | **Secondary Work Packages** |            |      |          |      |                                                |
 |      |                                     |      |          |      |                                                |
@@ -35,17 +35,17 @@ Bureau contributions for each work package, and division into Consortium Develop
 | TILS | Land-surface                        |      |          |      |                                                |
 | TIVE | Verification                        | 0.1  |          | 0.1  | VER, RMED Toolbox, etc.                        |
 |      |                                     |      |          |      |                                                |
-| **Secondary WP Sub-total** |             | *0.4* | *0.2* | *0.2* |                                           |
+| **Secondary WP Sub-total** |             | **0.4** | **0.2** | **0.2** |                                     |
 |      |                                     |      |          |      |                                                |
 | **Other TI Collaboration Activities** |  |      |          |      |                                                |
 |      |                                     |      |          |      |                                                |
 | TIRA | Reanalysis                          | 0.2  | 0.1      | 0.1  |                                                |
 | TIOP | Operational systems                 | 0.2  | 0.2      |      | Incl. BoM-Altair Cylc                          |
 |      |                                     |      |          |      |                                                |
-| **Other TI Collab Sub-total** |          | *0.4* | *0.3* | *0.1* |                                           |
+| **Other TI Collab Sub-total** |          | **0.4** | **0.3** | **0.1** |                                     |
 |      |                                     |      |          |      |                                                |
-| **Total** |                              | *3.3* | *2.1* | *1.2* |                                           |
-|      |                                     |      | 1.7      |      | Excluding figures in italics not recognised by Met Office |
+| **Total** |                              | **3.3** | **2.1** | **1.2** |                                     |
+|      |                                     |           | **1.7** | | Excluding figures in italics not recognised by Met Office |
 
 == Previous versions of this page
 
