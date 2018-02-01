@@ -215,7 +215,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 
 == Working tables
 
- * [BoM Contributions Work Table](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPBoMWorkingTable#) (Feb 2017 onwards)
+ * [BoM Contributions Work Table](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPBoMWorkingTable#) 
 
 == Partnership Work Plan document links
 
