@@ -110,7 +110,7 @@ revision 449 for this version. Others just follow version 1.0.0 but updating 1.0
 
 
 ### Version 1.0.2
-revision 610 for this version. This version if or terra@bom only.
+revision 610 for this version. This version is for terra@bom only.
 Please see
 ```
 /g/sc/projects_lustre/pr_rdshare/apps/moose-client-wrapper
@@ -118,6 +118,26 @@ Please see
 and
 ```
 /g/sc/projects_lustre/pr_rdshare/modulefiles/moose-client-wrapper.
+```
+
+### Version 1.0.4
+revision 1695 for this version. This version is for both raijin@nci and terra@bom.
+Please see on terra
+```
+/g/sc/projects_lustre/pr_rdshare/apps/moose-client-wrapper
+```
+and
+```
+/g/sc/projects_lustre/pr_rdshare/modulefiles/moose-client-wrapper
+```
+
+Please see on raijin
+```
+/projects/access/apps/moose-client-wrapper
+```
+and 
+```
+/projects/access/modules/moose-client-wrapper
 ```
 
 
