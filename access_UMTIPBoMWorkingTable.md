@@ -4,7 +4,7 @@
 
 == Revision status
 
-[Michael Naughton 02/02/2018] **Work in progress:** This page is currently being updated for 2017-18 plans.  Information below is initial starting point.  
+[Michael Naughton 02/02/2018] **Work in progress:** This page is currently being updated for 2018-19 plans.  Information below is initial starting point.  
 
 == 2018-19 BoM Contribution Working Table
 
