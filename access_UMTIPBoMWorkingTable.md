@@ -40,7 +40,7 @@ Bureau contributions for each work package, and division into Consortium Develop
 | **Other TI Collaboration Activities** |  |      |          |      |                                                |
 |      |                                     |      |          |      |                                                |
 | TIRA | Reanalysis                          | 0.2  | 0.1      | 0.1  |                                                |
-| TIOP | Operational systems                 | 0.2  | 0.2      |      | Incl. BoM-Altair Cylc                          |
+| TIOP | Operational systems                 | 0.2  | 0.2      |      | Incl. BoM-Altair Cylc Project                  |
 |      |                                     |      |          |      |                                                |
 | **Other TI Collab Sub-total** |          | **0.4** | **0.3** | **0.1** |                                     |
 |      |                                     |      |          |      |                                                |
