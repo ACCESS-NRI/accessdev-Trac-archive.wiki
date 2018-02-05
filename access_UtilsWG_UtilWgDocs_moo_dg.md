@@ -121,7 +121,7 @@ and
 ```
 
 ### Version 1.0.4
-revision 1695 for this version. This version is for both raijin@nci and terra@bom.
+revision 1704 for this version. This version is for both raijin@nci and terra@bom.
 Please see on terra
 ```
 /g/sc/projects_lustre/pr_rdshare/apps/moose-client-wrapper
