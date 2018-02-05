@@ -37,28 +37,28 @@ Current repos and administration information are listed in the table below.  Not
 | access-svn:cmip5 | [LINK](https://access-svn.nci.org.au/trac/cmip5/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
 | access-svn:GCOM | [LINK](https://access-svn.nci.org.au/trac/GCOM/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
 | access-svn:ghui | [LINK](https://access-svn.nci.org.au/trac/ghui/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
-| access-svn:jules | Jhan Srbinovsky, Claire Carouge, Robin Bowen, Ashley Sulaiman, Scott Wales, Wenming Lu | xx |
+| access-svn:jules | Jhan Srbinovsky, Claire Carouge, Robin Bowen, Asri Sulaiman, Scott Wales, Wenming Lu | xx |
 | matm | Hailin Yan| xx |
 | access-svn:mom4 | [LINK](https://access-svn.nci.org.au/trac/mom4/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
 | mom4_Dec_2007 | ?? | xx |
 | access-svn:mom5 | [LINK](https://access-svn.nci.org.au/trac/mom5/admin) ??? | xx |
 | nemo | Guo Liu, Robin Bowen | Guo Liu, Robin Bowen |
-| nwp | Ashley Sulaiman, Robin Bowen, Zhihong Li | Ashley Sulaiman, Ilia Bermous, Jin Lee, Robin Bowen, Yi Xiao, Zhihong Li |
-| nwpdata | Ashley Sulaiman, Robin Bowen, Zhihong Li | Ashley Sulaiman, Ilia Bermous, Jin Lee, Robin Bowen, Yi Xiao, Zhihong Li |
+| nwp | Asri Sulaiman, Robin Bowen, Zhihong Li | Asri Sulaiman, Ilia Bermous, Jin Lee, Robin Bowen, Yi Xiao, Zhihong Li |
+| nwpdata | Asri Sulaiman, Robin Bowen, Zhihong Li | Asri Sulaiman, Ilia Bermous, Jin Lee, Robin Bowen, Yi Xiao, Zhihong Li |
 | oasis | Martin Dix, Scott Wales | xx |
 | access-svn:oasis3 | Dale Roberts, Mark Cheeseman, Robin Bowen, Martin Dix, Scott Wales, Holger Wolff, Guo Liu | xx |
-| odb | Ashley Sulaiman, Robin Bowen, Tan Le | Ashley Sulaiman, Robin Bowen, Tan Le, Yi Xiao, Zhihong Li |
-| ops | Ashley Sulaiman, Robin Bowen, Zhihong Li | Ashley Sulaiman, Ilia Bermous, Jin Lee, Robin Bowen, Yi Xiao, Zhihong Li |
+| odb | Asri Sulaiman, Robin Bowen, Tan Le | Asri Sulaiman, Robin Bowen, Tan Le, Yi Xiao, Zhihong Li |
+| ops | Asri Sulaiman, Robin Bowen, Zhihong Li | Asri Sulaiman, Ilia Bermous, Jin Lee, Robin Bowen, Yi Xiao, Zhihong Li |
 | poama | Griffith Young, Robin Wedd | xx |
 | rcm | Marcus Thatcher, Peter Dobrohotoff | xx |
-| surf | Ashley Sulaiman, Robin Bowen, Zhihong Li | Ashley Sulaiman, Imtiaz, Dharssi, Robin Bowen, Zhihong Li |
-| access-svn:um | [LINK](https://access-svn.nci.org.au/trac/um/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen, Ashley Sulaiman, Wenming Lu | 
-Ashley Sulaiman, Jhan Srbinovsky, Kai Lu, Martin Dix, Mike Rezny, Rachel Law, Scott Wales |
+| surf | Asri Sulaiman, Robin Bowen, Zhihong Li | Asri Sulaiman, Imtiaz, Dharssi, Robin Bowen, Zhihong Li |
+| access-svn:um | [LINK](https://access-svn.nci.org.au/trac/um/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen, Asri Sulaiman, Wenming Lu | 
+Asri Sulaiman, Jhan Srbinovsky, Kai Lu, Martin Dix, Mike Rezny, Rachel Law, Scott Wales |
 | access-svn:UM_Admin | [LINK](https://access-svn.nci.org.au/trac/UM_Admin/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
 | --- | --- | --- |
 | access-svn:umui | [LINK](https://access-svn.nci.org.au/trac/umui/admin) Joerg Henrichs, Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
-| utils | Ashley Sulaiman, Peter Steinle, Robin Bowen, Zhihong Li | xx |
-| var | Ashley Sulaiman, Robin Bowen, Zhihong Li | Ashley Sulaiman, Ilia Bermous, Jin Lee, Robin Bowen, Yi Xiao, Zhihong Li |
+| utils | Asri Sulaiman, Peter Steinle, Robin Bowen, Zhihong Li | xx |
+| var | Asri Sulaiman, Robin Bowen, Zhihong Li | Ashley Sulaiman, Ilia Bermous, Jin Lee, Robin Bowen, Yi Xiao, Zhihong Li |
 
 
 
