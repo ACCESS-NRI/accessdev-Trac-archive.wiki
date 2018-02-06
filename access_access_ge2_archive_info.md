@@ -36,50 +36,37 @@
      * These dates are in additional subdirectory nc/ within $YYYYMMDDHH/
      * Available dates will be retained in the reduced archive.
 
-=== New reduced archive files
+ACCESS-GE runs twice daily, 00Z & 12Z.  Both times are archived on raijin, where available; for some of the earlier periods only 12Z forecasts were run.  The reduced archive will only contain 12Z.
 
-   * Original **pd.nc** single NetCDF file per ensemble member is replaced by 4 files per member
-     * 4 pressure level files containing one field each
-       * **air_temp.nc**, **geop_ht.nc**, **relhum.nc**,  **zonal_wnd.nc** (2 pressure levels)
-     * 1 single level fields file with 6 fields:
-       * **single_level_fields.nc**: mslp, uwnd10m, vwnd10m, temp_scrn, accum_prcp, dewpt_scrn
-       * Note that uwnd10m/vwnd10m fields undergo name change from yyyymmddhh onwards, to U10/V10
+== New reduced archive files
 
-   * Other pressure levels and other single level fields are being removed from the archive.
-   * Fields are kept at 6-hourly time intervals rather than 3-hourly in the full archive. 
-   * Once-daily archives from the 12UTC daily runs are being retained; 00UTC runs are being removed.
+== Summary of reduced data fields
 
-   * Directory structure of data follows ACCESS-G2 convention
-    * $GE_RDS/gef_reduced/YYYYMMDD/HH/cf
-    * $GE_RDS/gef_reduced/YYYYMMDD/HH/pf/$ensemble_member_num
+ * Original **pd.nc** single NetCDF file per ensemble member is replaced by 7 files per member
+   * 5 pressure level files containing one field each
+     * **air_temp.nc** at 850 hPa
+     * **geop_ht.nc** at 500 hPa
+     * **relhum.nc** at 700 hPa
+     * **zonal_wnd.nc** at 850 hPa, 250 hPa
+     * **merid_wnd.nc** at 850 hPa, 250 hPa
+   * 2 single level fields file with 6 fields:
+     * **single_level_fields.nc**: mslp, uwnd10m, vwnd10m, temp_scrn, dewpt_scrn
+     * **accum_prcp.nc**: accum_prcp at 3-hourly intervals
+     * Note that uwnd10m/vwnd10m fields undergo name change to U10/V10, from 2016070100 (**check**) onwards
+ 
+ * Fields are kept at 6-hourly time intervals rather than 3-hourly as in the full archive (except for accum_prcp). 
+ * Once-daily archives from the 12UTC daily runs are being retained; 00UTC runs are being removed.
+ * Other pressure levels and other single level fields are being removed from the archive.
 
-   * All files have been converted to netCDF4 and relevant global attributes updated to include metadata identifying which version of GE2 system was run, corresponding to (1), (2), (3) above.
+ * Directory structure of data follows ACCESS-G2 convention
+  * $GE_RDS/gef_reduced/YYYYMMDD/HH/cf
+  * $GE_RDS/gef_reduced/YYYYMMDD/HH/pf/$ensemble_member_num
 
-=== Summary of reduced data fields
+ * All files have been converted to netCDF4 and relevant global attributes updated to include metadata identifying which version of GE2 system was run, corresponding to (1), (2), (3) above.
 
-* single level 
- * mslp
- * accum_prcp
- * temp_scrn
- * dewpt_scrn
- * u10 or uwnd10m
- * v10 or vwnd10m
+== New global attributes for reduced data files
 
-* pressure level
- * zonal_wnd @ 850 hPa
- * zonal_wnd @ 250 hPa
- * air_temp @ 850 hPa
- * relhum @ 700 hPa
- * geop_ht @ 500 hPa
-
-
-
-
-=== New global attributes for reduced data files
-
-NOTE: Global attributes of "reduced data" will vary to reflect GE2 version changes.
-
- * global attributes:
+ * Sample global attributes:
   * :Conventions = "CF-1.5,ACDD v1.3" ;
   * :title = "BoM APS2 Global Ensemble Forecast data" ;
   * :summary = "Reduced archive of BoM APS2 global ensemble N216 10-day forecasts. This is a research trial system, not an operational Bureau system." ;
@@ -94,7 +81,7 @@ NOTE: Global attributes of "reduced data" will vary to reflect GE2 version chang
   * :base_time = "12" ;
   * :ensemble_member = "001" ;
 
-=== Full data fields (NetCDF header summary)
+== Full data fields (NetCDF header summary)
 
  * Single level fields: ( 81x325x432 ):
   * float topog(time, lat, lon) ;
@@ -126,6 +113,37 @@ NOTE: Global attributes of "reduced data" will vary to reflect GE2 version chang
   * float geop_ht(time, lvl, lat, lon) ;
   * float air_temp(time, lvl, lat, lon) ;
   * float relhum(time, lvl, lat, lon) ;
+
+== Missing data
+
+There are a number of archive dates which are missing or incomplete.  These affected the first periods of the archive from Dec 2013 to Sep 2015, later versions of the transfer scripts do not have missing data.  In creating the reduced archive, only complete dates have been kept.  The missing dates in the reduced archive are:
+ * 20140208
+ * 20140506
+ * 20140526
+ * 20140703
+ * 20140705
+ * 20140710
+ * 20140730
+ * 20140918
+ * 20141218
+ * 20141225
+ * 20141229
+ * 20150201
+ * 20150210
+ * 20150323
+ * 20150404
+ * 20150522
+ * 20150625
+ * 20150816
+ * 20151130
+ * 20151202
+ * 20151207
+ * 20151231
+ * 20160106
+ * 20160107
+ * 20160209
+ * 20160403
+ * 20160508
 
 == NCI JIRA tickets
 
