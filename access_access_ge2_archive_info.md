@@ -114,7 +114,7 @@ ACCESS-GE runs twice daily, 00Z & 12Z.  Both times are archived on raijin, where
 
 == Missing data
 
-There are a number of archive dates which are missing or incomplete.  These affected the first periods of the archive from Dec 2013 to Sep 2015, later versions of the transfer scripts do not have missing data.  In creating the reduced archive, only complete dates have been kept.  There are 27 missing dates out of 649 days for the Dec 2013 to Sep 2015 period in the reduced archive:
+There are a number of archive dates which are missing or incomplete.  These affected the first periods of the archive from Dec 2013 to Sep 2015, run on Ngamai; the later Australis period does not have any missing data.  In creating the reduced archive, only complete dates have been kept.  There are 27 missing dates out of 649 days for the Dec 2013 to Sep 2015 period in the reduced archive:
 
  * 20140208
  * 20140506
