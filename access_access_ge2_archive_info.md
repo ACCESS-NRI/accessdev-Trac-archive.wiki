@@ -50,7 +50,7 @@ ACCESS-GE runs twice daily, 00Z & 12Z.  Both times are archived on raijin, where
    * 2 single level fields file with 6 fields:
      * **single_level_fields.nc**: mslp, uwnd10m, vwnd10m, temp_scrn, dewpt_scrn
      * **accum_prcp.nc**: accum_prcp at 3-hourly intervals
-     * Note that uwnd10m/vwnd10m fields undergo name change to U10/V10, from 2016070100 (**check**) onwards
+     * Note that uwnd10m/vwnd10m fields undergo name change to u10/v10, from 2016070100 (**check**) onwards
  
  * Fields are kept at 6-hourly time intervals rather than 3-hourly as in the full archive (except for accum_prcp). 
  * Once-daily archives from the 12UTC daily runs are being retained; 00UTC runs are being removed.
