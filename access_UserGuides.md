@@ -21,6 +21,7 @@ The following links go into more detail about the various components of access a
 ### Other guides
   - [Getting Connected](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/GettingConnected#)
   - [Using SSH](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Guides/SSH#)
+  - [Conda environements](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UserGuides/conda#)
 
   
 ### Presentations
