@@ -103,7 +103,15 @@ The vertical levels where the analysis increments are largest do not coincide wi
 
 ### Longer trial
 
-#### =### Diary=
+#### Results
+
+For plots of some verification results see:
+
+[https://accessdev.nci.org.au/~jtl548/verpy/plots/da/sat_da/himawari8/ahiclear/obs_impact/long_trial/global/data.ln/verpy](https://accessdev.nci.org.au/~jtl548/verpy/plots/da/sat_da/himawari8/ahiclear/obs_impact/long_trial/global/data.ln/verpy)
+
+Based on the limited verification it looks like the impact of H8/AHI CSR is very nearly nil. This is not surprising as the number of FOV's passed to VAR is 6000-7000 and among those FOV's only a subset of IR bands are passed.
+
+#### Diary
 
 ##### u-aj730
 
