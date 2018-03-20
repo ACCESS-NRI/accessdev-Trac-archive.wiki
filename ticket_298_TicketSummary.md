@@ -23,7 +23,7 @@ Following 2 suites were used,
 | | | | |
 | Control | u-aj730 | | A copy of the standard APS3 global suite, u-ag312@24892 (equivalent to UKMO PS38 suite). 
 
- **Note.** At the particular revision when the suite was copied the trial period was 20160515T06 - 20160731T12. This suits my purpose as H8/AHI CSR data are available from marsdev starting from May 2016 (???? when????) |
+ **Note.** At the particular revision when the suite was copied the trial period was 20160515T06 - 20160731T12. The data were available on marsdev and were copied to Raijin Bufr archive but since then they were cleaned out. On marsop AHI data are available from Oct 2017 |
 | Single-obs trial | u-aj977 | | a copy of u-aj730 with modifications to make OPS tasks for AHI CSR work; further modfications to assimilate only a single obs |
 | Longer trial | u-am137 | | a copy of u-aj730 with modifications to make OPS tasks for AHI CSR work; copy of u-aj977 at an earlier revision plus additional mods |
 
@@ -103,7 +103,7 @@ The vertical levels where the analysis increments are largest do not coincide wi
 
 ### Longer trial
 
-#### Diary
+#### =### Diary=
 
 ##### u-aj730
 
