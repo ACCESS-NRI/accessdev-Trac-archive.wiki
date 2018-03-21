@@ -111,6 +111,9 @@ For plots of some verification results see:
 
 Based on the limited verification it looks like the impact of H8/AHI CSR is very nearly nil. This is not surprising as the number of FOV's passed to VAR is 6000-7000 and among those FOV's only a subset of IR bands are passed.
 
+**ToDo.** Calculate o-b using archived ODB2 files.
+
+
 #### Diary
 
 ##### u-aj730
