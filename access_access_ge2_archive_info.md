@@ -8,7 +8,7 @@
 
 == ACCESS-GE2 archive data location at NCI
 
- * The top directory for access_ge RDS archive at NCI/raijin is: **/g/data3/dev_aps2/access-ge/** (GE_RDS)
+ * The top directory for access_ge RDS archive at NCI/raijin is: **/g/data3/na3/dev_aps2/access-ge/** (GE_RDS)
    * Note: Users need to apply to be in group "na3" to have read access
 
 == Original full archive locations
