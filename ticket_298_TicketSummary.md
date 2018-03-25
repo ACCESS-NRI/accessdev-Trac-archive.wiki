@@ -2,7 +2,7 @@
 
 ## Aim
 
-1. Single observation test - look at vertical and horizontal spread of an CSR radiance
+1. Single observation test - look at vertical and horizontal spread of a CSR radiance
 2. Effect of AHI CSR radiances on 4DVAR convergence
 3. "OSDP 6 - SatRad processing of geostationary clear-sky radiances" reports,
    a. "Improvement in analysed winds and humidities between 400 and 800 hPa has been observed."
