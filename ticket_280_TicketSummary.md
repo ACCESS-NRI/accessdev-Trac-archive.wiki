@@ -25,6 +25,8 @@ Then the updated installation may go into,
 
    raijin6:/projects/access/da/utilities/var/varstats/varstats
 
+**Note 1.** VARstats was not installed on Accessdev as Python module, 'matplotlib' is not installed on Accessdev
+
 ### Modifications to the source code
 
 The following modifications have been introduced to the source code  
