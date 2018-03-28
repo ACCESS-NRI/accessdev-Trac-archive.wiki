@@ -109,10 +109,13 @@ For plots of some verification results see:
 
 [https://accessdev.nci.org.au/~jtl548/verpy/plots/da/sat_da/himawari8/ahiclear/obs_impact/long_trial/global/data.ln/verpy](https://accessdev.nci.org.au/~jtl548/verpy/plots/da/sat_da/himawari8/ahiclear/obs_impact/long_trial/global/data.ln/verpy)
 
-Based on the limited verification it looks like the impact of H8/AHI CSR is very nearly nil. This is not surprising as the number of FOV's passed to VAR is 6000-7000 and among those FOV's only a subset of IR bands are passed.
+Based on the limited verification it looks like the impact of H8/AHI CSR is neutral. This is not surprising as the number of FOV's passed to VAR is 6000-7000 and among those FOV's only a subset of IR bands are passed.
 
-**ToDo.** Calculate o-b using archived ODB2 files.
+Analysis fit to observations is,
 
+ [https://accessdev.nci.org.au/~jtl548/varstats/plots/da/sat_da/himawari8/ahiclear/obs_impact/long_trial/global/data.ln/varstats_ahiclear/plotsdir/cntrlu-aj730_experu-am137_glu_i-1_l0_S0_E-1_var](https://accessdev.nci.org.au/~jtl548/varstats/plots/da/sat_da/himawari8/ahiclear/obs_impact/long_trial/global/data.ln/varstats_ahiclear/plotsdir/cntrlu-aj730_experu-am137_glu_i-1_l0_S0_E-1_var)
+
+It appears the impact on analysis is neutral as well [**ToDo.** revisit the plots later]. 
 
 #### Diary
 
