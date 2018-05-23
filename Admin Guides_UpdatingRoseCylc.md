@@ -28,7 +28,7 @@ Set the new version to the correct tag
 % git checkout 6.7.0
 ```
 
-Create file conf/job-init-env.sh as follows with the rose version set appropriately (see #189)
+Create file etc/job-init-env.sh as follows with the rose version set appropriately (see #189).
 ```
 . /etc/profile
 . ~/.profile
