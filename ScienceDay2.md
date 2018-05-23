@@ -1,6 +1,6 @@
 # ACCESS Science Day 2 
 
-A proposed end of year gathering for the ACCESS community to share current work. Date to be confirmed. By video conference across one site in each capital city.
+A proposed gathering for the ACCESS community to share current work. Date to be confirmed. By video conference across one site in each capital city.
 
 ----
 Back to [Events](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
