@@ -21,7 +21,7 @@ This is the main landing page for all general users and developers of the Austra
 = Events
 
   * Current events
-   * [ACCESS CMIP6 workshop, 1st June 2018](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/CMIP6workshop#)
+   * [ACCESS CMIP6 meeting, 1st June 2018](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/CMIP6workshop#)
    * [Proposed ACCESS Science Day, TBA](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ScienceDay2#)
 
   * [Previous events](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/PreviousEvents#)
