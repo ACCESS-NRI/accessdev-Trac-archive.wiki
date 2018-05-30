@@ -1,1 +1,1 @@
-**ACCESS-CM SSS restoring experiment**
+**How to setup SSS restoring experiment in ACCESS coupled model**
