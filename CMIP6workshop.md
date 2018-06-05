@@ -1,7 +1,8 @@
-# ACCESS CMIP6 meeting, Friday 1st June, 2-4pm
+# ACCESS CMIP6 meeting, Friday 1st June, 2018, 2-4pm
 
-This meeting will share progress on ACCESS CMIP6 preparation particularly around freezing the model version and evaluation of trial simulations. 
+This meeting shared progress on ACCESS CMIP6 preparation, particularly around freezing the model version and evaluation of trial simulations. 
 
+CSIRO Aspendale lecture theatre + CSIRO/BoM/Uni video connections.
 
 ## The meeting presentations are now available at "Attachments" at bottom of page.
 
@@ -24,8 +25,6 @@ This meeting will share progress on ACCESS CMIP6 preparation particularly around
 
 **15:40-16:30 Discussion**
 
-
-The meeting will be run from the CSIRO Aspendale lecture theatre and is also available by video (Pimelea and Derwent rooms have been booked for CSIRO staff in Canberra and Hobart).
 
 ----
 Back to [Events](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
