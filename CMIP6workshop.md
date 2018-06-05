@@ -2,7 +2,9 @@
 
 This meeting will share progress on ACCESS CMIP6 preparation particularly around freezing the model version and evaluation of trial simulations. 
 
-The meeting presentations are now available at "Attachments" at bottom of page.
+
+## The meeting presentations are now available at "Attachments" at bottom of page.
+
 
 **Agenda:** {Aim for short 10 minute presentations (8 slides max) with 5 minutes for questions/discussion and speaker changeover.}
 
