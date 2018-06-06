@@ -1,4 +1,4 @@
-# ACCESS CMIP6 meeting, Friday 1st June, 2018, 2-4pm
+# ACCESS CMIP6 Community update meeting from Aspendale Fri 1st June, 2-4 pm
 
 This meeting shared progress on ACCESS CMIP6 preparation, particularly around freezing the model version and evaluation of trial simulations. 
 
