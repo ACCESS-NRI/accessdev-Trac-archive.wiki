@@ -123,7 +123,7 @@ In "my_setup_dat.py", One only link is pointing this directory, no unzip or ungz
 
 Also the data read from log file stored in *.pkl file.  It’s a binary file.
 
-**Note 1.** When Varstats runs it creates the 'plotsdir/' subdirectory in the installation directory. Since this package will be phased out and won't be developed the script was not modified to change this behaviour. The most convenient way to run Varstats is to take a branch of the source in the branch (https://access-svn.nci.org.au/svn/utils/branches/varstats) and then check out your own copy and modified it.
+**Note 1.** When Varstats runs it creates the 'plotsdir/' subdirectory in the installation directory. Since this package will be phased out and won't be developed the script was not modified to change this behaviour. The most convenient way to run Varstats is to take a branch of the source in the branch (https://access-svn.nci.org.au/svn/utils/branches/varstats) which has local modifications. Then check out your own working copy and modify it to suit your needs.
 
 ## Documentation
 
