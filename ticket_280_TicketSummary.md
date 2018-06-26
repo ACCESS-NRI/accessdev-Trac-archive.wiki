@@ -127,7 +127,7 @@ Also the data read from log file stored in *.pkl file.  It’s a binary file.
 
 ## Documentation
 
-As VARstats is not available yet on the MOSRS repository its documentation is not browserable either. As a temporary solution I have put a copy of Anna Booton's User Guide on my accessdev 'public_html' location. So it's URL is,
+As VARstats is not available yet on the MOSRS repository its documentation is not browseable. As a temporary solution I have put a copy of Anna Booton's User Guide on my accessdev 'public_html' location. So it's URL is,
 
 https://accessdev.nci.org.au/~jtl548/varstats/VARstats.pdf
 
@@ -138,11 +138,7 @@ Relevant plots at above directory.
 
 sample display and its explanation at Wiki:
  http://ngamai04:8011/APS1/wiki/SWGNotes_20160603
-Some examples of our APS3 run: i.e:, ad269 (hybrid var) and ad040 for (Sat) Obs impacts on VAR and OPS [ ​https://accessdev.nci.org.au/~xds548/varstatplots_ad040_wrt_ad269.html ] [ ​https://accessdev.nci.org.au/~xds548/opsstatplots_ad040_wrt_ad269.html ] 
-
-
-
-# Attachments
+Some examples of our APS3 run: i.e:, ad269 (hybrid var) and ad040 for (Sat) Obs impacts on VAR and OPS [ ​https://accessdev.nci.org.au/~xds548/varstatplots_ad040_wrt_ad269.html ] [ ​https://accessdev.nci.org.au/~xds548/opsstatplots_ad040_wrt_ad269.html ]# Attachments
 
 - [VARSTATS.tgz](https://accessdev.nci.org.au/trac/attachment/ticket/280/TicketSummary/VARSTATS.tgz)
 - [VARstats.pdf](https://accessdev.nci.org.au/trac/attachment/ticket/280/TicketSummary/VARstats.pdf)
