@@ -48,4 +48,5 @@ The Layout of the SMOCS svn Repository
            * run_dev_ts_collect.sh
            * run_ts_smocs_collect.sh
  **--> tools**
-           * bodoView.py
+           * bodoView.py    - test smocs file viewer.
+           * smocsView.py   - Updated smocs file viewer
