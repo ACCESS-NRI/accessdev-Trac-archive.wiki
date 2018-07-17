@@ -8,7 +8,7 @@ The Layout of the SMOCS svn Repository
  **--> doc**
  **--> python**
       **--> Collect**
-"           "* run_mpi_smocs.py     -  Run smocs collect scripts using mpi4py (replaces job_pool.sh)
+           * run_mpi_smocs.py     -  Run smocs collect scripts using mpi4py (replaces job_pool.sh)
            * UM_ScanConcat.py     -  Join individual forecast json files into full forecast json file.
            * UM_ScanFile.py       -  Create a json file with the smocs for a single file.
            * UM_ScanTest.py       -  Test script.
