@@ -1,4 +1,13 @@
 **How to setup SST restoring experiment in ACCESS coupled model**
+==============
+# History
+#  22 July 2018
+#  Page created by Arnold Sullivan
+#  Reference:
+# Experiment was setup by Christine Chung and Francois Delage
+#  for more details please contact:
+#  christine.chung@bom.gov.au & francois.delage@bom.gov.au
+==============
 
 Ksh-Version of ACCESS
 
