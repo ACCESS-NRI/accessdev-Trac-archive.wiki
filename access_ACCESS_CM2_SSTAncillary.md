@@ -1,3 +1,11 @@
+=============
+History
+create by Benjamin Ng
+Purpose: convert netCDF sst forcing file to UM pp format for UM 10x
+email:Benjamin.Ng@csiro.au
+
+=============
+
 Load the following modules:
 
 module use ~access/modules
