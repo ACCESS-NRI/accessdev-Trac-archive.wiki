@@ -45,6 +45,17 @@ in the job file before running xmessage so other non-debug suites should keep ru
 
 cylc shows the debug job in the "ready submitting now" state rather than picking up that it is actually submitted. However it does detect when it starts to run and everything seems to work.
 
+## cylc 7.7 and later versions
+Cylc 7.7 added a new configuration item, `process pool timeout` with a default of 10 minutes.
+
+Something about the way the message window gets set up means that, for cylc, the task stays in the ready state rather than submitted so this limit applies and kills the X connection to raijin. Unfortunately it’s a user/site configuration item rather than something you can set in the suite.
+
+In `$HOME/.cylc/global.rc` on accessdev, add
+```
+process pool timeout = PT60M
+```
+at the top.
+
 ## Issues
 There is one unfortunate complication from the way rose implements the ulimit option. Many suites have
 ```
