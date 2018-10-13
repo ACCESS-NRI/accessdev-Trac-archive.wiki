@@ -36,7 +36,7 @@ Purpose: try to apply high pass filter to the atmospheric variables
 ;=====band pass=====
 
 
-4. add on climatology data.
+4. add on climatology data. (make_run_u10.sh) 
 
 
 create climatology extended file
