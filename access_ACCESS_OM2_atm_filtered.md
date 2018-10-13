@@ -14,6 +14,9 @@ Purpose: try to apply high pass filter to the atmospheric variables
 
 3. move outputs to ruby and apply filtering then break into each year
 
+
+(make_run_ncl_bp_concat_u_10.sh call get_nc_example5.ncl)
+
 ;=====high pass=====
 
     opt   = 0
@@ -34,6 +37,27 @@ Purpose: try to apply high pass filter to the atmospheric variables
 
 
 4. add on climatology data.
+
+
+create climatology extended file
+
+cdo yhourmean ${varArray}.${prdArray}.nc ${varArray}.${prdArray}.hrclim.nc
+
+cdo yhoursub ${varArray}.${prdArray}.nc ${varArray}.${prdArray}.hrclim.nc ${varArray}.${prdArray}.hranom.nc
+
+cdo sub ${varArray}.${prdArray}.nc ${varArray}.${prdArray}.hranom.nc ${varArray}.${prdArray}.hrrepeat.nc
+
+
+Loop throughout years
+cdo selyear,$i/$i ${varArray}.${prdArray}.hrrepeat.nc ${varArray}_clim/${varArray}.${i}.hrrepeat.nc
+
+cdo add ${varArray}_clim/${varArray}.${i}.hrrepeat.nc ${varArray}/${varArray}.bandpass.${i}.nc ${varArray}/${varArray}.bandpass.${i}.09102018.nc
+
+
+Change time calendar from standard to gregorian
+
+ncatted -a calendar,time,o,c,gregorian ${varArray}/${varArray}.bandpass.${i}.09102018.nc
+
 
 
 
