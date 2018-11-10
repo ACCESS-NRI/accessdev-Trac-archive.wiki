@@ -29,7 +29,7 @@ TAG has requested input for Dec 2019 meeting on proposed and possible activities
 === TICT: UM Configuration Testing and system refresh 
 
  * WP leads: Michael Naughton, Richard Glover
- * BoM contacts and contributors: Michael Naughton, Ilia Bermous, Lawrie Rikus and others
+ * BoM contacts and contributors: Michael Naughton, Ilia Bermous, Lawrie Rikus, Milton Woods and others
  * Ilia work on UM optimisation
  * Possible work on updating UM builds to all-in-one versions
  * Possible work on regular BoM Rose-stem testing for UM/OPS/VAR
