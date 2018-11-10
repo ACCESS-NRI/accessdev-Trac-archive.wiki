@@ -51,7 +51,7 @@ TAG has requested input for Dec 2019 meeting on proposed and possible activities
 
 === TIRS: Rose & Cylc Development and Design 
 
- * WP leads: (was David Matthews, Hilary Oliver)
+ * WP leads: David Matthews, Hilary Oliver
  * BoM points of contact and contributors: Alan Riley, Tim Pugh, Jacinta Richardson, Damian Agius, Milton Woods, Tom Coleman
  * BoM to collaborate and contribute to Rose and Cylc.  
  * BoM-Altair Cylc Project possible contributions:
