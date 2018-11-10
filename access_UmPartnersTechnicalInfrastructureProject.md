@@ -4,7 +4,10 @@
 
 == Revision status
 
- * [Michael Naughton 05/02/2018] **Work in progress:** This page is currently being updated for 2018-19 plans.  Information below is subject to change.  Initial update is for Bureau parts only; CSIRO parts will not be changed; i.e. they will still refer to CSIRO 2017-18 plans until they are updated.
+ * [Michael Naughton 11/11/2018] **Work in progress:** This page is currently being updated for 2018-20 plans.  Information below is subject to change.  Initial update is for Bureau parts only; CSIRO parts will not be changed; i.e. they will still refer to previous CSIRO plans until they are updated.
+
+ * [Michael Naughton 11/11/2018] [UMTIPBoMTagPlanning](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPBoMTagPlanning#)
+
 
 ## Overview
 
