@@ -68,13 +68,13 @@ TAG has requested input for Dec 2019 meeting on proposed and possible activities
  * BoM contacts and contributors: Justin Freeman, Joerg Henrichs, Milton Woods, Mirko Velic 
    * BoM involvement in TIEX/LFRic activities
 
-=== Secondary Work Packages
+=== Other possible collaboration areas
 
-=== Improver
+==== Improver
 
-=== Seasonal forecasting
+==== Seasonal forecasting
 
-=== Regional reanalysis
+==== Regional reanalysis
 
 == Previous versions of this page
 
