@@ -4,11 +4,11 @@
 
 == Revision status
 
- * [Michael Naughton 11/11/2018] **Work in progress:** This page is currently being updated for 2019-20 plans.  Information below is subject to change.  This page is for BoM parts only.
+ * [Michael Naughton 11/11/2018] **Work in progress:** Information below is subject to change.  This page is for BoM parts only.
 
 ## Overview
 
-TAG has requested input for Dec 2019 meeting on proposed and possible activities for 2019-20.  This wiki page contains some BoM notes for response.
+TAG has requested input for Dec 2019 meeting on proposed and possible activities for 2019-20.  This wiki page contains BoM notes for response.
 
 ## BoM 2019-20 contributions
 
@@ -38,7 +38,7 @@ TAG has requested input for Dec 2019 meeting on proposed and possible activities
 === TIDA: Data Assimilation and observations capability 
 
  * WP leads: Peter Steinle, Adam Maycock
- * BoM points of contact and contributors: Andy Smith (0.8), Peter Steinle (0.1), Tan Le (0.2)
+ * BoM points of contact and contributors: Andy Smith, Peter Steinle, Fiona Smith, Tan Le et al.
  * Andy Smith work on observations processing and monitoring
  * Fiona Smith et al. work on DA control files
 
@@ -52,10 +52,10 @@ TAG has requested input for Dec 2019 meeting on proposed and possible activities
 === TIRS: Rose & Cylc Development and Design 
 
  * WP leads: David Matthews, Hilary Oliver
- * BoM points of contact and contributors: Alan Riley, Tim Pugh, Jacinta Richardson, Damian Agius, Milton Woods, Tom Coleman
+ * BoM points of contact and contributors: Alan Riley, Tim Pugh, Jacinta Richardson, Damian Agius, Martin Ryan, Milton Woods, Tom Coleman
  * BoM to collaborate and contribute to Rose and Cylc.  
  * BoM-Altair Cylc Project possible contributions:
-   * Funding for Hilary Oliver salary
+   * Funding Hilary Oliver development work through Altair contract
    * Message broker development
    * Dashboard and reporting functionality
    * Rose and Cylc security evaluation and hardening
@@ -68,12 +68,14 @@ TAG has requested input for Dec 2019 meeting on proposed and possible activities
  * BoM contacts and contributors: Justin Freeman, Joerg Henrichs, Milton Woods, Mirko Velic 
    * BoM involvement in TIEX/LFRic activities
 
-=== Other areas for possible TI collaboration
+=== Other possible areas for TI collaboration
 
 #### Improver Seasonal forecasting
-==== Regional reanalysis
+#### Regional reanalysis Thunderstorm forecasting 
 
 == Previous versions of this page
+
+ * None yet
 
 ## Links
 
