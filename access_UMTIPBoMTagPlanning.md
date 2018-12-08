@@ -67,6 +67,7 @@ TAG has requested input for Dec 2019 meeting on proposed and possible activities
  * WP lead: 
  * BoM contacts and contributors: Justin Freeman, Joerg Henrichs, Milton Woods, Mirko Velic 
    * BoM involvement in TIEX/LFRic activities
+   * Ref TIEX plans
 
 === Other possible areas for TI collaboration
 
