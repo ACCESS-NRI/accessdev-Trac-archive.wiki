@@ -13,7 +13,7 @@ An effort to set up a centralised, consultative, consolidated python-conda envir
 
 ## Name of the environment
 
-We propose "bom-nwptools" a the package name. However, eventually we could end up with total 4 versions. There is a requirement to support both python 2 and python3. Also, as a release strategy, it would be easier to manage if there is an unstable version for the above packages. The module could be potentially named as:
+We propose "bom-nwptools" as the package name. There is a possibility that we could eventually end up with a total of 4 versions. There is a requirement to support both python2 and python3. Also, as a release strategy, it would be easier to manage if there is an unstable version for each of the above packages. The module could be potentially named as:
 
 ```
 conda/bom-nwptools27
@@ -22,12 +22,12 @@ conda/bom-nwptools3
 conda/bom-nwptools3-unstable
 ```
 
-Note: It would be worth finding out the naming convention for CoE-CMS naming convention given to the conda packages.
+Note: It would be worth finding out more about the CoE-CMS naming convention used for their conda packages.
  
 
 ## Python 2.x.x environment
 
-The following is an initial list of packages for conda/bom-nwptools27 environment, given in the format of yml file:
+The following is an initial list of packages for conda/bom-nwptools27 environment, given in the format of yml file. There are obviously a few packages that are not in the channels. Claire recommend we create our own channel. Otherwise, this has to be installed out of the source code directly.
 
 ```
 name: bom-nwptools27
