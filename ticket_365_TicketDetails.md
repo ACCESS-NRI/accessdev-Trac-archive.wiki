@@ -7,3 +7,10 @@ Macquarie Island is an important observation location as demonstrated by FSOI re
 Targeted observation vs. Kelly et al. (200?)
 
 Limitation: In all the FSOI tests in which Macquarie Island was identified as having relative large impact energy norm was computed for Australian domain. Will this result carry over if the norm area is South Pacific, South America, etc.?
+
+## Experimental set-up
+
+* Control: u-be286
+
+* Experiment: u-be334
+
