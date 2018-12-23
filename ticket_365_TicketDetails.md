@@ -11,8 +11,11 @@ Limitation: In all the FSOI tests in which Macquarie Island was identified as ha
 ## Experimental set-up
 
 ### Control
+
 * Suite ID: u-be286
 
 ### Experiment
+
 * Suite ID: u-be334
 * From sonde and surface stationlists rejected all observations from Macquarie Island (WMO ID 94998; BOM station number 300004)
+* Macquarie Island seems to do 2 radiosonde observations a day: 11 and 23 (Check????)
