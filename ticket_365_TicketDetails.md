@@ -10,7 +10,9 @@ Limitation: In all the FSOI tests in which Macquarie Island was identified as ha
 
 ## Experimental set-up
 
-* Control: u-be286
+### Control
+* Suite ID: u-be286
 
-* Experiment: u-be334
-
+### Experiment
+* Suite ID: u-be334
+* From sonde and surface stationlists rejected all observations from Macquarie Island (WMO ID 94998; BOM station number 300004)
