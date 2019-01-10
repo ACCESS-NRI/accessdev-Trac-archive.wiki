@@ -22,3 +22,12 @@ Limitation: In all the FSOI tests in which Macquarie Island was identified as ha
 * Macquarie Island seems to do 2 radiosonde observations a day: 11 and 23 (Check????)
 * sonde varobs file contains MDI for the call sign, 94998
 * surface varobs file does not contain observations for the call sign, 94998
+
+### Diary
+
+#### u-be286
+
+| Cycle time | Failed task | Reason for failure | Action taken |
+| --- | --- | --- | --- |
+| | | | |
+| 20171215T0600Z | gl[mu]_ops_process_background_ahiclear | Not known | Reset to succeeded |
