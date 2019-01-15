@@ -23,6 +23,10 @@ Limitation: In all the FSOI tests in which Macquarie Island was identified as ha
 * sonde varobs file contains MDI for the call sign, 94998
 * surface varobs file does not contain observations for the call sign, 94998
 
+### Results
+
+My working hypothesis is that areas of difference will propagate downstream with increasing forecast lead time. If for a particular forecast hour the differences are averaged we may see a track.
+
 ### Diary
 
 #### u-be286
