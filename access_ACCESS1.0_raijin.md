@@ -22,7 +22,7 @@ svn co https://access-svn.nci.org.au/svn/cmip5/trunk/bin@[80]
 
 Create “submodels” directory under ACCESSHOME
 ```
-mkdir -p ACCESSHOME/submodels
+mkdir ACCESSHOME/submodels
 ```
 
 ### CICE4.1
