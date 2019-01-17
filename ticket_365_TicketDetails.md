@@ -32,6 +32,15 @@ Limitation: In all the FSOI tests in which Macquarie Island was identified as ha
 | | | | |
 | 20171215T0600Z | gl[mu]_ops_process_background_ahiclear | Not known | Reset to succeeded |
 
+#### u-be334
+
+| Cycle time | Failed task | Reason for failure | Action taken |
+| --- | --- | --- | --- |
+| | | | |
+| 20171215T0600Z | gl[mu]_ops_process_background_ahiclear | Not known | Reset to succeeded |
+
 ## Results
 
-My working hypothesis is that areas of difference will propagate downstream with increasing forecast lead time. If for a particular forecast hour the differences are averaged we may see a track.
+My working hypothesis is that areas of difference will propagate downstream with increasing forecast lead time,
+
+   * Simply looking at difference for a particular basetime may not yield anything. Better way to bring out differences is to average all the differences for each forecast range. This is based on my hunch: at 00 forecast hour absence of Macquarie Island obs should produce differences around the Island. This difference will move eastward while being amplified
