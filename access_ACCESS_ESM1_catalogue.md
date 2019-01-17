@@ -1,12 +1,23 @@
 # ACCESS-ESM1 catalogue
 
-The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archive/{run_name}. Atmosphere and land output are in UM binary format (pp-files) and ocean output in netcdf format.
+The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archive/{run_name}. Atmosphere and land output are in UM binary format (pp-files) and ocean output in netcdf format.\\
+**Note:** as of 01/2019 the ESM1 output has been moved to a different location. Most of the output is now stored here:
+
+/OSM/CBR/OA_ACCESS_ESM1/work
+
+This folder is accessible from a CSIRO machine (i.e. ruby or pearcey). You might need to contact Tilo Ziehn (tilo.ziehn@csiro.au) to obtain permission to access to this folder.
+
+As small number of runs have been archived and stored on tape on raijin in:
+
+txz599/ACCESS
+
+Runs that have been archived and moved to tape are marked with "*".
 
 ## Concentration driven runs (prescribed atmospheric CO,,2,, concentrations)
 
 ### Control runs
 
-**1. PI-C2C-09A** 
+**1. PI-C2C-09A**^* 
 * Pre-industrial control run from year 1 to 325
 * Prescribed LAI
 * Executables used
@@ -18,7 +29,7 @@ The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archi
 * Ocean parameters
   * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/oct13b/bgc_param.nc
 
-**2. PI-C2C-09B**
+**2. PI-C2C-09B**^*
 * Pre-industrial control run from year 1 to 325
 * Prognostic LAI
 * Executables used
@@ -349,7 +360,7 @@ The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archi
 * Ocean parameters
   * BGC parameters: /short/p66/txz599/ACCESSHOME/ocean_restart/oct13b/bgc_param.280.nc
 
-**29. PI-4co2-10B**
+**29. PI-4co2-10B**^*
 * 4 times CO,,2,, run from year 801 to 950 
 * Prognostic LAI
 * Executables used
@@ -366,7 +377,7 @@ The output for all runs is located on raijin in /g/data1/p66/txz599/ACCESS/archi
 
 ### Control runs
 
-**30. PI-EDC-10T**
+**30. PI-EDC-10T**^*
 * Pre-industrial control run from year 801 to 1000
 * Prognostic LAI
 * Executables used
