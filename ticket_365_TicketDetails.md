@@ -31,6 +31,9 @@ Limitation: In all the FSOI tests in which Macquarie Island was identified as ha
 | --- | --- | --- | --- |
 | | | | |
 | 20171215T0600Z | gl[mu]_ops_process_background_ahiclear | Not known | Reset to succeeded |
+| 20171231T1800Z | gl[mu]_ops_process_background_airs | stderr has, 
+
+ `Delayed replication with compression` | Reset to succeeded |
 
 #### u-be334
 
@@ -38,6 +41,9 @@ Limitation: In all the FSOI tests in which Macquarie Island was identified as ha
 | --- | --- | --- | --- |
 | | | | |
 | 20171215T0600Z | gl[mu]_ops_process_background_ahiclear | Not known | Reset to succeeded |
+| 20171231T1800Z | gl[mu]_ops_process_background_airs | stderr has, 
+
+ `Delayed replication with compression` | Reset to succeeded |
 
 ## Results
 
