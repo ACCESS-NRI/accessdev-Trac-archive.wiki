@@ -34,7 +34,7 @@ For totalview to be able to open windows back on accessdev the ssh communication
 ```
 [hosts]
      [[raijin.*]]
-        cylc executable = /projects/access/bin/cylc_totalview
+        cylc executable = /projects/access/bin/totalview_cylc
 ```
 
 This script checks for the line
