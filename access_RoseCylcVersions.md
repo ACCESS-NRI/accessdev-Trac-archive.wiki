@@ -40,5 +40,5 @@ If you simply restart a stopped suite it will use the new default versions which
 | 2017.05.0 | 7.4.0 | 2017-07-25 | | https://vlrepos.nci.org.au/tg8/puppet/issues/31 |
 | 2018.02.0 | 7.6.0 | - | | https://vlrepos.nci.org.au/tg8/puppet/issues/40 |
 | 2018.06.0 | 7.7.1 | - | | https://vlrepos.nci.org.au/tg8/puppet/issues/40 |
-| 2018.11.0 | 7.8.1 | - | | https://vlrepos.nci.org.au/tg8/puppet/issues/47 |
+| 2019.01.0 | 7.8.1 | - | | https://vlrepos.nci.org.au/tg8/puppet/issues/47 |
 
