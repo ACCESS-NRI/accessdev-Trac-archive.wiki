@@ -4,6 +4,8 @@
 
 == Revision status
 
+ * [Michael Naughton 15/02/2019] **Work in progress:** This page is currently being updated for BoM 2019-20 plans.  Information below is subject to change.  Initial update is for Bureau parts only; CSIRO parts will not be changed; i.e. they will still refer to previous CSIRO plans until they are updated.
+
  * [Michael Naughton 11/11/2018] **Work in progress:** This page is currently being updated for 2019-20 plans.  Information below is subject to change.  Initial update is for Bureau parts only; CSIRO parts will not be changed; i.e. they will still refer to previous CSIRO plans until they are updated.
 
  * [Michael Naughton 11/11/2018] [UMTIPBoMTagPlanning](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPBoMTagPlanning#)
@@ -15,10 +17,10 @@ The UM Partnership Technical Infrastructure Project (UMTIP) is a collaborative p
 
 Participation of core members (UK Met Office, Bureau-CSIRO, KMA, NCMRWF and NIWA) is part of the UM Licence Agreement.  Under the terms of the UM Licence Agreement, the UM core partners have each agreed to 4 Full Time Equivalent (FTE) staff commitment to this programme.  In the ACCESS case, the commitment is 2 FTEs each for BoM and CSIRO.  The ARCCSS/CLEX is not required to have a formal resource commitment to the partnership, but they are also involved in the project as an UM associate member.
 
-'''Bureau planned 2018-19 activities are provided below.  As far as possible, these contributions have been discussed and agreed with relevant managers in each of the work areas.
-CSIRO planned 2017-18 activities are also provided, consistent with CSIRO internal project planning.''' 
+'''Bureau planned 2019-20 activities are provided below.  As far as possible, these contributions have been discussed and agreed with relevant managers in each of the work areas.
+CSIRO planned activities are also provided, consistent with CSIRO internal project planning.''' 
 
-## ACCESS 2018-2019 contributions
+## BoM 2019-2020 contributions
 
 For 2018-19, work packages have been divided into primary and secondary priority groups.  This wiki page follows the same order as in the UM Partner TI Project 2018-19 Work Plan word document (see [links section below](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#partnership-work-plandocumentlinks)).  The primary work packages are the major focus of UMTIP activities.  Work in the secondary packages is still able to contribute to the UMTIP programme, but it is not being actively managed or monitored.  There are 5 high priority areas: TIAN, TICT, TIDA, TISD, TIEX; these are the same as 2017-18, except that TIEX (Exascale-LFRIC development) replaces TIVE (Verification).  We also have TIAG in the list below, covering TAG and other management activities.
 
@@ -35,8 +37,6 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * CD: Michael Naughton perform role as Bureau TAG contact. (0.1)
    * LI: Michael Naughton, Peter May, Tony Hirst, Robin Bowen engage in management activities to plan and deliver Bureau TIP contribution. (0.1)
  * CSIRO contacts and contributors: Martin Dix, Rachel Law, Helen Cleugh
- * CSIRO FTE's: 0.1 (CD: 0.1)
-   * CD: Martin Dix contribution to TAG (0.1)
  * ARCCSS/CLEX contacts and contributors: Scott Wales
 
 === Primary Work Packages
@@ -50,10 +50,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * CD: Review and provide scientific comment on ANTS work
    * LI: Implement and test ANTS software for Bureau applications
  * CSIRO contacts and contributors: Martin Dix, Arnold Sullivan, Peter Dobrohotoff
- * CSIRO FTE's: 0.2-0.3
-   * CD: Review and provide scientific comment on ANTS work
-   * LI: 
-
+ 
 === TICT: UM Configuration Testing and system refresh 
 
  * [MOSRS TICT link](https://code.metoffice.gov.uk/trac/TI/wiki/TICT)
@@ -154,10 +151,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * BoM FTE's: 0.0
    * CD 
    * LI
- * CSIRO FTE's: 1.5 (CD: 0.6, LI: 0.9)
-   * CD: Coupling meets JULES/UM standards and incorporated into trunk. CABLE in JULES offline as initial case.
-   * LI: Coupling of CABLE to UM10.6+ and testing
-
+ 
 === TIVE: Verification 
 
  * [MOSRS TIVE link](https://code.metoffice.gov.uk/trac/TI/wiki/TIVE)
@@ -194,6 +188,59 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
      * [BoM Cylc Project -- Roadmap](https://accessdev.nci.org.au/trac/attachment/wiki/access/UmPartnersTechnicalInfrastructureProject/Cylc%20Roadmap%20Timeline%20v1.2.pdf)
      * [BoM Cylc Project -- Project Brief](https://accessdev.nci.org.au/trac/attachment/wiki/access/UmPartnersTechnicalInfrastructureProject/Project%20Brief%20-%20SMS%20Replacement%20Project%20v0%205.docx)
    * Alan Riley is Bureau Project Manager of Cylc Project; Damian Agius is lead programmer for operational Cylc deployment; Hilary Oliver is involved through Altair contract as specialist Cylc consultant.
+
+## CSIRO contributions
+
+For reference, here are sections of last year's version of this document where CSIRO contributions were referenced.  Note that these were not updated since May 2017.
+
+=== TIAG: TAG Advisory Group (and other management contributions)
+
+ * [MOSRS TIAG link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG)
+ * WP leadis: Keir Bovis, Hilary Oliver, Mick Carter
+ * CSIRO contacts and contributors: Martin Dix, Rachel Law, Helen Cleugh
+ * CSIRO FTE's: 0.1 (CD: 0.1)
+   * CD: Martin Dix contribution to TAG (0.1)
+
+=== Primary Work Packages
+
+=== TIAN: Stabilising and re-engineering ancillary file system
+
+ * [MOSRS TIAN link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAN)
+ * WP leads: Jamie Kettleborough, Keir Bovis
+ * CSIRO contacts and contributors: Martin Dix, Arnold Sullivan, Peter Dobrohotoff
+ * CSIRO FTE's: 0.2-0.3
+   * CD: Review and provide scientific comment on ANTS work
+   * LI: 
+
+=== TICT: UM Configuration Testing and system refresh 
+
+ * [MOSRS TICT link](https://code.metoffice.gov.uk/trac/TI/wiki/TICT)
+ * WP leads: Michael Naughton, Glenn Greed
+ * CSIRO contacts and contributors: Martin Dix
+
+=== TISD: Suite Development and Design 
+
+ * [MOSRS TISD link](https://code.metoffice.gov.uk/trac/TI/wiki/TISD)
+ * WP leads: David Matthews, Hilary Oliver
+ * CSIRO points of contact and contributors: Martin Dix
+
+=== Secondary Work Packages
+
+=== TIDS: Data Sharing
+
+ * [MOSRS TIDS link](https://code.metoffice.gov.uk/trac/TI/wiki/TIDS)
+ * WP leads: Jin Lee, Fiona Smith
+ * BoM contacts and contributors: Jin Lee, Fiona Smith
+ * CSIRO contacts and contributors: Martin Dix
+
+=== TILS: Land surface model interoperability
+
+ * [MOSRS TILS link](https://code.metoffice.gov.uk/trac/TI/wiki/TILS)
+ * WP lead: Rachel Law
+ * ACCESS contacts and contributors: Rachel Law, Jhan Srbinovsky, Ian Harman, Tilo Ziehn, Bernard Pak
+ * CSIRO FTE's: 1.5 (CD: 0.6, LI: 0.9)
+   * CD: Coupling meets JULES/UM standards and incorporated into trunk. CABLE in JULES offline as initial case.
+   * LI: Coupling of CABLE to UM10.6+ and testing
 
 == Working tables
 
