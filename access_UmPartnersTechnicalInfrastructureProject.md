@@ -40,7 +40,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * CSIRO contacts and contributors: Martin Dix, Rachel Law, Helen Cleugh
  * ARCCSS/CLEX contacts and contributors: Scott Wales
 
-=== Primary Work Packages
+=== High priority work packages
 
 === TIAN: Stabilising and re-engineering ancillary file system
 
@@ -63,7 +63,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * Possible work on regular BoM Rose-stem testing for UM/OPS/VAR
  * Possible work on STASH
  * BoM FTE's: BoM 0.3 (CD: 0.2, LI: 0.1)
-   * CD: Contribution as per list. (0.2)
+   * CD: Contributions as per list. (0.2)
    * LI: Keep up with cycle of UM releases. (0.1)
    * Note that Bureau UM optimisation work is recorded in the [TIHP](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#tihp:high-performance-optimisationand-benchmarking-updatedtihp) work package below. 
  * CSIRO contacts and contributors: Martin Dix
@@ -81,40 +81,48 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * Peter Steinle, Jin Lee, Monika Krysta, Susan Rennie participate in RMED DA WG activities 
  * BoM points of contact and contributors: Andy Smith (0.8), Peter Steinle (0.1), Tan Le (0.2)
  * BoM FTE's: 1.1 (CD: 0.9, LI: 0.2) 
-   * CD: Contribution as per list. (0.9)
+   * CD: Contributions as per list. (0.9)
    * LI: Local tailoring of above system (0.2)
 
 === TISD: Suite Development and Design 
 
  * [MOSRS TISD link](https://code.metoffice.gov.uk/trac/TI/wiki/TISD)
- * WP leads: David Matthews, Hilary Oliver
- * BoM points of contact and contributors: Yi Xiao, Michael Naughton, Peter Steinle, Jin Lee, Susan Rennie, Shaun Cooper
+ * WP leads: Douglas Boyd, Fiona Smith
+ * BoM points of contact and contributors: Fiona Smith, Yi Xiao, Michael Naughton, Peter Steinle, Jin Lee, Susan Rennie, Shaun Cooper
+ * Collaborate on design, implementation and testing of shared portable versions of the main global and regional NWP and Seasonal Prediction suites. 
+ * Take lead role in design and implementation of task-by-task documentation for suites
  * BOM FTE's: BoM 0.4 (CD: 0.2, LI: 0.2)
-   * CD: Collaborate on design, implementation and testing of shared portable versions of the main global and regional NWP and Seasonal Prediction suites. (0.2)
+   * CD: Contributions as per list. (0.2)
    * LI: Keep in step with latest versions of Met Office NWP and Seasonal suites. (0.2)
-   * Yi Xiao, Jin Lee, Susan Rennie, Michael Naughton, Peter Steinle and other Bureau NWP and Seasonal Prediction staff are involved in aspects of suites development and design work.
  * CSIRO points of contact and contributors: Martin Dix
  * ARCCSS points of contact and contributors: Scott Wales
 
+=== TIRS: Rose & Cylc Development
+
+ * WP leads: David Matthews, Hilary Oliver
+ * BoM points of contact and contributors: Alan Riley, Tim Pugh, Jacinta Richardson, Damian Agius, Martin Ryan, Milton Woods, Tom Coleman, Chris Down
+ * BoM to collaborate and contribute to Rose and Cylc.  
+ * BoM-Altair Cylc Project possible contributions:
+   * Funding Hilary Oliver development work through Altair contract
+   * Message broker development
+   * Dashboard and reporting functionality
+   * Rose and Cylc security evaluation and hardening
+   * Enterprise Rose-Cylc support developments
+   * BoM Cylc developer involvement in Cylc development
+ * BOM FTE's: BoM 1.0 (CD: 0.8, LI: 0.2)
+   * CD: Contributions as per list. (0.8)
+   * LI: Keep in step with latest versions of Rose & Cylc. (0.2)
+
 === TIEX: Exascale/LFRic activities
 
- * [MOSRS LFRic link](https://code.metoffice.gov.uk/trac/lfric) (no TIEX WP wiki pages currently exist)
+ * [MOSRS LFRic link](https://code.metoffice.gov.uk/trac/lfric) [MOSRS TIAV link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAV)
  * WP lead: 
  * BoM contacts and contributors: Justin Freeman, Joerg Henrichs, Milton Woods, Mirko Velic 
-   * BoM FTE's: TBD (CD: ; LI: ) 
-   * Ref. Upcoming (Feb 2018) UM Partnership LFRic investment workshop will discuss work plans.
+   * BoM FTE's: TBD (CD: 1.1; LI: ) 
+   * Freeman (0.2), Henrichs (0.5), New person (0.5); subject to gaining funding
+   * Ref. Separate LFRIC/TIEX planning documents 
 
-=== Secondary Work Packages
-
-=== TIAV: Data processing and visualisation 
-
- * [MOSRS TIAV link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAV)
- * WP lead: Raghav Sreevathsa
- * ACCESS contacts and contributors: Martin Dix, Weiqing Qu (tentatively)
- * BOM FTE's: 0.1 (CD: 0.1; LI: 0.0) 
-   * CD: Bureau to implement, test and review IRIS tools and developments. 
-   * Bureau to collaborate on IRIS development through Model Data Services (MDS) project, continuing on work commenced during Phil Elson 2016-17 secondment visit.  Weiqing Qu nominated as possible Bureau lead for this collaboration.
-   * FTE figure is nominal at present time, representing contribution to IRIS development from IRIS enhancements associated with Bureau MDS project work.
+=== Lower priority work packages
 
 === TIDS: Data Sharing
 
@@ -145,13 +153,16 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
   * Investigate performance of the most expensive loops.
   * See [ACCESS section in MOSRS TIHP page](https://code.metoffice.gov.uk/trac/TI/wiki/TIHP#ACCESSHPCOptimisationandrelatedlinks). 
 
-=== TILI: Land surface data assimilation
+=== TIPP: IMPROVER -- NWP probabilistic post-processing ansd supporting verification
 
- * WP lead: 
- * ACCESS contacts and contributors: Imtiaz Dharssi
-   * BoM FTE's: 0.0 
-   * Technical activities in support of transition to NASA LIS.
-   * Placeholder -- identified to become a UMTIP project, but not yet active.
+ * [MOSRS TIPP link](https://code.metoffice.gov.uk/trac/TI/wiki/TIPP)
+ * WP lead: Nigel Roberts
+ * BoM contacts and contributors: Gary Weymouth, Tom Gale, James Canvin
+ * Collaborate on Improver
+ * Tom Gale proposed collaboration secondment at Met Office
+ * BoM FTE's: 0.0 (TBD)
+   * CD 
+   * LI
 
 === TILS: Land surface model interoperability
 
@@ -162,6 +173,10 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * CD 
    * LI
  
+=== Inactive or other work packages 
+
+These may not currently exist as official TI projects.
+  
 === TIVE: Verification 
 
  * [MOSRS TIVE link](https://code.metoffice.gov.uk/trac/TI/wiki/TIVE)
@@ -173,7 +188,13 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * Chris Bridge to be primary Bureau contact point
    * Vinod Kumar to implement and test RMED Toolbox
 
-=== Other TI Collaboration Projects
+=== TILI: Land surface data assimilation
+
+ * WP lead: 
+ * ACCESS contacts and contributors: Imtiaz Dharssi
+   * BoM FTE's: 0.0 
+   * Technical activities in support of transition to NASA LIS.
+   * Placeholder -- identified to become a UMTIP project, but not yet active.
 
 === TIRA: Regional reanalysis
 
@@ -198,7 +219,14 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
      * [BoM Cylc Project -- Roadmap](https://accessdev.nci.org.au/trac/attachment/wiki/access/UmPartnersTechnicalInfrastructureProject/Cylc%20Roadmap%20Timeline%20v1.2.pdf)
      * [BoM Cylc Project -- Project Brief](https://accessdev.nci.org.au/trac/attachment/wiki/access/UmPartnersTechnicalInfrastructureProject/Project%20Brief%20-%20SMS%20Replacement%20Project%20v0%205.docx)
    * Alan Riley is Bureau Project Manager of Cylc Project; Damian Agius is lead programmer for operational Cylc deployment; Hilary Oliver is involved through Altair contract as specialist Cylc consultant.
+=== Inactive work packages
 
+=== TIAV: Data processing and visualisation 
+
+ * [MOSRS TIAV link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAV)
+ * Bureau to implement, test and review IRIS tools and developments. 
+ * BOM FTE's: 0.0 
+ 
 ## CSIRO contributions
 
 For reference, here are sections of last year's version of this document where CSIRO contributions were referenced.  Note that these were not updated since May 2017.
