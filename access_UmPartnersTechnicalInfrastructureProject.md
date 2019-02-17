@@ -163,14 +163,14 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * CD 
    * LI
  
-=== Inactive or other work packages 
+=== Inactive and other work packages 
 
 These may not currently exist as official TI projects.
   
 === TIVE: Verification 
 
  * [MOSRS TIVE link](https://code.metoffice.gov.uk/trac/TI/wiki/TIVE)
- * WP leads: Adam Clayton, Phil Gill 
+ * WP leads: Phil Gill 
  * BoM contacts: Chris Bridge, Vinod Kumar, Jin Lee
  * BoM FTE's: 0.2 (CD: 0.0; LI: 0.2) 
    * LI: Explore Bureau use of VER/VerPy and RMED verification toolkit packages in ACCESS NWP suites. (0.1)
@@ -201,18 +201,6 @@ These may not currently exist as official TI projects.
  * BoM Cylc project contact and contributors: Alan Riley, Damian Agius, Hilary Oliver (NIWA)
  * This nominal project was proposed to capture BoM activities to for Cylc assurance and enhancements for BoM operational requirements.  This will now be better to communicate through TIRS project.  
  * BoM FTE's: 0.0
-
-
-
-   * CD: Bureau to take lead on security enhancement of UM TI components. (0.1)
-   * CD: Bureau to participate in discussions and meetings on operational technical infratructure aspects. (0.1)
-   * Tennessee Leeuwenburg and other ISS experts will be involved in this area, which follows on from visits and contacts since 2015.
-   * Tennessee Leeuwenburg presented on this work package at 2017 UM Users Workshop TI session.
-   * Bureau has contract with Altair to provide supported Cylc version for Bureau operational and research requirements.  Relevant outcomes from this project will be shared with UM Partnership through TISD Suite Design work package.  Primary focus is security assurance; development of enhanced capabilities for monitoring and alerting, and generation of reports are also part of this project.
-     * [BoM Cylc Project -- Roadmap](https://accessdev.nci.org.au/trac/attachment/wiki/access/UmPartnersTechnicalInfrastructureProject/Cylc%20Roadmap%20Timeline%20v1.2.pdf)
-     * [BoM Cylc Project -- Project Brief](https://accessdev.nci.org.au/trac/attachment/wiki/access/UmPartnersTechnicalInfrastructureProject/Project%20Brief%20-%20SMS%20Replacement%20Project%20v0%205.docx)
-   * Alan Riley is Bureau Project Manager of Cylc Project; Damian Agius is lead programmer for operational Cylc deployment; Hilary Oliver is involved through Altair contract as specialist Cylc consultant.
-=== Inactive work packages
 
 === TIAV: Data processing and visualisation 
 
@@ -260,8 +248,6 @@ For reference, here are sections of last year's version of this document where C
 === TIDS: Data Sharing
 
  * [MOSRS TIDS link](https://code.metoffice.gov.uk/trac/TI/wiki/TIDS)
- * WP leads: Jin Lee, Fiona Smith
- * BoM contacts and contributors: Jin Lee, Fiona Smith
  * CSIRO contacts and contributors: Martin Dix
 
 === TILS: Land surface model interoperability
@@ -277,7 +263,6 @@ For reference, here are sections of last year's version of this document where C
 
  * [BoM Contributions Work Table](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPBoMWorkingTable#) 
  * [BoM TAG Planning pages](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPBoMTagPlanning#)
-
 
 == Partnership Work Plan document links
 
