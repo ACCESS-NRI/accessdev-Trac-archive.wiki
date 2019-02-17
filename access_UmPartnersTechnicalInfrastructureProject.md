@@ -4,16 +4,11 @@
 
 == Revision status
 
- * [Michael Naughton 15/02/2019] **Work in progress:** This page is currently being updated for BoM 2019-20 plans.  Information below is subject to change.  This update is for Bureau parts only; CSIRO contributions have been preserved unchanged, moved into separate section from BoM contributions.
-
- * [Michael Naughton 11/11/2018] **Work in progress:** This page is currently being updated for 2019-20 plans.  Information below is subject to change.  Initial update is for Bureau parts only; CSIRO parts will not be changed; i.e. they will still refer to previous CSIRO plans until they are updated.
-
- * [Michael Naughton 11/11/2018] [UMTIPBoMTagPlanning](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPBoMTagPlanning#)
-
+ * [Michael Naughton 18/02/2019] **Work in progress:** This page has been updated with draft version of BoM 2019-20 plans.  These plans are being provided to UMTIP Project Manager and BoM staff to review their sections, and make changes as required.  Information below is subject to change.  This update is for Bureau parts only; CSIRO contributions have been preserved unchanged, moved into separate section from BoM contributions.
 
 ## Overview
 
-The UM Partnership Technical Infrastructure Project (UMTIP) is a collaborative project involving the core and associate UM Partnership members.  Project documentation is available on the [Technical Infrastructure TRAC wiki](https://code.metoffice.gov.uk/trac/TI), which contains a list of the UMTIP Work Packages.  Further top-level programme information is contined in the [Technical Advisory Group (TAG)](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG) sub-page.  The project [vision statement](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG/ProgrammeVisionStatement) therein gives the context, purpose, scope and goals of the project.
+The UM Partnership Technical Infrastructure Project (UMTIP) is a collaborative project involving the core and associate UM Partnership members.  Project documentation is available on the [Technical Infrastructure TRAC wiki](https://code.metoffice.gov.uk/trac/TI), which contains a list of the UMTIP Work Packages.  Further top-level programme information is contained in the [Technical Advisory Group (TAG)](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG) sub-page.  The project [vision statement](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG/ProgrammeVisionStatement) therein gives the context, purpose, scope and goals of the project.
 
 Participation of core members (UK Met Office, Bureau-CSIRO, KMA, NCMRWF and NIWA) is part of the UM Licence Agreement.  Under the terms of the UM Licence Agreement, the UM core partners have each agreed to 4 Full Time Equivalent (FTE) staff commitment to this programme.  In the ACCESS case, the commitment is 2 FTEs each for BoM and CSIRO.  The ARCCSS/CLEX is not required to have a formal resource commitment to the partnership, but they are also involved in the project as an UM associate member.
 
@@ -22,7 +17,7 @@ CSIRO planned activities are also provided, consistent with CSIRO internal proje
 
 ## BoM 2019-2020 contributions
 
-For 2018-19, work packages have been divided into primary and secondary priority groups.  This wiki page follows the same order as in the UM Partner TI Project 2018-19 Work Plan word document (see [links section below](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#partnership-work-plandocumentlinks)).  The primary work packages are the major focus of UMTIP activities.  Work in the secondary packages is still able to contribute to the UMTIP programme, but it is not being actively managed or monitored.  There are 5 high priority areas: TIAN, TICT, TIDA, TISD, TIEX; these are the same as 2017-18, except that TIEX (Exascale-LFRIC development) replaces TIVE (Verification).  We also have TIAG in the list below, covering TAG and other management activities.
+For 2019-20, a number of high priority work packages are the main focus of planning activity.  These will have regular video-conferences and progress highlight reports.  Further information on TAG planning is available in the TAG section of the MOSRS TI project. 
 
 **In the lists below, work is classified into Consortium Development (CD) and Local Implementation (LI) components.** 
 
@@ -38,7 +33,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * CD: Michael Naughton perform role as Bureau TAG contact. (0.1)
    * LI: Michael Naughton, Peter May, Tony Hirst, Robin Bowen engage in management activities to plan and deliver Bureau TIP contribution. (0.1)
  * CSIRO contacts and contributors: Martin Dix, Rachel Law, Helen Cleugh
- * ARCCSS/CLEX contacts and contributors: Scott Wales
+ * CLEX contacts and contributors: Scott Wales
 
 === High priority work packages
 
@@ -67,7 +62,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * LI: Keep up with cycle of UM releases. (0.1)
    * Note that Bureau UM optimisation work is recorded in the [TIHP](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#tihp:high-performance-optimisationand-benchmarking-updatedtihp) work package below. 
  * CSIRO contacts and contributors: Martin Dix
- * ARCCSS contacts and contributors: Scott Wales
+ * CLEX contacts and contributors: Scott Wales
  * NCI contacts and contributors: Ben Evans, Dale Roberts and others
 
 === TIDA: Data Assimilation and observations capability 
@@ -95,7 +90,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * CD: Contributions as per list. (0.2)
    * LI: Keep in step with latest versions of Met Office NWP and Seasonal suites. (0.2)
  * CSIRO points of contact and contributors: Martin Dix
- * ARCCSS points of contact and contributors: Scott Wales
+ * CLEX points of contact and contributors: Scott Wales
 
 === TIRS: Rose & Cylc Development
 
@@ -132,7 +127,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * Currently reviewing options for having this work package as a separate activity, or addressing data sharing issues through other avenues.
  * BoM FTE's: 0.2 (CD: 0.1; LI: 0.1) 
  * CSIRO contacts and contributors: Martin Dix
- * ARCCSS/CLEX contacts and contributors: Scott Wales
+ * CLEX contacts and contributors: Scott Wales
 
 === TIHP: High Performance Optimisation and Benchmarking 
 
