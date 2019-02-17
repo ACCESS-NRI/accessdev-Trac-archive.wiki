@@ -40,9 +40,9 @@ Bureau contributions for each work package, and division into Consortium Develop
 |      |                                     |      |          |      |                                                |
 | TIVE | Verification                        | 0.2  | 0.0      | 0.2  | VER/Verpy, RMED Toolbox                        |
 | TILI | Land-surface data assimilation      |      |          |      | LIS                                            |
-| TIAV | IRIS -- Diagnostics & visualisation |      |          |      |                                                |  |
 | TIRA | Reanalysis                          | 0.2  | 0.1      | 0.1  |                                                |
 | TIOP | Operational systems                 |      |          |      | Moved to TIRS                                  |
+| TIAV | IRIS -- Diagnostics & visualisation |      |          |      |                                                |  |
 |      |                                     |      |          |      |                                                |
 | **Other TI Collab Sub-total** |          | **0.4** | **0.1** | **0.3** |                                     |
 |      |                                     |      |          |      |                                                |
