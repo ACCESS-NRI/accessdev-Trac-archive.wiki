@@ -127,12 +127,10 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 === TIDS: Data Sharing
 
  * [MOSRS TIDS link](https://code.metoffice.gov.uk/trac/TI/wiki/TIDS)
- * WP leads: Jin Lee, Fiona Smith
- * BoM contacts and contributors: Jin Lee, Fiona Smith
+ * WP leads: Fiona Smith, Douglas Boyd
+ * BoM contacts and contributors: Fiona Smith
+ * Currently reviewing options for having this work package as a separate activity, or addressing data sharing issues through other avenues.
  * BoM FTE's: 0.2 (CD: 0.1; LI: 0.1) 
-   * CD: Identify files to be added to Jasmin data server; maintain Bureau TIDS mirror. (0.1)
-   * LI: Maintain Bureau mirroring of MOSRS repositories and Bureau ACCESS TRAC systems. (0.1)
-   * Jin Lee, Jonathan Thomas, Asri Sulaiman to be primary Bureau contact points for Jasmin and BoM MOSRS mirrors.
  * CSIRO contacts and contributors: Martin Dix
  * ARCCSS/CLEX contacts and contributors: Scott Wales
 
@@ -142,18 +140,10 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * WP leads: Ben Evans (NCI), Paul Selwood
  * BoM contacts and contributors: Ilia Bermous, Milton Woods, Justin Freeman.
  * NCI contacts and contributors: Ben Evans, Dale Roberts, Rui Yang (ACCESS-Opt project).
- * BoM FTE's: BoM 0.3 (CD: 0.1, LI: 0.2)
-  * CD: Contribute Bureau / ACCESS-Opt developments to UM partnership. (0.1)
-  * LI: Implement and test latest MO optimisations in ACCESS models. (0.2)
-  * CD: Collaborate on benchmark development, testing, sharing. (0.0)
-  * OpenMP coverage improvement if something significant is found in the latest sources.
-  * Performance improvements in handling transcendental functions.
-  * Tune building procedure with the Intel compiler for Raijin/Terra/Australis.
-  * Performance tuning of UM models for the APS3 operational upgrade.
-  * Investigate performance of the most expensive loops.
-  * See [ACCESS section in MOSRS TIHP page](https://code.metoffice.gov.uk/trac/TI/wiki/TIHP#ACCESSHPCOptimisationandrelatedlinks). 
+ * Now covered within TICT work package above.
+ * BoM FTE's: BoM 0.0 
 
-=== TIPP: IMPROVER -- NWP probabilistic post-processing ansd supporting verification
+=== TIPP: IMPROVER -- NWP probabilistic post-processing and supporting verification
 
  * [MOSRS TIPP link](https://code.metoffice.gov.uk/trac/TI/wiki/TIPP)
  * WP lead: Nigel Roberts
@@ -201,16 +191,19 @@ These may not currently exist as official TI projects.
  * WP lead: Chun-Hsu Su
  * ACCESS contacts and contributors: Peter Steinle, Greg Kociuba, Nathan Eizenberg
  * BoM FTE's: 0.2 (CD: 0.1; LI: 0.1) 
-   * Development and delivery of reanalysis suite in roses-u; extending UERRA suite with local configuration and tools
+   * BARRA Bureau Australian Region Reanalysis project.
    * Reanalysis production run over the Australian domain for period 2000-2016, and report regional evaluation results for comparisons with other regional reanalysis projects.
-   * Report to TAG summarising progress and capability.
-   * Aligned with Bureau Reanalysis project.
+   * BoM and NIWA have joint interest, iother UM Partners may also have interest, benefit from this activity.
 
 === TIOP: Operational Systems
 
  * WP lead: Tennessee Leeuwenburg
  * BoM Cylc project contact and contributors: Alan Riley, Damian Agius, Hilary Oliver (NIWA)
- * BoM FTE's: 0.2 (CD: 0.2; LI: 0.0) 
+ * This nominal project was proposed to capture BoM activities to for Cylc assurance and enhancements for BoM operational requirements.  This will now be better to communicate through TIRS project.  
+ * BoM FTE's: 0.0
+
+
+
    * CD: Bureau to take lead on security enhancement of UM TI components. (0.1)
    * CD: Bureau to participate in discussions and meetings on operational technical infratructure aspects. (0.1)
    * Tennessee Leeuwenburg and other ISS experts will be involved in this area, which follows on from visits and contacts since 2015.
