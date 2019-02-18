@@ -12,8 +12,7 @@ The UM Partnership Technical Infrastructure Project (UMTIP) is a collaborative p
 
 Participation of core members (UK Met Office, Bureau-CSIRO, KMA, NCMRWF and NIWA) is part of the UM Licence Agreement.  Under the terms of the UM Licence Agreement, the UM core partners have each agreed to 4 Full Time Equivalent (FTE) staff commitment to this programme.  In the ACCESS case, the commitment is 2 FTEs each for BoM and CSIRO.  The ARCCSS/CLEX is not required to have a formal resource commitment to the partnership, but they are also involved in the project as an UM associate member.
 
-'''Bureau planned 2019-20 activities are provided below.  As far as possible, these contributions have been discussed and agreed with relevant managers in each of the work areas.
-CSIRO planned activities are also provided, consistent with CSIRO internal project planning.''' 
+**Bureau planned 2019-20 activities are provided below.  As far as possible, these contributions have been discussed and agreed with relevant managers in each of the work areas.** 
 
 ## BoM 2019-2020 contributions
 
@@ -60,7 +59,6 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * BoM FTE's: BoM 0.3 (CD: 0.2, LI: 0.1)
    * CD: Contributions as per list. (0.2)
    * LI: Keep up with cycle of UM releases. (0.1)
-   * Note that Bureau UM optimisation work is recorded in the [TIHP](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject#tihp:high-performance-optimisationand-benchmarking-updatedtihp) work package below. 
  * CSIRO contacts and contributors: Martin Dix
  * CLEX contacts and contributors: Scott Wales
  * NCI contacts and contributors: Ben Evans, Dale Roberts and others
@@ -68,7 +66,6 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 === TIDA: Data Assimilation and observations capability 
 
  * [MOSRS TIDA link](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA)
- * WP leads: Peter Steinle, Adam Maycock
  * WP leads: Peter Steinle, Adam Maycock
  * BoM points of contact and contributors: Andy Smith, Peter Steinle, Fiona Smith, Tan Le et al.
  * Andy Smith work on observations processing and monitoring
@@ -85,7 +82,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * WP leads: Douglas Boyd, Fiona Smith
  * BoM points of contact and contributors: Fiona Smith, Yi Xiao, Michael Naughton, Peter Steinle, Jin Lee, Susan Rennie, Shaun Cooper
  * Collaborate on design, implementation and testing of shared portable versions of the main global and regional NWP and Seasonal Prediction suites. 
- * Take lead role in design and implementation of task-by-task documentation for suites
+ * Take lead role in design and implementation of task-by-task documentation for suites.
  * BOM FTE's: BoM 0.4 (CD: 0.2, LI: 0.2)
    * CD: Contributions as per list. (0.2)
    * LI: Keep in step with latest versions of Met Office NWP and Seasonal suites. (0.2)
