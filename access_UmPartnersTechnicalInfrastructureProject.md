@@ -104,9 +104,9 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * Rose and Cylc security evaluation and hardening
    * Enterprise Rose-Cylc support developments
    * BoM Cylc developer involvement in Cylc development
- * BOM FTE's: BoM 1.0 (CD: 0.8, LI: 0.2)
+ * BOM FTE's: BoM 1.3 (CD: 0.8, LI: 0.5)
    * CD: Contributions as per list. (0.8)
-   * LI: Keep in step with latest versions of Rose & Cylc. (0.2)
+   * LI: BoM-Altair developments and keeping in step with latest versions of Rose & Cylc. (0.5)
 
 === TIEX: Exascale/LFRic activities
 
