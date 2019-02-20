@@ -1,8 +1,10 @@
 [[PageOutline]]
 
-# UM Consortium Technical Infrastructure Collaboration Project
+= UM Consortium Technical Infrastructure Collaboration Project
 
 == Revision status
+
+ * [Michael Naughton 21/02/2019] **Update:** A number of key BoM managers and staff have been consulted.  This submission has been verbally endorsed by Tony Hirst, as Science to Services (STS) Earth System Modelling (ESM) Research Program Leader, in preparation for March UMPB Meeting.
 
  * [Michael Naughton 18/02/2019] **Work in progress:** This page has been updated with draft version of BoM 2019-20 plans.  These plans are being provided to UMTIP Project Manager and BoM staff to review their sections, and make changes as required.  Information below is subject to change.  This update is for Bureau parts only; CSIRO contributions have been preserved unchanged, moved into separate section from BoM contributions.
 
@@ -52,10 +54,12 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * [MOSRS TICT link](https://code.metoffice.gov.uk/trac/TI/wiki/TICT)
  * WP leads: Michael Naughton, Richard Glover
  * BoM contacts and contributors: Michael Naughton, Ilia Bermous, Lawrie Rikus, Milton Woods and others
- * Ilia work on UM optimisation
- * Possible work on updating UM builds to all-in-one versions
- * Possible work on regular BoM Rose-stem testing for UM/OPS/VAR
- * Possible work on STASH
+ * Ilia work on UM optimisation (CD/LI)
+   * Expect to continue to contribute optimisation mods to UM release versions (CD)
+ * Possible work on updating UM builds to all-in-one versions (CD)
+ * Possible work on regular BoM Rose-stem testing for UM/OPS/VAR (CD/LI)
+ * Possible work on STASH (CD/LI)
+ * Includes High Performance Optimisation and Benchmarking work previously recorded under TIHP work package (ref. [MOSRS TIHP link](https://code.metoffice.gov.uk/trac/TI/wiki/TIHP))
  * BoM FTE's: BoM 0.3 (CD: 0.2, LI: 0.1)
    * CD: Contributions as per list. (0.2)
    * LI: Keep up with cycle of UM releases. (0.1)
@@ -68,9 +72,9 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * [MOSRS TIDA link](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA)
  * WP leads: Peter Steinle, Adam Maycock
  * BoM points of contact and contributors: Andy Smith, Peter Steinle, Fiona Smith, Tan Le et al.
- * Andy Smith work on observations processing and monitoring
- * Fiona Smith et al. work on DA control files
- * Peter Steinle, Jin Lee, Monika Krysta, Susan Rennie participate in RMED DA WG activities 
+ * Andy Smith work on observations processing and monitoring (CD/LI)
+ * Fiona Smith et al. work on DA control files (CD/LI)
+ * Peter Steinle, Jin Lee, Monika Krysta, Susan Rennie participate in RMED DA WG activities (CD/LI)
  * BoM points of contact and contributors: Andy Smith (0.8), Peter Steinle (0.1), Tan Le (0.2)
  * BoM FTE's: 1.1 (CD: 0.9, LI: 0.2) 
    * CD: Contributions as per list. (0.9)
@@ -81,8 +85,8 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * [MOSRS TISD link](https://code.metoffice.gov.uk/trac/TI/wiki/TISD)
  * WP leads: Douglas Boyd, Fiona Smith
  * BoM points of contact and contributors: Fiona Smith, Yi Xiao, Michael Naughton, Peter Steinle, Jin Lee, Susan Rennie, Shaun Cooper
- * Collaborate on design, implementation and testing of shared portable versions of the main global and regional NWP and Seasonal Prediction suites. 
- * Take lead role in design and implementation of task-by-task documentation for suites.
+ * Collaborate on design, implementation and testing of shared portable versions of the main global and regional NWP and Seasonal Prediction suites. (CD/LI)
+ * Take lead role in design and implementation of task-by-task documentation for suites. (CD/LI)
  * BOM FTE's: BoM 0.4 (CD: 0.2, LI: 0.2)
    * CD: Contributions as per list. (0.2)
    * LI: Keep in step with latest versions of Met Office NWP and Seasonal suites. (0.2)
@@ -95,12 +99,12 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * BoM points of contact and contributors: Alan Riley, Tim Pugh, Jacinta Richardson, Damian Agius, Martin Ryan, Milton Woods, Tom Coleman, Chris Down
  * BoM to collaborate and contribute to Rose and Cylc.  
  * BoM-Altair Cylc Project possible contributions:
-   * Funding Hilary Oliver development work through Altair contract
+   * Funding Hilary Oliver development work through Altair contract (CD)
    * Message broker development
    * Dashboard and reporting functionality
    * Rose and Cylc security evaluation and hardening
    * Enterprise Rose-Cylc support developments
-   * BoM Cylc developer involvement in Cylc development
+   * BoM Cylc developer involvement in Cylc development (CD)
  * BOM FTE's: BoM 1.3 (CD: 0.8, LI: 0.5)
    * CD: Contributions as per list. (0.8)
    * LI: BoM-Altair developments and keeping in step with latest versions of Rose & Cylc. (0.5)
@@ -126,14 +130,6 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * CSIRO contacts and contributors: Martin Dix
  * CLEX contacts and contributors: Scott Wales
 
-=== TIHP: High Performance Optimisation and Benchmarking 
-
- * [MOSRS TIHP link](https://code.metoffice.gov.uk/trac/TI/wiki/TIHP); See also [MOSRS TICT WP](https://code.metoffice.gov.uk/trac/TI/wiki/TICT).
- * WP leads: Ben Evans (NCI), Paul Selwood
- * BoM contacts and contributors: Ilia Bermous, Milton Woods, Justin Freeman.
- * NCI contacts and contributors: Ben Evans, Dale Roberts, Rui Yang (ACCESS-Opt project).
- * Now covered within TICT work package above.
- * BoM FTE's: BoM 0.0 
 
 === TIPP: IMPROVER -- NWP probabilistic post-processing and supporting verification
 
@@ -181,18 +177,11 @@ These may not currently exist as official TI projects.
 === TIRA: Regional reanalysis
 
  * WP lead: Chun-Hsu Su
- * ACCESS contacts and contributors: Peter Steinle, Greg Kociuba, Nathan Eizenberg
+ * ACCESS contacts and contributors: Nathan Eizenberg, Peter Steinle
  * BoM FTE's: 0.2 (CD: 0.1; LI: 0.1) 
    * BARRA Bureau Australian Region Reanalysis project.
    * Reanalysis production run over the Australian domain for period 2000-2016, and report regional evaluation results for comparisons with other regional reanalysis projects.
-   * BoM and NIWA have joint interest, iother UM Partners may also have interest, benefit from this activity.
-
-=== TIOP: Operational Systems
-
- * WP lead: Tennessee Leeuwenburg
- * BoM Cylc project contact and contributors: Alan Riley, Damian Agius, Hilary Oliver (NIWA)
- * This nominal project was proposed to capture BoM activities to for Cylc assurance and enhancements for BoM operational requirements.  This will now be better to communicate through TIRS project.  
- * BoM FTE's: 0.0
+   * BoM and NIWA have joint interest, other UM Partners may also have interest, benefit from this activity.
 
 === TIAV: Data processing and visualisation 
 
