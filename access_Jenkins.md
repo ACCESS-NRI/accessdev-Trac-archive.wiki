@@ -17,7 +17,7 @@ Jenkins runs the **[nightly](https://test.climate-cms.org/jenkins/job/UM/job/tru
 
 ## How does it work?
 
-To run the tests the Jenkins server connects to Accessdev as the 'accesstester' user. It then checks out the latest UM trunk and runs `rose stem`. Once the tests have finished it runs a script to collect the results from all tasks, then copies the test results and the `trac.log` file back to the server. If any tests have failed Jenkins then sends out emails to the admins.
+To run the tests the Jenkins server connects to Accessdev as the 'accesstester' user. It then checks out the latest UM trunk and runs `rose stem`. Once the tests have finished it runs a script to collect the results from all tasks, then copies the test results and the `trac.log` file back to the server. If any tests have failed Jenkins then sends out emails to the admins. Current list is Scott Wales, Martin Dix, Robin Bowen, Wenming Lu.
 
 ## Adding new tests
 
