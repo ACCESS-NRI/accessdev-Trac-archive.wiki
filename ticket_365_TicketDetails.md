@@ -18,7 +18,7 @@ Limitation: In all the FSOI tests in which Macquarie Island was identified as ha
 ### Experiment
 
 * Suite ID: u-be334
-* From sonde and surface stationlists rejected all observations from Macquarie Island (WMO ID 94998; BOM station number 300004)
+* From sonde and surface stationlists rejected all observations from Macquarie Island (WMO ID 94998; BOM station number 300004; 54.6208° S, 158.8556° E)
 * Macquarie Island seems to do 2 radiosonde observations a day: 11 and 23 (Check????)
 * sonde varobs file contains MDI for the call sign, 94998
 * surface varobs file does not contain observations for the call sign, 94998
