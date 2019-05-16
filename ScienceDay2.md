@@ -40,35 +40,44 @@ Central Station but the new light rail system is making this hard.
 | **Time** | **Name** | **Title** |
 | --- | --- | --- |
 | | | *Presentations from Aspendale* |
-|9:30| Simon Marsland |	Welcome |
+|9:30|Simon Marsland |	Welcome |
+|9:30|Gilbert Brunet|BoM priorities/directions.|
 |9:40|Helen Cleugh|World Climate Research Programme update  |
 |9:50|Ben Evans	|Update on NCI peak system, ESGF and other data infrastructure.|
-|10:00	|Simon Marsland	|CMIP6 update|
 |10:10	|Martin Dix|Current state of ACCESS-CM2 CMIP6 simulations.|
 |10:20	|Arnold Sullivan|ACCESS-CM2 model results.|
 |10:30	|Harun Rashid|ACCESS-CM2 climate variability and ENSO.|
 |10:40	|Roger Bodman |ACCESS-CM2 AMIP simulations.|
+|10:00	|Simon Marsland	|CMIP6/IPCC-AR6 update|
+|4:00	|	|Discussion|
+|4:00	|	|Morning Tea|
+|10:50     |Andrew Kiss|ACCESS-OM2: A Global Ocean-Sea Ice Model at Three Resolutions. |
+|10:50     |Kial Stewart|Southern Ocean heat and momentum uptake are sensitive to the vertical resolution at the surface. |
+|10:50     |Fabio Dias|On the superposition of mean advective and eddy-induced transports in global ocean heat and salt budgets |
+|10:50     |Ian Harman|CABLE in ACCESS: Status and plans for JaC.|
+|10:50     |Pandora Hope, Abhik Santra and Guomin Wang|Using ACCESS-S for 'pre-event’ attribution. |
+|10:50     ||Charmaine Franklin||Evaluation of the latest high resolution model configuration: Regional Atmosphere 2.
+|10:50     |Matt Chamberlain|Decadal Climate Project model development. |
+| --- | --- | --- |
+|10:50     |Vassili Kitsios|Data driven stochastic parameterisation of the subgrid interactions between eddies, climate and topography in a baroclinic quasi-geostrophic atmospheric model.|
+|12:50|Rachel Law|ACCESS Community: Collaboration and Governance.|
+|4:00	|	|Lunch|
+|10:50     |Huqiang Zhang|Tropic-extratropical teleconnection in UM/ACCESS: model evaluation and implication for regional projections. |
+|10:50     |Charmaine Franklin|Evaluation of the latest high resolution model configuration: Regional Atmosphere 2. |
+|10:50     |Hongyan Zhu|Kurnell storm simulation with ACCESS high resolution model. |
+|10:50     |Chun-Hsu Su|BARRA: A new high resolution weather data for Australia. |
+|10:50     |Harvey Ye|Coupling ACCESS to an empirical fire model. |
 |10:50     |Tilo Ziehn, Rachel Law|ACCESS-ESM: Australia's Earth System Model and CMIP6.|
 |10:50     |Roger Bodman|ACCESS-ESM1.5: Historical simulations. |
 |10:50     |Tilo Ziehn|ACCESS-ESM1.5: C4MIP and CDRMIP. |
 |10:50     |Andrew Lenton|ACCESS-ESM: Vision and needs for Australia. |
-|10:50     |Matt Chamberlain|ACCESS-ESM1.5: Pre-industrial control run. |
-|10:50     |Matt Chamberlain|Decadal Climate Project model development. |
+|10:50     |Matt Chamberlain|ACCESS-ESM1.5: Pre-industrial control run.\ |
 |10:50     |Laurie Menviel|Current (LIG) and planned simulations with ACCESS. |
-|10:50     |Vassili Kitsios|Data driven stochastic parameterisation of the subgrid interactions between eddies, climate and topography in a baroclinic quasi-geostrophic atmospheric model. |
-|10:50     |Ian Harman|CABLE in ACCESS: Status and plans for JaC. |
-|10:50     |Andrew Kiss|ACCESS-OM2: A Global Ocean-Sea Ice Model at Three Resolutions. |
-|10:50     |Kial Stewart|Southern Ocean heat and momentum uptake are sensitive to the vertical resolution at the surface. |
-|10:50     |Fabio Dias|On the superposition of mean advective and eddy-induced transports in global ocean heat and salt budgets |
-|10:50     |Huqiang Zhang|Tropic-extratropical teleconnection in UM/ACCESS: model evaluation and implication for regional projections. |
-|10:50     |Pandora Hope, Abhik Santra and Guomin Wang|Using ACCESS-S for 'pre-event’ attribution. |
-|10:50     |Charmaine Franklin|Evaluation of the latest high resolution model configuration: Regional Atmosphere 2. |
-|10:50     |Hongyan Zhu|Kurnell storm simulation with ACCESS high resolution model. |
 |10:50     |Ashok Luhar|Improving tropospheric ozone in ACCESS-UKCA. |
 |10:50     |Christine Chung|The role of the South Pacific in modulating Tropical Pacific variability. |
-|10:50     |Chun-Hsu Su|BARRA: A new high resolution weather data for Australia. |
-|10:50     |Harvey Ye|Coupling ACCESS to an empirical fire model. |
+
 |4:00	|	|Future meetings and other discussion |
+| --- | --- | --- |
 
 
 
