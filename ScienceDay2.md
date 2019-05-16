@@ -66,16 +66,16 @@ Central Station but the new light rail system is making this hard.
 |14:30     |Hongyan Zhu|Kurnell storm simulation with ACCESS high resolution model. |
 |14:40     |Chun-Hsu Su|BARRA: A new high resolution weather data for Australia. |
 |14:50     |Harvey Ye|Coupling ACCESS to an empirical fire model. |
-|15:00     |Andrew Lenton|ACCESS-ESM: Vision and needs for Australia. |
-|15:10	|	|**Afternoon Tea**|
-|15:30     |Tilo Ziehn, Rachel Law|ACCESS-ESM: Australia's Earth System Model and CMIP6.|
-|15:40     |Matt Chamberlain|ACCESS-ESM1.5: Pre-industrial control run. |
-|15:50     |Roger Bodman|ACCESS-ESM1.5: Historical simulations. |
-|16:00     |Tilo Ziehn|ACCESS-ESM1.5: C4MIP and CDRMIP. |
-|16:10     |Laurie Menviel|Current (LIG) and planned simulations with ACCESS. |
-|16:15     |Ashok Luhar|Improving tropospheric ozone in ACCESS-UKCA. |
-|16:25	|	|**Future meetings and other discussion** |
-|16:45	|	|**Drinks - Aspendale**|
+|15:00     |Ashok Luhar|Improving tropospheric ozone in ACCESS-UKCA. |
+|15:10	|	|*'Break*|
+|15:20     |Tilo Ziehn|ACCESS-ESM: Australia's Earth System Model and CMIP6.|
+|15:30     |Matt Chamberlain|ACCESS-ESM1.5: Pre-industrial control run. |
+|15:40     |Roger Bodman|ACCESS-ESM1.5: Historical simulations. |
+|15:50     |Tilo Ziehn|ACCESS-ESM1.5: C4MIP and CDRMIP. |
+|16:00     |Laurie Menviel|Current (LIG) and planned simulations with ACCESS. |
+|16:05     |Andrew Lenton|ACCESS-ESM: Vision and needs for Australia. |
+|16:15	|	|**Discussion**|
+|16:30	|	|**Drinks - Aspendale**|
 
 ----
 Back to [Events](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
