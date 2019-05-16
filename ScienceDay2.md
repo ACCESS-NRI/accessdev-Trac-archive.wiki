@@ -39,7 +39,7 @@ Central Station but the new light rail system is making this hard.
 
 | **Time** | **Name** | **Title** |
 | --- | --- | --- |
-|9:30|Simon Marsland |	Welcome |
+|9:30|Simon Marsland |	**Welcome and commencing exactly on time** |
 |9:35|Gilbert Brunet|BoM ACCESS priorities/directions.|
 |9:45|Helen Cleugh|World Climate Research Programme update  |
 |9:55|Ben Evans	|Update on NCI peak system, ESGF and other data infrastructure.|
