@@ -4,7 +4,7 @@ An ACCESS science day is being planned for Friday 24th May, 2019 (9.30am-4.45pm)
  
 The meeting will be held by video conference across four sites:
  * Melbourne: CSIRO Aspendale
- * Hobart: CSIRO (Derwent Room)
+ * Hobart: CSIRO (Waterman Room)
  * Canberra: ANU (Hales room in Jaeger 7, RSES)
  * Sydney: UNSW (CCRC Board Room)
  
