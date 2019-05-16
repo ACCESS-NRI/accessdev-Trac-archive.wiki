@@ -21,7 +21,7 @@ A second notice will be distributed once the program has been prepared and to pr
 
 CSIRO Aspendale: 107-121 Station Street, Aspendale (Cnr Robertson Parade). Short walk from Aspendale station or parking available. Please sign in at reception. The meeting will be in the lecture theatre.
 
-CSIRO Hobart: Castray Esplanade, Battery Point. Please sign in at reception. The meeting will be in the Auditorium.
+CSIRO Hobart: Castray Esplanade, Battery Point. Please sign in at reception. The meeting will be in the Derwent Room.
 
 ANU: Hales Room, Building Jaeger 7 at RSES. Mills Road. The room is on the first floor. For access to the building, please call Claire Carouge (mobile number will be emailed to Canberra participants). See map: http://www.anu.edu.au/maps#search=Jaeger+7 .
 Parking at ANU is horrendous and best avoided unless arriving before 9am. For the CSIRO people, the best option might be to park at CSIRO Black Mountain and walk. 
