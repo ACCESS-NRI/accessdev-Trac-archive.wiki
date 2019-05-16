@@ -25,7 +25,7 @@ CSIRO Hobart: Castray Esplanade, Battery Point. Please sign in at reception. The
 
 ANU: Hales Room, Building Jaeger 7 at RSES. Mills Road. The room is on the first floor. For access to the building, please call Claire Carouge (mobile number will be emailed to Canberra participants). See map: http://www.anu.edu.au/maps#search=Jaeger+7 .
 Parking at ANU is horrendous and best avoided unless arriving before 9am. For the CSIRO people, the best option might be to park at CSIRO Black Mountain and walk. 
-Public transport: 2 bus lines come into ANU: No.3 and No.7. There are also lots of bus lines stopping at ANU outskirts, it’s about 15min walk to the building from these bus stops. 
+Public transport: 1 bus line comes into ANU: No.53. There are also lots of bus lines stopping at ANU outskirts, it’s about 15min walk to the building from these bus stops. 
 
 UNSW: Level 4, Mathews Building ([attachment:KensingtonCampusMap.pdf F23 on map])in the Climate Change Research Centre board room. Access via gate 11, but
 parking has to be paid for (top level of multi-storey, [attachment:KensingtonCampusMap.pdf H25 on map]). Public transport: there are express buses from
