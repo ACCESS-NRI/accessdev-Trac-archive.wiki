@@ -69,7 +69,7 @@ Central Station but the new light rail system is making this hard.
 |15:00     |Andrew Lenton|ACCESS-ESM: Vision and needs for Australia. |
 |15:10	|	|**Afternoon Tea**|
 |15:30     |Tilo Ziehn, Rachel Law|ACCESS-ESM: Australia's Earth System Model and CMIP6.|
-|15:40     |Matt Chamberlain|ACCESS-ESM1.5: Pre-industrial control run.\ |
+|15:40     |Matt Chamberlain|ACCESS-ESM1.5: Pre-industrial control run. |
 |15:50     |Roger Bodman|ACCESS-ESM1.5: Historical simulations. |
 |16:00     |Tilo Ziehn|ACCESS-ESM1.5: C4MIP and CDRMIP. |
 |16:10     |Laurie Menviel|Current (LIG) and planned simulations with ACCESS. |
