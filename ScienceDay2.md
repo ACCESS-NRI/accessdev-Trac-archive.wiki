@@ -63,7 +63,7 @@ Central Station but the new light rail system is making this hard.
 |14:00     |Huqiang Zhang|Tropic-extratropical teleconnection in UM/ACCESS: model evaluation and implication for regional projections. |
 |14:10     |Christine Chung|The role of the South Pacific in modulating Tropical Pacific variability. |
 |14:20     |Charmaine Franklin|Evaluation of the latest high resolution model configuration: Regional Atmosphere 2. |
-|14:30     |Hongyan Zhu|Kurnell storm simulation with ACCESS high resolution model. |
+|14:30     |Hongyan Zhu|Convection scheme improvement and development in the latest ACCESS models. |
 |14:40     |Chun-Hsu Su|BARRA: A new high resolution weather data for Australia. |
 |14:50     |Harvey Ye|Coupling ACCESS to an empirical fire model. |
 |15:00     |Ashok Luhar|Improving tropospheric ozone in ACCESS-UKCA. |
