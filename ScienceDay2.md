@@ -40,18 +40,15 @@ Central Station but the new light rail system is making this hard.
 | **Time** | **Name** | **Title** |
 | --- | --- | --- |
 | | | *Presentations from Aspendale* |
-|9:30| Rachel Law |	Welcome |
-|9:40|Tony Hirst|ACCESS NWP – plans and options for APS4  |
-|9:50|Simon Marsland	|
-[[attachment:Marsland - Preparing ACCESS for CMIP6.pdf|Preparing ACCESS for CMIP6 ]]
-|10:00	|Ying-Ping Wang	|
-| --- | --- |
-[[attachment:CABLE as a key component in ACCESS-CABLE science -YPWANG.pptx|CABLE as a key component of ACCESS: its current status and future]]
-|10:10	|Tilo Ziehn|	[attachment:ziehn_access_esm1.pdf Australia's Earth System Model: ACCESS-ESM] |
-| --- | --- | --- |
-|10:20	|Matt Woodhouse	|Preparing an ACCESS chemistry-climate model; potential science applications |
-|10:30	|Charmaine Franklin	|[attachment:charmaine_accessscienceday_september2017.pptx Convective scale modelling – RMED and tropical process studies] |
-|10:40	| |	Discussion |
+|9:30| Simon Marsland |	Welcome |
+|9:40|Helen Cleugh|World Climate Research Programme update  |
+|9:50|Ben Evans	|Update on NCI peak system, ESGF and other data infrastructure.|
+|10:00	|Simon Marsland	|CMIP6 update|
+|10:10	|Martin Dix|	Current state of ACCESS-CM2 CMIP6 simulations.|
+|10:20	|Arnold Sullivan|ACCESS-CM2 model results.|
+|10:30	|Harun Rashid|ACCESS-CM2 climate variability and ENSO.|
+|10:40	|Roger Bodman |	ACCESS-CM2 AMIP simulations.|
+|10:50     |Tilo Ziehn/Rachel Law|  ACCESS-ESM: Australia's Earth System Model and CMIP6.|
 |10:50	| |	Morning tea |
 | | | *Presentations from Canberra, Sydney, Hobart* |
 |11:20	|Ben Evans	|[attachment:NCI_Evans_v2.pptx​ Climate and Weather HPC and data at NCI] |
