@@ -39,7 +39,6 @@ Central Station but the new light rail system is making this hard.
 
 | **Time** | **Name** | **Title** |
 | --- | --- | --- |
-| | | *Presentations from Aspendale* |
 |9:30|Simon Marsland |	Welcome |
 |9:30|Gilbert Brunet|BoM priorities/directions.|
 |9:40|Helen Cleugh|World Climate Research Programme update  |
