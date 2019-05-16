@@ -48,41 +48,27 @@ Central Station but the new light rail system is making this hard.
 |10:20	|Arnold Sullivan|ACCESS-CM2 model results.|
 |10:30	|Harun Rashid|ACCESS-CM2 climate variability and ENSO.|
 |10:40	|Roger Bodman |ACCESS-CM2 AMIP simulations.|
-|10:50     |Tilo Ziehn/Rachel Law|ACCESS-ESM: Australia's Earth System Model and CMIP6.|
-|10:50	| |	Morning tea |
-| | | *Presentations from Canberra, Sydney, Hobart* |
-|11:20	|Ben Evans	|[attachment:NCI_Evans_v2.pptx​ Climate and Weather HPC and data at NCI] |
-|11:30	|Peter Dobrohotoff	| [attachment:dobrohotoff_CM2-suite-development.pptx Making the ACCESS climate model suite more robust and user-friendly, with post-processing options] |
-|11:40	|Claire Carouge	|
-[ESMValTool - A diagnostic and performance metrics tool for CMIP6](https://docs.google.com/presentation/d/1dLMbSdJE_yOZEElDl7n6Uq7nw4X-vldSCc0TCQT3u1w/edit?usp=sharing) ([[attachment:carouge_ESMValTool.pdf|pdf]])
-|11:50	|Vanessa Haverd	|[attachment:ACCESS_Science_Day_Haverd.pdf Multiple constraints from leaf to globe on land surface impacts on radiative forcing ] |
-| --- | --- | --- |
-|12:00	|Andy Hogg	|[attachment:ACCESS-OM2.pdf Repeat Year Forcing Strategies for ACCESS-OM2] |
-|12:15	|Matt England	|[attachment:England_ACCESS_Science_Meeting_2017.pptx ACCESS model simulations of Antarctic sea-ice expansion and surface ocean cooling over the past four decades] |
-|12:25	|Mark Decker	|[attachment:Decker.pdf A cautionary tale about ameliorating parameterizations offline: Improved water fluxes degrades near surface temperature.] |
-|12:40	|Stephanie Downes	|[attachment:Presentation_SDownes.pdf Water mass transformation diagnostics in MOM5] |
-|12:50|	|	Discussion |
-|1:00	|	|Lunch |
-| | | *Presentations from Aspendale* |
-|2:00	|Fabio Boeira Dias	|[attachment:ACCESS-day_FabioDias.pdf An Ocean Heat Budget analysis in OGCMs ] |
-|2:10	|Dave Bi| [attachment:Bi-ACCESS-ScienceDay-05092017.pptx Effort of reconfiguring MOM5 to reduce the Southern Ocean warm bias in ACCESS-CM2] |
-|2:20	|Roger Bodman	|[attachment:ACCESS-CM2_Performance_RWB_5Sept2017.pptx ACCESS-CM2 Performance] |
-|2:30	|Scott Wales	|
-[arccssive - A database of CMIP5 outputs replicated at NCI](https://docs.google.com/presentation/d/1lK6AXT0UebWJYoohkWnuUELybh9ldWfS5HmZ4-e_Qrw/edit?usp=sharing) ([[attachment:wales_arccssive.pptx|pptx]])
-|2:40	|David Karoly	|
-| --- | --- |
-[[attachment:C20C+ ACCESS.pptx|An update on C20C simulations with ACCESS AM1.3]]
-|2:50	|Ashok Luhar	|Improved estimates of dry deposition of ozone using ozone reanalysis and ACCESS |
-| --- | --- | --- |
-|3:00|		|Discussion  / short break |
-|3:10	|Eun-Pa Lim	|[attachment:ACCESSScienceDay_Lim.pptx Seasonal forecast of the stratosphere-troposphere coupling, using ACCESS-S1] |
-|3:20	|Belinda Roux	|[attachment:ACCESS_ScienceDay_20170905_broux.pptx Fog and visibility in ACCESS] |
-|3:30	|Harun Rashid	|[attachment:Rashid_ENSO-ACCESS-CM2_5Sep17.pptx Tropical climate variability in a provisional version of the ACCESS-CM2] |
-|3:40	|Huqiang Zhang	| [attachment:ACCESS_science_HuqiangZhang.pptx Monsoons in GA7: implication for tropical-extratropical interactions] |
-|3:50	|Scott Wales	|
-[GA7.1 at N216 - High Resolution AMIP and Transpose AMIP](https://docs.google.com/presentation/d/1Th7lvHrY6lCCZGDwveAHglvUHU1O2EFCO2LpQlcIB3M/edit?usp=sharing) ([[attachment:wales_n216.pptx|pptx]])
+|10:50     |Tilo Ziehn, Rachel Law|ACCESS-ESM: Australia's Earth System Model and CMIP6.|
+|10:50     |Roger Bodman (UMel) ACCESS-ESM1.5: Historical simulations. |
+|10:50     |Tilo Ziehn (CSIRO) ACCESS-ESM1.5: C4MIP and CDRMIP. |
+|10:50     |Andrew Lenton (CSIRO) ACCESS-ESM: Vision and needs for Australia. |
+|10:50     |Matt Chamberlain (CSIRO) ACCESS-ESM1.5: Pre-industrial control run. |
+|10:50     |Matt Chamberlain (CSIRO) Decadal Climate Project model development. |
+|10:50     |Laurie Menviel (UNSW) Current (LIG) and planned simulations with ACCESS. |
+|10:50     |Vassili Kitsios (CSIRO) Data driven stochastic parameterisation of the subgrid interactions between eddies, climate and topography in a baroclinic quasi-geostrophic atmospheric model. |
+|10:50     |Ian Harman (CSIRO) CABLE in ACCESS: Status and plans for JaC. |
+|10:50     |Andrew Kiss (ANU) ACCESS-OM2: A Global Ocean-Sea Ice Model at Three Resolutions. |
+|10:50     |Kial Stewart (ANU) Southern Ocean heat and momentum uptake are sensitive to the vertical resolution at the surface. |
+|10:50     |Fabio Dias (UTAS/CSIRO) On the superposition of mean advective and eddy-induced transports in global ocean heat and salt budgets |
+|10:50     |Huqiang Zhang (BoM) Tropic-extratropical teleconnection in UM/ACCESS: model evaluation and implication for regional projections. |
+|10:50     |Pandora Hope, Abhik Santra and Guomin Wang (BoM) Using ACCESS-S for 'pre-event’ attribution. |
+|10:50     |Charmaine Franklin (BoM) Evaluation of the latest high resolution model configuration: Regional Atmosphere 2. |
+|10:50     |Hongyan Zhu (BoM) Kurnell storm simulation with ACCESS high resolution model. |
+|10:50     |Ashok Luhar (CSIRO) Improving tropospheric ozone in ACCESS-UKCA. |
+|10:50     |Christine Chung (BoM) The role of the South Pacific in modulating Tropical Pacific variability. |
+|10:50     |Chun-Hsu Su (BoM) BARRA: A new high resolution weather data for Australia. |
+|10:50     |Harvey Ye (BoM) Coupling ACCESS to an empirical fire model. |
 |4:00	|	|Future meetings and other discussion |
-| --- | --- | --- |
 
 
 
