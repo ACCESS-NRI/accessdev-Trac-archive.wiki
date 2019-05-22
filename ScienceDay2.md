@@ -57,7 +57,7 @@ Central Station but the new light rail system is making this hard.
 |12:10     |Pandora Hope, Abhik Santra and Guomin Wang|Using ACCESS-S for 'pre-event’ attribution. |
 |12:20     |Matt Chamberlain|Decadal Climate Project model development. |
 |12:30     |Vassili Kitsios|Data driven stochastic parameterisation of the subgrid interactions between eddies, climate and topography in a baroclinic quasi-geostrophic atmospheric model.|
-|12:40     |Rachel Law|ACCESS Community: Collaboration and Governance.|
+|12:40     |Rachel Law|[attachment:Law_ACCESS_240519.pptx ACCESS Community: Collaboration and Governance.]|
 |12:50	|	|**Discussion**|
 |13:00	|	|**Lunch**|
 |14:00     |Huqiang Zhang|Tropic-extratropical teleconnection in UM/ACCESS: model evaluation and implication for regional projections. |
