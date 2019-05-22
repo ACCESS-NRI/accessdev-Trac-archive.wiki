@@ -44,7 +44,7 @@ Central Station but the new light rail system is making this hard.
 |9:45|Helen Cleugh|World Climate Research Programme update  |
 |9:55|Ben Evans	|Update on NCI peak system, ESGF and other data infrastructure.|
 |10:05	|Martin Dix|Current state of ACCESS-CM2 CMIP6 simulations.|
-|10:15	|Arnold Sullivan|ACCESS-CM2 model results.|
+|10:15	|Arnold Sullivan|[attachment: ACCESS-CM2 model results.]|
 |10:25	|Harun Rashid|ACCESS-CM2 climate variability and ENSO.|
 |10:35	|Roger Bodman |ACCESS-CM2 AMIP simulations.|
 |10:45	|Simon Marsland	|CMIP6/IPCC-AR6 update|
