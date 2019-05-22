@@ -73,7 +73,7 @@ Central Station but the new light rail system is making this hard.
 |15:40     |Roger Bodman|[attachment:Bodman_ESM1p5_ScienceDay_v230519.pdf​ ACCESS-ESM1.5: Historical simulations.] |
 |15:50     |Tilo Ziehn|[attachment:Ziehn_ACCESS-ESM1p5_C4MIP_CDRMIP.pdf ACCESS-ESM1.5: C4MIP and CDRMIP.] |
 |16:00     |Laurie Menviel|[attachment:Menviel_Yeung_ACCESSDAY.pptx Current (LIG) and planned simulations with ACCESS.] |
-|16:05     |Andrew Lenton| Vision and needs for Australia. |
+|16:05     |Andrew Lenton|[attachment:ACCESS_Day.pptx Vision and needs for Australia.] |
 |16:15	|	|**Discussion**|
 |16:30	|	|**Drinks - Aspendale**|
 
