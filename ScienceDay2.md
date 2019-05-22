@@ -44,7 +44,7 @@ Central Station but the new light rail system is making this hard.
 |9:45|Helen Cleugh|World Climate Research Programme update  |
 |9:55|Ben Evans	|Update on NCI peak system, ESGF and other data infrastructure.|
 |10:05	|Martin Dix|Current state of ACCESS-CM2 CMIP6 simulations.|
-|10:15	|Arnold Sullivan|[attachment: ACCESS-CM2 model results.]|
+|10:15	|Arnold Sullivan|[attachment:ASullivan-2019.pptx ACCESS-CM2 model results.]|
 |10:25	|Harun Rashid|ACCESS-CM2 climate variability and ENSO.|
 |10:35	|Roger Bodman |ACCESS-CM2 AMIP simulations.|
 |10:45	|Simon Marsland	|CMIP6/IPCC-AR6 update|
@@ -53,7 +53,7 @@ Central Station but the new light rail system is making this hard.
 |11:30     |Andrew Kiss|ACCESS-OM2: A Global Ocean-Sea Ice Model at Three Resolutions. |
 |11:40     |Kial Stewart|Southern Ocean heat and momentum uptake are sensitive to the vertical resolution at the surface. |
 |11:50     |Fabio Dias|On the superposition of mean advective and eddy-induced transports in global ocean heat and salt budgets |
-|12:00     |Ian Harman|CABLE in ACCESS: Status and plans for JaC.|
+|12:00     |Ian Harman|[attachment:Harman_ACCESS_day.pptx​ CABLE in ACCESS: Status and plans for JaC.]|
 |12:10     |Pandora Hope, Abhik Santra and Guomin Wang|Using ACCESS-S for 'pre-event’ attribution. |
 |12:20     |Matt Chamberlain|Decadal Climate Project model development. |
 |12:30     |Vassili Kitsios|Data driven stochastic parameterisation of the subgrid interactions between eddies, climate and topography in a baroclinic quasi-geostrophic atmospheric model.|
