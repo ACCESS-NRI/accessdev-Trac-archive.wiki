@@ -46,7 +46,7 @@ Central Station but the new light rail system is making this hard.
 |10:05	|Martin Dix|Current state of ACCESS-CM2 CMIP6 simulations.|
 |10:15	|Arnold Sullivan|[attachment:ASullivan-2019.pptx ACCESS-CM2 model results.]|
 |10:25	|Harun Rashid|ACCESS-CM2 climate variability and ENSO.|
-|10:35	|Roger Bodman |ACCESS-CM2 AMIP simulations.|
+|10:35	|Roger Bodman |[attachment:Bodman_ESM1p5_ScienceDay_v230519.pdf​ ACCESS-CM2 AMIP simulations.]|
 |10:45	|Simon Marsland	|CMIP6/IPCC-AR6 update|
 |10:55	|	|**Discussion**|
 |11:05	|	|**Morning Tea**|
@@ -72,7 +72,7 @@ Central Station but the new light rail system is making this hard.
 |15:30     |Matt Chamberlain|ACCESS-ESM1.5: Pre-industrial control run. |
 |15:40     |Roger Bodman|ACCESS-ESM1.5: Historical simulations. |
 |15:50     |Tilo Ziehn|ACCESS-ESM1.5: C4MIP and CDRMIP. |
-|16:00     |Laurie Menviel|Current (LIG) and planned simulations with ACCESS. |
+|16:00     |Laurie Menviel|[attachment:Menviel_Yeung_ACCESSDAY.pptx Current (LIG) and planned simulations with ACCESS.] |
 |16:05     |Andrew Lenton|ACCESS-ESM: Vision and needs for Australia. |
 |16:15	|	|**Discussion**|
 |16:30	|	|**Drinks - Aspendale**|
