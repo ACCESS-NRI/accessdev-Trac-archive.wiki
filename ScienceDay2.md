@@ -68,12 +68,12 @@ Central Station but the new light rail system is making this hard.
 |14:50     |Harvey Ye|[attachment:"Ye_ACCESS_2019 - novideo.pptx" Coupling ACCESS to an empirical fire model.] |
 |15:00     |Ashok Luhar|Improving tropospheric ozone in ACCESS-UKCA. |
 |15:10	|	|*'Break*|
-|15:20     |Tilo Ziehn|ACCESS-ESM: Australia's Earth System Model and CMIP6.|
-|15:30     |Matt Chamberlain|ACCESS-ESM1.5: Pre-industrial control run. |
-|15:40     |Roger Bodman|ACCESS-ESM1.5: Historical simulations. |
-|15:50     |Tilo Ziehn|ACCESS-ESM1.5: C4MIP and CDRMIP. |
+|15:20     |Tilo Ziehn|[attachment:Ziehn_ACCESS-ESM_and_CMIP6.pdf ACCESS-ESM: Australia's Earth System Model and CMIP6.]|
+|15:30     |Matt Chamberlain|[attachment:chamberlain.esm15_control.pdf​ ACCESS-ESM1.5: Pre-industrial control run.] |
+|15:40     |Roger Bodman|[attachment:Bodman_ESM1p5_ScienceDay_v230519.pdf​ ACCESS-ESM1.5: Historical simulations.] |
+|15:50     |Tilo Ziehn|[attachment:ACCESS-ESM:Ziehn_ACCESS-ESM1p5_C4MIP_CDRMIP.pdf ACCESS-ESM1.5: C4MIP and CDRMIP.] |
 |16:00     |Laurie Menviel|[attachment:Menviel_Yeung_ACCESSDAY.pptx Current (LIG) and planned simulations with ACCESS.] |
-|16:05     |Andrew Lenton|ACCESS-ESM: Vision and needs for Australia. |
+|16:05     |Andrew Lenton| Vision and needs for Australia. |
 |16:15	|	|**Discussion**|
 |16:30	|	|**Drinks - Aspendale**|
 
