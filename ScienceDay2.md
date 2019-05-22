@@ -54,9 +54,9 @@ Central Station but the new light rail system is making this hard.
 |11:40     |Kial Stewart|Southern Ocean heat and momentum uptake are sensitive to the vertical resolution at the surface. |
 |11:50     |Fabio Dias|On the superposition of mean advective and eddy-induced transports in global ocean heat and salt budgets |
 |12:00     |Ian Harman|[attachment:Harman_ACCESS_day.pptx​ CABLE in ACCESS: Status and plans for JaC.]|
-|12:10     |Pandora Hope, Abhik Santra and Guomin Wang|Using ACCESS-S for 'pre-event’ attribution. |
-|12:20     |Matt Chamberlain|Decadal Climate Project model development. |
-|12:30     |Vassili Kitsios|Data driven stochastic parameterisation of the subgrid interactions between eddies, climate and topography in a baroclinic quasi-geostrophic atmospheric model.|
+|12:10     |Pandora Hope, Abhik Santra and Guomin Wang|[attachment:Pandora_ACCESS-S_pre-event_attribution-CSIRO-May2019.pptx Using ACCESS-S for 'pre-event’ attribution.] |
+|12:20     |Matt Chamberlain|[attachment:chamberlain.dcfp_model_development.pdf Decadal Climate Project model development.] |
+|12:30     |Vassili Kitsios|[attachment:20190524_Kitsios_ACCESS_science_day.pdf Data driven stochastic parameterisation of the subgrid interactions between eddies, climate and topography in a baroclinic quasi-geostrophic atmospheric model.]|
 |12:40     |Rachel Law|[attachment:Law_ACCESS_240519.pptx ACCESS Community: Collaboration and Governance.]|
 |12:50	|	|**Discussion**|
 |13:00	|	|**Lunch**|
