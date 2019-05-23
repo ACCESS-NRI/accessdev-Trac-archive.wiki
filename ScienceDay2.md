@@ -67,7 +67,7 @@ Central Station but the new light rail system is making this hard.
 |14:40     |Chun-Hsu Su|[attachment:CHUNHSUSU_ACCESSScienceDay2_24May2019.pptx BARRA: A new high resolution weather data for Australia.] |
 |14:50     |Harvey Ye|[attachment:"Ye_ACCESS_2019 - novideo.pptx" Coupling ACCESS to an empirical fire model.] |
 |15:00     |Ashok Luhar|Improving tropospheric ozone in ACCESS-UKCA. |
-|15:10	|	|*'Break*|
+|15:10	|	|**Break**|
 |15:20     |Tilo Ziehn|[attachment:Ziehn_ACCESS-ESM_and_CMIP6.pdf ACCESS-ESM: Australia's Earth System Model and CMIP6.]|
 |15:30     |Matt Chamberlain|[attachment:chamberlain.esm15_control.pdf​ ACCESS-ESM1.5: Pre-industrial control run.] |
 |15:40     |Roger Bodman|[attachment:Bodman_ESM1p5_ScienceDay_v230519.pdf​ ACCESS-ESM1.5: Historical simulations.] |
