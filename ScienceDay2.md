@@ -66,7 +66,7 @@ Central Station but the new light rail system is making this hard.
 |14:30     |Hongyan Zhu|[attachment:Science-Day-24052019-HongyanZhu.pptx Convection scheme improvement and development in the latest ACCESS models.] |
 |14:40     |Chun-Hsu Su|[attachment:CHUNHSUSU_ACCESSScienceDay2_24May2019.pptx BARRA: A new high resolution weather data for Australia.] |
 |14:50     |Harvey Ye|[attachment:"Ye_ACCESS_2019 - novideo.pptx" Coupling ACCESS to an empirical fire model.] |
-|15:00     |Ashok Luhar|Improving tropospheric ozone in ACCESS-UKCA. |
+|15:00     |Ashok Luhar|[attachment:Luhar_ACCESS19.pptx Improving tropospheric ozone in ACCESS-UKCA.] |
 |15:10	|	|**Break**|
 |15:20     |Tilo Ziehn|[attachment:Ziehn_ACCESS-ESM_and_CMIP6.pdf ACCESS-ESM: Australia's Earth System Model and CMIP6.]|
 |15:30     |Matt Chamberlain|[attachment:chamberlain.esm15_control.pdf​ ACCESS-ESM1.5: Pre-industrial control run.] |
