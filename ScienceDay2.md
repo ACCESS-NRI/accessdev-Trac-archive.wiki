@@ -47,7 +47,7 @@ Central Station but the new light rail system is making this hard.
 |10:15	|Arnold Sullivan|[attachment:ASullivan-2019.pptx ACCESS-CM2 model results.]|
 |10:25	|Harun Rashid|[attachment:Rashid_ACCESS_ScienceDay_24May19.pptx ACCESS-CM2 climate variability and ENSO.]|
 |10:35	|Roger Bodman |[attachment:Bodman_ESM1p5_ScienceDay_v230519.pdf​ ACCESS-CM2 AMIP simulations.]|
-|10:45	|Simon Marsland	|CMIP6/IPCC-AR6 update|
+|10:45	|Simon Marsland	|[attachment:"09 Marsland_CMIP_IPCC_update.pptx" CMIP6/IPCC-AR6 update]|
 |10:55	|	|**Discussion**|
 |11:05	|	|**Morning Tea**|
 |11:30     |Andrew Kiss|[attachment:Kiss_ACCESS_science_day_May_2019.pdf ACCESS-OM2: A Global Ocean-Sea Ice Model at Three Resolutions.] |
