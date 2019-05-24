@@ -52,7 +52,7 @@ Central Station but the new light rail system is making this hard.
 |11:05	|	|**Morning Tea**|
 |11:30     |Andrew Kiss|[attachment:Kiss_ACCESS_science_day_May_2019.pdf ACCESS-OM2: A Global Ocean-Sea Ice Model at Three Resolutions.] |
 |11:40     |Kial Stewart|[attachment:access_science_stewart.pdf Southern Ocean heat and momentum uptake are sensitive to the vertical resolution at the surface.] |
-|11:50     |Fabio Dias|On the superposition of mean advective and eddy-induced transports in global ocean heat and salt budgets |
+|11:50     |Fabio Dias|[attachment:Fabio_ACCESS_day_2019.2.pdf​ On the superposition of mean advective and eddy-induced transports in global ocean heat and salt budgets] |
 |12:00     |Ian Harman|[attachment:Harman_ACCESS_day.pptx​ CABLE in ACCESS: Status and plans for JaC.]|
 |12:10     |Pandora Hope, Abhik Santra and Guomin Wang|[attachment:Pandora_ACCESS-S_pre-event_attribution-CSIRO-May2019.pptx Using ACCESS-S for 'pre-event’ attribution.] |
 |12:20     |Matt Chamberlain|[attachment:chamberlain.dcfp_model_development.pdf Decadal Climate Project model development.] |
