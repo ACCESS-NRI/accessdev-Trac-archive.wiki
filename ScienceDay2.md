@@ -42,7 +42,7 @@ Central Station but the new light rail system is making this hard.
 |9:30|Simon Marsland |	**Welcome and commencing exactly on time** |
 |9:35|Gilbert Brunet|[attachment:"02 Brunet ACCESS_BoM_2019_Final.pptx" BoM ACCESS priorities/directions.]|
 |9:45|Helen Cleugh|World Climate Research Programme update  |
-|9:55|Ben Evans	|Update on NCI peak system, ESGF and other data infrastructure.|
+|9:55|Ben Evans	|[attachment:"Evans ACCESS Day.pptx" Update on NCI peak system, ESGF and other data infrastructure.]|
 |10:05	|Martin Dix|[attachment:Dix_ACCESS_science_day.pptx Current state of ACCESS-CM2 CMIP6 simulations.]|
 |10:15	|Arnold Sullivan|[attachment:ASullivan-2019.pptx ACCESS-CM2 model results.]|
 |10:25	|Harun Rashid|[attachment:Rashid_ACCESS_ScienceDay_24May19.pptx ACCESS-CM2 climate variability and ENSO.]|
