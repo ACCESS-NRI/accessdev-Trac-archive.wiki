@@ -4,6 +4,9 @@
 
 == Revision status
 
+
+ * [Michael Naughton 04/06/2019] **Work in progress:** BoM 2019-20 plans are being updated in preparation for June 2019 UM Users Workshop meetings and discussions. 
+
  * [Michael Naughton 21/02/2019] **Update:** A number of key BoM managers and staff have been consulted.  This submission has been verbally endorsed by Tony Hirst, as Science to Services (STS) Earth System Modelling (ESM) Research Program Leader, in preparation for March UMPB Meeting.
 
  * [Michael Naughton 18/02/2019] **Work in progress:** This page has been updated with draft version of BoM 2019-20 plans.  These plans are being provided to UMTIP Project Manager and BoM staff to review their sections, and make changes as required.  Information below is subject to change.  This update is for Bureau parts only; CSIRO contributions have been preserved unchanged, moved into separate section from BoM contributions.
@@ -130,17 +133,24 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * CSIRO contacts and contributors: Martin Dix
  * CLEX contacts and contributors: Scott Wales
 
-
 === TIPP: IMPROVER -- NWP probabilistic post-processing and supporting verification
-
- * [MOSRS TIPP link](https://code.metoffice.gov.uk/trac/TI/wiki/TIPP)
+ * MOSRS TIPP link
  * WP lead: Nigel Roberts
- * BoM contacts and contributors: Gary Weymouth, Tom Gale, James Canvin
+ * BoM contacts and contributors: Gary Weymouth, Tom Gale, James Canvin, Anja Schubert
  * Collaborate on Improver
- * Tom Gale proposed collaboration secondment at Met Office
- * BoM FTE's: 0.0 (TBD)
-   * CD 
-   * LI
+ * Tom Gale collaboration secondment at Met Office from early July 2019 to late June 2020
+ * BoM FTE's: 
+   * 2019/20 Australian Financial year: 1.0 FTE (confirmed); 3.5 (internally proposed; likely maximum FTE)
+   * 20/21 and 21/22 FY: circa 10 FTE (internally proposed)
+   * CD 1.0
+   * LI 0.0
+ * Work areas include
+   * Profile parts of IMPROVER suite on Bureau equipment.
+   * Propose options for merging BoM rainfall processing with IMPROVER.
+   * Propose one or more detailed implementation options for IMPROVER at the Bureau, including related infrastructure as applicable like Met Office 'Stage' system / data management and pre-post processing.
+   * Define and implement detailed framework for collaboration.
+   * Contribute to IMPROVER development at the Met office.
+   * Tom play lead role in training other Bureau GPP staff to develop with IMPROVER.
 
 === TILS: Land surface model interoperability
 
