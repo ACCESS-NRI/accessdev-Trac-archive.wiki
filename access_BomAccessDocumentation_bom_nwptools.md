@@ -11,6 +11,26 @@ An effort to set up a centralised, consultative, consolidated python-conda envir
 6. Possibly easy for ITOs to manage.
 7. Allows you to set up, test and use your own new/additional packages, on top of this environment. This allow you to still get on with your work, until an ITO find some time to install the requested package.
 
+## Current problems encountered when using Python
+
+### Global Evaluation Suite (GES)
+
+* GES uses Python and its standard packages in addition to some UKMO-developed Python tools such as VerPy and BoiteNoire (a part of VarPy)
+
+* The GES suite sets up Python environment using,
+
+```
+module load scitools
+```
+
+  But this gives no indication what packages are in the UKMO mofulefile, `scitools`. It's often an educated guess or trial-and-error when we port GES trying to figure out which versions of packages are used
+
+* UKMO GES suite developers use these Python packages and tools quite indepedently of RES suite developers and so the Python environment in GES is different to the Python environment in RES
+
+### Regional Evaluation Suite (RES)
+
+* ????
+
 ## Name of the environment
 
 We propose "bom-nwptools" as the package name. There is a possibility that we could eventually end up with a total of 4 versions. There is a requirement to support both python2 and python3. Also, as a release strategy, it would be easier to manage if there is an unstable version for each of the above packages. The module could be potentially named as:
