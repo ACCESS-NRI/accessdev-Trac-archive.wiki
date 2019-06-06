@@ -1,6 +1,6 @@
 # Using the Totalview debugger from cylc
 
-It's quite simple to modify a suite to run the model with the debugger. See u-aa243 for an example that runs the GA6 N48 test with totalview. 
+It's quite simple to modify a suite to run the model with the debugger. See suite u-bj446 for an example and builds and runs a simple test program.  The GA6 N48 example suite u-aa124 has an option TOTALVIEW set in rose-suite.conf. The use of this in suite.rc should show what needs to be changed.
 
 In the suite.rc file, add
 ```
@@ -14,6 +14,11 @@ If the `ROSE_LAUNCHER_PREOPTS` environment variable is already set (likely in a 
 ``` 
 [[[environment]]]
           ROSE_LAUNCHER_PREOPTS = --debug
+```
+If you're using intel-mpi rather than openmpi, set
+``` 
+[[[environment]]]
+          ROSE_LAUNCHER_PREOPTS = --tv
 ```
 Add
 ```
