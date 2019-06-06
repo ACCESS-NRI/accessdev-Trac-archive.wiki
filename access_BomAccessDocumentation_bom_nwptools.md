@@ -11,7 +11,7 @@ An effort to set up a centralised, consultative, consolidated python-conda envir
 6. Possibly easy for ITOs to manage.
 7. Allows you to set up, test and use your own new/additional packages, on top of this environment. This allow you to still get on with your work, until an ITO find some time to install the requested package.
 
-## Current problems encountered when using Python
+## Current problems encountered when using Python, Python packages, Python tools
 
 ### Global Evaluation Suite (GES)
 
@@ -30,6 +30,14 @@ module load scitools
 ### Regional Evaluation Suite (RES)
 
 * ????
+
+### obsmon
+
+* ???
+
+## Vision
+
+Our Python environment will be identical to UKMO `scitools` and so Python/Python packages/Python tools within GES, RES and obsmon will work at NCI  without any modifications and tweaking.
 
 ## Name of the environment
 
@@ -492,3 +500,10 @@ dependencies:
     - tables==3.4.3
     - um-utils==2017.8.1
 ```
+
+## Useful information
+
+* [Trial and Evaluation Suites - Retooling Project](https://code.metoffice.gov.uk/trac/sciencetools/wiki/RetoolingForecastingSuites)
+  * [Evaluation Suite Meetings](https://code.metoffice.gov.uk/trac/sciencetools/wiki/EvalSuiteMeetings)
+    * [23rd May 2019: Sixteenth Evaluation Suites meeting](https://code.metoffice.gov.uk/trac/sciencetools/wiki/EvalSuite16)
+    * [30th May 2019: Evaluation Suites developers meeting to consider how best to align RES and GES](https://code.metoffice.gov.uk/trac/sciencetools/wiki/ESmeeting1)
