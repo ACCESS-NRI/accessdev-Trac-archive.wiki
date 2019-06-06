@@ -37,7 +37,7 @@ module load scitools
 
 ## Vision
 
-Our Python environment will be identical to UKMO `scitools` and so Python/Python packages/Python tools within GES, RES and obsmon will work at NCI  without any modifications and tweaking.
+Our Python environment will be identical to UKMO `scitools` and so Python, Python packages and Python tools within GES, RES and obsmon will work at NCI  without any modifications and tweaking.
 
 ## Name of the environment
 
