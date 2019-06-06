@@ -172,7 +172,7 @@ Job u-ar989 (owned by scottwales) optionally builds and then runs one or more SC
 
 Job u-ax544 (owned by raw565) optionally builds and then runs a parallel suite of SCM simulations in radiative-convective equilibrium (RCE) or radiative-convective-dynamical equilibrium (RCDE). The basic set-up of the RCE experiments follows the design of the radiative-convective equilibrium model intercomparison project (RCEMIP; [Wing et al. 2018](https://www.geosci-model-dev.net/11/793/2018/)). The RCDE experiments differ only in the inclusion of a time-invariant large-scale vertical velocity profile which acts on the prognostic temperature and humidity fields. By default, the suite includes 18 experiments corresponding to three different fixed SSTs (295, 300, 305 K) and six different values for the maximum large-scale vertical velocity (0, 1, 2, 3, 4, 5 cm/s). Results from these runs are analysed and compared with corresponding cloud-resolving model (CRM) simulations in a paper which is currently under review for JAMES. Please contact rob.warren@monash.edu for further details.
 
-The attached Python script (make_rcde_nml.py) can be used to create SCM namelists for running these experiments.
+The attached Python script ([make_rcde_nml.py](https://accessdev.nci.org.au/trac/attachment/wiki/access/SCM_testcases/make_rcde_nml.py)) can be used to create SCM namelists for running these experiments.
 
 **Stochastic Multicloud Model**
 
