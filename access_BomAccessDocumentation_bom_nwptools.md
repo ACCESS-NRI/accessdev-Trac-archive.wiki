@@ -64,27 +64,18 @@ rmedtools/1.0.0
 
 Our Python environment will be identical to UKMO `scitools` and so Python, Python packages and Python tools within GES, RES and obsmon will work at NCI  without any modifications and tweaking.
 
-## Possible solutions
-
-* UKMO suite developers need to publish following information as their suites are released,
-  * Python version used
-  * a list of Python packages and their versions
-  * a list of Python tools and their versions
-
-  This can be agreed on through TISD workpackage.
-
 ## Name of the environment
 
-We propose "bom-nwptools" as the package name. There is a possibility that we could eventually end up with a total of 4 versions. There is a requirement to support both python2 and python3. Also, as a release strategy, it would be easier to manage if there is an unstable version for each of the above packages. The module could be potentially named as:
+We propose "nwppytools" as the package name. There is a possibility that we could eventually end up with a total of 4 versions. There is a requirement to support both python2 and python3. Also, as a release strategy, it would be easier to manage if there is an unstable version for each of the above packages. The module could be potentially named as:
 
 ```
-conda/bom-nwptools27
-conda/bom-nwptools27-unstable
-conda/bom-nwptools3
-conda/bom-nwptools3-unstable
+conda/nwppytools27
+conda/nwppytools27-unstable
+conda/nwppytools3
+conda/nwppytools3-unstable
 ```
 
-Note: It would be worth finding out more about the CoE-CMS naming convention used for their conda packages.
+Note: It would be worth having a tag for a particular nwppytools version, indicating which version of the Met Office "scitools" version it corresponds to. For example, the initial version of "nwppytools" seems to be working for suites which use "scitools/production-os-41-1" at the Met Office. Hence, a suggested name would be nwppytools27-production-os41-1 or nwppytools27-os41-1 (if collective preference is for a shorter name).
  
 
 ## Python 2.x.x environment
@@ -563,7 +554,3 @@ name: bom-nwptools27
     * [30th May 2019: Evaluation Suites developers meeting to consider how best to align RES and GES](https://code.metoffice.gov.uk/trac/sciencetools/wiki/ESmeeting1)
 
 * [TISD (Suites & Data) project meeting - 8 May 2019](https://code.metoffice.gov.uk/trac/TI/wiki/TISD/checkPoints/0519)
-
-## Things to do
-
-* Ask Mike Thurlow and Adam Martins what version of scitools were used in global and GES suites
