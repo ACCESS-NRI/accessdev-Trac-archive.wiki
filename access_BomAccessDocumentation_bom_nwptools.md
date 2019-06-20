@@ -73,12 +73,12 @@ Our Python environment will be identical to UKMO `scitools` and so Python, Pytho
 
 ## Possible solutions	 	
 	 	
-* UKMO suite developers need to publish following information as their suites are released,	 	
+* At each release of a suite the relevant UKMO suite developer publishes following information,
   * Python version used	 	
   * a list of Python packages and their versions	 	
   * a list of Python tools and their versions	 	
 		 	
-  This can be agreed on through TISD workpackage.
+  The agreement to do this and a new working practice can be discussed through TISD workpackage.
 
 ## Name of the environment
 
