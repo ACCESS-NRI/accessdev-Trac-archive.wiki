@@ -23,6 +23,8 @@ An effort to set up a centralised, consultative, consolidated python-conda envir
 | PS41 global standard suite | production-os41-1 |
 | PS42 global standard suite | scitools/production_legacy-os42-1 |
 
+  We have no way of knowing what Python version, Python packages and their versions and other Python tools and their versions were used.
+
 ### Global Evaluation Suite (GES)
 
 * GES uses Python and its standard packages in addition to some UKMO-developed Python tools such as VerPy and BoiteNoire (a part of VarPy)
