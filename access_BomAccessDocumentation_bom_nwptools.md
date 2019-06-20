@@ -71,6 +71,8 @@ Our Python environment will be identical to UKMO `scitools` and so Python, Pytho
   * a list of Python packages and their versions
   * a list of Python tools and their versions
 
+  This can be agreed on through TISD workpackage.
+
 ## Name of the environment
 
 We propose "bom-nwptools" as the package name. There is a possibility that we could eventually end up with a total of 4 versions. There is a requirement to support both python2 and python3. Also, as a release strategy, it would be easier to manage if there is an unstable version for each of the above packages. The module could be potentially named as:
@@ -561,3 +563,7 @@ name: bom-nwptools27
     * [30th May 2019: Evaluation Suites developers meeting to consider how best to align RES and GES](https://code.metoffice.gov.uk/trac/sciencetools/wiki/ESmeeting1)
 
 * [TISD (Suites & Data) project meeting - 8 May 2019](https://code.metoffice.gov.uk/trac/TI/wiki/TISD/checkPoints/0519)
+
+## Things to do
+
+* Ask Mike Thurlow and Adam Martins what version of scitools were used in global and GES suites
