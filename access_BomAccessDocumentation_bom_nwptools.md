@@ -13,14 +13,30 @@ An effort to set up a centralised, consultative, consolidated python-conda envir
 
 ## Current problems encountered when using Python, Python packages, Python tools
 
+### PS global suites
+
+* PS global suites use scitools for some tasks. Some examples of how scitools versions are used,
+
+| PS | scitools version used |
+| --- | --- |
+| | |
+| PS41 global standard suite | production-os41-1 |
+| PS42 global standard suite | scitools/production_legacy-os42-1 |
+
 ### Global Evaluation Suite (GES)
 
 * GES uses Python and its standard packages in addition to some UKMO-developed Python tools such as VerPy and BoiteNoire (a part of VarPy)
 
-* The GES suite sets up Python environment using,
+* The GES suite sets up Python environment using either,
 
 ```
 module load scitools
+```
+
+   or
+
+```
+module load scitools/default-previous
 ```
 
   But this gives no indication what packages are in the UKMO mofulefile, `scitools`. It's often an educated guess or trial-and-error when we port GES trying to figure out which versions of packages are used
