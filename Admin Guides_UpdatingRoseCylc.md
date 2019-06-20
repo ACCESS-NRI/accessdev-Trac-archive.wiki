@@ -43,6 +43,12 @@ Note that no version specific cylc module is required.
 
 See https://accessdev.nci.org.au/trac/ticket/199#comment:7 for some other minor changes required with cylc versions 6.7.0 and later.
 
+On accessdev, in `lib/cylc/scheduler.py` set
+```
+    INTERVAL_STOP_KILL = 60.0
+```
+as a workaround for problems reported in https://track.nci.org.au/browse/CWSHELP-149.
+
 ### rose
 
 Procedure for rose is basically the same
