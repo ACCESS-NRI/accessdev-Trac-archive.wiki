@@ -25,6 +25,13 @@ An effort to set up a centralised, consultative, consolidated python-conda envir
 
   We have no way of knowing what Python version, Python packages and their versions and other Python tools and their versions were used.
 
+### ACCESS-C (UKV) suites
+
+| PS | scitools version used |
+| --- | --- |
+| | |
+| PS43 MOGREPS-UK component trial suite | scitools/production_legacy-os42-1 |
+
 ### Global Evaluation Suite (GES)
 
 * GES uses Python and its standard packages in addition to some UKMO-developed Python tools such as VerPy and BoiteNoire (a part of VarPy)
