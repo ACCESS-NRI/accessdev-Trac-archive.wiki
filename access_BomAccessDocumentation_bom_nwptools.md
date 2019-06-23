@@ -69,7 +69,7 @@ rmedtools/1.0.0
 
 * Cartopy is usually made available through iris and that has some compatibility issues as noted elsewhere. Some versions of cartopy have issues with some versions of matplotlib. See [varpy ticket 67](https://code.metoffice.gov.uk/trac/varpy/ticket/67) and [varpy ticket 185](https://code.metoffice.gov.uk/trac/varpy/ticket/185) for examples.
 
-* The sphinx package and associated modules are used for automatic documentation generation. These are not required in the operation of the code but they are for admin purposes. Sphinx is part of the Met Office scitools environment.
+* The sphinx package, pep8, and associated modules are used for automatic documentation generation and code tidying respectively. These are not required in the operation of the code but they are for admin purposes in varpy. Sphinx and pep8 are part of the Met Office scitools environment.
 
 
 ## Vision
