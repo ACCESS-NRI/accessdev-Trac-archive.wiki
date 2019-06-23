@@ -85,40 +85,44 @@ The agreement to do this and a new working practice can be discussed through TIS
 
 ## Name of the environment
 
-We propose "nwppytools" as the package name. There is a possibility that we could eventually end up with a total of 4 versions. There is a requirement to support both python2 and python3. Also, as a release strategy, it would be easier to manage if there is an unstable version for each of the above packages. The module could be potentially named as:
+We propose "nwp-pytools" as the package name. There is a possibility that we could eventually end up with a total of 4 versions. There is a requirement to support both python2 and python3. Also, as a release strategy, it would be easier to manage if there is an unstable version for each of the above packages. The module could be potentially named as:
 
 ```
-conda/nwppytools27
-conda/nwppytools27-unstable
-conda/nwppytools3
-conda/nwppytools3-unstable
+conda/nwp-pytools27
+conda/nwp-pytools27-unstable
+conda/nwp-pytools3
+conda/nwp-pytools3-unstable
 ```
 
-Note: It would be worth having a tag for a particular nwppytools version, indicating which version of the Met Office "scitools" version it corresponds to. For example, the initial version of "nwppytools" seems to be working for suites which use "scitools/production-os-41-1" at the Met Office. Hence, a suggested name would be nwppytools27-production-os41-1 or nwppytools27-os41-1 (if collective preference is for a shorter name).
+Note: It would be worth having a tag for a particular nwp-pytools version, indicating which version of the Met Office "scitools" version it corresponds to. For example, the initial version of "nwp-pytools" seems to be working for suites which use "scitools/production-os-41-1" at the Met Office. Hence, a suggested name would be nwp-pytools27-production-os41-1 or nwp-pytools27-os41-1 (if collective preference is for a shorter name).
  
 
 ## Python 2.x.x environment
 
-The following is an initial list of packages for conda/bom-nwptools27 environment, given in the format of yml file. There are obviously a few packages that are not in the channels. Claire recommend we create our own channel. Otherwise, this has to be installed out of the source code directly.
+The following is an initial list of packages for conda/nwp-pytools27 environment, given in the format of yml file. There are obviously a few packages that are not in the channels. Claire Carouge from the CoE recommend we create our own channel. Otherwise, this has to be installed out of the source code directly.
 
 There are a few things to be noted:
-   1. The package called mule in the anaconda cloud is quite old (vn 1.2) and the um_utils doe ot exits. So these packages were installed manually from the source files downloaded off the GitHub.The source files I downloaded (vn 2017.08) can be found under:
+   1. The mule package in the anaconda cloud is quite old (vn 1.2) and the um_utils does not exists. So these packages were installed manually from the source files downloaded off the GitHub.The source files I downloaded (vn 2017.08) can be found under:
 
+    ```
     Raijin:/g/data/dp9/vvk548/softwares/sources
+    ```
 
-    Extract them to your personal space and install them using the setup.py file, using your activated anaconda environment. I.e., go to the directory where the sources are unzipped, and type:
+    To install them into a conda environment, activate the conda environment, extract the gzip file somewhere in your personal space and then install them using the setup.py fil. i.e., go to the directory where the sources are unzipped, and type:
 
+    ```
     module load conda
     conda activate <conda env name>
     conda remove mule (if you have them installed already)
     python setup.py install 
+    ```
 
-    Do the same for um_utils as well. You can verify the install by "conda list".
+    You can verify the install by "conda list".
 
-  2. The iris version that works with both GES and RES is found to be iris=1.13.0. Any version later than this throw errors in relation to the dask module. Basically, lateversion of iris calls dask which inturn calls numpy.cumprod function, available only on numpy 1.5.x or later. However, upgrading to numpy=1.6.4 throw some obscure error and hence we had to revert to the earlier numpy=1.11.3 version. However, the iris=1.13.0 is not compatible with eccodes and cdo. Hence we had to omit these two modules from our installation.  
+  2. The iris version that works with both GES and RES is found to be iris=1.13.0. Later versions of iris (tested 2.0.0) were found to have a compatibility issue with numpy by calling the dask module. Basically, later version of iris calls dask which inturn calls `numpy.nancumprod` function, available only on numpy 1.13.0 or later. However, upgrading to a later version (numpy1.16.4) resulted in an unstable installation with further dependency issues. Hence, we reverted back to the earlier numpy=1.11.3 version. However, the iris=1.13.0 is not compatible with eccodes and cdo packages available via the conda-forge channel. Hence we had to omit these two modules from our installation.  
 
 ```
-name: bom-nwptools27
+name: nwp-pytools27
  - _r-mutex=1.0.0=anacondar_1
   - affine=2.2.2=py27_0
   - agg-regrid=0.2.2=py27h637b7d7_1000
