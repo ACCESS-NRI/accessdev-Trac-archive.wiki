@@ -73,7 +73,7 @@ Our Python environment will be identical to UKMO `scitools` and so Python, Pytho
 
 ## A possible solution	 	
 	 	
-There's a discussion going on within UKMO and across the partnership about a portable Python environment. One of the ideas proposed is some kind of containerised environment, but whatever solution UKMO comes up it will take some time before we can take advantage. As an interim solution we propose that,  
+There's a discussion going on within UKMO and across the partnership about a portable Python environment (see the section under the heading, "Useful information" below). One of the ideas proposed is some kind of containerised environment, but whatever solution UKMO comes up it will take some time before we can take advantage. As an interim solution we propose that,  
 
 At each release of a suite the relevant UKMO suite developer publishes following information (preferrably in a yml file),
 
