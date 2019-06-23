@@ -65,7 +65,12 @@ rmedtools/1.0.0
 
 ### obsmon
 
-* ???
+* Dependencies have been kept to a minimum in obsmon in order to ensure maximum portability. Apart from standard library packages, direct use is made of numpy, matplotlib, netCDF4 and cartopy.
+
+* Cartopy is usually made available through iris and that has some compatibility issues as noted elsewhere. Some versions of cartopy have issues with some versions of matplotlib. See [varpy ticket 67](https://code.metoffice.gov.uk/trac/varpy/ticket/67) and [varpy ticket 185](https://code.metoffice.gov.uk/trac/varpy/ticket/185) for examples.
+
+* The sphinx package and associated modules are used for automatic documentation generation. These are not required in the operation of the code but they are for admin purposes. Sphinx is part of the Met Office scitools environment.
+
 
 ## Vision
 
