@@ -71,14 +71,17 @@ rmedtools/1.0.0
 
 Our Python environment will be identical to UKMO `scitools` and so Python, Python packages and Python tools within GES, RES and obsmon will work at NCI  without any modifications and tweaking.
 
-## Possible solutions	 	
+## A possible solution	 	
 	 	
-* At each release of a suite the relevant UKMO suite developer publishes following information,
-  * Python version used	 	
-  * a list of Python packages and their versions	 	
-  * a list of Python tools and their versions	 	
+There's a discussion going on within UKMO and across the partnership about a portable Python environment. One of the ideas proposed is some kind of containerised environment, but whatever solution UKMO comes up it will take some time before we can take advantage. As an interim solution we propose that,  
+
+At each release of a suite the relevant UKMO suite developer publishes following information (preferrably in a yml file),
+
+* Python version used	 	
+* a list of Python packages and their versions	 	
+* a list of Python tools and their versions	 	
 		 	
-  The agreement to do this and a new working practice can be discussed through TISD workpackage.
+The agreement to do this and a new working practice can be discussed through TISD workpackage.
 
 ## Name of the environment
 
