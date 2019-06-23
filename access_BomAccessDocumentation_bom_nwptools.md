@@ -130,7 +130,15 @@ There are a few things to be noted:
 
 ```
 name: nwp-pytools27
- - _r-mutex=1.0.0=anacondar_1
+channels:
+  - jochym
+  - scitools/label/archive
+  - terradue
+  - auto
+  - conda-forge
+  - defaults
+dependencies:
+  - _r-mutex=1.0.0=anacondar_1
   - affine=2.2.2=py27_0
   - agg-regrid=0.2.2=py27h637b7d7_1000
   - alembic=1.0.10=py_0
