@@ -118,13 +118,13 @@ There are a few things to be noted:
     To install them into a conda environment, activate the conda environment, extract the gzip file somewhere in your personal space and then install them using the setup.py fil. i.e., go to the directory where the sources are unzipped, and type:
 
     ```
-    module load conda
+    module load conda/python27 (we use the conda env already installed by CoE)
     conda activate <conda env name>
     conda remove mule (if you have them installed already)
     python setup.py install 
     ```
 
-    You can verify the install by "conda list".
+    Do the same for um_utils. You can verify the install by "conda list".
 
   2. The iris version that works with both GES and RES is found to be iris=1.13.0. Later versions of iris (tested 2.0.0) were found to have a compatibility issue with numpy by calling the dask module. Basically, later version of iris calls dask which inturn calls `numpy.nancumprod` function, available only on numpy 1.13.0 or later. However, upgrading to a later version (numpy1.16.4) resulted in an unstable installation with further dependency issues. Hence, we reverted back to the earlier numpy=1.11.3 version. However, the iris=1.13.0 is not compatible with eccodes and cdo packages available via the conda-forge channel. Hence we had to omit these two modules from our installation.  
 
