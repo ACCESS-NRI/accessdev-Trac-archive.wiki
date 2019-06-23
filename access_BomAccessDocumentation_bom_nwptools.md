@@ -168,7 +168,7 @@ name: nwp-pytools27
   - bsddb=1.0=py27_1
   - bwidget=1.9.11=1
   - bzip2=1.0.6=h14c3975_5
-  - ca-certificates=2019.6.16=hecc5488_0
+  - ca-certificates=2019.5.15=0
   - cairo=1.12.18=6
   - cartopy=0.17.0=py27hbb7e04d_1
   - cdat-lite=6.0.1=py27hdea14a1_5
@@ -402,7 +402,7 @@ name: nwp-pytools27
   - openblas-devel=0.2.20=7
   - openh264=1.8.0=hdbcaa40_1000
   - openjpeg=2.3.0=h05c96fa_1
-  - openssl=1.1.1b=h14c3975_1
+  - openssl=1.1.1c=h7b6447c_1
   - ossuuid=1.6.2=hf484d3e_1000
   - owslib=0.17.1=py_0
   - packaging=19.0=py27_0
@@ -504,6 +504,9 @@ name: nwp-pytools27
   - snuggs=1.4.6=py_0
   - sortedcontainers=2.1.0=py27_0
   - soupsieve=1.8=py27_0
+  - sphinx=1.8.5=py27_0
+  - sphinxcontrib=1.0=py27_1
+  - sphinxcontrib-websupport=1.1.2=py_0
   - sqlalchemy=1.3.4=py27h7b6447c_0
   - sqlite=3.28.0=h7b6447c_0
   - statsmodels=0.9.0=py27h035aef0_0
