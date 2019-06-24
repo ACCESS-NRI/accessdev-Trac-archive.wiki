@@ -65,7 +65,9 @@ rmedtools/1.0.0
 
 ### obsmon
 
-* Dependencies have been kept to a minimum in obsmon in order to ensure maximum portability. Apart from standard library packages, direct use is made of numpy, matplotlib, netCDF4 and cartopy.
+* Apart from standard library packages, direct use is made of `numpy`, `matplotlib`, `netCDF4`, `cartopy` and `odbserver`. odbserver is not available through conda download, it is installed separately.
+
+* odbserver is sensitive to the compiler environment. If the version of gcc (for the underlying C++ code) is not compatible with the installation version then a `Exception: Can't find libOdb.so` error is raised.
 
 * Cartopy is usually made available through iris and that has some compatibility issues as noted elsewhere. Some versions of cartopy have issues with some versions of matplotlib. See [varpy ticket 67](https://code.metoffice.gov.uk/trac/varpy/ticket/67) and [varpy ticket 185](https://code.metoffice.gov.uk/trac/varpy/ticket/185) for examples.
 
