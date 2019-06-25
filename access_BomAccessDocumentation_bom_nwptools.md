@@ -98,13 +98,14 @@ We propose "nwp-pytools" as the package name. There is a possibility that we cou
 
 ```
 conda/nwp-pytools27
-conda/nwp-pytools27-unstable
+conda/nwp-pytools27-unstable or conda/nwp-pytools27-dev
 conda/nwp-pytools3
-conda/nwp-pytools3-unstable
+conda/nwp-pytools3-unstable or conda/nwp-pytools3-dev
 ```
 
-Note: It would be worth having a tag for a particular nwp-pytools version, indicating the Met Office "scitools" version it corresponds to. For example, the initial version of "nwp-pytools" seems to be working for suites which use "scitools/production-os-41-1" at the Met Office. Hence, a suggested name would be nwp-pytools27-production-os41-1 or nwp-pytools27-os41-1 (if collective preference is for a shorter name).
+Note 1. It would be worth having a tag for a particular nwp-pytools version, indicating the Met Office "scitools" version it corresponds to. For example, the initial version of "nwp-pytools" seems to be working for suites which use "scitools/production-os-41-1" at the Met Office. Hence, a suggested name would be nwp-pytools27-production-os41-1 or nwp-pytools27-os41-1 (if collective preference is for a shorter name).
  
+Note 2. The naming convention`unstable` is used by CoE but we may use `dev` instead since each `dev` release would be reasonably stable and would become the basis for the next 'os' release (?) 
 
 ## Python 2.x.x environment
 
