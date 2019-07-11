@@ -82,6 +82,7 @@ As at the end of May 2014, this library is being made available to the broad ACC
 
  * [APS2-development ACCESS-G N512 25km resolution BoM research global NWP medium-range assimilation-forecast suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/n512_nci#) (YiXiao)
  * [Operational ACCESS-G/R/C data archived under RDSI project rr4 at NCI](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/opdata_on_nci#) (TanLe)
+ * [near real time trial ACCESS-G3/GE3 data under RDSI project ja4](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/g3_on_nci#) (TanLe)
 
 ## Transpose-AMIP II configurations (Greg Roff)
 
