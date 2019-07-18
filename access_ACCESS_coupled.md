@@ -4,7 +4,7 @@
 Note that the ACCESS-CM2 CMIP6 configuration is not yet finalised. This page describes some example suites that may be useful for testing. Unless otherwise noted all these test suites use JULES rather than CABLE and are all using UM vn10.6 and the GA7.1 atmospheric configuration. N96O1 resolution unless otherwise noted.
 
 
-**u-al623** Present day control with GA7.1 UM configuration and JULES land surface scheme. > 150 years simulated
+**u-al623** Present day control with GA7.1 UM configuration and JULES land surface scheme. 200 years simulated
 https://code.metoffice.gov.uk/trac/roses-u/browser/a/l/6/2/3/trunk
 
 **u-ao219** Development suite used for testing technical changes
