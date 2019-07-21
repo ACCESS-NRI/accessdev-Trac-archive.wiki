@@ -49,7 +49,7 @@ Jim's list of TC's that were declared around Western and Easter Indian Ocean bet
 |KELVIN       | 2018021712 | 2018021900 |   2.0|   4|   975|SouthIndianOcean |
 
 The following is a list of TC's used in this experiment and the trial periods,
-| TC | First cycle of trial | last cycle of trial | lon/lat when fist declared | Category | Comments |
+| TC | First cycle of trial | last cycle of trial | lon/lat when first declared | Category | Comments |
 | --- | --- | --- | --- | --- | --- |
 | | | | | |
 | KAI-TAK | 2017120400 | 2017122318 | | | |
@@ -61,7 +61,10 @@ The following is a list of TC's used in this experiment and the trial periods,
 | CEBILE | 2018011800 | 2018020818 | | | |
 | FEHI | 2018011900 | 2018013018 | | | |
 | GITA | 2018013100 | 2018022218 | | Cat 4 | |
-| SANBA | 20180020100 | 201802118 | | Cat 4 | |
+| SANBA | 2018020100 | 2018021618 | | | |
+| KELVIN | 2018020700 | 2018021918 | | | |
+
+Note 1. Starting cycletimes are 10 days prior to "Start date" in Jim's table (date then a TC was named?); might need to go a little further to allow analysis of pre-storm environment
 
 ### Configuration
 
@@ -79,6 +82,7 @@ The following is a list of TC's used in this experiment and the trial periods,
 * [Jim Fraser's List](http://logan:8011/nwp-wg/wiki/TC3ListOfTcs) of TCs in West Pacific & Eastern Indian Ocean from G3 trial periods
 
 * JTWC bogus central pressure observations are available from Dec, 2017
+  * the central pressure data are converted to text files and then these text files are read in by OPS
 
 ## Things to do
 
