@@ -4,6 +4,8 @@
 
 Following table shows a comparison of observations which are currently used operationally in ACCESS-G3 and those used in OSNN,
 
+???? table incomplete ????
+
 | Obstype | Usage in ACCESS-G3 | Usage in OSNN | Comment |
 | --- | --- | --- | --- |
 | | | | |
