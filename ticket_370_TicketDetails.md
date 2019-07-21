@@ -24,11 +24,35 @@ We will mainly assess the difference in track forecasts between control and  tes
 
 Based on Jim's list following is a list of TC's used in this experiment and the trial periods,
 
-
+|  TC  |  Start date  |  End date  |  Lifetime
+(days) |  Number
+ of
+ 00Z/12Z
+ runs  |   Min
+ CP
+(hPa)   | Comments |
+| --- | --- | --- | --- | --- | --- | --- |
+| | | | | | | |
+|CEMPAKA      | 2017112712 | 2017112900 |   2.0|   4|   997|SouthIndianOcean |
+|DAHLIA       | 2017112912 | 2017120212 |   3.5|   7|   985|SouthIndianOcean |
+|OCKHI        | 2017113012 | 2017120512 |   5.5|  11|   976|NorthIndianOcean |
+|KAI-TAK      | 2017121400 | 2017122112 |   8.0|  16|   996|NorthWestPacific |
+|TEMBIN       | 2017122100 | 2017122512 |   5.0|  10|   975|NorthWestPacific |
+|HILDA        | 2017122712 | 2017122800 |   1.0|   2|   985|SouthIndianOcean |
+|BOLAVEN      | 2018010300 | 2018010312 |   1.0|   2|  1002|NorthWestPacific |
+|IRVING       | 2018010600 | 2018010912 |   4.0|   8|   964|SouthIndianOcean |
+|JOYCE        | 2018011100 | 2018011212 |   2.0|   4|   982|SouthIndianOcean |
+|CEBILE       | 2018012800 | 2018020412 |   8.0|  16|   944|SouthIndianOcean |
+|FEHI         | 2018012900 | 2018013000 |   1.5|   3|   985|SouthPacific |
+|GITA         | 2018020912 | 2018021912 |  10.5|  21|   928|SouthPacific |
+|SANBA        | 2018021112 | 2018021312 |   2.5|   5|  1002|NorthWestPacific |
+|KELVIN       | 2018021712 | 2018021900 |   2.0|   4|   975|SouthIndianOcean |
 
 ## Resources
 
-[Jim Fraser's List](http://logan:8011/nwp-wg/wiki/TC3ListOfTcs) of TCs in West Pacific & Eastern Indian Ocean from G3 trial periods
+* [Jim Fraser's List](http://logan:8011/nwp-wg/wiki/TC3ListOfTcs) of TCs in West Pacific & Eastern Indian Ocean from G3 trial periods
+
+* JTWC bogus central pressure observations are available from Dec, 2017
 
 ## Things to do
 
