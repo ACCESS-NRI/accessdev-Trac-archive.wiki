@@ -22,7 +22,6 @@ We will mainly assess the difference in track forecasts between control and  tes
 
 ### Trial periods
 
-
 The following is a list of TC's used in this experiment and the trial periods,
 
 | TC | First cycle of trial | last cycle of trial | lon/lat when first declared | Category | Comments |
@@ -41,6 +40,12 @@ The following is a list of TC's used in this experiment and the trial periods,
 | KELVIN | 2018020700 | 2018021918 | | | |
 
 Starting cycletimes are chosen 10 days prior to the dates when TC's were declared ("Start date"). ???? might need to go a little further to allow analysis of pre-storm environment ????
+
+### Obstore files
+
+Obstore files were retrieved from the update runs of UKMO operational OS,
+  * all obstypes are tar'ed in a single tarball
+  * 6 GB of data per day
 
 ### Configuration
 
