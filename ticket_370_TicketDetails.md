@@ -52,6 +52,7 @@ Obstore files were retrieved from the update runs of UKMO operational OS,
 #### 4DVar
 
 * non-hybrid 4DVar
+  . alternatively hybrid uncouple 4DVar with error modes from an archive of a single run
 
 #### UM
 
