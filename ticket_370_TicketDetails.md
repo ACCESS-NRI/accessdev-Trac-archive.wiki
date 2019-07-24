@@ -19,7 +19,7 @@ Following table shows a comparison of observations which are currently used oper
 | SSMIS | used | DMSP17, DMSP18 | |
 | FY3C/MWS (?) | not used | FY-3C | |
 | FY3B/????instrument???? | not used | FY-3B | |
-| Satwind | used | | METEOSAT-8, METEOSAT-9, METEOSAT-10, H-8, GOES-13, GOES-15, MetOp-1, MetOp-2, NOAA-15, NOAA-18, NOAA-19, S-NPP, Terra, Aqua |
+| Satwind | used | METEOSAT-8, METEOSAT-9, METEOSAT-10, H-8, GOES-13, GOES-15, MetOp-1, MetOp-2, NOAA-15, NOAA-18, NOAA-19, S-NPP, Terra, Aqua | |
 | Scatwind | used | MetOp-1, MetOp-2, CORIOLIS | |
 | GPSRO | used | MetOp-1, MetOp-2, TerraSAR-X, TanDEM-X, FY-3C, COSMIC-6 | |
 | Ground GPS | used  | used | |
