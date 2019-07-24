@@ -18,13 +18,13 @@ Following two tables show a comparison of observations which are currently used 
 | Obstype | Usage in ACCESS-G3 | Usage in UKMO OS42 | Comment |
 | --- | --- | --- | --- |
 | | | | |
-| ATOVS | used | NOAA-15, NOAA-18, NOAA-19, MetOp-1, MetOp-2 | |
-| AIRS | used  | Aqua | |
-| IASI | used | MetOp-1, MetOp-2 | |
-| CrIS | used | S-NPP | |
-| ATMS | ???? | S-NPP | |
-| AMSR | ???? | GCOM-W1 | |
-| SSMIS | used | DMSP17, DMSP18 | |
+| ATOVS | MetOp-1, MetOp-2, NOAA-15, NOAA-18, NOAA-19 | MetOp-1, MetOp-2, NOAA-15, NOAA-18, NOAA-19 | |
+| AIRS | Aqua  | Aqua | |
+| IASI | MetOp-1, MetOp-2 | MetOp-1, MetOp-2 | |
+| CrIS | S-NPP (???? zero obs currently ????) | S-NPP | |
+| ATMS | S-NPP | S-NPP | |
+| AMSR | GCOM-W1 | GCOM-W1 | |
+| SSMIS | DMSP17, DMSP18  | DMSP17, DMSP18 | |
 | FY3C/MWS (?) | not used | FY-3C | |
 | FY3B/????instrument???? | not used | FY-3B | |
 | Satwind | used | METEOSAT-8, METEOSAT-9, METEOSAT-10, H-8, GOES-13, GOES-15, MetOp-1, MetOp-2, NOAA-15, NOAA-18, NOAA-19, S-NPP, Terra, Aqua | |
