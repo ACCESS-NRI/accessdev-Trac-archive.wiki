@@ -12,19 +12,19 @@ Following table shows a comparison of observations which are currently used oper
 | AIREPS, AMDARS | used | used | |
 | ATOVS | used | NOAA-15, NOAA-18, NOAA-19, MetOp-1, MetOp-2 | |
 | AIRS | used  | Aqua | |
-| IASI | used |  | |
+| IASI | used | MetOp-1, MetOp-2 | |
 | CrIS | used | S-NPP | |
 | ATMS | ???? | S-NPP | |
 | AMSR | ???? | GCOM-W1 | |
-| SSMIS | used | used | |
-| FY3C/MWS (?) | not used | used | |
+| SSMIS | used | DMSP17, DMSP18 | |
+| FY3C/MWS (?) | not used | FY-3C | |
 | FY3B/????instrument???? | not used | FY-3B | |
-| Satwind | used | used | |
-| Scatwind | used | used | |
+| Satwind | used | | METEOSAT-8, METEOSAT-9, METEOSAT-10, H-8, GOES-13, GOES-15, MetOp-1, MetOp-2, NOAA-15, NOAA-18, NOAA-19, S-NPP, Terra, Aqua |
+| Scatwind | used | MetOp-1, MetOp-2, CORIOLIS | |
 | GPSRO | used | MetOp-1, MetOp-2, TerraSAR-X, TanDEM-X, FY-3C, COSMIC-6 | |
 | Ground GPS | used  | used | |
-| MT/SAPHIR | not used | used | |
-| SEVIRI CSR | not used | used | |
+| MT/SAPHIR | not used | MT | |
+| SEVIRI CSR | not used | METEOSAT-8, METEOSAT-10 | |
 | AHI CSR | ???? | H-8 | |
 | GOES CSR | not used | GOES-13, GOES-15 | |
  
