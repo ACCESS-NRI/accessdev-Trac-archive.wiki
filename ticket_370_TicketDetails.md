@@ -4,15 +4,29 @@
 
 Following table shows a comparison of observations which are currently used operationally in ACCESS-G3 and those used in OSNN,
 
-???? table incomplete - see what UKMO are using ????
-
-| Obstype | Usage in ACCESS-G3 | Usage in OSNN | Comment |
+| Obstype | Usage in ACCESS-G3 | Usage in OS42 | Comment |
 | --- | --- | --- | --- |
 | | | | |
-| METAR | used | used | |
-| | | | |
-| Megha-Tropiques/SAPHIR | not used | used | |
-| Meteosat-? | not used | used | |
+| METAR, SYNOP | used | used | |
+| Sonde | yes | yes | |
+| AIREPS, AMDARS | used | used | |
+| ATOVS | used | used | |
+| AIRS | used  | used | |
+| IASI | used | used | |
+| CrIS | used | used | |
+| ATMS | used | used | |
+| AMSR | used | used | |
+| SSMIS | used | used | |
+| FY3/MWS (?) | not used | used | |
+| FY3B/???? | not used | used | |
+| Satwind | used | used | |
+| Scatwind | used | used | |
+| GPSRO | used | used | |
+| Ground GPS | used  | used | |
+| MT/SAPHIR | not used | used | |
+| SEVIRI CSR | not used | used | |
+| AHI CSR | used | used | |
+| GOES CSR | not used | used | |
  
 ## Experimental set-up
 
