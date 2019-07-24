@@ -10,7 +10,7 @@ Following two tables show a comparison of observations which are currently used 
 | --- | --- | --- | --- |
 | | | | |
 | METAR, SYNOP | used | used | |
-| Sonde | used | used | |
+| TEMP, PILOT, SONDE | used | used | |
 | AIREPS, AMDARS | used | used | |
 
 ### Satellite observations
