@@ -11,22 +11,22 @@ Following table shows a comparison of observations which are currently used oper
 | Sonde | used | used | |
 | AIREPS, AMDARS | used | used | |
 | ATOVS | used | NOAA-15, NOAA-18, NOAA-19, MetOp-1, MetOp-2 | |
-| AIRS | used  | used | |
-| IASI | used | used | |
-| CrIS | used | used | |
+| AIRS | used  | Aqua | |
+| IASI | used |  | |
+| CrIS | used | S-NPP | |
 | ATMS | ???? | S-NPP | |
 | AMSR | ???? | GCOM-W1 | |
 | SSMIS | used | used | |
-| FY3/MWS (?) | not used | used | |
-| FY3B/???? | not used | used | |
+| FY3C/MWS (?) | not used | used | |
+| FY3B/????instrument???? | not used | FY-3B | |
 | Satwind | used | used | |
 | Scatwind | used | used | |
-| GPSRO | used | used | |
+| GPSRO | used | MetOp-1, MetOp-2, TerraSAR-X, TanDEM-X, FY-3C, COSMIC-6 | |
 | Ground GPS | used  | used | |
 | MT/SAPHIR | not used | used | |
 | SEVIRI CSR | not used | used | |
 | AHI CSR | ???? | H-8 | |
-| GOES CSR | not used | used | |
+| GOES CSR | not used | GOES-13, GOES-15 | |
  
 ## Experimental set-up
 
