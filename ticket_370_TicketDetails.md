@@ -2,7 +2,9 @@
 
 ## Additional observation types
 
-Following table shows a comparison of observations which are currently used operationally in ACCESS-G3 and those used in OSNN,
+Following two tables show a comparison of observations which are currently used operationally in ACCESS-G3 and those used in UKMO OS42,
+
+### In-situ observations
 
 | Obstype | Usage in ACCESS-G3 | Usage in UKMO OS42 | Comment |
 | --- | --- | --- | --- |
@@ -10,6 +12,12 @@ Following table shows a comparison of observations which are currently used oper
 | METAR, SYNOP | used | used | |
 | Sonde | used | used | |
 | AIREPS, AMDARS | used | used | |
+
+### Satellite observations
+
+| Obstype | Usage in ACCESS-G3 | Usage in UKMO OS42 | Comment |
+| --- | --- | --- | --- |
+| | | | |
 | ATOVS | used | NOAA-15, NOAA-18, NOAA-19, MetOp-1, MetOp-2 | |
 | AIRS | used  | Aqua | |
 | IASI | used | MetOp-1, MetOp-2 | |
