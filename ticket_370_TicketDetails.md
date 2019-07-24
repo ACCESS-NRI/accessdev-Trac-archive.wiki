@@ -8,7 +8,7 @@ Following table shows a comparison of observations which are currently used oper
 | --- | --- | --- | --- |
 | | | | |
 | METAR, SYNOP | used | used | |
-| Sonde | yes | yes | |
+| Sonde | used | used | |
 | AIREPS, AMDARS | used | used | |
 | ATOVS | used | used | |
 | AIRS | used  | used | |
