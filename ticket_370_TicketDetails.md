@@ -4,18 +4,18 @@
 
 Following table shows a comparison of observations which are currently used operationally in ACCESS-G3 and those used in OSNN,
 
-| Obstype | Usage in ACCESS-G3 | Usage in OS42 | Comment |
+| Obstype | Usage in ACCESS-G3 | Usage in UKMO OS42 | Comment |
 | --- | --- | --- | --- |
 | | | | |
 | METAR, SYNOP | used | used | |
 | Sonde | used | used | |
 | AIREPS, AMDARS | used | used | |
-| ATOVS | used | used | |
+| ATOVS | used | NOAA-15, NOAA-18, NOAA-19, MetOp-1, MetOp-2 | |
 | AIRS | used  | used | |
 | IASI | used | used | |
 | CrIS | used | used | |
-| ATMS | used | used | |
-| AMSR | used | used | |
+| ATMS | ???? | S-NPP | |
+| AMSR | ???? | GCOM-W1 | |
 | SSMIS | used | used | |
 | FY3/MWS (?) | not used | used | |
 | FY3B/???? | not used | used | |
@@ -25,7 +25,7 @@ Following table shows a comparison of observations which are currently used oper
 | Ground GPS | used  | used | |
 | MT/SAPHIR | not used | used | |
 | SEVIRI CSR | not used | used | |
-| AHI CSR | used | used | |
+| AHI CSR | ???? | H-8 | |
 | GOES CSR | not used | used | |
  
 ## Experimental set-up
