@@ -28,7 +28,7 @@ Links to Bureau internal wiki page, i.e. Bureau-only access.
  * [General BoM NCI info and List of Bureau projects at NCI](https://trac.nci.org.au/trac/bom) (ACCESS and non-ACCESS; Robin Bowen et al.)
  * [Utilities Working Group](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UtilsWG#)
  * [MARS](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/mars_on_nci#)
- * [BOM conda environment](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-nwptools#)
+ * [BOM conda package and environment manager](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda#)
 
 
 
