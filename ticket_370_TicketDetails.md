@@ -21,19 +21,19 @@ Following two tables show a comparison of observations which are currently used 
 | ATOVS | MetOp-1, MetOp-2, NOAA-15, NOAA-18, NOAA-19 | MetOp-1, MetOp-2, NOAA-15, NOAA-18, NOAA-19 | |
 | AIRS | Aqua  | Aqua | |
 | IASI | MetOp-1, MetOp-2 | MetOp-1, MetOp-2 | |
-| CrIS | S-NPP (???? zero obs currently ????) | S-NPP | |
+| CrIS | S-NPP | S-NPP | |
 | ATMS | S-NPP | S-NPP | |
 | AMSR | GCOM-W1 | GCOM-W1 | |
 | SSMIS | DMSP17, DMSP18  | DMSP17, DMSP18 | |
-| FY3C/MWS (?) | not used | FY-3C | |
-| FY3B/????instrument???? | not used | FY-3B | |
-| Satwind | used | METEOSAT-8, METEOSAT-9, METEOSAT-10, H-8, GOES-13, GOES-15, MetOp-1, MetOp-2, NOAA-15, NOAA-18, NOAA-19, S-NPP, Terra, Aqua | |
-| Scatwind | used | MetOp-1, MetOp-2, CORIOLIS | |
-| GPSRO | used | MetOp-1, MetOp-2, TerraSAR-X, TanDEM-X, FY-3C, COSMIC-6 | |
+| MWTS-1, MWHS-1 | not used | FY-3B | |
+| MWTS-2, MWHS-2 | not used | FY-3C | |
+| Satwind | METEOSAT-11, H-8, GOES-15, GOES-16, Aqua | METEOSAT-8, METEOSAT-9, METEOSAT-10, H-8, GOES-13, GOES-15, MetOp-1, MetOp-2, NOAA-15, NOAA-18, NOAA-19, S-NPP, Terra, Aqua | |
+| Scatwind | MetOp-1, MetOp-2, CORIOLIS | MetOp-1, MetOp-2, CORIOLIS | |
+| GPSRO | MetOp-1, MetOp-2, TerraSAR-X, FY-3C | MetOp-1, MetOp-2, TerraSAR-X, TanDEM-X, FY-3C, COSMIC-6 | |
 | Ground GPS | used  | used | |
 | MT/SAPHIR | not used | MT | |
 | SEVIRI CSR | not used | METEOSAT-8, METEOSAT-10 | |
-| AHI CSR | ???? | H-8 | |
+| AHI CSR | H-8 | H-8 | |
 | GOES CSR | not used | GOES-13, GOES-15 | |
  
 ## Experimental set-up
