@@ -51,7 +51,7 @@ The following is a list of TC's used in this experiment and the trial periods,
 | | | | | |
 | KAI-TAK | 2017120400 | 2017122318 | | | |
 | TEMBIN | 2017121100 | 2017122518 | | | straight track |
-| HILDA | 2017121700 | 2017122318 | | | |
+| HILDA | 2017121700 | 2017122818 | | | |
 | BOLAVEN | 2017122400 | 2018010318 | | | |
 | IRVING | 2017122700 | 2018010618 | | Cat 1 | |
 | JOYCE | 2018010100 | 2018011318 | | Cat 1 | |
