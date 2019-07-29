@@ -78,6 +78,7 @@ Obstore files were retrieved from the update runs of UKMO operational OS,
 
 #### UM
 
+* Resolution: N512L70 (????check physics settings are correct for N512????)
 * PC2 cloud scheme
 * ????
 
