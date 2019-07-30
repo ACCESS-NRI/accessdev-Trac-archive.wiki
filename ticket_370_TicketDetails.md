@@ -95,6 +95,8 @@ Obstore files were retrieved from the update runs of UKMO operational OS,
 * For Ops_ExtractAndProcess tasks work out how to read UKMO obstore files
   * Do we use exclusively obstores from UKMO - both for control and test?
 
-* Need initial varstats files# Attachments
+* Need initial varstats files
+
+* Need to turn on all obstypes UKMO uses # Attachments
 
 - [QJRMS_SAPHIR_MO_Pub.pdf](https://accessdev.nci.org.au/trac/attachment/ticket/370/TicketDetails/QJRMS_SAPHIR_MO_Pub.pdf)
