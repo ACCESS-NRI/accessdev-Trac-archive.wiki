@@ -67,11 +67,16 @@ Starting cycletimes are chosen 10 days prior to the dates when TC's were declare
 
 Obstore files were retrieved from the update runs of UKMO operational OS,
   * all obstypes are tar'ed in a single tarball
-  * 6 GB of data per day
+  * 1.1 GB of data per cycle
 
 ### Configuration
 
-#### 4DVar
+#### OPS
+
+* Ops_ExtractAndProcess reads observations from obstore files
+  * There were some [problems](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket/370/TicketDetails/OpsReadFromObstore#) with Ops_ExtractAndProcess reading obstore files
+
+#### VAR
 
 * non-hybrid 4DVar
   . alternatively hybrid uncouple 4DVar with error modes from an archive of a single run
