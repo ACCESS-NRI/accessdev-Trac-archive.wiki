@@ -2,7 +2,7 @@
 
 Here's a list of things to keep in mind when running Ops_ExtractAndProcess to read obstore files:
 
-   * It's safer to let OPS to determine various parameters - e.g. batch numbers, buffer sizes, etc. - rather than setting them in `extractcontrolnl` namelist. This means in OPS app config file remove entire `extractcontrolnl` namelist as well as the file that normally holds the namelist
+   * It's safer to let OPS determine various parameters - e.g. batch numbers, buffer sizes, etc. - rather than setting them in `extractcontrolnl` namelist. This means in OPS app config file remove entire `extractcontrolnl` namelist as well as the file that normally holds the namelist
 
    * In order to not to use `extractcontrolnl` namelist at all not only do you need to remove the namelist and the file that contains it from app config file but you will also need to delete the file "<obstype>.nl" from Rose working directory,
 
