@@ -102,6 +102,8 @@ Obstore files were retrieved from the update runs of UKMO operational OS,
 
 * Need initial varstats files
 
-* Need to turn on all obstypes UKMO uses # Attachments
+* Need to turn on all obstypes UKMO uses
+
+* Ask Jim what fields are needed for TC track verification# Attachments
 
 - [QJRMS_SAPHIR_MO_Pub.pdf](https://accessdev.nci.org.au/trac/attachment/ticket/370/TicketDetails/QJRMS_SAPHIR_MO_Pub.pdf)
