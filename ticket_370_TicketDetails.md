@@ -2,7 +2,7 @@
 
 Bureau currently does not receive and so its models do not assimilate a large number of observation types that UKMO doesn. This is thought to degrade Bureau's global model forecasts.
 
-There is a view that the observation coverage is sufficient (Kelly et al.????).
+There is a view that the observation coverage is sufficient (Kelly et al. 2007).
 
 However Fiorino (2009) showed that changes (in this case IFS physics) may not show up in gross verification statistics but can show up in tropics: e.g. tropical winds, tropical cyclone tracks.
 
