@@ -65,13 +65,16 @@ Starting cycletimes are chosen 10 days prior to the dates when TC's were declare
 
 ### Obstore files
 
-Obstore files were retrieved from the update runs of UKMO operational OS,
-  * all obstypes are tar'ed in a single tarball
-  * 1.1 GB of data per cycle
+
 
 ### Configuration
 
 #### OPS
+
+* Obstore files were retrieved from the update runs of UKMO operational OS,
+  * all obstypes are tar'ed in a single tarball
+  * 1.1 GB of data per cycle
+  * from 20171204 00Z till 20180222 18Z (inclusive)
 
 * Ops_ExtractAndProcess reads observations from obstore files
   * There were some [problems](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket/370/TicketDetails/OpsReadFromObstore#) with Ops_ExtractAndProcess reading obstore files
@@ -81,9 +84,11 @@ Obstore files were retrieved from the update runs of UKMO operational OS,
 * non-hybrid 4DVar
   . alternatively hybrid uncouple 4DVar with error modes from an archive of a single run
 
+* PFM resolution is N144/N320
+ 
 #### UM
 
-* Resolution: N512L70 (????check physics settings are correct for N512????)
+* Resolution: N640L70 (????check physics settings are correct for N512????)
 * PC2 cloud scheme
 * ????
 
