@@ -1,5 +1,13 @@
 # Assess possible degradation of TC forecasts by ACCESS-G caused by not assimilating some observation types
 
+Bureau currently does not receive and so its models do not assimilate a large number of observation types that UKMO doesn. This is thought to degrade Bureau's global model forecasts.
+
+There is a view that the observation coverage is sufficient (Kelly et al.????).
+
+However Fiorino (2009) showed that changes (in this case IFS physics) may not show up in gross verification statistics but can show up in tropics: e.g. tropical winds, tropical cyclone tracks.
+
+Also the impact of one observation type on its own may not be clear. However the synergistic effect of a number of observation types can be magnified.
+
 ## Additional observation types
 
 Following two tables show a comparison of observations which are currently used operationally in ACCESS-G3 and those used in UKMO OS42,
@@ -63,10 +71,6 @@ The following is a list of TC's used in this experiment and the trial periods,
 
 Starting cycletimes are chosen 10 days prior to the dates when TC's were declared ("Start date"). ???? might need to go a little further to allow analysis of pre-storm environment ????
 
-### Obstore files
-
-
-
 ### Configuration
 
 #### OPS
@@ -84,7 +88,7 @@ Starting cycletimes are chosen 10 days prior to the dates when TC's were declare
 * non-hybrid 4DVar
   . alternatively hybrid uncouple 4DVar with error modes from an archive of a single run
 
-* PFM resolution is N144/N320
+* PFM resolutions are N144 and N320
  
 #### UM
 
