@@ -108,7 +108,9 @@ Starting cycletimes are chosen 10 days prior to the dates when TC's were declare
   * fields need to be in Grib1 format
   * TC bogus files are needed to be used as first guess for the tracker
   * Jim to do an initial test of TC tracker once analysis and forecast files are available from a single basetime
- 
+    * test whether all STASH fields are output for TC tracker
+      * FASTRUN at cycletime 20171213T00 (need glu_t+3 from 20171212T18)
+
 ## Resources
 
 * [Jim Fraser's List](http://logan:8011/nwp-wg/wiki/TC3ListOfTcs) of TCs in West Pacific & Eastern Indian Ocean from G3 trial periods
@@ -119,6 +121,6 @@ Starting cycletimes are chosen 10 days prior to the dates when TC's were declare
 
 ## Things to do
 
-*# Attachments
+* What do `gl?_ops_process_analysis_*` tasks do - generate feedback ODB1? Should these tasks be removed from the suite?# Attachments
 
 - [QJRMS_SAPHIR_MO_Pub.pdf](https://accessdev.nci.org.au/trac/attachment/ticket/370/TicketDetails/QJRMS_SAPHIR_MO_Pub.pdf)
