@@ -96,6 +96,18 @@ Starting cycletimes are chosen 10 days prior to the dates when TC's were declare
 * PC2 cloud scheme
 * ????
 
+## Results
+
+### Overall verification
+
+### Verificaition of TC tracks
+
+* TC tracker needs following fields,
+  * essential: MSLP; 10-m winds; 850, 700, 500 hPa u/v winds and geopotential heights
+  * additional: 800, 500, 300 hPa heights
+  * fields need to be in Grib1 format
+  * TC bogus files are needed to be used as first guess for the tracker
+
 ## Resources
 
 * [Jim Fraser's List](http://logan:8011/nwp-wg/wiki/TC3ListOfTcs) of TCs in West Pacific & Eastern Indian Ocean from G3 trial periods
@@ -106,13 +118,6 @@ Starting cycletimes are chosen 10 days prior to the dates when TC's were declare
 
 ## Things to do
 
-* For Ops_ExtractAndProcess tasks work out how to read UKMO obstore files
-  * Do we use exclusively obstores from UKMO - both for control and test?
-
-* Need initial varstats files
-
-* Need to turn on all obstypes UKMO uses
-
-* Ask Jim what fields are needed for TC track verification# Attachments
+*# Attachments
 
 - [QJRMS_SAPHIR_MO_Pub.pdf](https://accessdev.nci.org.au/trac/attachment/ticket/370/TicketDetails/QJRMS_SAPHIR_MO_Pub.pdf)
