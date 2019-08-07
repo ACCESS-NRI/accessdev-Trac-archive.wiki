@@ -107,7 +107,8 @@ Starting cycletimes are chosen 10 days prior to the dates when TC's were declare
   * additional: 800, 500, 300 hPa heights
   * fields need to be in Grib1 format
   * TC bogus files are needed to be used as first guess for the tracker
-
+  * Jim to do an initial test of TC tracker once analysis and forecast files are available from a single basetime
+ 
 ## Resources
 
 * [Jim Fraser's List](http://logan:8011/nwp-wg/wiki/TC3ListOfTcs) of TCs in West Pacific & Eastern Indian Ocean from G3 trial periods
