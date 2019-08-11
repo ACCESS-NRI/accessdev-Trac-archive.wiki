@@ -14,7 +14,7 @@ There are 2 ways to read data from obstores: one way is to let Ops_ExtractAndPro
 
 Another way is to let Ops_CreateODB read the obstore and then write out ODB1; then let Ops_ExtractAndProcess read ODB1 and then write back to ODB1. This method should be used as it produces updated ODB1 which can be used by VER. Here's a list of things to keep in mind when running Ops_ExtractAndProcess this way:
 
-   * make sure `maxbatchessubtype` is set to a high enough number to be able to read all the batches in a obstore file
+   * make sure `maxbatchessubtype` is set to a high enough number to be able to read all the batches in a obstore file. If all the data are not read in then you will see in stdout something like, `More batches of AMSR2 data are available but batch 21 is the Final batch.`
 
 One difficulty when using the second method is that it's hard to know whether OPS retrieved all the data from an obstore file correctly. To make sure that all data are retrieved use the first method and then put together the app config file using the second method while comparing the log output.
 
