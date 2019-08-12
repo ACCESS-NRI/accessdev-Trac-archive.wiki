@@ -41,7 +41,7 @@ Starting from OS40 UKMO started to assimilate GMI observations. Since the trial 
 | Scatwind | MetOp-1, MetOp-2, CORIOLIS | MetOp-1, MetOp-2, CORIOLIS | |
 | GPSRO | MetOp-1, MetOp-2, TerraSAR-X, FY-3C | MetOp-1, MetOp-2, TerraSAR-X, TanDEM-X, FY-3C, COSMIC-6 | |
 | Ground GPS | used  | used | |
-| MT/SAPHIR | not used | MT | |
+| MT/SAPHIR | not used | MT | From some time in Dec 2017 until 20180101T00 no data in obstore; from 20180101T06 obstores contain data |
 | SEVIRI CSR | not used | METEOSAT-8, METEOSAT-10 | |
 | AHI CSR | H-8 | H-8 | |
 | GOES CSR | not used | GOES-13, GOES-15 | |
@@ -124,6 +124,10 @@ Starting cycletimes are chosen 10 days prior to the dates when TC's were declare
 
 ## Things to do
 
-* What do `gl?_ops_process_analysis_*` tasks do - generate feedback ODB1? Should these tasks be removed from the suite?# Attachments
+* What do `gl?_ops_process_analysis_*` tasks do - generate feedback ODB1? Should these tasks be removed from the suite?
+
+* TCBOGUS data seem to be available in UKMO obstores. Will they be used by VAR?
+
+* What to do about locally received data?# Attachments
 
 - [QJRMS_SAPHIR_MO_Pub.pdf](https://accessdev.nci.org.au/trac/attachment/ticket/370/TicketDetails/QJRMS_SAPHIR_MO_Pub.pdf)
