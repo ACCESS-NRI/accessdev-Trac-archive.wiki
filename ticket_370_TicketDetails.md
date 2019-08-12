@@ -23,7 +23,9 @@ Following two tables show a comparison of observations which are currently used 
 
 ### Satellite observations
 
-| Obstype | Usage in ACCESS-G3 | Usage in UKMO OS42 | Comment |
+Starting from OS40 UKMO started to assimilate GMI observations. Since the trial started from Dec 2017 GMI was excluded. 
+
+| Obstype | Usage in ACCESS-G3 | Usage in UKMO OS39 | Comment |
 | --- | --- | --- | --- |
 | | | | |
 | ATOVS | MetOp-1, MetOp-2, NOAA-15, NOAA-18, NOAA-19 | MetOp-1, MetOp-2, NOAA-15, NOAA-18, NOAA-19 | |
@@ -77,6 +79,7 @@ Starting cycletimes are chosen 10 days prior to the dates when TC's were declare
 
 * Obstore files were retrieved from the update runs of UKMO operational OS,
   * all obstypes are tar'ed in a single tarball
+  * raijin4:/g/data/dp9/as2291/obstores
   * 1.1 GB of data per cycle
   * from 20171204 00Z till 20180222 18Z (inclusive)
 
