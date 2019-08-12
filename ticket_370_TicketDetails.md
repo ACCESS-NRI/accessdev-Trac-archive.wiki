@@ -60,28 +60,28 @@ The following is a list of TC's used in this experiment and the trial periods,
 | TC | First cycle of trial | last cycle of trial | lon/lat when first declared | Category | Comments |
 | --- | --- | --- | --- | --- | --- |
 | | | | | | |
-| KAI-TAK | 2017120400 | 2017122312 | | | |
-| TEMBIN | 2017121100 | 2017122512 | | | straight track |
-| HILDA | 2017121700 | 2017122812 | | | |
-| BOLAVEN | 2017122400 | 2018010312 | | | |
-| IRVING | 2017122700 | 2018010612 | | Cat 1 | |
-| JOYCE | 2018010100 | 2018011312 | | Cat 1 | |
-| CEBILE | 2018011800 | 2018020812 | | | |
-| FEHI | 2018011900 | 2018013012 | | | |
-| GITA | 2018013100 | 2018022212 | | Cat 4 | |
-| SANBA | 2018020100 | 2018021612 | | | |
-| KELVIN | 2018020700 | 2018021912 | | | |
+| KAI-TAK | 2017120406 | 2017122312 | | | |
+| TEMBIN | 2017121106 | 2017122512 | | | straight track |
+| HILDA | 2017121706 | 2017122812 | | | |
+| BOLAVEN | 2017122406 | 2018010312 | | | |
+| IRVING | 2017122706 | 2018010612 | | Cat 1 | |
+| JOYCE | 2018010106 | 2018011312 | | Cat 1 | |
+| CEBILE | 2018011806 | 2018020812 | | | |
+| FEHI | 2018011906 | 2018013012 | | | |
+| GITA | 2018013106 | 2018022212 | | Cat 4 | |
+| SANBA | 2018020106 | 2018021612 | | | |
+| KELVIN | 2018020706 | 2018021912 | | | |
 | | | | | | |
-| HOLA | 2018022400 | 2018031112 | | Cat 4 | |
-| LINDA | 2018030300 | 2018032512 | | | |
-| MARCUS | 2018030600 | 2018032512 | | | |
-| NORA | 2018030900 | 2018032712 | | | |
-| IRIS | 2018031400 | 2018040512 | | | |
-| JELAWAT | 2018031400 | 2018040112 | | | |
-| JOSIE | 2018032100 | 2018040212 | | | |
-| KENI | 2018032900 | 2018041112 | | | |
-| FLAMBOYAN | 2018041700 | 2018050112 | | | |
-| EWINIAR | 2018052300 | 2018060912 | | | |
+| HOLA | 2018022406 | 2018031112 | | Cat 4 | |
+| LINDA | 2018030306 | 2018032512 | | | |
+| MARCUS | 2018030606 | 2018032512 | | | |
+| NORA | 2018030906 | 2018032712 | | | |
+| IRIS | 2018031406 | 2018040512 | | | |
+| JELAWAT | 2018031406 | 2018040112 | | | |
+| JOSIE | 2018032106 | 2018040212 | | | |
+| KENI | 2018032906 | 2018041112 | | | |
+| FLAMBOYAN | 2018041706 | 2018050112 | | | |
+| EWINIAR | 2018052306 | 2018060912 | | | |
 
 Starting cycletimes are chosen 10 days prior to the dates when TC's were declared ("Start date"). ???? might need to go a little further to allow analysis of pre-storm environment ????
 
