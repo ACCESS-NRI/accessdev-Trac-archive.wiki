@@ -35,6 +35,7 @@ Starting from OS40 UKMO started to assimilate GMI observations. Since the trial 
 | ATMS | S-NPP | S-NPP | |
 | AMSR | GCOM-W1 | GCOM-W1 | |
 | SSMIS | DMSP17, DMSP18  | DMSP17, DMSP18 | |
+| GMI | not used | GPM | UKMO OS40 started assimilating GMI from 20180213T06 |
 | MWTS-1, MWHS-1 | not used | FY-3B | |
 | MWTS-2, MWHS-2 | not used | FY-3C | |
 | Satwind | METEOSAT-11, H-8, GOES-15, GOES-16, Aqua | METEOSAT-8, METEOSAT-9, METEOSAT-10, H-8, GOES-13, GOES-15, MetOp-1, MetOp-2, NOAA-15, NOAA-18, NOAA-19, S-NPP, Terra, Aqua | |
