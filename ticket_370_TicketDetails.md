@@ -139,6 +139,15 @@ Starting cycletimes are chosen 10 days prior to the dates when TC's were declare
 
 * TCBOGUS data seem to be available in UKMO obstores. Will they be used by VAR?
 
-* What to do about locally received data?# Attachments
+* What to do about locally received data?
+
+* files being copied are,
+  * obstore files
+  * glu_t+3 from 20180305T18 - to produce forecasts to test TC tracker
+
+* modify suite,
+  * to cold-start to produce forecasts to test TC tracker
+  * update to point to new location of obstores
+  * update glu_start to get SST and sea ice from a new location# Attachments
 
 - [QJRMS_SAPHIR_MO_Pub.pdf](https://accessdev.nci.org.au/trac/attachment/ticket/370/TicketDetails/QJRMS_SAPHIR_MO_Pub.pdf)
