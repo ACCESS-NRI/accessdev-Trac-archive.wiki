@@ -83,7 +83,7 @@ The following is a list of TC's used in this experiment and the trial periods,
 | FLAMBOYAN | 2018041706 | 2018050112 | | | |
 | EWINIAR | 2018052306 | 2018060912 | | | |
 
-Starting cycletimes are chosen 10 days prior to the dates when TC's were declared ("Start date"). ???? might need to go a little further to allow analysis of pre-storm environment ????
+Starting cycletimes are chosen 10 days prior to the dates when TC's were declared ("Start date"). ???? might need to go a little further to allow analysis of pre-storm environment ?????
 
 ### Configuration
 
