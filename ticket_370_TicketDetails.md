@@ -123,8 +123,7 @@ Starting cycletimes are chosen 10 days prior to the dates when TC's were declare
   * fields need to be in Grib1 format
   * TC bogus files are needed to be used as first guess for the tracker
   * Jim to do an initial test of TC tracker once analysis and forecast files are available from a single basetime
-    * test whether all STASH fields are output for TC tracker
-      * FASTRUN at cycletime 20171213T00 (need glu_t+3 from 20171212T18)
+    * test whether all STASH fields are output for TC tracker by cold-starting the suite from 20180306T06; long forecast from 20180306T12 should produce forecast files which can be used by the tracker
 
 ## Resources
 
