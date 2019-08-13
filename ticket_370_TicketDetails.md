@@ -72,7 +72,7 @@ The following is a list of TC's used in this experiment and the trial periods,
 | SANBA | 2018020106 | 2018021612 | | | |
 | KELVIN | 2018020706 | 2018021912 | | | |
 | | | | | | |
-| HOLA | 2018022406 | 2018031112 | | Cat 4 | |
+| HOLA | 2018022406 | 2018031112 | | Cat 4 | named on 20180306 and at its naming Cat 1 |
 | LINDA | 2018030306 | 2018032512 | | | |
 | MARCUS | 2018030606 | 2018032512 | | | |
 | NORA | 2018030906 | 2018032712 | | | |
