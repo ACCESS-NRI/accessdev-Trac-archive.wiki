@@ -96,7 +96,7 @@ The agreement to do this and a new working practice can be discussed through TIS
 # Installations and Related Documentations
 
 ## Base installations
-Wenming will install a first version of our own conda soon.
+* [./conda_installation Installing Conda]
 
 ## Various family of environments
 [nwp-pytools](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwp-pytools#)
