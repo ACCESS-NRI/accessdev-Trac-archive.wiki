@@ -4,6 +4,7 @@
 
 == Revision status
 
+ * [Michael Naughton 15/08/2019] **Work in progress:** Update TICT items. 
 
  * [Michael Naughton 04/06/2019] **Work in progress:** BoM 2019-20 plans are being updated in preparation for June 2019 UM Users Workshop meetings and discussions. 
 
@@ -56,19 +57,19 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 
  * [MOSRS TICT link](https://code.metoffice.gov.uk/trac/TI/wiki/TICT)
  * WP leads: Michael Naughton, Richard Glover
- * BoM contacts and contributors: Michael Naughton, Ilia Bermous, Lawrie Rikus, Milton Woods and others
- * Ilia work on UM optimisation (CD/LI)
-   * Expect to continue to contribute optimisation mods to UM release versions (CD)
- * Possible work on updating UM builds to all-in-one versions (CD)
- * Possible work on regular BoM Rose-stem testing for UM/OPS/VAR (CD/LI)
- * Possible work on STASH (CD/LI)
+ * BoM contacts and contributors: Michael Naughton, Ilia Bermous, Milton Woods and others
+ * BoM continue to provide UM code improvements to UM releases in 2019-20.
+   * https://code.metoffice.gov.uk/trac/um/wiki/BoM_UM_Optimisation_Summary
+ * Create a BoM build configuration in the trunk (Target: Dec 2019).
+ * Provide prototype all-in-one version of UM builds; i.e. incorporating GCOM build with UM to ensure same compiler settings as UM build (Target: Dec 2019).
+ * Create prototype initial version for regular BoM Rose-stem testing for UM (Target: Mar 2020).
  * Includes High Performance Optimisation and Benchmarking work previously recorded under TIHP work package (ref. [MOSRS TIHP link](https://code.metoffice.gov.uk/trac/TI/wiki/TIHP))
  * BoM FTE's: BoM 0.3 (CD: 0.2, LI: 0.1)
    * CD: Contributions as per list. (0.2)
    * LI: Keep up with cycle of UM releases. (0.1)
  * CSIRO contacts and contributors: Martin Dix
  * CLEX contacts and contributors: Scott Wales
- * NCI contacts and contributors: Ben Evans, Dale Roberts and others
+ * NCI contacts and contributors: Ben Evans
 
 === TIDA: Data Assimilation and observations capability 
 
