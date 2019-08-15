@@ -99,8 +99,8 @@ The agreement to do this and a new working practice can be discussed through TIS
 * [./conda_installation Installing Conda]
 
 ## Various family of environments
-* [nwp-pytools notes from Vinod](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwp-pytools#)
-* [nwp-pytools27 installation notes from Wenming](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwp-pytools27#)
+* [nwp-pytools](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwp-pytools#)
+
 
 ## Useful information
 
