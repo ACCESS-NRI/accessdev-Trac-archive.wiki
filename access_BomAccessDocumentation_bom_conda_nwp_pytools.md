@@ -11,7 +11,7 @@ conda/nwp-pytools3-unstable or conda/nwp-pytools3-dev
 
 Note 1. It would be worth having a tag for a particular nwp-pytools version, indicating the Met Office "scitools" version it corresponds to. For example, the initial version of "nwp-pytools" seems to be working for suites which use "scitools/production-os-41-1" at the Met Office. Hence, a suggested name would be nwp-pytools27-production-os41-1 or nwp-pytools27-os41-1 (if collective preference is for a shorter name).
  
-Note 2. The naming convention`unstable` is used by CoE but we may use `de* [nwp-pytools27 installation notes from Wenming](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwp-pytools27#)v` instead since each `dev` release would be reasonably stable and would become the basis for the next 'os' release (?) 
+Note 2. The naming convention `unstable` is used by CoE but we may use `dev` instead since each `dev` release would be reasonably stable and would become the basis for the next 'os' release (?) 
 
 ### Documentation on the installation of each individual environment
 [nwp-pytools27 development and testing](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwp-pytools/nwp-pytools27#)
