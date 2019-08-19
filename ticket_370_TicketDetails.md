@@ -101,9 +101,11 @@ Starting cycletimes are chosen 10 days prior to the dates when TC's were declare
 #### VAR
 
 * non-hybrid 4DVar
-  . alternatively hybrid uncouple 4DVar with error modes from an archive of a single run
+  * alternatively hybrid uncouple 4DVar with error modes from an archive of a single run
 
 * PFM resolutions are N144 and N320
+
+* used a new VAR build to get around a bug that incorrectly opens RTTOV coefficients - details [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket/370/TicketDetails/FixOpenRTTOVCoeffsFiles#)
  
 #### UM
 
