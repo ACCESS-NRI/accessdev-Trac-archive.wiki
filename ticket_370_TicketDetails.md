@@ -120,7 +120,7 @@ Starting cycletimes are chosen 10 days prior to the dates when TC's were declare
 ### Verificaition of TC tracks
 
 * TC tracker needs following fields,
-  * essential: MSLP; 10-m winds; 850, 700, 500 hPa u/v winds and geopotential heights
+  * essential: MSLP; 10-m winds; 850, 700, 500 hPa u/v winds and geopotential heights (available in the archived files, "*_glm_t???.ff")
   * additional: 800, 500, 300 hPa heights
   * fields need to be in Grib1 format
   * TC bogus files are needed to be used as first guess for the tracker
