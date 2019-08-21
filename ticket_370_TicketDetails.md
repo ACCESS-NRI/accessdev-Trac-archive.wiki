@@ -87,6 +87,8 @@ Starting cycletimes are chosen 10 days prior to the dates when TC's were declare
 
 ### Configuration
 
+As one of the verification measures to be used in this experiment is the ability of the trials to predict TC tracks it is important to resolve the inner core structure of a TC; even better, to have a few gridpoints within the eye of a storm. To achieve this I'm running UM at N640 resolution. But there was a few issues with changing the resolution of the ported PS41 suite from N320 to N640. Details are [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketDetails/SuiteChangesForN640#).
+
 #### OPS
 
 * Obstore files were retrieved from the update runs of UKMO operational OS,
