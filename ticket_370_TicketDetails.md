@@ -109,7 +109,7 @@ Starting cycletimes are chosen 10 days prior to the dates when TC's were declare
  
 #### UM
 
-* Resolution: N640L70 (????check physics settings are correct for N512????)
+* Resolution: N640L70 (0.3515625 deg lon and 0.234375 deg lat; 39 km x 26 km at equator)
 * PC2 cloud scheme
 * ????
 
@@ -150,6 +150,8 @@ Starting cycletimes are chosen 10 days prior to the dates when TC's were declare
 * modify suite,
   * to cold-start to produce forecasts to test TC tracker
   * update to point to new location of obstores
-  * update glu_start to get SST and sea ice from a new location# Attachments
+  * update glu_start to get SST and sea ice from a new location
+
+* Check physics settings of UM are correct for N512# Attachments
 
 - [QJRMS_SAPHIR_MO_Pub.pdf](https://accessdev.nci.org.au/trac/attachment/ticket/370/TicketDetails/QJRMS_SAPHIR_MO_Pub.pdf)
