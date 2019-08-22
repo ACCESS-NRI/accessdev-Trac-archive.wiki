@@ -3,6 +3,8 @@
 
 
 == Installing Env nwp_pytools27 on raijin
+
+=== Installing packages from the environment file
 Load the conda module and and go to the folder of the environment file
 ```
 wml548@raijin5 ~]module use /projects/access/modules
@@ -19,6 +21,7 @@ conda env create --prefix /projects/access/apps/conda/nwp_pytools27 -f nwp_pytoo
 
 
 
+=== Installing mule and um-utils
 `mule` and `um-utils` need to installed separately. Download the `mule-2017.8.1` and `um_utils-2017.8.1` from the following location
 ```
 wml548@raijin1 tmp]$wget https://github.com/SciTools/mule/releases/download/2017.08.1/mule-2017.08.1.tar.gz
@@ -45,6 +48,39 @@ cd $PATH_TO_um-utils-2017.8.1
 Installed /projects/access/apps/conda/nwp_pytools27/lib/python2.7/site-packages/um_utils-2017.8.1-py2.7.egg
 Processing dependencies for um-utils==2017.8.1
 Finished processing dependencies for um-utils==2017.8.1
+```
+
+=== Fixing cartopy pre-loaded path
+```
+cd /projects/access/apps/conda/nwp_pytools27/lib/python2.7/site-packages/cartopy
+```
+update `__init__.py`
+```
+config = {'pre_existing_data_dir': '',
+          'data_dir': _data_dir,
+          'repo_data_dir': os.path.join(os.path.dirname(__file__), 'data'),
+          'downloaders': {},
+          }
+```
+as
+```
+config = {'pre_existing_data_dir': '/projects/access/apps/conda/shared_data/cartopy/data',
+          'data_dir': _data_dir,
+          'repo_data_dir': os.path.join(os.path.dirname(__file__), 'data'),
+          'downloaders': {},
+          }
+```
+
+=== Fixing basemap POOJ_LIB path
+Details see the https://github.com/matplotlib/basemap/issues/419.
+```
+cd  /projects/access/apps/conda/nwp_pytools27/lib64/python2.7/site-packages/mpl_toolkits/basemap/ 
+
+# open the file __init__.py: ddd the following on line 155:
+os.environ['PROJ_LIB'] = '/projects/access/apps/conda/nwp_pytools27/share/proj'
+
+# just above the following line 
+pyproj_datadir = os.environ['PROJ_LIB']
 ```
 
 
