@@ -111,7 +111,7 @@ As one of the verification measures to be used in this experiment is the ability
  
 #### UM
 
-* Resolution: N640L70 (0.3515625 deg lon and 0.234375 deg lat; 39 km x 26 km at equator)
+* Resolution: N640L70 (0.3515625 deg lon and 0.234375 deg lat; 39 km x 26 km at equator); N320L70 (0.5625 deg lon and 0.375 deg lat; 63 km x 42 km at equator)
 * PC2 cloud scheme
 * ????
 
