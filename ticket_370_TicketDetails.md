@@ -105,13 +105,13 @@ As one of the verification measures to be used in this experiment is the ability
 * non-hybrid 4DVar
   * alternatively hybrid uncouple 4DVar with error modes from an archive of a single run
 
-* PFM resolutions are N144 and N320
+* PFM resolutions are N108 and N216
 
 * used a new VAR build to get around a bug that incorrectly opens RTTOV coefficients - details [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket/370/TicketDetails/FixOpenRTTOVCoeffsFiles#)
  
 #### UM
 
-* Resolution: N640L70 (0.3515625 deg lon and 0.234375 deg lat; 39 km x 26 km at equator); N320L70 (0.5625 deg lon and 0.375 deg lat; 63 km x 42 km at equator)
+* Resolution: N320L70 (0.5625 deg lon and 0.375 deg lat; 63 km x 42 km at equator)
 * PC2 cloud scheme
 * ????
 
@@ -137,6 +137,10 @@ As one of the verification measures to be used in this experiment is the ability
 * JTWC bogus central pressure observations are available from Dec, 2017
   * the central pressure data are converted to text files and then these text files are read in by OPS
 
+## Useful information
+
+* N640L70: 0.3515625 deg lon and 0.234375 deg lat; 39 km x 26 km at equator
+
 ## Things to do
 
 * What do `gl?_ops_process_analysis_*` tasks do - generate feedback ODB1? Should these tasks be removed from the suite?
@@ -147,13 +151,6 @@ As one of the verification measures to be used in this experiment is the ability
 
 * files being copied are,
   * obstore files
-  * glu_t+3 from 20180305T18 - to produce forecasts to test TC tracker
-
-* modify suite,
-  * to cold-start to produce forecasts to test TC tracker
-  * update to point to new location of obstores
-  * update glu_start to get SST and sea ice from a new location
-
-* Check physics settings of UM are correct for N512# Attachments
+  * glu_t+3 from 20180305T18 - to produce forecasts to test TC tracker# Attachments
 
 - [QJRMS_SAPHIR_MO_Pub.pdf](https://accessdev.nci.org.au/trac/attachment/ticket/370/TicketDetails/QJRMS_SAPHIR_MO_Pub.pdf)
