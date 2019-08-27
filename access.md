@@ -80,8 +80,8 @@ For reference only
 
 # Links
  * [CAWCR ACCESS page](http://www.cawcr.gov.au/research/access/)  
- * [ARCCSS Centre of Excellence for Climate System Science](http://www.climatescience.org.au) ; [CMS Team](http://climate-cms.unsw.wikispaces.net)
- * [NCI National Facility Home Page (ORIGINAL)](http://nf.nci.org.au) ; [ NEW](http://nci.org.au/)
+ * [CLEX, the ARC Centre of Excellence for Climate Extremes](https://climateextremes.org.au/) ; [CMS Team](http://climate-cms.wikis.unsw.edu.au/Home)
+ * [ NCI](http://nci.org.au/)
 
  * [MOSRS Met Office shared repository](https://code.metoffice.gov.uk)
  * [Met Office Collab Wiki](http://collab.metoffice.gov.uk) ; [UM](http://collab.metoffice.gov.uk/twiki/bin/view/Support/UnifiedModel)
