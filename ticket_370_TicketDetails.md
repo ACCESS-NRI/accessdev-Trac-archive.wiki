@@ -165,15 +165,22 @@ As one of the verification measures to be used in this experiment is the ability
 
 ## Useful information
 
-* Gridspacing for various resolutions of UM and PFM
+* Following table has different gridspacing used for various resolutions of UM and PFM
 
-| Resolution | dx x dy at the equator (deg) | dx x dy at the equator (km) |
+  | Resolution | dx x dy at the equator (deg) | dx x dy at the equator (km)  |
 | --- | --- | --- |
-| | | |
-| N108 | 1.6667 x 1.1111 | 185 x 124 |
-| N216 | 0.8333 x 0.5556 | 93 x 62 |
-| N320 | 0.5625 x 0.375  | 63 x 42 |
-| N640 | 0.3515625 x 0.234375  | 39 x 26 |
+  ||
+  | | | |
+| --- | --- | --- |
+  | N108 | 1.6667 x 1.1111 | 185 x 124 |
+  | N216 | 0.8333 x 0.5556 | 93 x 62 |
+  | N320 | 0.5625 x 0.375  | 63 x 42 |
+  | N640 | 0.3515625 x 0.234375  | 39 x 26 |
+
+* The diammeter of the inner core of a typical tropical cyclone is ~300 km (Emanuel, 2018, Meteorological Monographs). So what is resolved for different resolutions is,
+  * N320 - 5 gridpoints within the inner core, which means inner core is just resolved (using the "4 delta x" criterion)
+  * N216 - 3 gridpoints within the inner core, which means inner core is not quite resolved
+  * N108 - 2 gridpoints within the inner core, which means inner core is definitely not resolved
 
 ## Things to do
 
