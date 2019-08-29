@@ -126,6 +126,8 @@ As one of the verification measures to be used in this experiment is the ability
       | SEVIRIClear | no thinning | no thinning |
       | SSMIS | 100 | 154 |
 
+      Q. How does the thinning distance interact with PFM resolution? For each obs Cx is a column interpolated horizontally and in time to the obs location. It is fixed in the inner loop. Cx+ = Cx + S!^-I*(Cw) where Cw is dw interpolated horizontally and in time to the obs location in PFM grid. The observation operator then maps Cx+ to the observation space, y=V(Cx+) to give an estimate of the observed value.
+
 #### VAR
 
 * non-hybrid 4DVar
