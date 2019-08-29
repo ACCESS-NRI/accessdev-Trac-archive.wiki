@@ -102,7 +102,30 @@ As one of the verification measures to be used in this experiment is the ability
 
 * OPS control/data files
   * stationlist
-    * thinning distance: 
+    * thinning distance:
+
+      | Obstype | Thinning distance - extratropics | Thinning distance - tropics |
+| --- | --- | --- |
+      | | | |
+      | AHIClear | no thinning | no thinning |
+      | AIRS | 125 | 154 |
+      | AMSR | 80 | 80 |
+      | ATOVS | 100 | 100 |
+      | ATMS | 125 | 154 |
+      | CrIS | 125 | 154 |
+      | FY3B | 125 | 154 |
+      | GMIhigh | 80 | 80 |
+      | GMIlow | 80 | 80 |
+      | GOESClear | no thinning | no thinning |
+      | GPSRO | no thinning | no thinning |
+      | IASI | 80 | 154 |
+      | MTSAPHIR | no thinning | no thinning |
+      | MWSFY3C | 80 | 80 |
+      | Satwind | 200 | 200 |
+      | Scatwind | 80 | 80 |
+      | SEVIRIClear | no thinning | no thinning |
+      | SSMIS | 100 | 154 |
+
 #### VAR
 
 * non-hybrid 4DVar
