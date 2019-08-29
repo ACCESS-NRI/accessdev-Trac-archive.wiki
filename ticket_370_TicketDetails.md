@@ -100,6 +100,9 @@ As one of the verification measures to be used in this experiment is the ability
 * Ops_ExtractAndProcess reads observations from obstore files
   * There were some [problems](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket/370/TicketDetails/OpsReadFromObstore#) with Ops_ExtractAndProcess reading obstore files
 
+* OPS control/data files
+  * stationlist
+    * thinning distance: 
 #### VAR
 
 * non-hybrid 4DVar
@@ -139,7 +142,15 @@ As one of the verification measures to be used in this experiment is the ability
 
 ## Useful information
 
-* N640L70: 0.3515625 deg lon and 0.234375 deg lat; 39 km x 26 km at equator
+* Gridspacing for various resolutions of UM and PFM
+
+| Resolution | dx x dy at the equator (deg) | dx x dy at the equator (km) |
+| --- | --- | --- |
+| | | |
+| N108 | 1.6667 x 1.1111 | 185 x 124 |
+| N216 | 0.8333 x 0.5556 | 93 x 62 |
+| N320 | 0.5625 x 0.375  | 63 x 42 |
+| N640 | 0.3515625 x 0.234375  | 39 x 26 |
 
 ## Things to do
 
