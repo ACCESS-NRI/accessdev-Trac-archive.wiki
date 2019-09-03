@@ -188,10 +188,6 @@ As one of the verification measures to be used in this experiment is the ability
 
 * TCBOGUS data seem to be available in UKMO obstores. Will they be used by VAR?
 
-* What to do about locally received data?
-
-* files being copied are,
-  * obstore files
-  * glu_t+3 from 20180305T18 - to produce forecasts to test TC tracker# Attachments
+* What to do about locally received data?# Attachments
 
 - [QJRMS_SAPHIR_MO_Pub.pdf](https://accessdev.nci.org.au/trac/attachment/ticket/370/TicketDetails/QJRMS_SAPHIR_MO_Pub.pdf)
