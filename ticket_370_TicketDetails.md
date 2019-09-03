@@ -23,8 +23,6 @@ Following two tables show a comparison of observations which are currently used 
 
 ### Satellite observations
 
-Starting from OS40 UKMO started to assimilate GMI observations. Since the trial started from Dec 2017 GMI was excluded. 
-
 | Obstype | Usage in ACCESS-G3 | Usage in UKMO OS39 | Comment |
 | --- | --- | --- | --- |
 | | | | |
