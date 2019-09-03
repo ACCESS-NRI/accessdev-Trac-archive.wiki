@@ -17,3 +17,7 @@ Note 2. The naming convention 'unstable' is used by CoE but we may use `dev` ins
 [nwp-pytools27 development and testing](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwp-pytools/nwp-pytools27#)
 
 [nwp-pytools27 installation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwp-pytools27#)
+
+### Problems and fixes
+
+* If you have already loaded `conda/python27` then to load `conda/nwp_pytools27` you have to unload `conda/python27`. However unloading `conda/python27` seems to leave behind some settings which produce weird side-effect: e.g. gvim behaves in a strange way. The best solution is not to use `conda/python27` at all.
