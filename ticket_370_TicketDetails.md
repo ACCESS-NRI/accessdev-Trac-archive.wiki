@@ -56,7 +56,7 @@ We will mainly assess the difference in track forecasts between control and  tes
 
 ### Trial periods
 
-The following is a list of TC's used in this experiment and the trial periods,
+The following is a list of Western Pacific TC's used in this experiment and the trial periods,
 
 | TC | First cycle of trial | last cycle of trial | lon/lat when first declared | Category | Comments |
 | --- | --- | --- | --- | --- | --- |
@@ -85,6 +85,12 @@ The following is a list of TC's used in this experiment and the trial periods,
 | EWINIAR | 2018052306 | 2018060912 | | | |
 
 Starting cycletimes are chosen 10 days prior to the dates when TC's were declared ("Start date"). ???? might need to go a little further to allow analysis of pre-storm environment ?????
+
+Tropical storms in the Atlantic Ocean over the similar period,
+
+| Tropical storm | First cycle of trial | last cycle of trial | lon/lat when first declared | Category | Comments |
+| --- | --- | --- | --- | --- | --- |
+| Tropical Storm Alberto | | | | | On 25 May, 2018 organisation sufficient to classify it as sub-tropical storm; 28 May it became a tropical storm and reached its peak intensity |
 
 ### Configuration
 
