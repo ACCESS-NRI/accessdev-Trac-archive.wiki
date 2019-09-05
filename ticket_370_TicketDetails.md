@@ -50,6 +50,10 @@ For each TC case we will use a control and a test. The control will have only th
 
 We will mainly assess the difference in track forecasts between control and  test. However a question arises as to how robust the difference in track forecasts is. It's possible that the difference arose because of the inherent chaotic nature of the data assimilation system and the forecast model. To allow us to approximately the effect of this randomness we will also create an initial condition by adding global, random perturbations to the control. 
 
+2 suites were set up:
+   * u-bl688 - control
+   * u-bm460 - experiment that excludes all observations which are not used by ACCESS-G3
+
 ### Trial periods
 
 The following is a list of TC's used in this experiment and the trial periods,
