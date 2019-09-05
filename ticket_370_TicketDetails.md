@@ -37,7 +37,7 @@ Following two tables show a comparison of observations which are currently used 
 | MWTS-1, MWHS-1 | not used | FY-3B, FY-3C | In OPS app config MetDB subtype is `ATOVS` for FY-3B and `MWTS` for FY-3C; Q. Does this mean MWHS is not used? |
 | Satwind | METEOSAT-11, H-8, GOES-15, GOES-16, Aqua | METEOSAT-8, METEOSAT-9, METEOSAT-10, H-8, GOES-13, GOES-15, MetOp-1, MetOp-2, NOAA-15, NOAA-18, NOAA-19, S-NPP, Terra, Aqua | **N.B.** Less satellites are used by ACCESS-G3 |
 | Scatwind | MetOp-1, MetOp-2, CORIOLIS | MetOp-1, MetOp-2, CORIOLIS | |
-| GPSRO | MetOp-1, MetOp-2, TerraSAR-X, FY-3C | MetOp-1, MetOp-2, TerraSAR-X, TanDEM-X, COSMIC-1, COSMIC-6, FY-3C  | **N.B.** Less satellites are used by ACCESS-G3 |
+| GPSRO | MetOp-1, MetOp-2, TerraSAR-X, FY-3C | MetOp-1, MetOp-2, TerraSAR-X, COSMIC-1, COSMIC-6, FY-3C  | **N.B.** Less satellites are used by ACCESS-G3 |
 | Ground GPS | used  | used | |
 | MT/SAPHIR | not used | MT | From some time in Dec 2017 until 20180101T00 no data in obstore; from 20180101T06 obstores contain data |
 | SEVIRI CSR | not used | METEOSAT-8, METEOSAT-10 | |
