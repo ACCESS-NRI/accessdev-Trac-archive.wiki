@@ -5,9 +5,17 @@
 An ACCESS science day is being planned for Friday 13 Sep, 2019 (9.30am-4.00pm), open to anyone who works with or is interested in the Australian Community Climate and Earth System Simulator (ACCESS). The aim is to share current work with ACCESS and both science and technical presentations are welcome. The focus of this particular meeting will be CMIP6 development and analysis. The meeting will be held at the Bureau of Meteorology in Melbourne, with video conference across four sites:
 
 Melbourne: CSIRO Aspendale
+
+
 Hobart: CSIRO (Waterman Room)
+
+
 Canberra: CSIRO Black Mountain
+
+
 Sydney: UNSW (CCRC Board Room)
+
+
 
 We strongly encourage you to attend in person at your nearest location. If this is not possible, video conference details can be provided on request.
 
