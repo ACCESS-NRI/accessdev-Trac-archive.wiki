@@ -191,6 +191,21 @@ As one of the verification measures to be used in this experiment is the ability
   * N216 - 3 gridpoints within the inner core, which means inner core is not quite resolved
   * N108 - 2 gridpoints within the inner core, which means inner core is definitely not resolved
 
+## Diary of runs
+
+### u-bl688
+
+| Cycle time | Failed task | Reason for failure | Action taken |
+| --- | --- | --- | --- |
+| | | | |
+| 20180224T06 - 20180302T12 | Not all batches in MTSAPHIR obstore files were read in; consequently ~1 in 10 observations was written out to varobs | In OPS namelist group, `extractcontrolnl` the variable, `maxbatchessubtype` was set too low | `maxbatchessubtype` changed to main app config value of 40 |
+
+### u-bm460
+
+| Cycle time | Failed task | Reason for failure | Action taken |
+| --- | --- | --- | --- |
+| | | | |
+
 ## Things to do
 
 * What do `gl?_ops_process_analysis_*` tasks do - generate feedback ODB1? Should these tasks be removed from the suite?
