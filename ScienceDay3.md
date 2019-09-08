@@ -17,9 +17,13 @@ We strongly encourage you to attend in person at your nearest location. If this 
 == Location information:
  
 Physical location:
+
+
 Bureau of Meteorology, Melbourne: 700 Collins St, Docklands. Please sign in at reception. The meeting will be in the Level 9 East meeting room.
 
 VC locations:
+
+
 CSIRO Aspendale: 107-121 Station Street, Aspendale (Cnr Robertson Parade). Short walk from Aspendale station or parking available. Please sign in at reception. The meeting will be in the lecture theatre.
 
 CSIRO Hobart: Castray Esplanade, Battery Point. Please sign in at reception. The meeting will be in the Derwent Room.
