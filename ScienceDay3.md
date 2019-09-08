@@ -17,7 +17,7 @@ Sydney: UNSW (CCRC Board Room)
 
 
 
-We strongly encourage you to attend in person at your nearest location. If this is not possible, video conference details can be provided on request.
+We strongly encourage you to attend in person at your nearest location. If this is not possible, video conference details can be provided on request. Please email christine.chung[at]bom.gov.au if you would like to attend.
 
 
 
