@@ -14,7 +14,7 @@ This is a summary page of BoM UMTIP progress for the 2019-20 year.
 
  * [MOSRS TIAG link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG)
  
-=== High priority work packages
+=== Primary work packages
 
 === TIAN: Stabilising and re-engineering ancillary file system
 
@@ -25,16 +25,18 @@ This is a summary page of BoM UMTIP progress for the 2019-20 year.
 
  * [MOSRS TICT link](https://code.metoffice.gov.uk/trac/TI/wiki/TICT)
  * [Sep-2019 highlight report](https://code.metoffice.gov.uk/trac/TI/wiki/TICT/highlightReports/0819)
-
+ 
 === TIDA: Data Assimilation and observations capability 
 
  * [MOSRS TIDA link](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA)
  * [Sep-2019 highlight report](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA/highlightReports/0819)
+ * [checkpoint meetings](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA/obsCapability#Meetings)
 
 === TISD: Suite Development and Design 
 
  * [MOSRS TISD link](https://code.metoffice.gov.uk/trac/TI/wiki/TISD)
  * [Sep-2019 highlight report](https://code.metoffice.gov.uk/trac/TI/wiki/TISD/highlightReports/0819)
+ * [Sep-2019 checkpoint meeting](https://code.metoffice.gov.uk/trac/TI/wiki/TISD/checkPoints/0919)
 
 === TIRS: Rose & Cylc Development
 
@@ -44,13 +46,10 @@ This is a summary page of BoM UMTIP progress for the 2019-20 year.
 
  * [MOSRS TING link](https://code.metoffice.gov.uk/trac/TI/wiki/TING)
  * [Sep-2019 highlight report](https://code.metoffice.gov.uk/trac/TI/wiki/TING/highlightReports/0819) 
+ * [checkpoint meetings](https://code.metoffice.gov.uk/trac/TI/wiki/TING#Checkpointmeetings) 
 
-=== Lower priority work packages
+=== Additional work packages
 
-=== TIDS: Data Sharing
-
- * [MOSRS TIDS link](https://code.metoffice.gov.uk/trac/TI/wiki/TIDS)
- 
 === TIPP: IMPROVER -- NWP probabilistic post-processing and supporting verification
 
  * [MOSRS TIPP link](https://code.metoffice.gov.uk/trac/TI/wiki/TIPP)
