@@ -26,12 +26,12 @@ Outside of UKMO this method should be used as it produces updated ODB1 which can
    More batches of AMSR2 data are available but batch 21 is the Final batch.
    ```
 
-   One difficulty when using the second method is that it's hard to know whether OPS retrieved all the data from an obstore file correctly. To make sure that all data are retrieved use the first method and then put together the app config file using the second method while comparing the log output.
+   One difficulty when using this second method is that it's hard to know whether OPS retrieved all the data from an obstore file correctly. To make sure that all data are retrieved use the first method and then put together the app config file using the second method while comparing the log output.
 
    * Depending on the size of each batch in the obstore the job may run of out memory,
      * this does not depend on the number assigned to `maxbatchessubtype`
      * increasing `maxbatchessubtype` beyond the number of batches in the obstore doesn't seem to have any effect
-     * it appears for a certain type of memory error the error occurs when the program is trying to distributes observations to other PE's; the solution for this type of error is to increase PBS core request
+     * for a certain type of memory error it appears the error occurs when the program is trying to distributes observations to other PE's; the solution for this type of error is to increase PBS core request
 
 ### Resources
 
