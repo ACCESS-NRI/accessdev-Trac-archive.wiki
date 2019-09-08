@@ -104,8 +104,8 @@ As one of the verification measures to be used in this experiment is the ability
   * 1.1 GB of data per cycle
   * from 20171204 00Z till 20180222 18Z (inclusive)
 
-* Ops_ExtractAndProcess reads observations from obstore files
-  * There were some [problems](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket/370/TicketDetails/OpsReadFromObstore#) with Ops_ExtractAndProcess reading obstore files
+* Ops_CreateODB and Ops_ExtractAndProcess read observations from obstore files
+  * Details on how to read obstore files and how to be sure all the observations from an obstore are read in correctly:  wiki:ticket/370/TicketDetails/OpsReadFromObstore
 
 * OPS control/data files
   * stationlist
