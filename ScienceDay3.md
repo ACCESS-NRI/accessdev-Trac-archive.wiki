@@ -72,7 +72,7 @@ Program
 == Dialin details: 
  
 
-Please Connect using this Video address: +61386381101@ bom.gov.au 
+Please Connect using this Video address using Cisco Jabber or other SIP software: +61386381101@ bom.gov.au 
 Meeting PIN: 5135  
 
 
