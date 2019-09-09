@@ -53,8 +53,10 @@ Program
 |9.30 | Simon Marsland |  Welcome & introduction  |
 |9.45 | Martin Dix |  ACCESS CMIP6 simulations  |
 |10.05 | Roger Bodman  |  ACCESS-ESM1.5 - ScenarioMIP early results  |
-|10.25 | Scott Wales  |  Finding CMIP datasets at NCI using Clef  |
+|10.25 | Scott Wales  |  
+[ Finding CMIP datasets at NCI using Clef](https://docs.google.com/presentation/d/1XJ4GvU0fZhvC7PBI6-EhPbFBXwGAzx4yokwjQecDJYw/edit?usp=sharing ) 
 |10.45 | Morning tea - provided  |
+| --- | --- |
 |11.15 | Ben Galton-Fenzi (remote)  |  Coupled Ice sheet and ocean modeling   |
 |11.35 | Siobhan O’Farrell  | Sea ice results in ACCESS CM2 and ACCESS ESM1.5 and links to SIMIP  |
 |11.55 | Damien Irving  |  A Mass and Energy Conservation Analysis of Ocean Drift in the CMIP6 Global Coupled Models  |
