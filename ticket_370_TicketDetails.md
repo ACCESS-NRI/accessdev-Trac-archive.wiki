@@ -199,12 +199,14 @@ As one of the verification measures to be used in this experiment is the ability
 | --- | --- | --- | --- |
 | | | | |
 | 20180224T06 - 20180302T12 | Not all batches in MTSAPHIR obstore files were read in; consequently ~1 in 10 observations was written out to varobs | In OPS namelist group, `extractcontrolnl` the variable, `maxbatchessubtype` was set too low | `maxbatchessubtype` changed to main app config value of 40 |
+| 20180224T06 - 20180304T18 | ODB2 files are not archived for this earlier time period | I didn't switch on archiving of ODB | `ARCH_ODB2=True` is used now |
 
 ### u-bm460
 
 | Cycle time | Failed task | Reason for failure | Action taken |
 | --- | --- | --- | --- |
 | | | | |
+| 20180224T06 - 20180304T18 | ODB2 files are not archived for this earlier time period | I didn't switch on archiving of ODB | `ARCH_ODB2=True` is used now |
 
 ## Things to do
 
