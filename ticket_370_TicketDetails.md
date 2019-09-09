@@ -86,11 +86,19 @@ The following is a list of Western Pacific TC's used in this experiment and the 
 
 Starting cycletimes are chosen 10 days prior to the dates when TC's were declared ("Start date"). ???? might need to go a little further to allow analysis of pre-storm environment ?????
 
-Tropical storms in the Atlantic Ocean over the similar period,
+Tropical storms in the Atlantic Ocean over a similar period,
 
 | Tropical storm | First cycle of trial | last cycle of trial | lon/lat when first declared | Category | Comments |
 | --- | --- | --- | --- | --- | --- |
+| | | | | | |
 | Tropical Storm Alberto | | | | | On 25 May, 2018 organisation sufficient to classify it as sub-tropical storm; 28 May it became a tropical storm and reached its peak intensity |
+
+Tropical cyclones for case study,
+
+| Tropical storm | First cycle of trial | last cycle of trial | lon/lat when first declared | Category | Comments |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | |
+| Dorian | 20190809 | 20190909 | | | 19 Aug NHC identified a tropical wave in a monsoon trough over western Africa; Cat 5 on 1 Sep |
 
 ### Configuration
 
