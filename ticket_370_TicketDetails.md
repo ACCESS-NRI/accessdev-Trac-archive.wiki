@@ -216,6 +216,8 @@ As one of the verification measures to be used in this experiment is the ability
 
 * for gl_ops_process_satwind select based on satellite
 
-* for gl_ops_process_gpsro select based on satellite# Attachments
+* for gl_ops_process_gpsro select based on satellite
+
+* set up 2 identical twins for a case study: e.g. Sandy, Irma or Dorian# Attachments
 
 - [QJRMS_SAPHIR_MO_Pub.pdf](https://accessdev.nci.org.au/trac/attachment/ticket/370/TicketDetails/QJRMS_SAPHIR_MO_Pub.pdf)
