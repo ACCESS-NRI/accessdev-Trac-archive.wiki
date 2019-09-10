@@ -7,7 +7,7 @@ An ACCESS science day is being planned for Friday 13 Sep, 2019 (9.30am-4.00pm), 
 Melbourne: CSIRO Aspendale
 
 
-Hobart: CSIRO (Waterman Room)
+Hobart: CSIRO (Freycinet Room)
 
 
 Canberra: CSIRO Black Mountain
@@ -34,7 +34,7 @@ VC locations:
 
 CSIRO Aspendale: 107-121 Station Street, Aspendale (Cnr Robertson Parade). Short walk from Aspendale station or parking available. Please sign in at reception. The meeting will be in the lecture theatre.
 
-CSIRO Hobart: Castray Esplanade, Battery Point. Please sign in at reception. The meeting will be in the Derwent Room.
+CSIRO Hobart: Castray Esplanade, Battery Point. Please sign in at reception. The meeting will be in the Freycinet Room.
 
 CSIRO Black Mountain: Building 101, Clunies Ross St, Black Mountain
 
