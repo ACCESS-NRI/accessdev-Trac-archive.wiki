@@ -4,6 +4,8 @@
 
 == Revision status
 
+ * [Michael Naughton 09/09/2019] **Work in progress:** Add page for progress on 2019-20 BoM UMTIP contributions. 
+
  * [Michael Naughton 15/08/2019] **Work in progress:** Update TICT items. 
 
  * [Michael Naughton 04/06/2019] **Work in progress:** BoM 2019-20 plans are being updated in preparation for June 2019 UM Users Workshop meetings and discussions. 
@@ -22,7 +24,9 @@ Participation of core members (UK Met Office, Bureau-CSIRO, KMA, NCMRWF and NIWA
 
 ## BoM 2019-2020 contributions
 
-For 2019-20, a number of high priority work packages are the main focus of planning activity.  These will have regular video-conferences and progress highlight reports.  Further information on TAG planning is available in the TAG section of the MOSRS TI project. 
+For 2019-20, a number of high priority work packages are the main focus of planning activity.  These will have regular video-conferences and progress highlight reports.  Further information on TAG planning is available in the TAG section of the MOSRS TI project.
+
+[Sep-2019]: wiki:UMTIPBoMProgress page is a notes page re BoM UMTIP progress for the 2019-20 year. 
 
 **In the lists below, work is classified into Consortium Development (CD) and Local Implementation (LI) components.** 
 
