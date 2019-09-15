@@ -61,8 +61,10 @@ Program
 [ Finding CMIP datasets at NCI using Clef](https://docs.google.com/presentation/d/1XJ4GvU0fZhvC7PBI6-EhPbFBXwGAzx4yokwjQecDJYw/edit?usp=sharing ) 
 |10.45 | Morning tea - provided  |
 | --- | --- |
-|11.15 | Ben Galton-Fenzi (remote)  |  Coupled Ice sheet and ocean modeling   |
+|11.15 | Ben Galton-Fenzi (remote)  | 
+[[ https://docs.google.com/presentation/d/1ZgW52EpejE1sRMtZAaJG0oBGKo8MFIWIkdSy-_UPmqA/edit?usp=sharing | Coupled Ice sheet and ocean modeling ]] 
 |11.35 | Siobhan O’Farrell  | 
+| --- | --- | --- |
 [[ https://accessdev.nci.org.au/trac/attachment/wiki/ScienceDay3/OFarrell_BOM_CMIP6_ice.pptx | Sea ice results in ACCESS CM2 and ACCESS ESM1.5 and links to SIMIP ]]
 |11.55 | Damien Irving  | 
 | --- | --- | --- |
