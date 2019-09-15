@@ -51,23 +51,41 @@ Program
 |**Time** | **Name** |**Title**|
 | --- | --- | --- |
 |9.30 | Simon Marsland |  Welcome & introduction  |
-|9.45 | Martin Dix |  ACCESS CMIP6 simulations  |
-|10.05 | Roger Bodman  |  ACCESS-ESM1.5 - ScenarioMIP early results  |
+|9.45 | Martin Dix |  
+[[ https://accessdev.nci.org.au/trac/attachment/wiki/ScienceDay3/Dix_ACCESS_science_day_20190913.pptx | ACCESS CMIP6 simulations ]]
+|10.05 | Roger Bodman  | 
+| --- | --- | --- |
+[[ https://accessdev.nci.org.au/trac/attachment/wiki/ScienceDay3/ACCESS_ScienceDay_talk_130919.pptx | ACCESS-ESM1.5 - ScenarioMIP early results ]]
 |10.25 | Scott Wales  |  
+| --- | --- | --- |
 [ Finding CMIP datasets at NCI using Clef](https://docs.google.com/presentation/d/1XJ4GvU0fZhvC7PBI6-EhPbFBXwGAzx4yokwjQecDJYw/edit?usp=sharing ) 
 |10.45 | Morning tea - provided  |
 | --- | --- |
 |11.15 | Ben Galton-Fenzi (remote)  |  Coupled Ice sheet and ocean modeling   |
-|11.35 | Siobhan O’Farrell  | Sea ice results in ACCESS CM2 and ACCESS ESM1.5 and links to SIMIP  |
-|11.55 | Damien Irving  |  A Mass and Energy Conservation Analysis of Ocean Drift in the CMIP6 Global Coupled Models  |
+|11.35 | Siobhan O’Farrell  | 
+[[ https://accessdev.nci.org.au/trac/attachment/wiki/ScienceDay3/OFarrell_BOM_CMIP6_ice.pptx | Sea ice results in ACCESS CM2 and ACCESS ESM1.5 and links to SIMIP ]]
+|11.55 | Damien Irving  | 
+| --- | --- | --- |
+[[ https://accessdev.nci.org.au/trac/attachment/wiki/ScienceDay3/ACCESS_drift_talk.pptx | A Mass and Energy Conservation Analysis of Ocean Drift in the CMIP6 Global Coupled Models ]]
 |12.15 | Lunch – not provided (see attached info)  |
-|13.15 | Arnold Sullivan |  The impact of the Indian Ocean and North Pacific in Austral-Asian Monsoon & ENSO in the ACCESS-CM2 piControl runs  |
-|13.35 | Christine Chung | The impact of the tropical Atlantic on tropical Pacific variability in ACCESS-CM2j  |
-|13.55 | Harun Rashid  |  Tropical variability in ACCESS-CM2 simulations  |
+| --- | --- |
+|13.15 | Arnold Sullivan | 
+[[ https://accessdev.nci.org.au/trac/attachment/wiki/ScienceDay3/ASullivan-ScienceDay19.pptx | The impact of the Indian Ocean and North Pacific in Austral-Asian Monsoon & ENSO in the ACCESS-CM2 piControl runs ]]
+|13.35 | Christine Chung | 
+| --- | --- | --- |
+[[ https://accessdev.nci.org.au/trac/attachment/wiki/ScienceDay3/cchung_access_sep.pptx | The impact of the tropical Atlantic on tropical Pacific variability in ACCESS-CM2j ]]
+|13.55 | Harun Rashid  | 
+| --- | --- | --- |
+[[ https://accessdev.nci.org.au/trac/attachment/wiki/ScienceDay3/Harun_ACCESS-ScienceDay_13Sep19.pptx | Tropical variability in ACCESS-CM2 simulations ]]
 |14.15 | Afternoon tea - provided  |
-|14.30 | Francois Delage |   ENSO teleconnections to Australian rainfall in CMIP6  |
-|14.50 | Sugata Narsey  |   A first look at northern Australian rainfall in CMIP6  |
+| --- | --- |
+|14.30 | Francois Delage | 
+[[ https://accessdev.nci.org.au/trac/attachment/wiki/ScienceDay3/science%20day%20presentation.pptx |  ENSO teleconnections to Australian rainfall in CMIP6 ]]
+|14.50 | Sugata Narsey  |  
+| --- | --- | --- |
+[[ https://accessdev.nci.org.au/trac/attachment/wiki/ScienceDay3/SugataNarsey_ACCESS_science_day_2019.pptx.pdf | A first look at northern Australian rainfall in CMIP6 ]]
 |15.10 | Simon Marsland |   Open discussion  |
+| --- | --- | --- |
 |16.00 | Close  |
 
 
