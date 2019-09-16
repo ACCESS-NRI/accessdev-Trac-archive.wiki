@@ -1,5 +1,10 @@
-
-# BOM Operational ACCESS NWP data on NCI
+----
+```
+#!html
+<h1 style="text-align: center; color: blue"> BOM Operational ACCESS NWP data on NCI </h1>
+```
+----
+[[PageOutline]]
 
 ## 1. APS3
 
@@ -370,8 +375,6 @@ vwnd10m
 ```
 
 ## 3. APS0/APS1
-
- As per [legacy operational data on NCI](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/opdata_on_nci#)
 
  Please contact Kelsey.druken@ anu.edu.au and Tan.Le@ bom.gov.au for your data requirements for APS0 (2009-2013) and/or APS1 (2013-2016)
 
