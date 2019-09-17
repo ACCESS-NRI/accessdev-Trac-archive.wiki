@@ -80,7 +80,7 @@ Program
 [ Video](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/christine.mp4 )
 |13.55 | Harun Rashid  | [ Tropical variability in ACCESS-CM2 simulations](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/Harun_ACCESS-ScienceDay_13Sep19.pptx ) | 
 | --- | --- | --- | --- | --- |
-[ Video](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/arnold.mp4 )
+[ Video](https://drive.google.com/file/d/1gqPtIpVO-J0uTSmoJ4jBM_OGlAvOKqSh/view?usp=sharing )
 |14.15 | Afternoon tea - provided  |
 | --- | --- |
 |14.30 | Francois Delage | [  ENSO teleconnections to Australian rainfall in CMIP6](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/science%20day%20presentation.pptx ) | 
