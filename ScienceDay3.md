@@ -50,45 +50,49 @@ Program
 
 |**Time** | **Name** |**Title**|
 | --- | --- | --- |
-|9.30 | Simon Marsland |  Welcome & introduction  |
-|9.45 | Martin Dix |  
-[ ACCESS CMIP6 simulations](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/Dix_ACCESS_science_day_20190913.pptx )
-|10.05 | Roger Bodman  | 
-| --- | --- | --- |
-[ ACCESS-ESM1.5 - ScenarioMIP early results](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/ACCESS_ScienceDay_talk_130919.pptx )
-|10.25 | Scott Wales  |  
-| --- | --- | --- |
-[ Finding CMIP datasets at NCI using Clef](https://docs.google.com/presentation/d/1XJ4GvU0fZhvC7PBI6-EhPbFBXwGAzx4yokwjQecDJYw/edit?usp=sharing ) 
+|9.30 | Simon Marsland |  Welcome & introduction | 
+[ Video](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/simon.mp4 )
+|9.45 | Martin Dix |  [ ACCESS CMIP6 simulations](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/Dix_ACCESS_science_day_20190913.pptx ) | 
+| --- | --- | --- | --- | --- |
+[ Video](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/martin.mp4 )
+|10.05 | Roger Bodman  | [ ACCESS-ESM1.5 - ScenarioMIP early results](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/ACCESS_ScienceDay_talk_130919.pptx ) | 
+| --- | --- | --- | --- | --- |
+[ Video](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/roger.mp4 )
+|10.25 | Scott Wales  |  [ Finding CMIP datasets at NCI using Clef](https://docs.google.com/presentation/d/1XJ4GvU0fZhvC7PBI6-EhPbFBXwGAzx4yokwjQecDJYw/edit?usp=sharing ) | 
+| --- | --- | --- | --- | --- |
+[ Video](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/scott.mp4 )
 |10.45 | Morning tea - provided  |
 | --- | --- |
-|11.15 | Ben Galton-Fenzi (remote)  | 
-[ Coupled Ice sheet and ocean modeling](https://docs.google.com/presentation/d/1ZgW52EpejE1sRMtZAaJG0oBGKo8MFIWIkdSy-_UPmqA/edit?usp=sharing ) 
-|11.35 | Siobhan O’Farrell  | 
-| --- | --- | --- |
-[ Sea ice results in ACCESS CM2 and ACCESS ESM1.5 and links to SIMIP](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/OFarrell_BOM_CMIP6_ice.pptx )
-|11.55 | Damien Irving  | 
-| --- | --- | --- |
-[ A Mass and Energy Conservation Analysis of Ocean Drift in the CMIP6 Global Coupled Models](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/ACCESS_drift_talk.pptx )
+|11.15 | Ben Galton-Fenzi (remote)  | [ Coupled Ice sheet and ocean modeling](https://docs.google.com/presentation/d/1ZgW52EpejE1sRMtZAaJG0oBGKo8MFIWIkdSy-_UPmqA/edit?usp=sharing ) | 
+[ Video](https://drive.google.com/file/d/1fOAlu0SUiT39uxCK8c4K7X8MJnlIsYwJ/view?usp=sharing )
+|11.35 | Siobhan O’Farrell  | [ Sea ice results in ACCESS CM2 and ACCESS ESM1.5 and links to SIMIP](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/OFarrell_BOM_CMIP6_ice.pptx ) | 
+| --- | --- | --- | --- | --- |
+[ Video](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/siobhan.mp4 )
+|11.55 | Damien Irving  | [ A Mass and Energy Conservation Analysis of Ocean Drift in the CMIP6 Global Coupled Models](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/ACCESS_drift_talk.pptx ) | 
+| --- | --- | --- | --- | --- |
+[ Video](https://drive.google.com/file/d/1IoKR2lHdSADa1qTS7tDES1HukmZQSPcZ/view?usp=sharing )
 |12.15 | Lunch – not provided (see attached info)  |
 | --- | --- |
-|13.15 | Arnold Sullivan | 
-[ The impact of the Indian Ocean and North Pacific in Austral-Asian Monsoon & ENSO in the ACCESS-CM2 piControl runs](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/ASullivan-ScienceDay19.pptx )
-|13.35 | Christine Chung | 
-| --- | --- | --- |
-[ The impact of the tropical Atlantic on tropical Pacific variability in ACCESS-CM2j](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/cchung_access_sep.pptx )
-|13.55 | Harun Rashid  | 
-| --- | --- | --- |
-[ Tropical variability in ACCESS-CM2 simulations](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/Harun_ACCESS-ScienceDay_13Sep19.pptx )
+|13.15 | Arnold Sullivan | [ The impact of the Indian Ocean and North Pacific in Austral-Asian Monsoon & ENSO in the ACCESS-CM2 piControl runs](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/ASullivan-ScienceDay19.pptx ) | 
+[ Video](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/arnold.mp4 )
+|13.35 | Christine Chung | [ The impact of the tropical Atlantic on tropical Pacific variability in ACCESS-CM2j](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/cchung_access_sep.pptx ) | 
+| --- | --- | --- | --- | --- |
+[ Video](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/christine.mp4 )
+|13.55 | Harun Rashid  | [ Tropical variability in ACCESS-CM2 simulations](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/Harun_ACCESS-ScienceDay_13Sep19.pptx ) | 
+| --- | --- | --- | --- | --- |
+[ Video](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/arnold.mp4 )
 |14.15 | Afternoon tea - provided  |
 | --- | --- |
-|14.30 | Francois Delage | 
-[  ENSO teleconnections to Australian rainfall in CMIP6](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/science%20day%20presentation.pptx )
-|14.50 | Sugata Narsey  |  
-| --- | --- | --- |
-[ A first look at northern Australian rainfall in CMIP6](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/SugataNarsey_ACCESS_science_day_2019.pptx.pdf )
-|15.10 | Simon Marsland |   Open discussion  |
-| --- | --- | --- |
+|14.30 | Francois Delage | [  ENSO teleconnections to Australian rainfall in CMIP6](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/science%20day%20presentation.pptx ) | 
+[ Video](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/francois.mp4 )
+|14.50 | Sugata Narsey  |  [ A first look at northern Australian rainfall in CMIP6](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/SugataNarsey_ACCESS_science_day_2019.pptx.pdf ) | 
+| --- | --- | --- | --- | --- |
+[ Video](https://accessdev.nci.org.au/trac/raw-attachment/wiki/ScienceDay3/sugata.mp4 )
+|15.10 | Simon Marsland |   Open discussion | 
+| --- | --- | --- | --- |
+[ Video](https://drive.google.com/file/d/1zzIhSEQcu_cpl-J8UjHhm3nQZdWXjAOI/view?usp=sharing )
 |16.00 | Close  |
+| --- | --- |
 
 
 == Dialin details: 
