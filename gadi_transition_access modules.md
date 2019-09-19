@@ -79,7 +79,7 @@
 |=verpy =| 3 |     |    |
 |=wrf =| 1 |     |    |
 |=zlib =| 1 |     |    |
-|=pythonlib/ARCCSSive =| 7 |     |Deprecated - to delete |
+|=pythonlib/ARCCSSive =| 7 |     |Deprecated - to delete | Python modules to be replaced with CLEX/BoM Conda environments |
 |=pythonlib/Biggus =| 4 |     |Deprecated - to delete |
 |=pythonlib/Cython =| 1 |     |Deprecated - to delete |
 |=pythonlib/FoBiS.py =| 1 |     |Deprecated - to delete |
