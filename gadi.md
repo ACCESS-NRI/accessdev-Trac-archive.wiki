@@ -12,9 +12,10 @@ Gadi is NCI's new high performance computer, expected to come online in November
 
 ### Important Changes from Raijin
 
-* New node size - each node has 48 CPUs, large jobs must have a cpu job that's a multiple of this
+* New node size - each node has 48 CPUs, large jobs must have a cpu count that's a multiple of this
 * No /short space - Persistent storage is only available on /g/data
-* New /scratch space - 
+* New /scratch space - No quotas, but files will be automatically deleted after some length of time
+* Cleaned up modules - Old versions of modules currently on Raijin will not be moved to Gadi
 
 ### Configuring ACCESS Jobs for Gadi
 
