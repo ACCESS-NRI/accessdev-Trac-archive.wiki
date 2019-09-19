@@ -3,27 +3,27 @@
 |=DEPRECATED =| 2 |     |    |
 |=ancil-utils =| 1 |     |    |
 |=bufrdc =| 1 |     |    |
-|=cap =| 9 |     |    |
+|=cap =| 9 |     |Required for ancil generation -saw    |
 |=cawcr-utils =| 1 |     |    |
-|=cdat-lite =| 4 |     |    |
-|=cmake =| 1 |     |    |
-|=cms =| 1 |     |    |
+|=cdat-lite =| 4 |     |Is this in conda? -saw    |
+|=cmake =| 1 |     |Should be a central module -saw    |
+|=cms =| 1 |clex     |    |
 |=conda =| 1 |     |    |
-|=cylc =| 1 |     |    |
-|=drhook =| 5 |     |    |
-|=dummygrib =| 1 |     |    |
+|=cylc =| 1 |     |Required    |
+|=drhook =| 5 |     |Required    |
+|=dummygrib =| 1 |     |Required    |
 |=ecbuild =| 1 |     |    |
-|=eccodes =| 1 |     |    |
+|=eccodes =| 1 |     |Central module    |
 |=emos340 =| 1 |     |    |
-|=fcm =| 17 |     |    |
-|=fftw =| 1 |     |    |
-|=gcom =| 97 |     |    |
+|=fcm =| 17 |     |Required    |
+|=fftw =| 1 |     |Central module    |
+|=gcom =| 97 |     |Required - new versions needed for Gadi mpi    |
 |=geos =| 1 |     |    |
-|=grib-api =| 5 |     |    |
-|=hdf5 =| 1 |     |    |
+|=grib-api =| 5 |     |Central module    |
+|=hdf5 =| 1 |     |Central module    |
 |=imagej =| 1 |     |    |
-|=iris =| 6 |     |    |
-|=java =| 2 |     |    |
+|=iris =| 6 |     |Available in Conda    |
+|=java =| 2 |     |Central module    |
 |=libmo_unpack =| 1 |     |    |
 |=libpng =| 1 |     |    |
 |=magics++ =| 1 |     |    |
@@ -37,18 +37,18 @@
 |=mpas =| 1 |     |    |
 |=mysql =| 1 |     |    |
 |=ncas-utils =| 1 |     |    |
-|=nccompress =| 1 |     |    |
+|=nccompress =| 1 |clex     |Now in Conda    |
 |=nci_admin =| 1 |     |    |
-|=ncimonitor =| 1 |     |    |
-|=netcdf =| 1 |     |    |
-|=netcdf-access =| 1 |     |    |
-|=netcdf-fortran =| 1 |     |    |
-|=netcdf-fortran-access =| 1 |     |    |
+|=ncimonitor =| 1 |clex     |Now in Conda    |
+|=netcdf =| 1 |     |Central module    |
+|=netcdf-access =| 1 |     |Central module    |
+|=netcdf-fortran =| 1 |     |Central module    |
+|=netcdf-fortran-access =| 1 |     |Central module    |
 |=ninja =| 1 |     |    |
 |=nmlcompare =| 1 |     |    |
 |=nmoc-utils =| 1 |     |    |
 |=nwp_plot =| 4 |     |    |
-|=oasis3 =| 1 |     |    |
+|=oasis3 =| 1 |     |Requried    |
 |=oasis3-mct-local =| 9 |     |    |
 |=oasis3-mct-longrun =| 3 |     |    |
 |=obstat =| 3 |     |    |
@@ -63,7 +63,7 @@
 |=py_utils =| 1 |     |    |
 |=rmedtools =| 1 |     |    |
 |=robodoc =| 1 |     |    |
-|=rose =| 13 |     |    |
+|=rose =| 13 |     |Required    |
 |=rttov =| 20 |     |    |
 |=shumlib =| 7 |     |    |
 |=sidl =| 1 |     |    |
@@ -78,7 +78,7 @@
 |=verify =| 4 |     |    |
 |=verpy =| 3 |     |    |
 |=wrf =| 1 |     |    |
-|=zlib =| 1 |     |    |
+|=zlib =| 1 |     |Central module    |
 |=pythonlib/ARCCSSive =| 7 |     |Deprecated - to delete | Python modules to be replaced with CLEX/BoM Conda environments |
 |=pythonlib/Biggus =| 4 |     |Deprecated - to delete |
 |=pythonlib/Cython =| 1 |     |Deprecated - to delete |
