@@ -19,9 +19,15 @@ Gadi is NCI's new high performance computer, expected to come online in November
 
 ### Configuring ACCESS Jobs for Gadi
 
+The ACCESS support team will be providing instructions for running ACCESS on Gadi once we have more information. You can contact us by emailing cws_help@nci.org.au
+
 #### Rose/Cylc (UM vn10 / ACCESS 2 or later)
 
+Instructions to be provided
+
 #### UMUI (UM vn7 / ACCESS 1)
+
+Instructions to be provided
 
 ### Transition Plans
 
