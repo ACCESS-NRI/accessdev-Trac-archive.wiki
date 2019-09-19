@@ -1,0 +1,170 @@
+|# **Module Name**|# **Versions**|# **Owner**|# **!Action/Notes**|
+| --- | --- | --- | --- |
+|=DEPRECATED =| 2 |     |    |
+|=ancil-utils =| 1 |     |    |
+|=bufrdc =| 1 |     |    |
+|=cap =| 9 |     |    |
+|=cawcr-utils =| 1 |     |    |
+|=cdat-lite =| 4 |     |    |
+|=cmake =| 1 |     |    |
+|=cms =| 1 |     |    |
+|=conda =| 1 |     |    |
+|=cylc =| 1 |     |    |
+|=drhook =| 5 |     |    |
+|=dummygrib =| 1 |     |    |
+|=ecbuild =| 1 |     |    |
+|=eccodes =| 1 |     |    |
+|=emos340 =| 1 |     |    |
+|=fcm =| 17 |     |    |
+|=fftw =| 1 |     |    |
+|=gcom =| 97 |     |    |
+|=geos =| 1 |     |    |
+|=grib-api =| 5 |     |    |
+|=hdf5 =| 1 |     |    |
+|=imagej =| 1 |     |    |
+|=iris =| 6 |     |    |
+|=java =| 2 |     |    |
+|=libmo_unpack =| 1 |     |    |
+|=libpng =| 1 |     |    |
+|=magics++ =| 1 |     |    |
+|=mars =| 6 |     |    |
+|=mdssdiff =| 1 |     |    |
+|=metview =| 1 |     |    |
+|=miniconda =| 5 |     |    |
+|=miniconda3 =| 1 |     |    |
+|=mnctools =| 1 |     |    |
+|=moose-client-wrapper =| 4 |     |    |
+|=mpas =| 1 |     |    |
+|=mysql =| 1 |     |    |
+|=ncas-utils =| 1 |     |    |
+|=nccompress =| 1 |     |    |
+|=nci_admin =| 1 |     |    |
+|=ncimonitor =| 1 |     |    |
+|=netcdf =| 1 |     |    |
+|=netcdf-access =| 1 |     |    |
+|=netcdf-fortran =| 1 |     |    |
+|=netcdf-fortran-access =| 1 |     |    |
+|=ninja =| 1 |     |    |
+|=nmlcompare =| 1 |     |    |
+|=nmoc-utils =| 1 |     |    |
+|=nwp_plot =| 4 |     |    |
+|=oasis3 =| 1 |     |    |
+|=oasis3-mct-local =| 9 |     |    |
+|=oasis3-mct-longrun =| 3 |     |    |
+|=obstat =| 3 |     |    |
+|=odb =| 10 |     |    |
+|=odbapi =| 4 |     |    |
+|=odbserver =| 5 |     |    |
+|=openjpeg =| 1 |     |    |
+|=pfunit =| 3 |     |    |
+|=pio =| 2 |     |    |
+|=pnetcdf =| 1 |     |    |
+|=pspline =| 1 |     |    |
+|=py_utils =| 1 |     |    |
+|=rmedtools =| 1 |     |    |
+|=robodoc =| 1 |     |    |
+|=rose =| 13 |     |    |
+|=rttov =| 20 |     |    |
+|=shumlib =| 7 |     |    |
+|=sidl =| 1 |     |    |
+|=smocs =| 2 |     |    |
+|=sms =| 1 |     |    |
+|=stash_utils =| 1 |     |    |
+|=suite_audit =| 1 |     |    |
+|=trui =| 2 |     |    |
+|=um =| 1 |     |    |
+|=um2netcdf-niwa =| 1 |     |    |
+|=ver =| 1 |     |    |
+|=verify =| 4 |     |    |
+|=verpy =| 3 |     |    |
+|=wrf =| 1 |     |    |
+|=zlib =| 1 |     |    |
+|=pythonlib/ARCCSSive =| 7 |     |Deprecated - to delete |
+|=pythonlib/Biggus =| 4 |     |Deprecated - to delete |
+|=pythonlib/Cython =| 1 |     |Deprecated - to delete |
+|=pythonlib/FoBiS.py =| 1 |     |Deprecated - to delete |
+|=pythonlib/ImageMetaTag =| 1 |     |Deprecated - to delete |
+|=pythonlib/Jinja2 =| 1 |     |Deprecated - to delete |
+|=pythonlib/MarkupSafe =| 1 |     |Deprecated - to delete |
+|=pythonlib/MySQL-python =| 1 |     |Deprecated - to delete |
+|=pythonlib/PIL =| 2 |     |Deprecated - to delete |
+|=pythonlib/Pillow =| 1 |     |Deprecated - to delete |
+|=pythonlib/PyYAML =| 1 |     |Deprecated - to delete |
+|=pythonlib/SQLAlchemy =| 2 |     |Deprecated - to delete |
+|=pythonlib/ScientificPython =| 1 |     |Deprecated - to delete |
+|=pythonlib/Shapely =| 2 |     |Deprecated - to delete |
+|=pythonlib/afterburner =| 2 |     |Deprecated - to delete |
+|=pythonlib/ants =| 8 |     |Deprecated - to delete |
+|=pythonlib/backports =| 1 |     |Deprecated - to delete |
+|=pythonlib/backports.ssl_match_hostname =| 1 |     |Deprecated - to delete |
+|=pythonlib/basemap =| 2 |     |Deprecated - to delete |
+|=pythonlib/brewer2mpl =| 1 |     |Deprecated - to delete |
+|=pythonlib/bufr-metadb =| 1 |     |Deprecated - to delete |
+|=pythonlib/bufr-transform =| 1 |     |Deprecated - to delete |
+|=pythonlib/cartopy =| 4 |     |Deprecated - to delete |
+|=pythonlib/cdat-lite =| 4 |     |Deprecated - to delete |
+|=pythonlib/cf-units =| 1 |     |Deprecated - to delete |
+|=pythonlib/cis =| 1 |     |Deprecated - to delete |
+|=pythonlib/cmor =| 2 |     |Deprecated - to delete |
+|=pythonlib/dask =| 2 |     |Deprecated - to delete |
+|=pythonlib/dataset =| 1 |     |Deprecated - to delete |
+|=pythonlib/decorator =| 1 |     |Deprecated - to delete |
+|=pythonlib/docutils =| 1 |     |Deprecated - to delete |
+|=pythonlib/drslib =| 1 |     |Deprecated - to delete |
+|=pythonlib/enum34 =| 1 |     |Deprecated - to delete |
+|=pythonlib/esgf-pyclient =| 1 |     |Deprecated - to delete |
+|=pythonlib/f90nml =| 6 |     |Deprecated - to delete |
+|=pythonlib/functools32 =| 1 |     |Deprecated - to delete |
+|=pythonlib/gprof2dot =| 1 |     |Deprecated - to delete |
+|=pythonlib/h5netcdf =| 1 |     |Deprecated - to delete |
+|=pythonlib/h5py =| 1 |     |Deprecated - to delete |
+|=pythonlib/ipython =| 2 |     |Deprecated - to delete |
+|=pythonlib/iris =| 6 |     |Deprecated - to delete |
+|=pythonlib/iris_grib =| 1 |     |Deprecated - to delete |
+|=pythonlib/jsonschema =| 1 |     |Deprecated - to delete |
+|=pythonlib/llvmlite =| 1 |     |Deprecated - to delete |
+|=pythonlib/lxml =| 1 |     |Deprecated - to delete |
+|=pythonlib/mask_tools =| 1 |     |Deprecated - to delete |
+|=pythonlib/matplotlib =| 1 |     |Deprecated - to delete |
+|=pythonlib/maybe =| 1 |     |Deprecated - to delete |
+|=pythonlib/mock =| 1 |     |Deprecated - to delete |
+|=pythonlib/mule =| 7 |     |Deprecated - to delete |
+|=pythonlib/netCDF4 =| 1 |     |Deprecated - to delete |
+|=pythonlib/nose =| 1 |     |Deprecated - to delete |
+|=pythonlib/numba =| 1 |     |Deprecated - to delete |
+|=pythonlib/numexpr =| 1 |     |Deprecated - to delete |
+|=pythonlib/numpy =| 2 |     |Deprecated - to delete |
+|=pythonlib/pandas =| 3 |     |Deprecated - to delete |
+|=pythonlib/payu =| 1 |     |Deprecated - to delete |
+|=pythonlib/pep8 =| 1 |     |Deprecated - to delete |
+|=pythonlib/pip =| 2 |     |Deprecated - to delete |
+|=pythonlib/pp =| 1 |     |Deprecated - to delete |
+|=pythonlib/previous =| 2 |     |Deprecated - to delete |
+|=pythonlib/psutil =| 1 |     |Deprecated - to delete |
+|=pythonlib/pybufr_ecmwf =| 1 |     |Deprecated - to delete |
+|=pythonlib/pygrib =| 1 |     |Deprecated - to delete |
+|=pythonlib/pyhdf =| 1 |     |Deprecated - to delete |
+|=pythonlib/pyke =| 1 |     |Deprecated - to delete |
+|=pythonlib/pyshp =| 1 |     |Deprecated - to delete |
+|=pythonlib/pyspharm =| 1 |     |Deprecated - to delete |
+|=pythonlib/pytest =| 2 |     |Deprecated - to delete |
+|=pythonlib/python-bufr =| 1 |     |Deprecated - to delete |
+|=pythonlib/python-common-v2 =| 1 |     |Deprecated - to delete |
+|=pythonlib/python2-prereqs =| 1 |     |Deprecated - to delete |
+|=pythonlib/pytz =| 2 |     |Deprecated - to delete |
+|=pythonlib/pyzmq =| 1 |     |Deprecated - to delete |
+|=pythonlib/rpy2 =| 2 |     |Deprecated - to delete |
+|=pythonlib/seaborn =| 1 |     |Deprecated - to delete |
+|=pythonlib/sh =| 1 |     |Deprecated - to delete |
+|=pythonlib/singledispatch =| 1 |     |Deprecated - to delete |
+|=pythonlib/six =| 2 |     |Deprecated - to delete |
+|=pythonlib/statsmodels =| 1 |     |Deprecated - to delete |
+|=pythonlib/tables =| 1 |     |Deprecated - to delete |
+|=pythonlib/toolz =| 2 |     |Deprecated - to delete |
+|=pythonlib/tornado =| 1 |     |Deprecated - to delete |
+|=pythonlib/umfile_utils =| 3 |     | |
+|=pythonlib/verpy =| 1 |     |Deprecated - to delete |
+|=pythonlib/virtualtime =| 1 |     |Deprecated - to delete |
+|=pythonlib/windspharm =| 1 |     |Deprecated - to delete |
+|=pythonlib/xarray =| 2 |     |Deprecated - to delete |
+|=pythonlib/xray =| 2 |     |Deprecated - to delete |
