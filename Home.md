@@ -16,6 +16,12 @@ To use Accessdev and the ACCESS model you first need to [create an account](http
 
 For information about how to get started running ACCESS jobs see our **[GettingConnected Getting Connected]** guide
 
+## Gadi Transition Information
+
+NCI is transitioning to Gadi, its new high performance computing system
+
+ [[gadi]]
+
 ## ACCESS User Training Mar. 2016
 
 This course is aimed at current, new and prospective ACCESS users, to equip people for working with the new Rose-Cylc based ACCESS weather and climate systems.
