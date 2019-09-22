@@ -1,3 +1,8 @@
+List of modules from    raijin:/projects/access/modules  for apps in     raijin:/projects/access/apps
+
+Note there are a small number of applications in ~access/apps without modules, see list at bottom of page
+
+
 |# **Module Name**|# **Versions**|# **Owner**|# **!Action/Notes**|
 | --- | --- | --- | --- |
 |=DEPRECATED =| 2 |     |    |
@@ -14,7 +19,7 @@
 |=dummygrib =| 1 |     |Required    |
 |=ecbuild =| 1 |     |    |
 |=eccodes =| 1 |     |Central module    |
-|=emos340 =| 1 |     |    |
+|=emos340 =| 1 |     |also ../apps/emos ?    |
 |=fcm =| 17 |     |Required    |
 |=fftw =| 1 |     |Central module    |
 |=gcom =| 97 |     |Required - new versions needed for Gadi mpi    |
@@ -26,7 +31,7 @@
 |=java =| 2 |     |Central module    |
 |=libmo_unpack =| 1 |     |    |
 |=libpng =| 1 |     |    |
-|=magics++ =| 1 |     |    |
+|=magics++ =| 1 |     |also ../apps/magics2 ?    |
 |=mars =| 6 |     |    |
 |=mdssdiff =| 1 |     |    |
 |=metview =| 1 |     |    |
@@ -35,7 +40,7 @@
 |=mnctools =| 1 |     |    |
 |=moose-client-wrapper =| 4 |     |    |
 |=mpas =| 1 |     |    |
-|=mysql =| 1 |     |    |
+|=mysql =| 1 |     |also ../apps/mysql5.1 ?    |
 |=ncas-utils =| 1 |     |    |
 |=nccompress =| 1 |clex     |Now in Conda    |
 |=nci_admin =| 1 |     |    |
@@ -168,3 +173,16 @@
 |=pythonlib/windspharm =| 1 |     |Deprecated - to delete |
 |=pythonlib/xarray =| 2 |     |Deprecated - to delete |
 |=pythonlib/xray =| 2 |     |Deprecated - to delete |
+
+List of applications in ~access/apps without module in ../modules
+
+
+|# **Apps Name**|# **Versions**|# **Owner**|# **!Action/Notes**|
+| --- | --- | --- | --- |
+|=cram =|   |    |    |
+|=gapi199 =|   |    |    |
+|=jasper =|   |    |    |
+|=modules-common-v2.0.tcl =|   |    |    |
+|=pcmdi_metrics =|   |    |    |
+|=zenity =|   |    |    |
+|=xxdiff =|   |    |    |
