@@ -20,10 +20,11 @@ This is a summary page of BoM UMTIP progress for the 2019-20 year.
 
  * [MOSRS TIAN link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAN)
  * [Sep-2019 highlight report](https://code.metoffice.gov.uk/trac/TI/wiki/TIAN/highlightReports/0919)
-  * Jamie and Wenming working on ANTS.save for climatology data into AncilFile format
-  * Wenming's ANTS visit in Met Office June 2019
-  * Evaluation of KMA's IAE
-  * Installation of ants/0.10.0 on raijin 
+  * Wenming Lu
+   * Jamie and Wenming working on ANTS.save for climatology data into AncilFile format
+   * Wenming's ANTS visit in Met Office June 2019
+   * Evaluation of KMA's IAE
+   * Installation of ants/0.10.0 on raijin 
  
 === TICT: UM Configuration Testing and system refresh 
 
@@ -44,17 +45,18 @@ This is a summary page of BoM UMTIP progress for the 2019-20 year.
 
  * [MOSRS TIDA link](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA)
  * [Sep-2019 highlight report](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA/highlightReports/0819)
-  * 20 varpy tickets closed. Changes include:
-   * Numerous bug fixes
-   * Support added to use new wave_number column instead of reading from external files (for PS43+)
-   * More consistent plot labelling
-   * Filtering to use report_status if ops_report_flags not available or corrupted
-   * Some support added for combination plots
-   * Plot legend now auto-rescales when many subgroups plotted
-   * Some code refactoring to improve modularity, code reuse and generic nature of the processing
-  * New module written to interface with ODB files (existing code uses a legacy method that is deprecated). Also handles missing data better.
-  * Rose stem runtime for obsmon reduced from approx. 1 hour to 20 minutes by redesigning and improving tests
-  * A monitoring rota has been set up in the DA team to check obsmon outputs for operational global model data on a daily basis. The system has proven to be a valuable resource and also in regional model testing.
+  * Andy Smith
+   * 20 varpy tickets closed. Changes include:
+    * Numerous bug fixes
+    * Support added to use new wave_number column instead of reading from external files (for PS43+)
+    * More consistent plot labelling
+    * Filtering to use report_status if ops_report_flags not available or corrupted
+    * Some support added for combination plots
+    * Plot legend now auto-rescales when many subgroups plotted
+    * Some code refactoring to improve modularity, code reuse and generic nature of the processing
+   * New module written to interface with ODB files (existing code uses a legacy method that is deprecated). Also handles missing data better.
+   * Rose stem runtime for obsmon reduced from approx. 1 hour to 20 minutes by redesigning and improving tests
+   * A monitoring rota has been set up in the DA team to check obsmon outputs for operational global model data on a daily basis. The system has proven to be a valuable resource and also in regional model testing.
  * [Sep-2019 checkpoint meeting](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA/obsCapability/checkPoints/0919)
 
 === TISD: Suite Development and Design 
