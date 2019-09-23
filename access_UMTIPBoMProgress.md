@@ -104,6 +104,8 @@ This is a summary page of BoM UMTIP progress for the 2019-20 year.
 === TIPP: IMPROVER -- NWP probabilistic post-processing and supporting verification
 
  * [MOSRS TIPP link](https://code.metoffice.gov.uk/trac/TI/wiki/TIPP)
+   * Tom Gale
+     * 1-year secondment to Met Office Improver Team, commenced Jul-2019.
  
 ## Links
 
