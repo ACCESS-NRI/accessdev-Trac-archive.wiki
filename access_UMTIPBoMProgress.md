@@ -4,7 +4,7 @@
 
 == Revision status
 
- * [Michael Naughton 24/09/2019] '''Initial page for Jun-Sep 2019 BoM UMTIP contributions for Sep-2019 TAG and UMPB meetings.
+ * [Michael Naughton 24/09/2019] Initial page for Jun-Sep 2019 BoM UMTIP contributions for Sep-2019 TAG and UMPB meetings.
 
 This is a summary page of BoM UMTIP progress for the 2019-20 year. 
  
