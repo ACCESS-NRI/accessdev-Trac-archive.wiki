@@ -12,7 +12,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=cawcr-utils =| 1 |     |    |
 |=cdat-lite =| 4 |     |Is this in conda? -saw    |
 |=cmake =| 1 |     |Should be a central module -saw    |
-|=cms =| 1 |clex     |    |
+|=cms =| 1 |clex     | Delteted   |
 |=conda =| 1 |     |    |
 |=cylc =| 1 |     |Required    |
 |=drhook =| 5 |     |Required    |
@@ -26,31 +26,31 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=geos =| 1 |     |    |
 |=grib-api =| 5 |     |Central module    |
 |=hdf5 =| 1 |     |Central module    |
-|=imagej =| 1 |     |    |
+|=imagej =| 1 |   aph502  |  Deprecated - to delete   |
 |=iris =| 6 |     |Available in Conda    |
 |=java =| 2 |     |Central module    |
 |=libmo_unpack =| 1 |     |    |
 |=libpng =| 1 |     |    |
 |=magics++ =| 1 |     |also ../apps/magics2 ?    |
 |=mars =| 6 |     |    |
-|=mdssdiff =| 1 |     |    |
+|=mdssdiff =| 1 |   CLEX  |   Now in conda - deleted |
 |=metview =| 1 |     |    |
 |=miniconda =| 5 |     |    |
 |=miniconda3 =| 1 |     |    |
-|=mnctools =| 1 |     |    |
+|=mnctools =| 1 |  CLEX   |  Now in conda - to be deleted  |
 |=moose-client-wrapper =| 4 |     |    |
 |=mpas =| 1 |     |    |
 |=mysql =| 1 |     |also ../apps/mysql5.1 ?    |
 |=ncas-utils =| 1 |     |    |
-|=nccompress =| 1 |clex     |Now in Conda    |
+|=nccompress =| 1 |clex     |Now in Conda  - deleted  |
 |=nci_admin =| 1 |     |    |
-|=ncimonitor =| 1 |clex     |Now in Conda    |
+|=ncimonitor =| 1 |clex     |Now in Conda  -deleted  |
 |=netcdf =| 1 |     |Central module    |
 |=netcdf-access =| 1 |     |Central module    |
 |=netcdf-fortran =| 1 |     |Central module    |
 |=netcdf-fortran-access =| 1 |     |Central module    |
-|=ninja =| 1 |     |    |
-|=nmlcompare =| 1 |     |    |
+|=ninja =| 1 |  aph502   |  Deprecated - to delete  |
+|=nmlcompare =| 1 | aph502    |   Deleted |
 |=nmoc-utils =| 1 |     |    |
 |=nwp_plot =| 4 |     |    |
 |=oasis3 =| 1 |     |Requried    |
@@ -82,7 +82,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=ver =| 1 |     |    |
 |=verify =| 4 |     |    |
 |=verpy =| 3 |     |    |
-|=wrf =| 1 |     |    |
+|=wrf =| 1 |  aph502   | Deleted   |
 |=zlib =| 1 |     |Central module    |
 |=pythonlib/ARCCSSive =| 7 |     |Deprecated - to delete | Python modules to be replaced with CLEX/BoM Conda environments |
 |=pythonlib/Biggus =| 4 |     |Deprecated - to delete |
