@@ -4,14 +4,11 @@
 
 == Revision status
 
+ * [Michael Naughton 24/09/2019] Initial page for Jun-Sep 2019 BoM UMTIP contributions for Sep-2019 TAG and UMPB meetings.
  * [Michael Naughton 09/09/2019] **Work in progress:** Add page for progress on 2019-20 BoM UMTIP contributions. 
-
  * [Michael Naughton 15/08/2019] **Work in progress:** Update TICT items. 
-
  * [Michael Naughton 04/06/2019] **Work in progress:** BoM 2019-20 plans are being updated in preparation for June 2019 UM Users Workshop meetings and discussions. 
-
  * [Michael Naughton 21/02/2019] **Update:** A number of key BoM managers and staff have been consulted.  This submission has been verbally endorsed by Tony Hirst, as Science to Services (STS) Earth System Modelling (ESM) Research Program Leader, in preparation for March UMPB Meeting.
-
  * [Michael Naughton 18/02/2019] **Work in progress:** This page has been updated with draft version of BoM 2019-20 plans.  These plans are being provided to UMTIP Project Manager and BoM staff to review their sections, and make changes as required.  Information below is subject to change.  This update is for Bureau parts only; CSIRO contributions have been preserved unchanged, moved into separate section from BoM contributions.
 
 ## Overview
