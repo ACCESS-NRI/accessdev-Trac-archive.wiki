@@ -63,17 +63,41 @@ This is a summary page of BoM UMTIP progress for the 2019-20 year.
 
  * [MOSRS TISD link](https://code.metoffice.gov.uk/trac/TI/wiki/TISD)
  * [Sep-2019 highlight report](https://code.metoffice.gov.uk/trac/TI/wiki/TISD/highlightReports/0819)
+  * Fiona Smith and Yi Xiao
+   * Operational suites (YX & Team):
+     * G3 (using rose/cylc; PS39 with PS40-like DA, additional development in Post Processing and Observation Extraction) is now operational.
+     * Gridded OCF (IMPROVER style) cylc suite become operational late August. 
+     * Effort now to get C3 and TC3 operational by the end of the year if possible. Much work ongoing to port to the operational realm on the supercomputer and further development in Post processing and product generation.
+   * Research trial suites:
+     * Nothing to report at the moment. FS planning to start work on porting PS43 imminently - have set milestone for BoM/MO collaboration for end of year
+   * Evaluation Suites:
+     * Jin Lee, Vinod Kumar, Andy Smith, Milton Woods - have been working on development of a Conda environment at NCI, and have got the GES working using this environment.
+   * TIDS:
+     * FS has been working with Adam Maycock on getting DA repository up and running for use by partners. Still need to review working practices. Have put in place various summary tables of tickets (by repository; by partner etc).
+     * FS has also been testing new summary tables put in place by Steve Oxley for OPS and VAR - aim to make tickets with partner interest more clearly accessible 
+     * FS has been talking to Adam and Steve Oxley about notification mechanisms for trunk commits on DA repository. Work still ongoing
+     * FS has been working with Amy Doherty on testing the new JASMIN group workspace for sharing evaluation suite results. Planning to test upload of some results from BoM this week.
  * [Sep-2019 checkpoint meeting](https://code.metoffice.gov.uk/trac/TI/wiki/TISD/checkPoints/0919)
 
 === TIRS: Rose & Cylc Development
 
  * [Github cylc-admin (TIRS) link](https://cylc.github.io/cylc-admin)
+  * BoM report
+   * Martin Ryan has been working with Cylc-8 development team on Cylc-8 Graph View.  
+   * Robust is involved with Cylc-8 developers, has provided "user stories" examples of security cases to be considered in Cylc-8 design.
 
 === TING: Next-Generation Modelling Systems
 
  * [MOSRS TING link](https://code.metoffice.gov.uk/trac/TI/wiki/TING)
- * [Sep-2019 highlight report](https://code.metoffice.gov.uk/trac/TI/wiki/TING/highlightReports/0819) 
- * [checkpoint meetings](https://code.metoffice.gov.uk/trac/TI/wiki/TING#Checkpointmeetings) 
+ * [Sep-2019 highlight report](https://code.metoffice.gov.uk/trac/TI/wiki/TING/highlightReports/0819)
+  * Joerg Henrichs
+    * Working on PSyclone aspects of LFRic
+      * PSyclone development; ROMS PSyclone proof-of-concept development prototype; Autotuning.
+      * 1-month visit to STFC Daresbury and UM User Workshop.
+      * Presentations given at Met Office and BoM. 
+ * [checkpoint meetings](https://code.metoffice.gov.uk/trac/TI/wiki/TING#Checkpointmeetings)
+   * [Jun-2019 checkpoint meeting](https://code.metoffice.gov.uk/trac/TI/wiki/TING/checkpoints/0619)
+   * [Oct-2019 checkpoint meeting](https://code.metoffice.gov.uk/trac/TI/wiki/TING/checkpoints/0619) 
 
 === Additional work packages
 
