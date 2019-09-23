@@ -20,17 +20,42 @@ This is a summary page of BoM UMTIP progress for the 2019-20 year.
 
  * [MOSRS TIAN link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAN)
  * [Sep-2019 highlight report](https://code.metoffice.gov.uk/trac/TI/wiki/TIAN/highlightReports/0919)
+  * Jamie and Wenming working on ANTS.save for climatology data into AncilFile format
+  * Wenming's ANTS visit in Met Office June 2019
+  * Evaluation of KMA's IAE
+  * Installation of ants/0.10.0 on raijin 
  
 === TICT: UM Configuration Testing and system refresh 
 
  * [MOSRS TICT link](https://code.metoffice.gov.uk/trac/TI/wiki/TICT)
  * [Sep-2019 highlight report](https://code.metoffice.gov.uk/trac/TI/wiki/TICT/highlightReports/0819)
+   * Ilia Bermous
+    * Numerous changes in the UM sources using vn11.3 were implemented in June under the following 8 tickets: 4996-5001, 5005, 5053.
+    * As the format of Fortran lines were updated in UM11.4, all implemented changes were manually "transferred" to the latest UM11.4 version.
+    * At this stage changes made under tickets 4996, 5000 and 5053 have been included in UM11.5 trunk version. Tickets 4997, 4998, 4999, 5005 are still being finalised; progress in reviewing these tickets was very slow.
+    * Found and investigated a bug introduced by the development made under ticket 4107, information has been passed to the ticket developer.
+    * Detected a umdp3_checker script bug reported under ticket 5030. 
+   * Michael Naughhton
+    * Circulated information on FAB development proposal, discussed with BoM and NIWA colleagues, provided feedback to Rich.
+    * Reviewed KMA and NCWRWF TICT work proposals. 
+    * Other BoM TICT work on fcm build scripts and rose-stem not yet commenced; still planned for next couple of months (Milton Woods, Ilia Bermous).     
  
 === TIDA: Data Assimilation and observations capability 
 
  * [MOSRS TIDA link](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA)
  * [Sep-2019 highlight report](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA/highlightReports/0819)
- * [checkpoint meetings](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA/obsCapability#Meetings)
+  * 20 varpy tickets closed. Changes include:
+   * Numerous bug fixes
+   * Support added to use new wave_number column instead of reading from external files (for PS43+)
+   * More consistent plot labelling
+   * Filtering to use report_status if ops_report_flags not available or corrupted
+   * Some support added for combination plots
+   * Plot legend now auto-rescales when many subgroups plotted
+   * Some code refactoring to improve modularity, code reuse and generic nature of the processing
+  * New module written to interface with ODB files (existing code uses a legacy method that is deprecated). Also handles missing data better.
+  * Rose stem runtime for obsmon reduced from approx. 1 hour to 20 minutes by redesigning and improving tests
+  * A monitoring rota has been set up in the DA team to check obsmon outputs for operational global model data on a daily basis. The system has proven to be a valuable resource and also in regional model testing.
+ * [Sep-2019 checkpoint meeting](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA/obsCapability/checkPoints/0919)
 
 === TISD: Suite Development and Design 
 
