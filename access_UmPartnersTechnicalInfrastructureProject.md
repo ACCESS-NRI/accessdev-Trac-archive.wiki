@@ -4,7 +4,7 @@
 
 == Revision status
 
- * [Michael Naughton 24/09/2019] Info completed for Jun-Sep 2019 BoM UMTIP contributions for Sep-2019 TAG and UMPB meetings; see link below.
+ * [Michael Naughton 24/09/2019] **Update:** Info completed for Jun-Sep 2019 BoM UMTIP contributions for Sep-2019 TAG and UMPB meetings; see link below.
  * [Michael Naughton 09/09/2019] **Work in progress:** Add page for progress on 2019-20 BoM UMTIP contributions. 
  * [Michael Naughton 15/08/2019] **Work in progress:** Update TICT items. 
  * [Michael Naughton 04/06/2019] **Work in progress:** BoM 2019-20 plans are being updated in preparation for June 2019 UM Users Workshop meetings and discussions. 
