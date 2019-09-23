@@ -15,7 +15,7 @@ This is a summary page of BoM UMTIP progress for the 2019-20 year.
  * [MOSRS TIAG link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG)
   * Michael Naughton, Peter May
     * Peter May and Michael Naughton attended Jun 2019 UM Users Workshop, including UM Partner Board and TAG meetings.
-      * [[https://bom365.sharepoint.com/sites/rc/Travel/TravelInternational/SubmittedReports/Forms/Overseas%20Visit%20Program.aspx Trip reports] available internally in the Bureau:  [PM report](https://bom365.sharepoint.com/:b:/r/sites/rc/Travel/TravelInternational/SubmittedReports/OVP%20366%20GM%20STS%20UM%20Partnership%20Board%20Exeter_June%202019.pdf?csf=1), [MN report](https://bom365.sharepoint.com/:w:/r/sites/rc/Travel/TravelInternational/SubmittedReports/OVP408_Naughton_UK_Jun2019_trip_report.docx?d=w3012b4adc16a402daaed311327a33cdf&csf=1)
+      * [Trip reports](https://bom365.sharepoint.com/sites/rc/Travel/TravelInternational/SubmittedReports/Forms/Overseas%20Visit%20Program.aspx) available internally in the Bureau:  [PM report](https://bom365.sharepoint.com/:b:/r/sites/rc/Travel/TravelInternational/SubmittedReports/OVP%20366%20GM%20STS%20UM%20Partnership%20Board%20Exeter_June%202019.pdf?csf=1), [MN report](https://bom365.sharepoint.com/:w:/r/sites/rc/Travel/TravelInternational/SubmittedReports/OVP408_Naughton_UK_Jun2019_trip_report.docx?d=w3012b4adc16a402daaed311327a33cdf&csf=1)
  
  
 === Primary work packages
