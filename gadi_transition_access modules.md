@@ -9,7 +9,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=ancil-utils =| 1 |     |    |
 |=bufrdc =| 1 |     |    |
 |=cap =| 9 |     |Required for ancil generation -saw    |
-|=cawcr-utils =| 1 |     |    |
+|=cawcr-utils =| 1 | ttl548    | Required - various BoM utils   |
 |=cdat-lite =| 4 |     |Is this in conda? -saw    |
 |=cmake =| 1 |     |Should be a central module -saw    |
 |=cms =| 1 |clex     | Delteted   |
@@ -17,30 +17,30 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=cylc =| 1 |     |Required    |
 |=drhook =| 5 |     |Required    |
 |=dummygrib =| 1 |     |Required    |
-|=ecbuild =| 1 |     |    |
+|=ecbuild =| 1 | ttl548    | Required to build some EC software   |
 |=eccodes =| 1 |     |Central module    |
-|=emos340 =| 1 |     |also ../apps/emos ?    |
+|=emos340 =| 1 | ttl548    | Required for GRIB1/BUFR, ../apps/emos to be deleted    |
 |=fcm =| 17 |     |Required    |
-|=fftw =| 1 |     |Central module    |
+|=fftw =| 1 | ttl548 |Central module    |
 |=gcom =| 97 |     |Required - new versions needed for Gadi mpi    |
 |=geos =| 1 |     |    |
-|=grib-api =| 5 |     |Central module    |
+|=grib-api =| 5 | ttl548 |Central module    |
 |=hdf5 =| 1 |     |Central module    |
 |=imagej =| 1 |   aph502  |  Deprecated - to delete   |
 |=iris =| 6 |     |Available in Conda    |
 |=java =| 2 |     |Central module    |
 |=libmo_unpack =| 1 |     |    |
 |=libpng =| 1 |     |    |
-|=magics++ =| 1 |     |also ../apps/magics2 ?    |
-|=mars =| 6 |     |    |
+|=magics++ =| 1 | ttl548 | Required for Metview, ../apps/magics2 to be deleted    |
+|=mars =| 6 | ttl548 | Required for mars-like interface to grib archive |
 |=mdssdiff =| 1 |   CLEX  |   Now in conda - deleted |
-|=metview =| 1 |     |    |
+|=metview =| 1 |  ttl548   | Required   |
 |=miniconda =| 5 |     |    |
 |=miniconda3 =| 1 |     |    |
 |=mnctools =| 1 |  CLEX   |  Now in conda - to be deleted  |
 |=moose-client-wrapper =| 4 |     |    |
 |=mpas =| 1 |     |    |
-|=mysql =| 1 |     |also ../apps/mysql5.1 ?    |
+|=mysql =| 1 | ttl548    | Required for verify, ../apps/mysql5.1 to be deleted    |
 |=ncas-utils =| 1 |     |    |
 |=nccompress =| 1 |clex     |Now in Conda  - deleted  |
 |=nci_admin =| 1 |     |    |
@@ -51,20 +51,20 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=netcdf-fortran-access =| 1 |     |Central module    |
 |=ninja =| 1 |  aph502   |  Deprecated - to delete  |
 |=nmlcompare =| 1 | aph502    |   Deleted |
-|=nmoc-utils =| 1 |     |    |
+|=nmoc-utils =| 1 | ttl548    | Required - various BoM utils   |
 |=nwp_plot =| 4 |     |    |
 |=oasis3 =| 1 |     |Requried    |
 |=oasis3-mct-local =| 9 |     |    |
 |=oasis3-mct-longrun =| 3 |     |    |
-|=obstat =| 3 |     |    |
-|=odb =| 10 |     |    |
+|=obstat =| 3 | ttl548  | to be deleted   |
+|=odb =| 10 | ttl548    | Required   |
 |=odbapi =| 4 |     |    |
 |=odbserver =| 5 |     |    |
-|=openjpeg =| 1 |     |    |
+|=openjpeg =| 1 | ttl548    | Required   |
 |=pfunit =| 3 |     |    |
 |=pio =| 2 |     |    |
 |=pnetcdf =| 1 |     |    |
-|=pspline =| 1 |     |    |
+|=pspline =| 1 | ttl548 | Required  |
 |=py_utils =| 1 |     |    |
 |=rmedtools =| 1 |     |    |
 |=robodoc =| 1 |     |    |
@@ -80,10 +80,10 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=um =| 1 |     |    |
 |=um2netcdf-niwa =| 1 |     |    |
 |=ver =| 1 |     |    |
-|=verify =| 4 |     |    |
+|=verify =| 4 | ttl548 | Required   |
 |=verpy =| 3 |     |    |
 |=wrf =| 1 |  aph502   | Deleted   |
-|=zlib =| 1 |     |Central module    |
+|=zlib =| 1 | ttl548    |Central module    |
 |=pythonlib/ARCCSSive =| 7 |     |Deprecated - to delete | Python modules to be replaced with CLEX/BoM Conda environments |
 |=pythonlib/Biggus =| 4 |     |Deprecated - to delete |
 |=pythonlib/Cython =| 1 |     |Deprecated - to delete |
@@ -91,7 +91,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=pythonlib/ImageMetaTag =| 1 |     |Deprecated - to delete |
 |=pythonlib/Jinja2 =| 1 |     |Deprecated - to delete |
 |=pythonlib/MarkupSafe =| 1 |     |Deprecated - to delete |
-|=pythonlib/MySQL-python =| 1 |     |Deprecated - to delete |
+|=pythonlib/MySQL-python =| 1 | ttl548    |Deprecated - to delete |
 |=pythonlib/PIL =| 2 |     |Deprecated - to delete |
 |=pythonlib/Pillow =| 1 |     |Deprecated - to delete |
 |=pythonlib/PyYAML =| 1 |     |Deprecated - to delete |
@@ -104,8 +104,8 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=pythonlib/backports.ssl_match_hostname =| 1 |     |Deprecated - to delete |
 |=pythonlib/basemap =| 2 |     |Deprecated - to delete |
 |=pythonlib/brewer2mpl =| 1 |     |Deprecated - to delete |
-|=pythonlib/bufr-metadb =| 1 |     |Deprecated - to delete |
-|=pythonlib/bufr-transform =| 1 |     |Deprecated - to delete |
+|=pythonlib/bufr-metadb =| 1 | ttl548    |Deprecated - to delete |
+|=pythonlib/bufr-transform =| 1 | ttl548    |Deprecated - to delete |
 |=pythonlib/cartopy =| 4 |     |Deprecated - to delete |
 |=pythonlib/cdat-lite =| 4 |     |Deprecated - to delete |
 |=pythonlib/cf-units =| 1 |     |Deprecated - to delete |
@@ -146,7 +146,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=pythonlib/pp =| 1 |     |Deprecated - to delete |
 |=pythonlib/previous =| 2 |     |Deprecated - to delete |
 |=pythonlib/psutil =| 1 |     |Deprecated - to delete |
-|=pythonlib/pybufr_ecmwf =| 1 |     |Deprecated - to delete |
+|=pythonlib/pybufr_ecmwf =| 1 | ttl548    |Deprecated - to delete |
 |=pythonlib/pygrib =| 1 |     |Deprecated - to delete |
 |=pythonlib/pyhdf =| 1 |     |Deprecated - to delete |
 |=pythonlib/pyke =| 1 |     |Deprecated - to delete |
@@ -180,8 +180,8 @@ List of applications in ~access/apps without module in ../modules
 |# **Apps Name**|# **Versions**|# **Owner**|# **!Action/Notes**|
 | --- | --- | --- | --- |
 |=cram =|   |    |    |
-|=gapi199 =|   |    |    |
-|=jasper =|   |    |    |
+|=gapi199 =| 1.9.9  | ttl548 | Deprecated - to delete   |
+|=jasper =| 1.9  | ttl548   | Deprecated - to delete   |
 |=modules-common-v2.0.tcl =|   |    |    |
 |=pcmdi_metrics =|   |    |    |
 |=zenity =|   |    |    |
