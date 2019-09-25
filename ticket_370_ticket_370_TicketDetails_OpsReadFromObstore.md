@@ -31,7 +31,7 @@ Outside of UKMO this method should be used as it produces updated ODB1 which can
    * Depending on the size of each batch in the obstore the job may run of out memory,
      * this does not depend on the number assigned to `maxbatchessubtype`
      * increasing `maxbatchessubtype` beyond the number of batches in the obstore doesn't seem to have any effect
-     * for a certain type of memory error it appears the error occurs when the program is trying to distributes observations to other PE's; the solution for this type of error is to increase PBS core request
+     * for a certain type of memory error it appears the error occurs when the program is trying to distribute observations to other PE's; the solution for this type of error is to increase PBS core request
 
 ### Resources
 
