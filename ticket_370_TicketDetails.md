@@ -46,7 +46,7 @@ Following two tables show a comparison of observations which are currently used 
  
 ## Experimental set-up
 
-For each TC case we will use a control and a test. The control will have only the observation types used operationally whereas the test will assimilate additional observation types that we currently do not assimilation but are used by UKMO.
+For each TC case we will use a control and a test. The control will assimilate all observation types including those that we currently do not assimilation but are used by UKMO; the test will use only the observations used operationally in ACCESS-G3.
 
 We will mainly assess the difference in track forecasts between control and  test. However a question arises as to how robust the difference in track forecasts is. It's possible that the difference arose because of the inherent chaotic nature of the data assimilation system and the forecast model. To allow us to approximately the effect of this randomness we will also create an initial condition by adding global, random perturbations to the control. 
 
