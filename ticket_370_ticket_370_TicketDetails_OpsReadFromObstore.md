@@ -33,6 +33,10 @@ Outside of UKMO this method should be used as it produces updated ODB1 which can
      * increasing `maxbatchessubtype` beyond the number of batches in the obstore doesn't seem to have any effect
      * for a certain type of memory error it appears the error occurs when the program is trying to distribute observations to other PE's; the solution for this type of error is to increase PBS core request
 
+   * For obstore files which have large numbers of batches failures can occur with either Ops_CreateODB or Ops_ExtractAndProcess:
+     * Ops_CreateODB fails and the failure is at the step where PE0 is trying to read the obstore file and distribute the data to other PE's. In this case try increasing PBS walltime request.
+     * Ops_CreateODB fails and the failure is ????
+
 ### Resources
 
 * Susan opened an [OPS ticket](https://code.metoffice.gov.uk/trac/ops/ticket/904) where a related issue is discussed
