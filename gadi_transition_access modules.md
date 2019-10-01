@@ -18,18 +18,18 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=drhook =| 5 |     |Required    |
 |=dummygrib =| 1 |     |Required    |
 |=ecbuild =| 1 | ttl548    | Required to build some EC software   |
-|=eccodes =| 1 |     |Central module    |
+|=eccodes =| 1 |     |Central module. Required for UM >= vn 11.2   |
 |=emos340 =| 1 | ttl548    | Required for GRIB1/BUFR, ../apps/emos to be deleted    |
 |=fcm =| 17 |     |Required    |
 |=fftw =| 1 | ttl548 |Central module    |
 |=gcom =| 97 |     |Required - new versions needed for Gadi mpi    |
-|=geos =| 1 |     |    |
-|=grib-api =| 5 | ttl548 |Central module    |
+|=geos =| 1 |     | Only required by iris/cartopy?  |
+|=grib-api =| 5 | ttl548 |Central module. Requried for UM <= vn 11.1    |
 |=hdf5 =| 1 |     |Central module    |
 |=imagej =| 1 |   aph502  |  Deprecated - to delete   |
 |=iris =| 6 |     |Available in Conda    |
 |=java =| 2 |     |Central module    |
-|=libmo_unpack =| 1 |     |    |
+|=libmo_unpack =| 1 |    |  Only used by iris so now replaced by conda |
 |=libpng =| 1 |     |    |
 |=magics++ =| 1 | ttl548 | Required for Metview, ../apps/magics2 to be deleted    |
 |=mars =| 6 | ttl548 | Required for mars-like interface to grib archive |
@@ -54,7 +54,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=nmoc-utils =| 1 | ttl548    | Required - various BoM utils   |
 |=nwp_plot =| 4 |     |    |
 |=oasis3 =| 1 |     |Requried    |
-|=oasis3-mct-local =| 9 |     |    |
+|=oasis3-mct-local =| 9 | mrd599    | Required for ACCESS-CM2.   |
 |=oasis3-mct-longrun =| 3 |     |    |
 |=obstat =| 3 | ttl548  | to be deleted   |
 |=odb =| 10 | ttl548    | Required   |
@@ -70,14 +70,14 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=robodoc =| 1 |     |    |
 |=rose =| 13 |     |Required    |
 |=rttov =| 20 |     |    |
-|=shumlib =| 7 |     |    |
+|=shumlib =| 7 | mrd599   | Required for UM vn10.8 to 11.1  |
 |=sidl =| 1 |     |    |
 |=smocs =| 2 |     |    |
 |=sms =| 1 |     |    |
 |=stash_utils =| 1 |     |    |
 |=suite_audit =| 1 |     |    |
 |=trui =| 2 |     |    |
-|=um =| 1 |     |    |
+|=um =| 1 |    | Used by some UMUI versions, incl vn7.3   |
 |=um2netcdf-niwa =| 1 |     |    |
 |=ver =| 1 |     |    |
 |=verify =| 4 | ttl548 | Required   |
@@ -167,7 +167,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=pythonlib/tables =| 1 |     |Deprecated - to delete |
 |=pythonlib/toolz =| 2 |     |Deprecated - to delete |
 |=pythonlib/tornado =| 1 |     |Deprecated - to delete |
-|=pythonlib/umfile_utils =| 3 |     | |
+|=pythonlib/umfile_utils =| 3 | mrd599    | required|
 |=pythonlib/verpy =| 1 |     |Deprecated - to delete |
 |=pythonlib/virtualtime =| 1 |     |Deprecated - to delete |
 |=pythonlib/windspharm =| 1 |     |Deprecated - to delete |
