@@ -43,7 +43,9 @@ Following two tables show a comparison of observations which are currently used 
 | SEVIRI CSR | not used | METEOSAT-8, METEOSAT-10 | |
 | AHI CSR | H-8 | H-8 | |
 | GOES CSR | not used | GOES-13, GOES-15 | |
- 
+
+Note 1. For Satwind I could not come up with gl_ops_process_satwind app that would allow reading of all obs
+
 ## Experimental set-up
 
 For each TC case we will use a control and a test. The control will assimilate all observation types including those that we currently do not assimilation but are used by UKMO; the test will use only the observations used operationally in ACCESS-G3.
