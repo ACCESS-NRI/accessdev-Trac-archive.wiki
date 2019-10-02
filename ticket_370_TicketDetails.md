@@ -44,7 +44,7 @@ Following two tables show a comparison of observations which are currently used 
 | AHI CSR | H-8 | H-8 | |
 | GOES CSR | not used | GOES-13, GOES-15 | |
 
-Note 1. For Satwind I could not come up with gl_ops_process_satwind app that would allow reading of all obs
+Note 1. For satwind and surface obstypes I could not come up with apps that would allow reading of all obs. For this I compared the numbers given by `print-obstore` with numbers in job.stats
 
 ## Experimental set-up
 
