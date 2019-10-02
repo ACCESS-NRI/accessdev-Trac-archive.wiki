@@ -232,6 +232,12 @@ As one of the verification measures to be used in this experiment is the ability
 
 * for gl_ops_process_gpsro select based on satellite
 
-* set up 2 identical twins for a case study: e.g. Sandy, Irma or Dorian# Attachments
+* set up 2 identical twins for a case study: e.g. Sandy, Irma or Dorian
+
+* try using the following to fix the problem of job log output files not being retrieved,
+```
+[hosts] -> [[HOST]] -> retrieve job logs max size
+[hosts] -> [[HOST]] -> retrieve job logs retry delays
+```# Attachments
 
 - [QJRMS_SAPHIR_MO_Pub.pdf](https://accessdev.nci.org.au/trac/attachment/ticket/370/TicketDetails/QJRMS_SAPHIR_MO_Pub.pdf)
