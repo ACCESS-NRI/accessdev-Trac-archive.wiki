@@ -34,8 +34,10 @@ Outside of UKMO this method should be used as it produces updated ODB1 which can
      * for a certain type of memory error it appears the error occurs when the program is trying to distribute observations to other PE's; the solution for this type of error is to increase PBS core request
 
    * For obstore files which have large numbers of batches failures can occur with either Ops_CreateODB or Ops_ExtractAndProcess:
-     * Ops_CreateODB fails and the failure is at the step where PE0 is trying to read the obstore file and distribute the data to other PE's. In this case try increasing PBS walltime request.
-     * Ops_CreateODB fails and the failure is ????
+     * Ops_CreateODB fails - decrease buffersize (which is roughly the number of observations in each batch) in inverse proportion to the larger number of batches
+     * Ops_ExtractAndProcess fails - if the failure happens towards the end of the processing where updating of ODB1 takes place then increasing the number of nodes and memory can fix this problem
+     * for some obsgroups - e.g. sonde - the number of batches used in its obstore may be unusually large. This is fixed by using nodes which have larger memories.
+     * for obstype of satwind and surface no amount of fine-tuning allow the tasks to read all observations. It's possible the number of observations as reported by print-obstore is not correct
 
 ### Resources
 
