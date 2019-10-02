@@ -59,7 +59,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=obstat =| 3 | ttl548  | to be deleted   |
 |=odb =| 10 | ttl548    | Required   |
 |=odbapi =| 4 |     |    |
-|=odbserver =| 5 |     |    |
+|=odbserver =| 5 | mjw548 | Required for OPS |
 |=openjpeg =| 1 | ttl548    | Required   |
 |=pfunit =| 3 |     |    |
 |=pio =| 2 |     |    |
@@ -69,7 +69,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=rmedtools =| 1 |     |    |
 |=robodoc =| 1 |     |    |
 |=rose =| 13 |     |Required    |
-|=rttov =| 20 |     |    |
+|=rttov =| 20 | mjw548 | Required for OPS/VAR |
 |=shumlib =| 7 | mrd599   | Required for UM vn10.8 to 11.1  |
 |=sidl =| 1 |     |    |
 |=smocs =| 2 |     |    |
