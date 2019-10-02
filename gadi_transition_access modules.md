@@ -80,7 +80,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=um =| 1 |    | Used by some UMUI versions, incl vn7.3   |
 |=um2netcdf-niwa =| 1 |     |    |
 |=ver =| 1 |     |    |
-|=verify =| 4 | ttl548 | Required   |
+|=verify =| 4 | ttl548 | Need yet to be established - Chris Bridge   |
 |=verpy =| 3 |     |    |
 |=wrf =| 1 |  aph502   | Deleted   |
 |=zlib =| 1 | ttl548    |Central module    |
