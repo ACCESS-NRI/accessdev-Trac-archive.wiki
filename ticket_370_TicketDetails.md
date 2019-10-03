@@ -222,6 +222,19 @@ As one of the verification measures to be used in this experiment is the ability
 | | | | |
 | 20180224T06 - 20180304T18 | ODB2 files are not archived for this earlier time period | I didn't switch on archiving of ODB | `ARCH_ODB2=True` is used now |
 
+### u-bm976
+
+| Cycle time | Failed task | Reason for failure | Action taken |
+| --- | --- | --- | --- |
+| | | | |
+
+### u-bn066
+
+| Cycle time | Failed task | Reason for failure | Action taken |
+| --- | --- | --- | --- |
+| | | | |
+| 20190809T06 | glu_um_fcst | NaN or Infinities developed | Did a FASTRUN |
+
 ## Things to do
 
 * What do `gl?_ops_process_analysis_*` tasks do - generate feedback ODB1? Should these tasks be removed from the suite?
