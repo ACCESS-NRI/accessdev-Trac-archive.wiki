@@ -6,7 +6,10 @@ Gadi is NCI's new high performance computer, expected to come online in November
 
 ### Information from NCI
 
-[ NCI Information and Transition Timeline ](https://opus.nci.org.au/display/Help/Gadi%3A+NCI%27s+New+Supercomputer )
+
+[ NCI Information and Transition Timeline ](https://opus.nci.org.au/display/Help/Preparing+for+Gadi+-+NEW )
+
+[ Gadi Software Stack - /apps ](https://opus.nci.org.au/display/Help/Gadi+Software+Catalogue )
 
 [ Gadi Installation Progress ](https://nci.org.au/media/gadi-installation-progress )
 
@@ -14,8 +17,8 @@ Gadi is NCI's new high performance computer, expected to come online in November
 
 * New node size - each node has 48 CPUs, large jobs must have a cpu count that's a multiple of this
 * No /short space - Persistent storage is only available on /g/data
-* New /scratch space - No quotas, but files will be automatically deleted after some length of time
-* Cleaned up modules - Old versions of modules currently on Raijin will not be moved to Gadi
+* New /scratch space - Very large (!) quotas, but files will be automatically deleted after 90 days
+* Only latest /apps modules - Old versions of modules currently on Raijin will not be moved to Gadi, see above link for list
 
 ### Configuring ACCESS Jobs for Gadi
 
