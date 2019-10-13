@@ -227,6 +227,7 @@ As one of the verification measures to be used in this experiment is the ability
 | Cycle time | Failed task | Reason for failure | Action taken |
 | --- | --- | --- | --- |
 | | | | |
+| 20190819T1200Z | glu_surf_ascat_ekf | Reading in Bufr file (?) | skipped all SURF tasks; ran glu_um_fcst task without updating soil moisture with glu_smc |
 
 ### u-bn066
 
