@@ -168,6 +168,15 @@ As one of the verification measures to be used in this experiment is the ability
 
 ### Overall verification
 
+While trial still running:  [GES output](https://accessdev.nci.org.au/~jtl548/verification/ges_impact_tc/html/imt/page.html) 
+  * Score cards show the experiment run has degraded forecasts - blue dominates over green
+  * Reduced first-guess departures for the control,
+    * IASI - more pronounced improvement around MetDB ch 120 which are mid- to lower tropospheric channels (weak, ozone channels), some window channels, around ch 270 (low-peaking, water vapour channels)
+    * similar trend for other IR and MW instruments
+  * unexplained result is the obs count - in some cases the obs count for the control dropped (Q. Is this what I think it is?)
+
+**Note.** Control (u-bl688) uses all the observations that UKMO use and the experiment (u-bm460) uses those observations that ACCESS-G3 uses
+
 ### Verificaition of TC tracks
 
 * TC tracker needs following fields,
