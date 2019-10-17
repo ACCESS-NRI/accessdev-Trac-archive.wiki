@@ -223,6 +223,7 @@ While trial still running:  [GES output](https://accessdev.nci.org.au/~jtl548/ve
 | | | | |
 | 20180224T06 - 20180302T12 | Not all batches in MTSAPHIR obstore files were read in; consequently ~1 in 10 observations was written out to varobs | In OPS namelist group, `extractcontrolnl` the variable, `maxbatchessubtype` was set too low | `maxbatchessubtype` changed to main app config value of 40 |
 | 20180224T06 - 20180304T18 | ODB2 files are not archived for this earlier time period | I didn't switch on archiving of ODB | `ARCH_ODB2=True` is used now |
+| 20180501T0600Z | gl[mu]_ops_process_background_seviriclear | SEVIRIClear obstore file contains METEOSAT-11 (SatId 70); as VarBC file does not contain parameters for this satellite the task fails | None since it is very nearly the end of the trial period, 20180501T12 |
 
 ### u-bm460
 
@@ -230,6 +231,7 @@ While trial still running:  [GES output](https://accessdev.nci.org.au/~jtl548/ve
 | --- | --- | --- | --- |
 | | | | |
 | 20180224T06 - 20180304T18 | ODB2 files are not archived for this earlier time period | I didn't switch on archiving of ODB | `ARCH_ODB2=True` is used now |
+| 20180501T0600Z | gl[mu]_ops_process_background_seviriclear | SEVIRIClear obstore file contains METEOSAT-11 (SatId 70); as VarBC file does not contain parameters for this satellite the task fails | None since it is very nearly the end of the trial period, 20180501T12 |
 
 ### u-bm976
 
