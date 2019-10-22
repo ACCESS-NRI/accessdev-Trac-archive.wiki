@@ -5,15 +5,15 @@ Note there are a small number of applications in ~access/apps without modules, s
 
 |# **Module Name**|# **Versions**|# **Owner**|# **!Action/Notes**|
 | --- | --- | --- | --- |
-|=DEPRECATED =| 2 |     |    |
-|=ancil-utils =| 1 |     |    |
+|=DEPRECATED =| 2 | wml548 | Deprecated - to delete  |
+|=ancil-utils =| 1 | wml548  | Required - ancillary production for ASCA, canopy height and etc   |
 |=bufrdc =| 1 |     |    |
 |=cap =| 9 |     |Required for ancil generation -saw    |
 |=cawcr-utils =| 1 | ttl548    | Required - various BoM utils   |
 |=cdat-lite =| 4 |     |Is this in conda? -saw    |
 |=cmake =| 1 |     |Should be a central module -saw    |
 |=cms =| 1 |clex     | Delteted   |
-|=conda =| 1 |     |    |
+|=conda =| 1 | wml548 |    |
 |=cylc =| 1 |     |Required    |
 |=drhook =| 5 |     |Required    |
 |=dummygrib =| 1 |     |Required    |
@@ -28,22 +28,22 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=hdf5 =| 1 |     |Central module    |
 |=imagej =| 1 |   aph502  |  Deprecated - to delete   |
 |=iris =| 6 |     |Available in Conda    |
-|=java =| 2 |     |Central module    |
+|=java =| 2 | wml548 |Central module: required by trui    |
 |=libmo_unpack =| 1 |    |  Only used by iris so now replaced by conda |
 |=libpng =| 1 |     |    |
 |=magics++ =| 1 | ttl548 | Required for Metview, ../apps/magics2 to be deleted    |
 |=mars =| 6 | ttl548 | Required for mars-like interface to grib archive |
 |=mdssdiff =| 1 |   CLEX  |   Now in conda - deleted |
 |=metview =| 1 |  ttl548   | Required   |
-|=miniconda =| 5 |     |    |
-|=miniconda3 =| 1 |     |    |
+|=miniconda =| 5 | wml548 | Required for conda env installation   |
+|=miniconda3 =| 1 | wml548 | Deprecated - to be replaced by  miniconda |
 |=mnctools =| 1 |  CLEX   |  Now in conda - to be deleted  |
-|=moose-client-wrapper =| 4 |     |    |
+|=moose-client-wrapper =| 4 | wml548 | Required   |
 |=mpas =| 1 |     |    |
 |=mysql =| 1 | ttl548    | Required for verify, ../apps/mysql5.1 to be deleted    |
 |=ncas-utils =| 1 |     |    |
 |=nccompress =| 1 |clex     |Now in Conda  - deleted  |
-|=nci_admin =| 1 |     |    |
+|=nci_admin =| 1 | wml548 | Required - managing BOM project resources |
 |=ncimonitor =| 1 |clex     |Now in Conda  -deleted  |
 |=netcdf =| 1 |     |Central module    |
 |=netcdf-access =| 1 |     |Central module    |
@@ -52,7 +52,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=ninja =| 1 |  aph502   |  Deprecated - to delete  |
 |=nmlcompare =| 1 | aph502    |   Deleted |
 |=nmoc-utils =| 1 | ttl548    | Required - various BoM utils   |
-|=nwp_plot =| 4 |     |    |
+|=nwp_plot =| 4 | wml548| Required - for NWP plotting |
 |=oasis3 =| 1 |     |Requried    |
 |=oasis3-mct-local =| 9 | mrd599    | Required for ACCESS-CM2.   |
 |=oasis3-mct-longrun =| 3 |     |    |
@@ -66,22 +66,22 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=pnetcdf =| 1 |     |    |
 |=pspline =| 1 | ttl548 | Required  |
 |=py_utils =| 1 |     |    |
-|=rmedtools =| 1 |     |    |
-|=robodoc =| 1 |     |    |
+|=rmedtools =| 1 | wml548 | Required |
+|=robodoc =| 1 | wml548 | Required |
 |=rose =| 13 |     |Required    |
 |=rttov =| 20 | mjw548 | Required for OPS/VAR |
 |=shumlib =| 7 | mrd599   | Required for UM vn10.8 to 11.1  |
 |=sidl =| 1 |     |    |
-|=smocs =| 2 |     |    |
-|=sms =| 1 |     |    |
-|=stash_utils =| 1 |     |    |
-|=suite_audit =| 1 |     |    |
+|=smocs =| 2 | wml548 | Not sure |
+|=sms =| 1 | wml548 | Deprecated - to delete   |
+|=stash_utils =| 1 | wml548 | Required? |
+|=suite_audit =| 1 | wml548 | Required? |
 |=trui =| 2 |     |    |
 |=um =| 1 |    | Used by some UMUI versions, incl vn7.3   |
 |=um2netcdf-niwa =| 1 |     |    |
-|=ver =| 1 |     |    |
+|=ver =| 1 | wml548 | Required - RMED/GMED |
 |=verify =| 4 | ttl548 | Need yet to be established - Chris Bridge   |
-|=verpy =| 3 |     |    |
+|=verpy =| 3 | wml548 | Required - RMED/GMED  |
 |=wrf =| 1 |  aph502   | Deleted   |
 |=zlib =| 1 | ttl548    |Central module    |
 |=pythonlib/ARCCSSive =| 7 |     |Deprecated - to delete | Python modules to be replaced with CLEX/BoM Conda environments |
@@ -99,7 +99,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=pythonlib/ScientificPython =| 1 |     |Deprecated - to delete |
 |=pythonlib/Shapely =| 2 |     |Deprecated - to delete |
 |=pythonlib/afterburner =| 2 |     |Deprecated - to delete |
-|=pythonlib/ants =| 8 |     |Deprecated - to delete |
+|=pythonlib/ants =| 8 | wml548 | 0.10.0 to be ported to Gadi  |
 |=pythonlib/backports =| 1 |     |Deprecated - to delete |
 |=pythonlib/backports.ssl_match_hostname =| 1 |     |Deprecated - to delete |
 |=pythonlib/basemap =| 2 |     |Deprecated - to delete |
@@ -184,5 +184,5 @@ List of applications in ~access/apps without module in ../modules
 |=jasper =| 1.9  | ttl548   | Deprecated - to delete   |
 |=modules-common-v2.0.tcl =|   |    |    |
 |=pcmdi_metrics =|   |    |    |
-|=zenity =|   |    |    |
+|=zenity =|   |wml548 | Deprecated - to delete   |
 |=xxdiff =|   |    |    |
