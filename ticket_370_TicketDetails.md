@@ -248,6 +248,7 @@ While trial still running:  [GES output](https://accessdev.nci.org.au/~jtl548/ve
 | 20190809T06 | glu_um_fcst | NaN or Infinities developed | Did a FASTRUN |
 | 20190826T0000Z | glu_ops_process_analysis_satwind | Unknown | Set to succeeded |
 | 20190826T0600Z | glu_ops_process_background_cris | Unknown; varobs and varcx were created; exactly same error occurred to u-bm976 but it ran after retry | reset to succeeded; **ToDo** Check if CrIS were used by VAR |
+| 20190826T0600Z | glu_ops_process_analysis_cris | Unknown | reset to succeeded |
 
 ## Things to do
 
