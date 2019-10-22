@@ -7,7 +7,7 @@ Gadi is NCI's new high performance computer, expected to come online in November
 ### Information from NCI
 
 
-[ NCI Information and Transition Timeline ](https://opus.nci.org.au/display/Help/Preparing+for+Gadi+-+NEW )
+[ NCI Information and Transition Timeline ](https://opus.nci.org.au/display/Help/Preparing+for+Gadi )
 
 [ Gadi Software Stack - /apps ](https://opus.nci.org.au/display/Help/Gadi+Software+Catalogue )
 
