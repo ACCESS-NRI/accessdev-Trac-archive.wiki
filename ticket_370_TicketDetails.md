@@ -250,6 +250,7 @@ While trial still running:  [GES output](https://accessdev.nci.org.au/~jtl548/ve
 | 20190826T0600Z | glu_ops_process_background_cris | Unknown; varobs and varcx were created; exactly same error occurred to u-bm976 but it ran after retry | reset to succeeded; **ToDo** Check if CrIS were used by VAR |
 | 20190826T0600Z | glu_ops_process_analysis_cris | Unknown | reset to succeeded |
 | 20190827T0600Z | glu_ops_process_analysis_ssmis | Same as what happen to `glu_ops_process_analysis_cris.20190826T0600Z`; [TicketDetails/job.out](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketDetails/job.out#) | reset to succeeded |
+| 20190828T0000Z | glu_ops_process_background_cris | failure during updating of ODB1 | reset to succeeded |
 
 ## Things to do
 
