@@ -252,6 +252,8 @@ While trial still running:  [GES output](https://accessdev.nci.org.au/~jtl548/ve
 | 20190827T0600Z | glu_ops_process_analysis_ssmis | Same as what happen to `glu_ops_process_analysis_cris.20190826T0600Z`; [TicketDetails/job.out](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketDetails/job.out#) | reset to succeeded |
 | 20190828T0000Z | gl[mu]_ops_process_background_cris | failure during updating of ODB1 | reset to succeeded |
 | 20190828T0000Z | glu_ops_process_analysis_cris | All job.out has `/home/548/jtl548/cylc-run/u-bn066/share/cycle/20190828T0000Z/glu_odb/cris is locked`; because of the failure of glu_ops_process_background_cris while writing back to ODB1 .lock file might have been created | reset to succeeded |
+| 20190828T1200Z | gl_ops_ver_odb_obstore_satwind | Looks like error during opening of ODB1 | reset to succeeded |
+| 20190828T1200Z | glu_ops_process_analysis_satwind | Looks like error during opening of ODB1 | reset to succeeded |
 
 ## Things to do
 
