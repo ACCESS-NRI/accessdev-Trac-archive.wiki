@@ -40,7 +40,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=mnctools =| 1 | CLEX   |  Now in conda - to be deleted  |
 |=moose-client-wrapper =| 4 | wml548 | Required   |
 |=mpas =| 1 |     |    |
-|=mysql =| 1 | ttl548    | Required for verify, ../apps/mysql5.1 to be deleted    |
+|=mysql =| 1 | ttl548    | Deprecated - to delete    |
 |=ncas-utils =| 1 |     |    |
 |=nccompress =| 1 |clex     |Now in Conda  - deleted  |
 |=nci_admin =| 1 | wml548 | Required - managing BOM project resources |
@@ -80,7 +80,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=um =| 1 |    | Used by some UMUI versions, incl vn7.3   |
 |=um2netcdf-niwa =| 1 |     |    |
 |=ver =| 1 | wml548 | Required - RMED/GMED |
-|=verify =| 4 | ttl548 | Need yet to be established - Chris Bridge   |
+|=verify =| 4 | ttl548 | Deprecated - to delete   |
 |=verpy =| 3 | wml548 | Required - RMED/GMED  |
 |=wrf =| 1 | aph502   | Deleted   |
 |=zlib =| 1 | ttl548    |Central module    |
