@@ -28,6 +28,81 @@ The ACCESS support team will be providing instructions for running ACCESS on Gad
 
 Instructions to be provided
 
+1. Set up Rose to run jobs from /scratch/$PROJECT/$USER/cylc-run by default:
+
+Add to **~/.metomi/rose.conf**:
+```
+[rose-suite-run]
+root-dir=gadi*=/scratch/a12/abc123 # Replace with your project / user id
+root-dir{share/cycle}=gadi*=/scratch/a12/abc123
+root-dir{share}=gadi*=/scratch/a12/abc123
+root-dir{work}=gadi*=/scratch/a12/abc123
+```
+
+2. Set up the HPC task in your Rose suite. This will vary depending on the suite you're using, but should be something like this for a GA job
+
+Copy site/nci_raijin.rc to **site/nci_gadi.rc**, and edit to set up **HPC** and **UMBUILD_RESOURCE**
+
+Note you must request access to disk for all projects you're using - this is done here using Cylc's Jinja template system
+```
+# Add projects you need storage access to in this list
+{% set storage_projects = ['access', 'w35'] %}
+
+[ runtime ]
+    [[ HPC ]]
+         init-script = """
+             module purge
+             export PATH=~access/bin:$PATH
+             module use ~access/modules
+
+             module load openmpi/3.1.4
+             ulimit -s unlimited
+         """
+         [[[ remote ]]]
+             host = gadi
+         [[[ job submission ]]]
+             method = pbs
+         [[[ directives ]]]
+             -q = normal
+             -l ncpus = 1
+             -l walltime = 1:00:00
+             -l mem = 4 gb
+             -l storage = [ '+'.join(['scratch/'+p+'+gdata/'+p for p in storage_projects]) ]
+             -W umask = 0022
+         [[[ environment ]]]
+             UMDIR = ~access/umdir
+             ROSE_TASK_N_JOBS = ${PBS_NCPUS:-1}
+
+    [[ UMBUILD_RESOURCE ]]
+         inherit = HPC
+         init-script = """
+             module purge
+             export PATH=~access/bin:$PATH
+             module use ~access/modules
+
+             module load intel-{cc,fc,mkl}/2019.3.199
+             module load openmpi/3.1.4
+             module load gcom/6.2_ompi.3.1.4 # NOTE! Check GCOM version for your UM version
+             module load fcm
+             module load netcdf
+             module load drhook
+             module load grib-api
+             module load libpng
+             module load openjpeg
+             module load zlib
+             ulimit -s unlimited
+         """
+        [[[ directives ]]]
+            -q = express
+            -l ncpus    = 6
+            -l mem      = 12gb
+            -l software = intel-compiler
+        [[[ environment ]]]
+            ROSE_TASK_OPTIONS = -f fcm-make2.cfg
+
+```
+
+
 #### UMUI (UM vn7 / ACCESS 1)
 
 Instructions to be provided
