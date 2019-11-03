@@ -26,7 +26,9 @@ The ACCESS support team will be providing instructions for running ACCESS on Gad
 
 #### Rose/Cylc (UM vn10 / ACCESS 2 or later)
 
-Instructions to be provided
+The exact settings required to run a Rose/Cylc suite on Gadi will depend on the initial setup of the suite. There are two things you must do - first set up Rose to run suites on Gadi's /scratch disk, which only needs to be done once, second set up the Cylc configuration of each suite you want to run to talk to Gadi.
+
+We should in time have a list of configurations pre-configured to run on Gadi
 
 1. Set up Rose to run jobs from /scratch/$PROJECT/$USER/cylc-run by default:
 
