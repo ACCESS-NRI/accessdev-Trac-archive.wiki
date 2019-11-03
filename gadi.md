@@ -30,7 +30,7 @@ Instructions to be provided
 
 1. Set up Rose to run jobs from /scratch/$PROJECT/$USER/cylc-run by default:
 
-Add to **~/.metomi/rose.conf**:
+   Add to **~/.metomi/rose.conf**:
 ```
 [rose-suite-run]
 root-dir=gadi*=/scratch/a12/abc123 # Replace with your project / user id
@@ -41,9 +41,9 @@ root-dir{work}=gadi*=/scratch/a12/abc123
 
 2. Set up the HPC task in your Rose suite. This will vary depending on the suite you're using, but should be something like this for a GA job
 
-Copy site/nci_raijin.rc to **site/nci_gadi.rc**, and edit to set up **HPC** and **UMBUILD_RESOURCE**
+   Copy site/nci_raijin.rc to **site/nci_gadi.rc**, and edit to set up **HPC** and **UMBUILD_RESOURCE**
 
-Note you must request access to disk for all projects you're using - this is done here using Cylc's Jinja template system
+   Note you must request access to disk for all projects you're using - this is done here using Cylc's Jinja template system
 ```
 # Add projects you need storage access to in this list
 {% set storage_projects = ['access', 'w35'] %}
