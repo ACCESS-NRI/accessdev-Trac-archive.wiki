@@ -240,7 +240,7 @@ While trial still running:  [GES output](https://accessdev.nci.org.au/~jtl548/ve
 | | | | |
 | 20190819T1200Z | glu_surf_ascat_ekf | Reading in Bufr file (?) | skipped all SURF tasks; ran glu_um_fcst task without updating soil moisture with glu_smc |
 | 20190902T1800Z | gl_ver_hk_ard | ARD_056_008_+7.00000E+02_T00000_G03_u-bm976-GM.con corrupted | Replaced the corrupted ARDfile with an archived copy; note the archive of ARD was done after all tasks of 20190902T00 so forecasts from 06Z, 12Z and 18Z are not in the ARDFile as well as missing verification stats for 06Z, 12Z and 18Z |
-| 20190904T1200Z | gl[mu]_ops_process_background_cris | the job failed when updating ODB1 | reset to succeeded |
+| 20190904T1200Z | gl[mu]_ops_process_background_cris | the job failed when updating ODB1 | reset to succeeded; not assimilate CrIS for this cycle |
 
 ### u-bn066
 
@@ -256,6 +256,7 @@ While trial still running:  [GES output](https://accessdev.nci.org.au/~jtl548/ve
 | 20190828T0000Z | glu_ops_process_analysis_cris | All job.out has `/home/548/jtl548/cylc-run/u-bn066/share/cycle/20190828T0000Z/glu_odb/cris is locked`; because of the failure of glu_ops_process_background_cris while writing back to ODB1 .lock file might have been created | reset to succeeded |
 | 20190828T1200Z | gl_ops_ver_odb_obstore_satwind | Looks like error during opening of ODB1 | reset to succeeded |
 | 20190828T1200Z | glu_ops_process_analysis_satwind | Looks like error during opening of ODB1 | reset to succeeded |
+| 20190904T1200Z | gl[mu]_ops_process_background_cris | the job failed when updating ODB1 | reset to succeeded; not assimilate CrIS for this cycle |
 
 ## Things to do
 
