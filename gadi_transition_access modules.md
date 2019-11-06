@@ -3,187 +3,187 @@ List of modules from    raijin:/projects/access/modules  for apps in     raijin:
 Note there are a small number of applications in ~access/apps without modules, see list at bottom of page
 
 
-|# **Module Name**|# **Versions**|# **Owner**|# **!Action/Notes**|
-| --- | --- | --- | --- |
-|=DEPRECATED =| 2 | wml548 | Deprecated - to delete  |
-|=ancil-utils =| 1 | wml548  | Required - ancillary production for ASCA, canopy height and etc   |
-|=bufrdc =| 1 |     |    |
-|=cap =| 9 | mrd599, wml548 |Required for ancil generation -saw; 9.1 to be ported |
-|=cawcr-utils =| 1 | ttl548    | Required - various BoM utils   |
-|=cdat-lite =| 4 |     |Is this in conda? -saw    |
-|=cmake =| 1 |     |Should be a central module -saw    |
-|=cms =| 1 |clex     | Delteted   |
-|=conda =| 1 | wml548 | Required by conda env installation - 4.3, 4.4, 4.5, 4.6 and 4.7 to be installed |
-|=cylc =| 1 |     |Required    |
-|=drhook =| 5 |     |Required    |
-|=dummygrib =| 1 |     |Required    |
-|=ecbuild =| 1 | ttl548    | Required to build some EC software   |
-|=eccodes =| 1 |     |Central module. Required for UM >= vn 11.2   |
-|=emos340 =| 1 | ttl548    | Required for GRIB1/BUFR, ../apps/emos to be deleted    |
-|=fcm =| 17 |     |Required    |
-|=fftw =| 1 | ttl548 |Central module    |
-|=gcom =| 97 |     |Required - new versions needed for Gadi mpi    |
-|=geos =| 1 |     | Only required by iris/cartopy?  |
-|=grib-api =| 5 | ttl548 |Central module. Requried for UM <= vn 11.1    |
-|=hdf5 =| 1 |     |Central module    |
-|=imagej =| 1 | aph502  |  Deprecated - to delete   |
-|=iris =| 6 |     |Available in Conda    |
-|=java =| 2 | wml548 |Central module: required by trui    |
-|=libmo_unpack =| 1 |    |  Only used by iris so now replaced by conda |
-|=libpng =| 1 |     |    |
-|=magics++ =| 1 | ttl548 | Required for Metview, ../apps/magics2 to be deleted    |
-|=mars =| 6 | ttl548 | Required for mars-like interface to grib archive |
-|=mdssdiff =| 1 | CLEX  |   Now in conda - deleted |
-|=metview =| 1 | ttl548   | Required   |
-|=miniconda =| 5 | wml548 | Required for conda env installation   |
-|=miniconda3 =| 1 | wml548 | Deprecated - to be replaced by  miniconda |
-|=mnctools =| 1 | CLEX   |  Now in conda - to be deleted  |
-|=moose-client-wrapper =| 4 | wml548 | Required   |
-|=mpas =| 1 |     |    |
-|=mysql =| 1 | ttl548    | Deprecated - to delete    |
-|=ncas-utils =| 1 |     |    |
-|=nccompress =| 1 |clex     |Now in Conda  - deleted  |
-|=nci_admin =| 1 | wml548 | Required - managing BOM project resources |
-|=ncimonitor =| 1 |clex     |Now in Conda  -deleted  |
-|=netcdf =| 1 |     |Central module    |
-|=netcdf-access =| 1 |     |Central module    |
-|=netcdf-fortran =| 1 |     |Central module    |
-|=netcdf-fortran-access =| 1 |     |Central module    |
-|=ninja =| 1 | aph502   |  Deprecated - to delete  |
-|=nmlcompare =| 1 | aph502    |   Deleted |
-|=nmoc-utils =| 1 | ttl548    | Required - various BoM utils   |
-|=nwp_plot =| 4 | wml548 | Required - for NWP plotting |
-|=nwp_pytools =| ? | ???? | Required - for suites, model evaluation and verification |
-|=oasis3 =| 1 |     |Requried    |
-|=oasis3-mct-local =| 9 | mrd599    | Required for ACCESS-CM2.   |
-|=oasis3-mct-longrun =| 3 |     |    |
-|=obstat =| 3 | ttl548  | to be deleted   |
-|=odb =| 10 | ttl548    | Required   |
-|=odbapi =| 4 |     |    |
-|=odbserver =| 5 | mjw548 | Required for OPS |
-|=openjpeg =| 1 | ttl548    | Required   |
-|=pfunit =| 3 |     |    |
-|=pio =| 2 |     |    |
-|=pnetcdf =| 1 |     |    |
-|=pspline =| 1 | ttl548 | Required  |
-|=py_utils =| 1 | wml548 | Required |
-|=rmedtools =| 1 | wml548 | Required |
-|=robodoc =| 1 | wml548 | Required |
-|=rose =| 13 |     |Required    |
-|=rttov =| 20 | mjw548 | Required for OPS/VAR |
-|=shumlib =| 7 | mrd599   | Required for UM vn10.8 to 11.1  |
-|=sidl =| 1 |     |    |
-|=smocs =| 2 | wml548 | Not sure |
-|=sms =| 1 | wml548 | Deprecated - to delete   |
-|=stash_utils =| 1 | wml548 | Required? |
-|=suite_audit =| 1 | wml548 | Required? |
-|=trui =| 2 | wml548 | Required |
-|=um =| 1 |    | Used by some UMUI versions, incl vn7.3   |
-|=um2netcdf-niwa =| 1 |     |    |
-|=ver =| 1 | wml548 | Required - RMED/GMED |
-|=verify =| 4 | ttl548 | Deprecated - to delete   |
-|=verpy =| 3 | wml548 | Required - RMED/GMED  |
-|=wrf =| 1 | aph502   | Deleted   |
-|=zlib =| 1 | ttl548    |Central module    |
-|=pythonlib/ARCCSSive =| 7 |     |Deprecated - to delete | Python modules to be replaced with CLEX/BoM Conda environments |
-|=pythonlib/Biggus =| 4 |     |Deprecated - to delete |
-|=pythonlib/Cython =| 1 |     |Deprecated - to delete |
-|=pythonlib/FoBiS.py =| 1 |     |Deprecated - to delete |
-|=pythonlib/ImageMetaTag =| 1 |     |Deprecated - to delete |
-|=pythonlib/Jinja2 =| 1 |     |Deprecated - to delete |
-|=pythonlib/MarkupSafe =| 1 |     |Deprecated - to delete |
-|=pythonlib/MySQL-python =| 1 | ttl548    |Deprecated - to delete |
-|=pythonlib/PIL =| 2 |     |Deprecated - to delete |
-|=pythonlib/Pillow =| 1 |     |Deprecated - to delete |
-|=pythonlib/PyYAML =| 1 |     |Deprecated - to delete |
-|=pythonlib/SQLAlchemy =| 2 |     |Deprecated - to delete |
-|=pythonlib/ScientificPython =| 1 |     |Deprecated - to delete |
-|=pythonlib/Shapely =| 2 |     |Deprecated - to delete |
-|=pythonlib/afterburner =| 2 |     |Deprecated - to delete |
-|=pythonlib/ants =| 8 | wml548 | 0.10.0 to be ported to Gadi  |
-|=pythonlib/backports =| 1 |     |Deprecated - to delete |
-|=pythonlib/backports.ssl_match_hostname =| 1 |     |Deprecated - to delete |
-|=pythonlib/basemap =| 2 |     |Deprecated - to delete |
-|=pythonlib/brewer2mpl =| 1 |     |Deprecated - to delete |
-|=pythonlib/bufr-metadb =| 1 | ttl548    |Deprecated - to delete |
-|=pythonlib/bufr-transform =| 1 | ttl548    |Deprecated - to delete |
-|=pythonlib/cartopy =| 4 |     |Deprecated - to delete |
-|=pythonlib/cdat-lite =| 4 |     |Deprecated - to delete |
-|=pythonlib/cf-units =| 1 |     |Deprecated - to delete |
-|=pythonlib/cis =| 1 |     |Deprecated - to delete |
-|=pythonlib/cmor =| 2 |     |Deprecated - to delete |
-|=pythonlib/dask =| 2 |     |Deprecated - to delete |
-|=pythonlib/dataset =| 1 |     |Deprecated - to delete |
-|=pythonlib/decorator =| 1 |     |Deprecated - to delete |
-|=pythonlib/docutils =| 1 |     |Deprecated - to delete |
-|=pythonlib/drslib =| 1 |     |Deprecated - to delete |
-|=pythonlib/enum34 =| 1 |     |Deprecated - to delete |
-|=pythonlib/esgf-pyclient =| 1 |     |Deprecated - to delete |
-|=pythonlib/f90nml =| 6 |     |Deprecated - to delete |
-|=pythonlib/functools32 =| 1 |     |Deprecated - to delete |
-|=pythonlib/gprof2dot =| 1 |     |Deprecated - to delete |
-|=pythonlib/h5netcdf =| 1 |     |Deprecated - to delete |
-|=pythonlib/h5py =| 1 |     |Deprecated - to delete |
-|=pythonlib/ipython =| 2 |     |Deprecated - to delete |
-|=pythonlib/iris =| 6 |     |Deprecated - to delete |
-|=pythonlib/iris_grib =| 1 |     |Deprecated - to delete |
-|=pythonlib/jsonschema =| 1 |     |Deprecated - to delete |
-|=pythonlib/llvmlite =| 1 |     |Deprecated - to delete |
-|=pythonlib/lxml =| 1 |     |Deprecated - to delete |
-|=pythonlib/mask_tools =| 1 |     |Deprecated - to delete |
-|=pythonlib/matplotlib =| 1 |     |Deprecated - to delete |
-|=pythonlib/maybe =| 1 |     |Deprecated - to delete |
-|=pythonlib/mock =| 1 |     |Deprecated - to delete |
-|=pythonlib/mule =| 7 |     |Deprecated - to delete |
-|=pythonlib/netCDF4 =| 1 |     |Deprecated - to delete |
-|=pythonlib/nose =| 1 |     |Deprecated - to delete |
-|=pythonlib/numba =| 1 |     |Deprecated - to delete |
-|=pythonlib/numexpr =| 1 |     |Deprecated - to delete |
-|=pythonlib/numpy =| 2 |     |Deprecated - to delete |
-|=pythonlib/pandas =| 3 |     |Deprecated - to delete |
-|=pythonlib/payu =| 1 |     |Deprecated - to delete |
-|=pythonlib/pep8 =| 1 |     |Deprecated - to delete |
-|=pythonlib/pip =| 2 |     |Deprecated - to delete |
-|=pythonlib/pp =| 1 |     |Deprecated - to delete |
-|=pythonlib/previous =| 2 |     |Deprecated - to delete |
-|=pythonlib/psutil =| 1 |     |Deprecated - to delete |
-|=pythonlib/pybufr_ecmwf =| 1 | ttl548    |Deprecated - to delete |
-|=pythonlib/pygrib =| 1 |     |Deprecated - to delete |
-|=pythonlib/pyhdf =| 1 |     |Deprecated - to delete |
-|=pythonlib/pyke =| 1 |     |Deprecated - to delete |
-|=pythonlib/pyshp =| 1 |     |Deprecated - to delete |
-|=pythonlib/pyspharm =| 1 |     |Deprecated - to delete |
-|=pythonlib/pytest =| 2 |     |Deprecated - to delete |
-|=pythonlib/python-bufr =| 1 |     |Deprecated - to delete |
-|=pythonlib/python-common-v2 =| 1 |     |Deprecated - to delete |
-|=pythonlib/python2-prereqs =| 1 |     |Deprecated - to delete |
-|=pythonlib/pytz =| 2 |     |Deprecated - to delete |
-|=pythonlib/pyzmq =| 1 |     |Deprecated - to delete |
-|=pythonlib/rpy2 =| 2 |     |Deprecated - to delete |
-|=pythonlib/seaborn =| 1 |     |Deprecated - to delete |
-|=pythonlib/sh =| 1 |     |Deprecated - to delete |
-|=pythonlib/singledispatch =| 1 |     |Deprecated - to delete |
-|=pythonlib/six =| 2 |     |Deprecated - to delete |
-|=pythonlib/statsmodels =| 1 |     |Deprecated - to delete |
-|=pythonlib/tables =| 1 |     |Deprecated - to delete |
-|=pythonlib/toolz =| 2 |     |Deprecated - to delete |
-|=pythonlib/tornado =| 1 |     |Deprecated - to delete |
-|=pythonlib/umfile_utils =| 3 | mrd599    | required|
-|=pythonlib/verpy =| 1 |     |Deprecated - to delete |
-|=pythonlib/virtualtime =| 1 |     |Deprecated - to delete |
-|=pythonlib/windspharm =| 1 |     |Deprecated - to delete |
-|=pythonlib/xarray =| 2 |     |Deprecated - to delete |
-|=pythonlib/xray =| 2 |     |Deprecated - to delete |
+|# **Module Name**|# **Versions**|# **Owner**|# **!Action/Notes**|# **Status**|
+| --- | --- | --- | --- | --- |
+|=DEPRECATED =| 2 | wml548 | Deprecated - to delete  |   |
+|=ancil-utils =| 1 | wml548  | Required - ancillary production for ASCA, canopy height and etc   |   |
+|=bufrdc =| 1 |     |    |   |
+|=cap =| 9 | mrd599, wml548 |Required for ancil generation -saw; 9.1 to be ported |   |
+|=cawcr-utils =| 1 | ttl548    | Required - various BoM utils   |   |
+|=cdat-lite =| 4 |     |Is this in conda? -saw    |   |
+|=cmake =| 1 |     |Should be a central module -saw    |   |
+|=cms =| 1 |clex     | Delteted   |   |
+|=conda =| 1 | wml548 | Required by conda env installation - 4.3, 4.4, 4.5, 4.6 and 4.7 to be installed |   |
+|=cylc =| 1 |     |Required    |   |
+|=drhook =| 5 |     |Required    |   |
+|=dummygrib =| 1 |     |Required    |   |
+|=ecbuild =| 1 | ttl548    | Required to build some EC software   |   |
+|=eccodes =| 1 |     |Central module. Required for UM >= vn 11.2   |   |
+|=emos340 =| 1 | ttl548    | Required for GRIB1/BUFR, ../apps/emos to be deleted    |   |
+|=fcm =| 17 |     |Required    |   |
+|=fftw =| 1 | ttl548 |Central module    |   |
+|=gcom =| 97 |     |Required - new versions needed for Gadi mpi    |   |
+|=geos =| 1 |     | Only required by iris/cartopy?  |   |
+|=grib-api =| 5 | ttl548 |Central module. Requried for UM <= vn 11.1    |   |
+|=hdf5 =| 1 |     |Central module    |   |
+|=imagej =| 1 | aph502  |  Deprecated - to delete   |   |
+|=iris =| 6 |     |Available in Conda    |   |
+|=java =| 2 | wml548 |Central module: required by trui    |   |
+|=libmo_unpack =| 1 |    |  Only used by iris so now replaced by conda |   |
+|=libpng =| 1 |     |    |   |
+|=magics++ =| 1 | ttl548 | Required for Metview, ../apps/magics2 to be deleted    |   |
+|=mars =| 6 | ttl548 | Required for mars-like interface to grib archive |   |
+|=mdssdiff =| 1 | CLEX  |   Now in conda - deleted |   |
+|=metview =| 1 | ttl548   | Required   |   |
+|=miniconda =| 5 | wml548 | Required for conda env installation   |   |
+|=miniconda3 =| 1 | wml548 | Deprecated - to be replaced by  miniconda |   |
+|=mnctools =| 1 | CLEX   |  Now in conda - to be deleted  |   |
+|=moose-client-wrapper =| 4 | wml548 | Required   |   |
+|=mpas =| 1 |     |    |   |
+|=mysql =| 1 | ttl548    | Deprecated - to delete    |   |
+|=ncas-utils =| 1 |     |    |   |
+|=nccompress =| 1 |clex     |Now in Conda  - deleted  |   |
+|=nci_admin =| 1 | wml548 | Required - managing BOM project resources |   |
+|=ncimonitor =| 1 |clex     |Now in Conda  -deleted  |   |
+|=netcdf =| 1 |     |Central module    |   |
+|=netcdf-access =| 1 |     |Central module    |   |
+|=netcdf-fortran =| 1 |     |Central module    |   |
+|=netcdf-fortran-access =| 1 |     |Central module    |   |
+|=ninja =| 1 | aph502   |  Deprecated - to delete  |   |
+|=nmlcompare =| 1 | aph502    |   Deleted |   |
+|=nmoc-utils =| 1 | ttl548    | Required - various BoM utils   |   |
+|=nwp_plot =| 4 | wml548 | Required - for NWP plotting |   |
+|=nwp_pytools =| ? | ???? | Required - for suites, model evaluation and verification |   |
+|=oasis3 =| 1 |     |Requried    |   |
+|=oasis3-mct-local =| 9 | mrd599    | Required for ACCESS-CM2.   |   |
+|=oasis3-mct-longrun =| 3 |     |    |   |
+|=obstat =| 3 | ttl548  | to be deleted   |   |
+|=odb =| 10 | ttl548    | Required   |   |
+|=odbapi =| 4 |     |    |   |
+|=odbserver =| 5 | mjw548 | Required for OPS |   |
+|=openjpeg =| 1 | ttl548    | Required   |   |
+|=pfunit =| 3 |     |    |   |
+|=pio =| 2 |     |    |   |
+|=pnetcdf =| 1 |     |    |   |
+|=pspline =| 1 | ttl548 | Required  |   |
+|=py_utils =| 1 | wml548 | Required |   |
+|=rmedtools =| 1 | wml548 | Required |   |
+|=robodoc =| 1 | wml548 | Required |   |
+|=rose =| 13 |     |Required    |   |
+|=rttov =| 20 | mjw548 | Required for OPS/VAR |   |
+|=shumlib =| 7 | mrd599   | Required for UM vn10.8 to 11.1  |   |
+|=sidl =| 1 |     |    |   |
+|=smocs =| 2 | wml548 | Not sure |   |
+|=sms =| 1 | wml548 | Deprecated - to delete   |   |
+|=stash_utils =| 1 | wml548 | Required? |   |
+|=suite_audit =| 1 | wml548 | Required? |   |
+|=trui =| 2 | wml548 | Required |   |
+|=um =| 1 |    | Used by some UMUI versions, incl vn7.3   |   |
+|=um2netcdf-niwa =| 1 |     |    |   |
+|=ver =| 1 | wml548 | Required - RMED/GMED |   |
+|=verify =| 4 | ttl548 | Deprecated - to delete   |   |
+|=verpy =| 3 | wml548 | Required - RMED/GMED  |   |
+|=wrf =| 1 | aph502   | Deleted   |   |
+|=zlib =| 1 | ttl548    |Central module    |   |
+|=pythonlib/ARCCSSive =| 7 |     |Deprecated - Python modules to be replaced with CLEX/BoM Conda environments   |   |
+|=pythonlib/Biggus =| 4 |     |Deprecated - to delete |   |
+|=pythonlib/Cython =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/FoBiS.py =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/ImageMetaTag =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/Jinja2 =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/MarkupSafe =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/MySQL-python =| 1 | ttl548    |Deprecated - to delete |   |
+|=pythonlib/PIL =| 2 |     |Deprecated - to delete |   |
+|=pythonlib/Pillow =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/PyYAML =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/SQLAlchemy =| 2 |     |Deprecated - to delete |   |
+|=pythonlib/ScientificPython =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/Shapely =| 2 |     |Deprecated - to delete |   |
+|=pythonlib/afterburner =| 2 |     |Deprecated - to delete |   |
+|=pythonlib/ants =| 8 | wml548 | 0.10.0 to be ported to Gadi  |   |
+|=pythonlib/backports =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/backports.ssl_match_hostname =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/basemap =| 2 |     |Deprecated - to delete |   |
+|=pythonlib/brewer2mpl =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/bufr-metadb =| 1 | ttl548    |Deprecated - to delete |   |
+|=pythonlib/bufr-transform =| 1 | ttl548    |Deprecated - to delete |   |
+|=pythonlib/cartopy =| 4 |     |Deprecated - to delete |   |
+|=pythonlib/cdat-lite =| 4 |     |Deprecated - to delete |   |
+|=pythonlib/cf-units =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/cis =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/cmor =| 2 |     |Deprecated - to delete |   |
+|=pythonlib/dask =| 2 |     |Deprecated - to delete |   |
+|=pythonlib/dataset =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/decorator =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/docutils =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/drslib =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/enum34 =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/esgf-pyclient =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/f90nml =| 6 |     |Deprecated - to delete |   |
+|=pythonlib/functools32 =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/gprof2dot =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/h5netcdf =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/h5py =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/ipython =| 2 |     |Deprecated - to delete |   |
+|=pythonlib/iris =| 6 |     |Deprecated - to delete |   |
+|=pythonlib/iris_grib =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/jsonschema =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/llvmlite =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/lxml =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/mask_tools =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/matplotlib =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/maybe =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/mock =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/mule =| 7 |     |Deprecated - to delete |   |
+|=pythonlib/netCDF4 =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/nose =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/numba =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/numexpr =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/numpy =| 2 |     |Deprecated - to delete |   |
+|=pythonlib/pandas =| 3 |     |Deprecated - to delete |   |
+|=pythonlib/payu =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/pep8 =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/pip =| 2 |     |Deprecated - to delete |   |
+|=pythonlib/pp =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/previous =| 2 |     |Deprecated - to delete |   |
+|=pythonlib/psutil =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/pybufr_ecmwf =| 1 | ttl548    |Deprecated - to delete |   |
+|=pythonlib/pygrib =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/pyhdf =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/pyke =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/pyshp =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/pyspharm =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/pytest =| 2 |     |Deprecated - to delete |   |
+|=pythonlib/python-bufr =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/python-common-v2 =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/python2-prereqs =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/pytz =| 2 |     |Deprecated - to delete |   |
+|=pythonlib/pyzmq =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/rpy2 =| 2 |     |Deprecated - to delete |   |
+|=pythonlib/seaborn =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/sh =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/singledispatch =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/six =| 2 |     |Deprecated - to delete |   |
+|=pythonlib/statsmodels =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/tables =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/toolz =| 2 |     |Deprecated - to delete |   |
+|=pythonlib/tornado =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/umfile_utils =| 3 | mrd599    | required|   |
+|=pythonlib/verpy =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/virtualtime =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/windspharm =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/xarray =| 2 |     |Deprecated - to delete |   |
+|=pythonlib/xray =| 2 |     |Deprecated - to delete |   |
 
 List of applications in ~access/apps without module in ../modules
 
 
-|# **Apps Name**|# **Versions**|# **Owner**|# **!Action/Notes**|
-| --- | --- | --- | --- |
-|=cram =|   |    |    |
-|=gapi199 =| 1.9.9  | ttl548 | Deprecated - to delete   |
-|=jasper =| 1.9  | ttl548   | Deprecated - to delete   |
-|=modules-common-v2.0.tcl =|   |    |    |
-|=pcmdi_metrics =|   |    |    |
-|=zenity =|   |wml548 | Deprecated - to delete   |
-|=xxdiff =|   |    |    |
+|# **Apps Name**|# **Versions**|# **Owner**|# **!Action/Notes**|# **Status**|
+| --- | --- | --- | --- | --- |
+|=cram =|   |    |    |   |
+|=gapi199 =| 1.9.9  | ttl548 | Deprecated - to delete   |   |
+|=jasper =| 1.9  | ttl548   | Deprecated - to delete   |   |
+|=modules-common-v2.0.tcl =|   |    |    |   |
+|=pcmdi_metrics =|   |    |    |   |
+|=zenity =|   |wml548 | Deprecated - to delete   |   |
+|=xxdiff =|   |    |    |   |
