@@ -109,7 +109,7 @@ root-dir{work}=gadi*=/scratch/a12/abc123
 
 Instructions to be provided
 
-### Transition Plans
+### Transition work progress
 
 [[gadi/transition/access modules]]
 
