@@ -36,7 +36,7 @@
 | **Suite ID** | **Target machine** | **Details** | **Owner** | **Status** |
 | --- | --- | --- | --- | --- |
 | | | | | |
-| u-al685 ???? | Gadi | GES ported to NCI is at r???? | Jin Lee | assigned |
+| u-al685/r101300_nciport_fix | Gadi | The suite branch, "r101300_nciport_fix" should be used | Jin Lee | assigned |
 
 ## ACCESS-C3 ????
 
