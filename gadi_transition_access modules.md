@@ -53,6 +53,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=nmlcompare =| 1 | aph502    |   Deleted |
 |=nmoc-utils =| 1 | ttl548    | Required - various BoM utils   |
 |=nwp_plot =| 4 | wml548 | Required - for NWP plotting |
+|=nwp_pytools =| ? | ???? | Required - for suites, model evaluation and verification |
 |=oasis3 =| 1 |     |Requried    |
 |=oasis3-mct-local =| 9 | mrd599    | Required for ACCESS-CM2.   |
 |=oasis3-mct-longrun =| 3 |     |    |
