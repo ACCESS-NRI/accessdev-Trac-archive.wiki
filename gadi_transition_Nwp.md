@@ -2,7 +2,7 @@
 
 ## OPS
 
-| **OPS version** | **Target machine** | **Details** | **Owner** | **Status** |
+| **Version** | **Target machine** | **Details** | **Owner** | **Status** |
 | --- | --- | --- | --- | --- |
 | | | | | |
 | ops-2018.02.2 | Raijin | Build using intel-fc/???? and intel-mpi/????; test executable on Broadwell nodes | ???? | unassigned |
@@ -16,15 +16,28 @@
 
 ## VER
 
-## VerPy
+| **Version** | **Target machine** | **Details** | **Owner** | **Status** |
+| --- | --- | --- | --- | --- |
+| | | | | |
 
 \\\\
 
 # Suites
 
-## Global suites
+## Global NWP suites
 
 | **Suite ID** | **Target machine** | **Details** | **Owner** | **Status** |
 | --- | --- | --- | --- | --- |
-| u-al457 | Gadi | This is equivalent to PS39 global suite | Jin | assigned |
-| u-ay357 | Gadi | This is equivalent to PS41 global standard suite | Jin | assigned |
+| u-al457 | Gadi | This is equivalent to PS39 global suite | Jin Lee | assigned |
+| u-ay357 | Gadi | This is equivalent to PS41 global standard suite | Jin Lee | assigned |
+
+## Global Evaluation Suite (GES)
+
+| **Suite ID** | **Target machine** | **Details** | **Owner** | **Status** |
+| --- | --- | --- | --- | --- |
+
+## Regional Evaluation Suite (RES)
+
+| **Suite ID** | **Target machine** | **Details** | **Owner** | **Status** |
+| --- | --- | --- | --- | --- |
+| u-at789 | Gadi | | Vinod Kumar | assigned |
