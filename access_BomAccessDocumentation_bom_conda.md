@@ -1,15 +1,31 @@
 # BoM Conda Package and Environment Management
 
 ## Motivation
-An effort to set up a centralised, consultative, consolidated python-conda environment has been undertaken in the BoM/NWP (Atmospheric Modelling and Data Assimilation) section, which encompass all the packages we use for our work. This shared conda environment can be an entirely new one or an environment layered upon an existing one (conda/analysis27-18.07 or conda/analysis3-18.04). Some of the potential advantages of having such a shared environment is:
+An effort to set up a centralised, consultative, consolidated python-conda environment has been undertaken in the BoM/NWP (Atmospheric Modelling and Data Assimilation) section, which encompass all the packages we use for our work. Some of the potential advantages of having such a shared environment is:
 
 1. Writing codes which  are transferrable between team members.
-2. Eliminate potential for duplicate personal python environments
+2. Eliminate potential for duplicate personal python environments.
 2. Implicit sharing of information. Allows you to dodge issues that has been already tackled by someone else earlier (i.e., compatible packages already installed and tested).
 3. Save you from loading multitudes of python modules and figuring out compatibilities.
-5. Prevent further proliferation of python modules available under ~access/modules (as it stands there are about 141 python packages under ~access/modules).
+5. Prevent further proliferation of python modules available under ~access/modules on Raijin (as it stands there are about 141 python packages under ~access/modules).
 6. Possibly easy for ITOs to manage.
 7. Allows you to set up, test and use your own new/additional packages, on top of this environment. This allow you to still get on with your work, until an ITO find some time to install the requested package.
+
+## Vision
+
+Our Python environment will encompass all the packages that can be used by researchers for their individual need as well as to run NWP related suites/tools (e.g., GES, RES, obsmon) at NCI.
+
+## A possible solution	 	
+	 	
+There's a discussion going on within UKMO and across the partnership about a portable Python environment (see the section under the heading, "Useful information" below). One of the ideas proposed is some kind of containerised environment, but whatever solution UKMO comes up it will take some time before we can take advantage. As an interim solution we propose that,  
+
+At each release of a suite the relevant UKMO suite developer publishes following information (preferrably in a yml file),
+
+* Python version used	 	
+* a list of Python packages and their versions	 	
+* a list of Python tools and their versions	 	
+		 	
+The agreement to do this and a new working practice can be discussed through TISD workpackage.
 
 ## Current problems encountered when using Python, Python packages, Python tools
 
@@ -76,23 +92,6 @@ rmedtools/1.0.0
 * The sphinx package, pep8, and associated modules are used for automatic documentation generation and code tidying respectively. These are not required in the operation of the code but they are for admin purposes in varpy. Sphinx and pep8 are part of the Met Office scitools environment.
 
 
-## Vision
-
-Our Python environment will be identical to UKMO `scitools` and so Python, Python packages and Python tools within GES, RES and obsmon will work at NCI  without any modifications and tweaking.
-
-## A possible solution	 	
-	 	
-There's a discussion going on within UKMO and across the partnership about a portable Python environment (see the section under the heading, "Useful information" below). One of the ideas proposed is some kind of containerised environment, but whatever solution UKMO comes up it will take some time before we can take advantage. As an interim solution we propose that,  
-
-At each release of a suite the relevant UKMO suite developer publishes following information (preferrably in a yml file),
-
-* Python version used	 	
-* a list of Python packages and their versions	 	
-* a list of Python tools and their versions	 	
-		 	
-The agreement to do this and a new working practice can be discussed through TISD workpackage.
-
-
 # Installations and Related Documentations
 
 ## Base installations
@@ -100,6 +99,24 @@ The agreement to do this and a new working practice can be discussed through TIS
 
 ## Various family of environments
 * [nwp-pytools](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwp-pytools#)
+
+## Gadi transition
+
+Gadi is the new NCI super computer going to be operational on 11 November 2018. It has been decided that the python environment in Gadi will be managed using conda, following up on the `nwp_pytools27` development on Raijin (see above). All the legacy python libraries on Raijin under `/projects/access/apps/pythonlib` will not be carried across.
+
+The python environments in Gadi will also be called nwp_pytools. After discussions between Milton, Jin and Vinod, it has been agreed that the naming scheme could be of the format nwp_pytools2/YYYY.MM and nwp_pytools3/YYYY.MM. That is, two different "package names" for python 2 and 3 variants, with each environment identified by installation date (similar to Intel compilers). Users will get the latest environment by loading the package without specifying a version (e.g. module load nwp_pytools2).
+
+It was found that for the same yml file, two versions of miniconda produce two different environments. This highlights the risk of depending on third party miniconda installations. Hence it is agreed that Bureau manages its own miniconda versions on Gadi. Wenming has already done this for the `conda/nwp_pytools27` environment on Raijin, where it used conda 4.4 (see section `Base installation`).
+
+The environment related locations proposed by Wenming is:
+```
+conda software: ~access/bom/conda/software
+conda channel: ~access/bom/conda/channel
+conda envs: ~access/bom/conda/env
+conda installations: ~access/apps/miniconda, 
+modules files: ~access/modules/bom_conda_env
+```
+  
 
 
 ## Useful information
