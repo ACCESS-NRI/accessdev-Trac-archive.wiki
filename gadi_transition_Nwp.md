@@ -10,9 +10,21 @@
 
 ## VAR
 
+| **Version** | **Target machine** | **Details** | **Owner** | **Status** |
+| --- | --- | --- | --- | --- |
+| | | | | |
+
 ## SURF
 
+| **Version** | **Target machine** | **Details** | **Owner** | **Status** |
+| --- | --- | --- | --- | --- |
+| | | | | |
+
 ## UM
+
+| **Version** | **Target machine** | **Details** | **Owner** | **Status** |
+| --- | --- | --- | --- | --- |
+| | | | | |
 
 ## VER
 
@@ -39,6 +51,10 @@
 | u-al685/r101300_nciport_fix | Gadi | The suite branch, "r101300_nciport_fix" should be used | Jin Lee | assigned |
 
 ## ACCESS-C3 ????
+
+| **Version** | **Target machine** | **Details** | **Owner** | **Status** |
+| --- | --- | --- | --- | --- |
+| | | | | |
 
 ## Regional Evaluation Suite (RES)
 
