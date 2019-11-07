@@ -34,7 +34,8 @@ Porting of modules and their applications is being tracked at [ Gadi Software St
 
 | **Version** | **Target machine** | **Details** | **Owner** | **Status** |
 | --- | --- | --- | --- | --- |
-| | | | | |
+|18.1.1 |Raijin |Build using intel-fc/2019.3.199, gcom/6.8_serial, netcdf/4.7.1, hdf5/1.10.5p and fcm/2019.05.0; test executable on Broadwell nodes  |Vinod Kumar |assigned |
+|18.1.1 |Gadi |Build using same libraries used on Raijin; test the executable on Broadwell nodes using RES  |Vinod Kumar |assigned |
 
 \\\\
 
