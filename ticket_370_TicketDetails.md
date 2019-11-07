@@ -259,6 +259,7 @@ While trial still running:  [GES output](https://accessdev.nci.org.au/~jtl548/ve
 | 20190828T1200Z | glu_ops_process_analysis_satwind | Looks like error during opening of ODB1 | reset to succeeded |
 | 20190904T1200Z | gl[mu]_ops_process_background_cris | the job failed when updating ODB1 | reset to succeeded; not assimilate CrIS for this cycle |
 | 20190904T1200Z | glu_ops_process_analysis_cris | Unknown | reset to succeeded |
+| 20190905T1200Z | glu_ops_process_analysis_atms | Unknown | reset to succeeded |
 
 ## Things to do
 
