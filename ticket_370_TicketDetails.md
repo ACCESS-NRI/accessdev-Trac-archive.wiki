@@ -263,6 +263,8 @@ While trial still running:  [GES output](https://accessdev.nci.org.au/~jtl548/ve
 | 20190905T1200Z | glu_ops_process_analysis_atms | Unknown | reset to succeeded |
 | 20190907T1200Z | glu_ops_process_background_cris | Unknown | Run using `OPS_PRODUCEODB=false` |
 
+**N.B.** I made a mistake: starting from 20190904T1200Z the 4DVar tasks of u-bm976 and u-bn066 did not use CrIS
+
 ## Things to do
 
 * What do `gl?_ops_process_analysis_*` tasks do - generate feedback ODB1? Should these tasks be removed from the suite?
