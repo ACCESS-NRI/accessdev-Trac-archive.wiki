@@ -242,6 +242,7 @@ While trial still running:  [GES output](https://accessdev.nci.org.au/~jtl548/ve
 | 20190902T1800Z | gl_ver_hk_ard | ARD_056_008_+7.00000E+02_T00000_G03_u-bm976-GM.con corrupted | Replaced the corrupted ARDfile with an archived copy; note the archive of ARD was done after all tasks of 20190902T00 so forecasts from 06Z, 12Z and 18Z are not in the ARDFile as well as missing verification stats for 06Z, 12Z and 18Z |
 | 20190904T1200Z | gl[mu]_ops_process_background_cris | the job failed when updating ODB1 | reset to succeeded; not assimilate CrIS for this cycle |
 | 20190904T1200Z | glu_ops_process_analysis_cris | Unknown | reset to succeeded |
+| 20190908T1200Z | glu_ops_process_analysis_iasi | Unknown | reset to succeeded |
 
 ### u-bn066
 
