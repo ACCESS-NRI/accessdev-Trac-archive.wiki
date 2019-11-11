@@ -11,14 +11,15 @@ Porting of modules and their applications is being tracked at [ Gadi Software St
 | **Version** | **Target machine** | **Details** | **Owner** | **Status** |
 | --- | --- | --- | --- | --- |
 | | | | | |
-| rttov/12.3_ifort1903 & rttov/12.3_ifort1903-debug | Raijin | | Milton Woods | done |
+| rttov/11.3b_ifort1903 | Raijin | | Milton Woods | done |
+| rttov/12.3_ifort1903, rttov/12.3_ifort1903-debug | Raijin | | Milton Woods | done |
 
 ## odbserver
 
 | **Version** | **Target machine** | **Details** | **Owner** | **Status** |
 | --- | --- | --- | --- | --- |
 | | | | | |
-| odbserver/0.16.2-ops-intel1903 & odbserver/0.16.2-ops-intel1903-debug | Raijin | | Milton Woods | done |
+| odbserver/0.16.2-ops-intel1903, odbserver/0.16.2-ops-intel1903-debug | Raijin | | Milton Woods | done |
 
 \\\\
 
