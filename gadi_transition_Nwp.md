@@ -2,6 +2,8 @@
 
 Porting of modules and their applications is being tracked at [ Gadi Software Stack - /apps ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/gadi/transition/access modules]] and [[https://opus.nci.org.au/display/Help/Gadi+Software+Catalogue #).
 
+\\\\
+
 # NWP Components
 
 ## OPS
@@ -9,7 +11,7 @@ Porting of modules and their applications is being tracked at [ Gadi Software St
 | **Version** | **Target machine** | **Details** | **Owner** | **Status** |
 | --- | --- | --- | --- | --- |
 | | | | | |
-| ops-2018.02.2 | Raijin | Build using intel-fc/???? and intel-mpi/????; test executable on Broadwell nodes | ???? | unassigned |
+| ops-2018.02.2 | Raijin | Build using intel-fc/2019.3.199 and intel-mpi/2019.3.199; test executable on Broadwell nodes | Jin Lee | assigned |
 | " | Gadi | " | ???? | unassigned |
 
 ## VAR
