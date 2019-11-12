@@ -118,7 +118,11 @@ Under **User Information and Target Machine -> Target Machine**, set:
 Under **!Input/Output Control and Resources -> Time Convention and SCRIPT Environment Variables**, set:
  * **DATAM** to the output directory for model outputs (e.g. '/g/data/$PROJECT/$USER/umui/$RUNID')
  * **DATAW** to the output directory for log files & namelists (e.g. '/scratch/$PROJECT/$USER/umui/$RUNID')
-These can be set to the same path if desired
+These can be set to the same path if desired'
+
+Under **!Input/Output Control and Resources -> User hand edit files**, add to the end:
+ * '~access/gadi/handedits/um7.3'
+and put a 'Y' in the second column to enable it
 
 Under **FCM Configuration -> FCM Extract and Build directories and Output levels**, set:
  * **Target machine root extract directory (UM_ROUTDIR)** to a path on /scratch (e.g '/scratch/$PROJECT/$USER/um_builds'). Note the build system adds on '$USER/$RUNID' to this path automatically.
