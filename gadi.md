@@ -107,7 +107,21 @@ root-dir{work}=gadi*=/scratch/a12/abc123
 
 #### UMUI (UM vn7 / ACCESS 1)
 
-Instructions to be provided
+A hand edit script will apply most of the required changes to central data paths and modules needed to run a UMUI job on Gadi, however you will need to manually change run output paths
+
+**Configuration Modifications:**
+
+Under **User Information and Target Machine -> Target Machine**, set:
+ * **Machine Name** to 'gadi'
+ * **Number of processors E-W and N-S** so that their product is a multiple of 48 (the number of cores per node on Gadi)
+
+Under **!Input/Output Control and Resources -> Time Convention and SCRIPT Environment Variables**, set:
+ * **DATAM** to the output directory for model outputs (e.g. '/g/data/$PROJECT/$USER/umui/$RUNID')
+ * **DATAW** to the output directory for log files & namelists (e.g. '/scratch/$PROJECT/$USER/umui/$RUNID')
+These can be set to the same path if desired
+
+Under **FCM Configuration -> FCM Extract and Build directories and Output levels**, set:
+ * **Target machine root extract directory (UM_ROUTDIR)** to a path on /scratch (e.g '/scratch/$PROJECT/$USER/um_builds'). Note the build system adds on '$USER/$RUNID' to this path automatically.
 
 ### Transition work progress
 
