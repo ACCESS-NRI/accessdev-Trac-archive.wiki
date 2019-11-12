@@ -112,8 +112,8 @@ A hand edit script will apply most of the required changes to central data paths
 **Configuration Modifications:**
 
 Under **User Information and Target Machine -> Target Machine**, set:
- * **Machine Name** to 'gadi'
  * **Number of processors E-W and N-S** so that their product is a multiple of 48 (the number of cores per node on Gadi)
+Keep **Machine Name** as 'raijin', this is needed to get the correct build configuration.
 
 Under **!Input/Output Control and Resources -> Time Convention and SCRIPT Environment Variables**, set:
  * **DATAM** to the output directory for model outputs (e.g. '/g/data/$PROJECT/$USER/umui/$RUNID')
