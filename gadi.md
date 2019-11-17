@@ -20,6 +20,10 @@ Gadi is NCI's new high performance computer, expected to come online in November
 * New /scratch space - Very large (!) quotas, but files will be automatically deleted after 90 days
 * Only latest /apps modules - Old versions of modules currently on Raijin will not be moved to Gadi, see above link for list
 
+### Important Notes from Gadi
+* You may update the default **$PROJECT** and **$SHELL** at **$HOME/.config/gadi-login.conf**
+* You must use full name **accessdev.nci.org.au** to log into accessdev on gadi: **accessdev** is not recognised on gadi; however, on accessdev, you may use either **gadi** or the full name **gadi.nci.org.au**
+
 ### Configuring ACCESS Jobs for Gadi
 
 The ACCESS support team will be providing instructions for running ACCESS on Gadi once we have more information. You can contact us by emailing cws_help@nci.org.au
