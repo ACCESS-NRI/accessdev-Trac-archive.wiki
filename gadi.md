@@ -170,3 +170,11 @@ QSUB
 [[gadi/transition/access modules]]
 
 [[gadi/transition/Nwp]]
+
+
+### Comnnections to external hosts/systems
+
+#### UKMO / JASMIN
+
+I have no information at this time and I will populate this section when I get it.  I have sent a friendly email to Joao Teixeira as an intial step.  Griff.  2019-11-20.
+
