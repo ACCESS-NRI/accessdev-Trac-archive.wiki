@@ -129,6 +129,42 @@ Under **!Input/Output Control and Resources -> User hand edit files**, add a new
 Under **FCM Configuration -> FCM Extract and Build directories and Output levels**, set:
  * **Target machine root extract directory (UM_ROUTDIR)** to a path on /scratch (e.g '/scratch/$PROJECT/$USER/um_builds'). Note the build system adds on '$USER/$RUNID' to this path automatically.
 
+### Configuring PBS Jobs for Python for Gadi
+
+Gadi - ACCESS infrastructure - Question on conda module
+
+I have been able to successfully submit a Python (2.7.15) job to PBS, but it appears that I need to source my .bashrc that has been modified by the `conda init` command for it to work.
+
+This seems a bit NQR, so I am asking if I have got it right?  Is this really what I need to do to run a python 2.7.15 script?
+
+Griff.
+
+Working snippet below:
+```
+qsub << QSUB
+source ${HOME}/.bashrc
+
+module use /g/data/hh5/public/modules
+module avail conda
+module load conda/analysis27-18.10
+
+conda list
+conda info
+conda info --envs
+
+conda activate analysis27-18.10
+
+python --version
+
+python << EOF
+import numpy as np
+print np.version
+EOF
+
+QSUB
+```
+
+
 ### Transition work progress
 
 [[gadi/transition/access modules]]
