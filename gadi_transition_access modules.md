@@ -13,7 +13,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=cdat-lite =| 4 |     |Is this in conda? -saw    |   |
 |=cmake =| 1 |     |Should be a central module -saw    |   |
 |=cms =| 1 |clex     | Delteted   |   |
-|=conda =| 1 | wml548 | Required by conda env installation - 4.3, 4.4, 4.5, 4.6 and 4.7 to be installed |   |
+|=conda =| 1 | wml548 | See miniconda |   |
 |=cylc =| 1 |     |Required    |   |
 |=drhook =| 5 |     |Required    |   |
 |=dummygrib =| 1 |     |Required    |   |
@@ -35,7 +35,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=mars =| 6 | ttl548 | Required for mars-like interface to grib archive |   |
 |=mdssdiff =| 1 | CLEX  |   Now in conda - deleted |   |
 |=metview =| 1 | ttl548   | Required   |   |
-|=miniconda =| 5 | wml548 | Required for conda env installation   |   |
+|=miniconda =| 5 | wml548 | 4.3, 4.4 and 4.7 installed |   |
 |=miniconda3 =| 1 | wml548 | Deprecated - to be replaced by  miniconda |   |
 |=mnctools =| 1 | CLEX   |  Now in conda - to be deleted  |   |
 |=moose-client-wrapper =| 4 | wml548 | Required   |   |
@@ -53,7 +53,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=nmlcompare =| 1 | aph502    |   Deleted |   |
 |=nmoc-utils =| 1 | ttl548    | Required - various BoM utils   |   |
 |=nwp_plot =| 4 | wml548 | Required - for NWP plotting |   |
-|=nwp_pytools =| ? | ???? | Required - for suites, model evaluation and verification |   |
+|=nwp_pytools =| ? | wml548 | Required - for suites, model evaluation and verification |   |
 |=oasis3 =| 1 |     |Requried    |   |
 |=oasis3-mct-local =| 9 | mrd599    | Required for ACCESS-CM2.   |   |
 |=oasis3-mct-longrun =| 3 |     |    |   |
@@ -67,7 +67,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=pnetcdf =| 1 |     |    |   |
 |=pspline =| 1 | ttl548 | Required  |   |
 |=py_utils =| 1 | wml548 | Required |   |
-|=rmedtools =| 1 | wml548 | Required |   |
+|=rmedtools =| 1 | wml548 | Installed |   |
 |=robodoc =| 1 | wml548 | Required |   |
 |=rose =| 13 |     |Required    |   |
 |=rttov =| 20 | mjw548 | Required for OPS/VAR |   |
