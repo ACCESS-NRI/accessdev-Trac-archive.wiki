@@ -154,7 +154,7 @@ This seems a bit NQR, so I am asking if I have got it right?  Is this really wha
 
 Griff.
 
-Improved Improved snippet (Courtesy of Belinda) using {source} instead of {conda}:
+Improved Improved snippet (Courtesy of Belinda) using `source` instead of `conda`:
 ```
 qsub << QSUB
 module use /g/data/hh5/public/modules
