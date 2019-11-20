@@ -229,6 +229,10 @@ QSUB
 
 ### Comnnections to external hosts/systems
 
+#### `r-dm` equivalent on `gadi`
+
+Do we have a datamover node on `gadi`?
+
 #### UKMO / JASMIN
 
 I have no information at this time and I will populate this section when I get it.  I have sent a friendly email to Joao Teixeira as an intial step.  Griff.  2019-11-20.
