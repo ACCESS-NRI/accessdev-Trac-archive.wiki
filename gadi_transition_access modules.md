@@ -100,7 +100,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=pythonlib/ScientificPython =| 1 |     |Deprecated - to delete |   |
 |=pythonlib/Shapely =| 2 |     |Deprecated - to delete |   |
 |=pythonlib/afterburner =| 2 |     |Deprecated - to delete |   |
-|=pythonlib/ants =| 8 | wml548 | 0.10.0 to be ported to Gadi  |   |
+|=pythonlib/ants =| 8 | wml548 | 0.10.0 installed on Gadi  |   |
 |=pythonlib/backports =| 1 |     |Deprecated - to delete |   |
 |=pythonlib/backports.ssl_match_hostname =| 1 |     |Deprecated - to delete |   |
 |=pythonlib/basemap =| 2 |     |Deprecated - to delete |   |
