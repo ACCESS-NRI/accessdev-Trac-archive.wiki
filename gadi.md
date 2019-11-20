@@ -235,5 +235,11 @@ gadi-dm.nci.org.au      or if needing to reference a specific one   gadi-dm-[01-
 
 #### UKMO / JASMIN
 
-I have no information at this time and I will populate this section when I get it.  I have sent a friendly email to Joao Teixeira as an intial step.  Griff.  2019-11-20.
+I have no information at this time and I will be discussing the issue with Milton Woods.  I populate this section when I get it.  I have sent a friendly email to Joao Teixeira as an intial step.  Griff.  2019-11-21.
 
+Joao Teixeira has responded with an invitation to review the "set of instructions to help UM Partners into joining JASMIN and access MASS ahead of the GC4 assessment.".  
+
+```
+These are not yet finalised (they need reviewing) but since you are going through this process at the moment they could possibly be useful for you? Feel free to point out anything that I may have miss and that you find important for people at BoM 😊
+https://code.metoffice.gov.uk/trac/jumps/wiki/JASMIN
+```
