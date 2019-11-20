@@ -171,7 +171,7 @@ EOF
 QSUB
 ```
 
-Improved snippet (Courtesy of Belinda):
+Improved snippet with `conda` diagnostic information (Courtesy of Belinda):
 ```
 qsub << QSUB
 module use /g/data/hh5/public/modules
