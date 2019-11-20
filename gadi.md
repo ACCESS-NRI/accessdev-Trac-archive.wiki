@@ -154,6 +154,46 @@ This seems a bit NQR, so I am asking if I have got it right?  Is this really wha
 
 Griff.
 
+Improved Improved snippet (Courtesy of Belinda) using {source} instead of {conda}:
+```
+qsub << QSUB
+module use /g/data/hh5/public/modules
+module load conda/analysis27-18.10
+source activate analysis27-18.10
+
+python --version
+
+python << EOF
+import numpy as np
+print np.version
+EOF
+
+QSUB
+```
+
+Improved snippet (Courtesy of Belinda):
+```
+qsub << QSUB
+module use /g/data/hh5/public/modules
+module avail conda
+module load conda/analysis27-18.10
+
+conda list
+conda info
+conda info --envs
+
+source activate analysis27-18.10
+
+python --version
+
+python << EOF
+import numpy as np
+print np.version
+EOF
+
+QSUB
+```
+
 Working snippet below:
 ```
 qsub << QSUB
