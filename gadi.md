@@ -229,9 +229,9 @@ QSUB
 
 ### Comnnections to external hosts/systems
 
-#### `r-dm` equivalent on `gadi`
+#### gadi datamovers
 
-Do we have a datamover node on `gadi`?
+gadi-dm.nci.org.au      or if needing to reference a specific one   gadi-dm-[01-06].nci.org.au
 
 #### UKMO / JASMIN
 
