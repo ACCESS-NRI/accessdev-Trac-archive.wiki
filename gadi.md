@@ -59,6 +59,7 @@ root-dir{share/cycle}=gadi*=/scratch/a12/abc123
 root-dir{share}=gadi*=/scratch/a12/abc123
 root-dir{work}=gadi*=/scratch/a12/abc123
 ```
+   You may wish to send the 'share' outputs, which include the model output files, to /g/data instead of /scratch
 
 2. Set up the HPC task in your Rose suite. This will vary depending on the suite you're using, but should be something like this for a GA job
 
