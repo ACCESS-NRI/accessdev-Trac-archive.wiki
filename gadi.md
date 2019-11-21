@@ -76,7 +76,7 @@ root-dir{work}=gadi*=/scratch/a12/abc123
              export PATH=~access/bin:$PATH
              module use ~access/modules
 
-             module load openmpi/3.1.4
+             module load openmpi/4.0.1
              ulimit -s unlimited
          """
          [[[ remote ]]]
@@ -101,9 +101,9 @@ root-dir{work}=gadi*=/scratch/a12/abc123
              export PATH=~access/bin:$PATH
              module use ~access/modules
 
-             module load intel-{cc,fc,mkl}/2019.3.199
-             module load openmpi/3.1.4
-             module load gcom/6.2_ompi.3.1.4 # NOTE! Check GCOM version for your UM version
+             module load intel-compiler/2019.3.199
+             module load openmpi/4.0.1
+             module load gcom/7.0_ompi.4.0.1
              module load fcm
              module load netcdf
              module load drhook
@@ -117,7 +117,6 @@ root-dir{work}=gadi*=/scratch/a12/abc123
             -q = express
             -l ncpus    = 6
             -l mem      = 12gb
-            -l software = intel-compiler
         [[[ environment ]]]
             ROSE_TASK_OPTIONS = -f fcm-make2.cfg
 
