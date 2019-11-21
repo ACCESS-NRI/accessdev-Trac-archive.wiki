@@ -195,6 +195,13 @@ QSUB
 
 I have noticed that the conda information about the python version number does not match the python version number:
 
+Since the Python 2 environment has the same thing, I am guessing this is not important.
+```
+         python version : 3.7.5.final.0
+analysis27-18.10      *  /g/data3/hh5/public/apps/miniconda3/envs/analysis27-18.10
+Python 2.7.15
+```
+
 ```
 # packages in environment at /g/data3/hh5/public/apps/miniconda3/envs/analysis3-19.10:
 ...
