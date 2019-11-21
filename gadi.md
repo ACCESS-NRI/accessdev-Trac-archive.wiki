@@ -62,7 +62,9 @@ root-dir{work}=gadi*=/scratch/a12/abc123
 
 2. Set up the HPC task in your Rose suite. This will vary depending on the suite you're using, but should be something like this for a GA job
 
-   Copy site/nci_raijin.rc to **site/nci_gadi.rc**, and edit to set up **HPC** and **UMBUILD_RESOURCE**
+   Copy site/nci_raijin.rc to **site/nci_gadi.rc**, and edit to set up **HPC** and **UMBUILD_RESOURCE**, then set SITE in your rose configuration to 'nci_gadi'
+
+   Some GA suites check to make sure that the site is in a pre-approved list, if you run into errors you can just edit the site/nci_raijin.rc file instead and leave SITE unchanged in your rose configuration
 
    Note you must request access to disk for all projects you're using - this is done here using Cylc's Jinja template system
 ```
@@ -88,7 +90,7 @@ root-dir{work}=gadi*=/scratch/a12/abc123
              -l ncpus = 1
              -l walltime = 1:00:00
              -l mem = 4 gb
-             -l storage = [ '+'.join(['scratch/'+p+'+gdata/'+p for p in storage_projects]) ]
+             # -l storage = [ '+'.join(['scratch/'+p+'+gdata/'+p for p in storage_projects]) ]
              -W umask = 0022
          [[[ environment ]]]
              UMDIR = ~access/umdir
