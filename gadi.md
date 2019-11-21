@@ -93,6 +93,8 @@ root-dir{work}=gadi*=/scratch/a12/abc123
          [[[ environment ]]]
              UMDIR = ~access/umdir
              ROSE_TASK_N_JOBS = ${PBS_NCPUS:-1}
+             UM_SIGNALS=''
+
 
     [[ UMBUILD_RESOURCE ]]
          inherit = HPC
