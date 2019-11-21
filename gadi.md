@@ -152,18 +152,11 @@ Under **FCM Configuration -> FCM Extract and Build directories and Output levels
 
 Gadi - ACCESS infrastructure - Question on conda module
 
-I have been able to successfully submit a Python (2.7.15) job to PBS, but it appears that I need to source my .bashrc that has been modified by the `conda init` command for it to work.
-
-This seems a bit NQR, so I am asking if I have got it right?  Is this really what I need to do to run a python 2.7.15 script?
-
-Griff.
-
-Improved Improved snippet (Courtesy of Belinda) using `source` instead of `conda`:
+New Improved snippet (Thanks Scott):
 ```
 qsub << QSUB
 module use /g/data/hh5/public/modules
 module load conda/analysis27-18.10
-source activate analysis27-18.10
 
 python --version
 
@@ -175,54 +168,7 @@ EOF
 QSUB
 ```
 
-Improved snippet with `conda` diagnostic information (Courtesy of Belinda):
-```
-qsub << QSUB
-module use /g/data/hh5/public/modules
-module avail conda
-module load conda/analysis27-18.10
-
-conda list
-conda info
-conda info --envs
-
-source activate analysis27-18.10
-
-python --version
-
-python << EOF
-import numpy as np
-print np.version
-EOF
-
-QSUB
-```
-
-Working snippet below:
-```
-qsub << QSUB
-source ${HOME}/.bashrc
-
-module use /g/data/hh5/public/modules
-module avail conda
-module load conda/analysis27-18.10
-
-conda list
-conda info
-conda info --envs
-
-conda activate analysis27-18.10
-
-python --version
-
-python << EOF
-import numpy as np
-print np.version
-EOF
-
-QSUB
-```
-
+`module load conda/analysis27-18.10` can be replaced with `module load conda/analysis3-19.10` or conda environment of your choice
 
 ### Transition work progress
 
