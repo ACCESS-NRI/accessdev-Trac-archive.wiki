@@ -57,10 +57,10 @@ $ ssh-copy-id -i /home/562/saw562/.ssh/id_rsa.accessdev.pub accessdev.nci.org.au
 
 Configure Gadi to use the key when connecting to Accessdev by adding a new section to '~/.ssh/config':
 ```
-Host accessdev
-HostName accessdev.nci.org.au
+Host accessdev.nci.org.au
 IdentityFile ~/.ssh/id_rsa.accessdev
 ```
+
 
 ### Configuring ACCESS Jobs for Gadi
 
