@@ -135,10 +135,7 @@ root-dir{work}=gadi*=/scratch/a12/abc123
              module load fcm
              module load netcdf
              module load drhook
-             module load grib-api
-             module load libpng
-             module load openjpeg
-             module load zlib
+             module load eccodes
              ulimit -s unlimited
          """
         [[[ directives ]]]
