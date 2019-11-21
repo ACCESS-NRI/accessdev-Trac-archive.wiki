@@ -60,7 +60,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=obstat =| 3 | ttl548  | to be deleted   |   |
 |=odb =| 10 | ttl548    | Required   |   |
 |=odbapi =| 4 |     |    |   |
-|=odbserver =| 5 | mjw548 | Required for OPS |   |
+|=odbserver =| 0.16.2-ops-intel1903{,-debug} | mjw548 | Required for OPS. | Done |
 |=openjpeg =| 1 | ttl548    | Required   |   |
 |=pfunit =| 3 |     |    |   |
 |=pio =| 2 |     |    |   |
@@ -70,7 +70,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=rmedtools =| 1 | wml548 | Installed |   |
 |=robodoc =| 1 | wml548 | Required |   |
 |=rose =| 13 |     |Required    |   |
-|=rttov =| 20 | mjw548 | Required for OPS/VAR |   |
+|=rttov =| {11.3b,12.3}_ifort1903{,-debug} | mjw548 | Required for OPS/VAR | Done |
 |=shumlib =| 7 | mrd599   | Required for UM vn10.8 to 11.1  |   |
 |=sidl =| 1 |     |    |   |
 |=smocs =| 2 | wml548 | Not sure |   |
