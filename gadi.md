@@ -38,6 +38,29 @@ Gadi is NCI's new high performance computer, expected to come online in November
 3)	Also check and correct your /g/data/<project> files as well if you have created any from Gadi this week
         Similarly for any directories and files on gadi:/scratch.
 
+### SSH Setup
+
+#### Cylc connection gadi to accessdev
+
+You will need to set up a passphraseless SSH key for Cylc jobs running on Gadi to communicate back to Accessdev
+
+On Gadi, run
+```
+$ ssh-keygen -f ~/.ssh/id_rsa.accessdev
+```
+Just press 'enter' when prompted for a passphrase
+
+Copy the public key to Accessdev with
+```
+$ ssh-copy-id -i /home/562/saw562/.ssh/id_rsa.accessdev.pub accessdev.nci.org.au
+```
+
+Configure Gadi to use the key when connecting to Accessdev by adding a new section to '~/.ssh/config':
+```
+Host accessdev
+HostName accessdev.nci.org.au
+IdentityFile ~/.ssh/id_rsa.accessdev
+```
 
 ### Configuring ACCESS Jobs for Gadi
 
