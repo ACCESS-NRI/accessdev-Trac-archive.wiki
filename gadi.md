@@ -188,55 +188,11 @@ QSUB
 
 `module load conda/analysis27-18.10` can be replaced with `module load conda/analysis3-19.10` or conda environment of your choice
 
-#### Python version mismatch on conda/analysis3-19.10
+#### Python version mismatch on conda/analysis3-19.10 Explained
 
-I have noticed that the conda information about the python version number does not match the python version number:
+I have noticed that the conda information about the python version number does not match the python version number.
 
-Since the Python 2 environment has the same thing, I am guessing this is not important.
-```
-         python version : 3.7.5.final.0
-analysis27-18.10      *  /g/data3/hh5/public/apps/miniconda3/envs/analysis27-18.10
-Python 2.7.15
-```
-
-```
-# packages in environment at /g/data3/hh5/public/apps/miniconda3/envs/analysis3-19.10:
-...
-...
-     active environment : analysis3-19.10
-    active env location : /g/data3/hh5/public/apps/miniconda3/envs/analysis3-19.10
-...
-...
-         python version : 3.7.5.final.0
-...
-...
-analysis3-19.10       *  /g/data3/hh5/public/apps/miniconda3/envs/analysis3-19.10
-...
-...
-
-Python 3.6.7
-<module 'numpy.version' from '/g/data3/hh5/public/apps/miniconda3/envs/analysis3-19.10/lib/python3.6/site-packages/numpy
-/version.py'>
-4.6.2 of Dec 17 2018 19:36:03 $
-```
-
-This is the output from running this:
-```
-module use /g/data/hh5/public/modules
-module load conda/analysis3-19.10
-
-conda list
-conda info
-conda info --envs
-
-python --version
-python << EOF
-import numpy as np
-print (np.version)
-import netCDF4 as nc
-print(nc.getlibversion())
-EOF
-```
+Scott has confirmed that the conda python version is the version that conda was built under and is always going to be different.
 
 ### Transition work progress
 
