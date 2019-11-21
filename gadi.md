@@ -150,8 +150,6 @@ Under **FCM Configuration -> FCM Extract and Build directories and Output levels
 
 ### Configuring PBS Jobs for Python for Gadi
 
-Gadi - ACCESS infrastructure - Question on conda module
-
 New Improved snippet (Thanks Scott):
 ```
 qsub << QSUB
