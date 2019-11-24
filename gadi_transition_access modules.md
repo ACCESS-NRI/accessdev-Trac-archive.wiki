@@ -8,7 +8,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=DEPRECATED =| 2 | wml548 | Deprecated - to delete  |   |
 |=ancil-utils =| 1 | wml548  | Required - ancillary production for ASCA, canopy height and etc   |   |
 |=bufrdc =| 1 |     |    |   |
-|=cap =| 9 | mrd599, wml548 |Required for ancil generation -saw; 9.1 to be ported |   |
+|=cap =| 9 | mrd599, wml548 |Required for ancil generation -saw; 9.1 ported | under testing  |
 |=cawcr-utils =| 1 | ttl548    | Required - various BoM utils   |   |
 |=cdat-lite =| 4 |     |Is this in conda? -saw    |   |
 |=cmake =| 1 |     |Should be a central module -saw    |   |
