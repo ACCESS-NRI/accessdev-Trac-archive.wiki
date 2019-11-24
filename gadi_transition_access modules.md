@@ -185,6 +185,6 @@ List of applications in ~access/apps without module in ../modules
 |=jasper =| 1.9  | ttl548   | Deprecated - to delete   |   |
 |=modules-common-v2.0.tcl =|   |    |    |   |
 |=pcmdi_metrics =|   |    |    |   |
-|=xconv =|   |    |    |   |
+|=xconv =|   |  saw562  | Installed as a module | done  |
 |=xxdiff =|   |    |    |   |
 |=zenity =|   |wml548 | Deprecated - to delete   |   |
