@@ -217,3 +217,10 @@ Joao Teixeira has responded with an invitation to review the "set of instruction
 These are not yet finalised (they need reviewing) but since you are going through this process at the moment they could possibly be useful for you? Feel free to point out anything that I may have miss and that you find important for people at BoM 😊
 https://code.metoffice.gov.uk/trac/jumps/wiki/JASMIN
 ```
+
+### OpenMP
+
+To use OpenMP and OpenMPI together:
+```
+mpirun -np 48 --map-by node:PE=$OMP_NUM_THREADS --rank-by core true
+```
