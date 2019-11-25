@@ -226,5 +226,5 @@ https://code.metoffice.gov.uk/trac/jumps/wiki/JASMIN
 
 To use OpenMP and OpenMPI together:
 ```
-mpirun -np 48 --map-by node:PE=$OMP_NUM_THREADS --rank-by core true
+mpirun -np 48 --map-by node:PE=$OMP_NUM_THREADS --rank-by core $PROGRAM
 ```
