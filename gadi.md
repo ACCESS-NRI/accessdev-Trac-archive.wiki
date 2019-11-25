@@ -218,6 +218,10 @@ These are not yet finalised (they need reviewing) but since you are going throug
 https://code.metoffice.gov.uk/trac/jumps/wiki/JASMIN
 ```
 
+[Jin LEE] Some tasks of some Rose suites need to access the main MOSRS repositories or the mirrors of the MOSRS repositories when they run on Gadi. To allow this access there are a few things that need to be done: 
+   * Most tasks access the main MOSRS repositories or their mirrors using FCM keywords. These keywords need to be set up on Gadi. Talk to Martin
+   * Mirrors of the MOSRS repositories need to be set up on Gadi. The easiest is to mirror the mirrors on accessdev. Talk to Scott Wales.
+
 ### OpenMP
 
 To use OpenMP and OpenMPI together:
