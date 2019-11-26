@@ -214,6 +214,12 @@ While trial still running:  [GES output](https://accessdev.nci.org.au/~jtl548/ve
   * N216 - 3 gridpoints within the inner core, which means inner core is not quite resolved
   * N108 - 2 gridpoints within the inner core, which means inner core is definitely not resolved
 
+## Further work
+
+* Repeat the trials at a higher resolution
+  * Analysing smaller scales may delay the loss of predictability
+  * What should the ideal background error covariance look like for TC? Will it look like the tropical covariance described by Zagar?
+
 ## Diary of runs
 
 ### u-bl688
