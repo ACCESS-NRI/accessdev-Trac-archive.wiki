@@ -90,10 +90,7 @@ root-dir{work}=gadi*=/scratch/a12/abc123
 
    Some GA suites check to make sure that the site is in a pre-approved list, if you run into errors you can just edit the site/nci_raijin.rc file instead and leave SITE unchanged in your rose configuration
 
-   Note you must request access to disk for all projects you're using - this is done here using Cylc's Jinja template system
 ```
-# Add projects you need storage access to in this list
-{% set storage_projects = ['access', 'w35'] %}
 
 [ runtime ]
     [[ HPC ]]
@@ -114,7 +111,6 @@ root-dir{work}=gadi*=/scratch/a12/abc123
              -l ncpus = 1
              -l walltime = 1:00:00
              -l mem = 4 gb
-             # -l storage = [ '+'.join(['scratch/'+p+'+gdata/'+p for p in storage_projects]) ]
              -W umask = 0022
          [[[ environment ]]]
              UMDIR = ~access/umdir
@@ -144,6 +140,11 @@ root-dir{work}=gadi*=/scratch/a12/abc123
             -l mem      = 12gb
         [[[ environment ]]]
             ROSE_TASK_OPTIONS = -f fcm-make2.cfg
+
+    # Change the existing value of ROSE_LAUNCHER_PREOPTS in UM tasks to use OpenMP
+    [[ ATMOS_RESOURCE ]]
+        [[[ environment ]]]
+            ROSE_LAUNCHER_PREOPTS = -n [ cpus(MAIN_ATM_PROCX, MAIN_ATM_PROCY, MAIN_IOS_NPROC, 1) ] --map-by node:PE=[MAIN_OMPTHR_ATM] --rank-by core
 
 ```
 
