@@ -99,12 +99,13 @@ rmedtools/1.0.0
 
 ## Various family of environments
 * [nwp_pytools](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwp-pytools#)
+* [nwptools_py](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwptools_py#)
 
 ## Gadi transition
 
 Gadi is the new NCI super computer going to be operational on 11 November 2018. It has been decided that the python environment in Gadi will be managed using conda, following up on the `nwp_pytools27` development on Raijin (see [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwp-pytools/nwp-pytools27#)). All the legacy python libraries on Raijin under `/projects/access/apps/pythonlib` will not be carried across.
 
-The python environments in Gadi will also be called nwp_pytools. The details are documented [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwp-pytools#)  
+The python environments in Gadi will also be called nwp_pytools. The details are documented [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwptools_py#)  
 
 
 ## Useful information
