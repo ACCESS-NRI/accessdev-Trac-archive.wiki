@@ -52,7 +52,7 @@ Just press 'enter' when prompted for a passphrase
 
 Copy the public key to Accessdev with
 ```
-$ ssh-copy-id -i /home/562/saw562/.ssh/id_rsa.accessdev.pub accessdev.nci.org.au
+$ ssh-copy-id -i ~/.ssh/id_rsa.accessdev.pub accessdev.nci.org.au
 ```
 
 Configure Gadi to use the key when connecting to Accessdev by adding a new section to '~/.ssh/config':
