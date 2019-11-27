@@ -43,14 +43,16 @@ conda envs: ~access/bom/conda/env
 conda installations: ~access/apps/miniconda, 
 modules files: ~access/modules/bom_conda_env
 ```
+
+Later on the decision was taken to name the environment as [nwptools_py2].
   
-#### nwp_pytools2
+#### nwptools_py2
 
 The development and installation of nwp_pytools2 is described in the following links.
 
-[nwp_pytools2 development](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwp-pytools/nwp-pytools2/development#)
+[nwptools_py2 development](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwp-pytools/nwp-pytools2/development#)
 
-[nwp_pytools2 installation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwp-pytools/nwp-pytools2/installation#)
+[nwptools_py2 installation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwp-pytools/nwp-pytools2/installation#)
 
 
 ## Problems and fixes
