@@ -1,5 +1,7 @@
 # nwp_pytools
 
+## Initial thoughts
+
 We propose "nwp_pytools" as the package name. There is a possibility that we could eventually end up with a total of 4 versions. There is a requirement to support both python2 and python3. Also, as a release strategy, it would be easier to manage if there is an unstable version for each of the above packages. The module could be potentially named as:
 
 ```
@@ -13,9 +15,9 @@ Note 1. It would be worth having a tag for a particular nwp_pytools version, ind
 
 Note 2. The naming convention 'unstable' is used by CoE but we may use `dev` instead since each `dev` release would be reasonably stable and would become the basis for the next 'os' release (?) 
 
-### Documentation on the installation of each individual environment
+## Documentation on the installation of each individual environment
 
-#### Raijin
+### Raijin
 
 It was decided that the python2.7 based conda environment on Raijin will be called `nwp_pytools27`. This will be the sole BoM managed conda environment available on Raijin. The environment was developed with the following requirements in mind:
  * Can be used in various NWP related suites used here (e.g.: RES, GES, global PS)
@@ -27,7 +29,7 @@ The development and installation of nwp_pytools27 is described in the following 
 
 [nwp_pytools27 installation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwp-pytools/nwp-pytools27/installation#)
 
-#### Gadi
+### Gadi
 
 After discussions between Milton, Jin and Vinod, it has been agreed that the naming scheme could be of the format nwp_pytools2/YYYY.MM and nwp_pytools3/YYYY.MM. That is, two different "package names" for python 2 and 3 variants, with each environment identified by installation date (similar to Intel compilers). Users will get the latest environment by loading the package without specifying a version (e.g. module load nwp_pytools2).
 
@@ -42,7 +44,15 @@ conda installations: ~access/apps/miniconda,
 modules files: ~access/modules/bom_conda_env
 ```
   
+#### nwp_pytools2
 
-### Problems and fixes
+The development and installation of nwp_pytools2 is described in the following links.
+
+[nwp_pytools2 development](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwp-pytools/nwp-pytools2/development#)
+
+[nwp_pytools2 installation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwp-pytools/nwp-pytools2/installation#)
+
+
+## Problems and fixes
 
 * On Raijin, if you have already loaded `conda/python27` then to load `conda/nwp_pytools27` you have to unload `conda/python27`. However unloading `conda/python27` seems to leave behind some settings which produce weird side-effect: e.g. gvim behaves in a strange way. The best solution is not to use `conda/python27` at all.
