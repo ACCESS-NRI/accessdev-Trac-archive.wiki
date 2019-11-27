@@ -1,6 +1,6 @@
-## Installation Notes for nwp-pytools27
+## Development notes for nwp_pytools27
 
-The following is an initial list of packages for conda/nwp-pytools27 environment, given in the format of yml file. There are obviously a few packages that are not in the channels. Claire Carouge from the CoE recommend we create our own channel. Otherwise, this has to be installed out of the source code directly.
+The following is an initial list of packages for conda/nwp_pytools27 environment, given in the format of yml file. There are obviously a few packages that are not in the channels. Claire Carouge from the CoE recommend we create our own channel. Otherwise, this has to be installed out of the source code directly.
 
 There are a few things to be noted:
    1. The mule package in the anaconda cloud is quite old (vn 1.2) and the um_utils does not exists. So these packages were installed manually from the source files downloaded off the GitHub.The source files I downloaded (vn 2017.08) can be found under:
@@ -23,7 +23,7 @@ There are a few things to be noted:
   2. The iris version that works with both GES and RES is found to be iris=1.13.0. Later versions of iris (tested 2.0.0) were found to have a compatibility issue with numpy by calling the dask module. Basically, later version of iris calls dask which inturn calls `numpy.nancumprod` function, available only on numpy 1.13.0 or later. However, upgrading to a later version (numpy1.16.4) resulted in an unstable installation with further dependency issues. Hence, we reverted back to the earlier numpy=1.11.3 version. However, the iris=1.13.0 is not compatible with eccodes and cdo packages available via the conda-forge channel. Hence we had to omit these two modules from our installation.  
 
 ```
-name: nwp-pytools27
+name: nwp_pytools27
 channels:
   - jochym
   - scitools/label/archive
