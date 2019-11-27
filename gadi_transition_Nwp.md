@@ -79,11 +79,13 @@ Porting of modules and their applications is being tracked at [ Gadi Software St
 | | | | | |
 | u-al685/r101300_nciport_fix | Gadi | The suite branch, "r101300_nciport_fix" should be used | Jin Lee | assigned |
 
-## ACCESS-C3 ????
+## ACCESS-C3
 
 | **Version** | **Target machine** | **Details** | **Owner** | **Status** |
 | --- | --- | --- | --- | --- |
 | | | | | |
+| u-aq055 | Gadi | Precursor suite is u-al072; used in GeoCloud assimilation; uses ops-2016.11.0, var-2016.11.2, surf-2016.07.0, UM10.6 | | |
+| u-aw499 | Gadi | | | |
 
 ## Regional Evaluation Suite (RES)
 
