@@ -10,7 +10,7 @@ conda 4.4.9
 wml548@raijin5 ~]cd /projects/access/apps/conda
 ```
 
-This is the environment files [./nwp_pytools27_1.0.0.yml nwp_pytools27_1.0.0.yml]. The env will be installed at **/projects/access/apps/conda**
+This is the environment files [nwp_pytools27_1.0.0.yml](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwp-pytools27/nwp_pytools27_1.0.0.yml#). The env will be installed at **/projects/access/apps/conda**
 ```
 conda env create --prefix /projects/access/apps/conda/nwp_pytools27 -f nwp_pytools27_1.0.0.yml
 ```
