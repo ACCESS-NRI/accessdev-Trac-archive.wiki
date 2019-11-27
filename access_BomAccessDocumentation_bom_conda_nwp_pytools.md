@@ -17,9 +17,15 @@ Note 2. The naming convention 'unstable' is used by CoE but we may use `dev` ins
 
 #### nwp_pytools27 on Raijin
 
-[nwp_pytools27 development and testing](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwp-pytools/nwp-pytools27#)
+[nwp_pytools27 development](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwp-pytools/nwp-pytools27/development#)
 
-[nwp_pytools27 installation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwp-pytools27#)
+[nwp_pytools27 installation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda/nwp-pytools/nwp-pytools27/installation#)
+
+#### nwp_pytools2 on Gadi
+
+
+
+
 
 ### Problems and fixes
 
