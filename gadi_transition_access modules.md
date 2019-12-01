@@ -187,5 +187,5 @@ List of applications in ~access/apps without module in ../modules
 |=pcmdi_metrics =|   |    |    |   |
 |=xconv =|   |  saw562  | Installed as a module | done  |
 |=xancil =|   |  saw562  | Installed as a module | done  |
-|=xxdiff =|   |    |    |   |
+|=xxdiff =|   | wml548   | Installed as a module | done  |
 |=zenity =|   |wml548 | Deprecated - to delete   |   |
