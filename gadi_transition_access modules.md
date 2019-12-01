@@ -6,9 +6,9 @@ Note there are a small number of applications in ~access/apps without modules, s
 |# **Module Name**|# **Versions**|# **Owner**|# **!Action/Notes**|# **Status**|
 | --- | --- | --- | --- | --- |
 |=DEPRECATED =| 2 | wml548 | Deprecated - to delete  |   |
-|=ancil-utils =| 1 | wml548  | Required - ancillary production for ASCA, canopy height and etc   |   |
+|=ancil-utils =| 1 | wml548  | Required - ancillary production for ASCA, canopy height and etc   | waiting for IDL  |
 |=bufrdc =| 1 |     |    |   |
-|=cap =| 9 | mrd599, wml548 |Required for ancil generation -saw; 9.1 ported | under testing  |
+|=cap =| 9 | mrd599, wml548 |Required for ancil generation -saw; 9.1 ported-wml548 | under testing  |
 |=cawcr-utils =| 1 | ttl548    | Required - various BoM utils   |   |
 |=cdat-lite =| 4 |     |Is this in conda? -saw    |   |
 |=cmake =| 1 |     |Should be a central module -saw    |   |
@@ -28,22 +28,22 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=hdf5 =| 1 |     |Central module    |   |
 |=imagej =| 1 | aph502  |  Deprecated - to delete   |   |
 |=iris =| 6 |     |Available in Conda    |   |
-|=java =| 2 | wml548 |Central module: required by trui    |   |
+|=java =| 2 | wml548 |Central module: required by trui    | will use /apps/java first |
 |=libmo_unpack =| 1 |    |  Only used by iris so now replaced by conda |   |
 |=libpng =| 1 |     |    |   |
 |=magics++ =| 1 | ttl548 | Required for Metview, ../apps/magics2 to be deleted    |   |
 |=mars =| 6 | ttl548 | Required for mars-like interface to grib archive |   |
 |=mdssdiff =| 1 | CLEX  |   Now in conda - deleted |   |
 |=metview =| 1 | ttl548   | Required   |   |
-|=miniconda =| 5 | wml548 | 4.3, 4.4 and 4.7 installed |   |
+|=miniconda =| 5 | wml548 | 4.3, 4.4, 4.6 and 4.7 installed |   |
 |=miniconda3 =| 1 | wml548 | Deprecated - to be replaced by  miniconda |   |
 |=mnctools =| 1 | CLEX   |  Now in conda - to be deleted  |   |
-|=moose-client-wrapper =| 4 | wml548 | Required   |   |
+|=moose-client-wrapper =| 4 | wml548 | Required   | done |
 |=mpas =| 1 |     |    |   |
 |=mysql =| 1 | ttl548    | Deprecated - to delete    |   |
 |=ncas-utils =| 1 |     |    |   |
 |=nccompress =| 1 |clex     |Now in Conda  - deleted  |   |
-|=nci_admin =| 1 | wml548 | Required - managing BOM project resources |   |
+|=nci_admin =| 1 | wml548 | Required - managing BOM project resources | done |
 |=ncimonitor =| 1 |clex     |Now in Conda  -deleted  |   |
 |=netcdf =| 1 |     |Central module    |   |
 |=netcdf-access =| 1 |     |Central module    |   |
@@ -53,7 +53,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=nmlcompare =| 1 | aph502    |   Deleted |   |
 |=nmoc-utils =| 1 | ttl548    | Required - various BoM utils   |   |
 |=nwp_plot =| 4 | wml548 | Required - for NWP plotting |   |
-|=nwp_pytools =| ? | wml548 | Required - for suites, model evaluation and verification |   |
+|=nwp_pytools =| ? | wml548 | Required - for suites, model evaluation and verification | done: renamed as nwptools_py2.YYYYMM |
 |=oasis3 =| 1 |     |Requried    |   |
 |=oasis3-mct-local =| 9 | mrd599    | Required for ACCESS-CM2.   |   |
 |=oasis3-mct-longrun =| 3 |     |    |   |
@@ -67,8 +67,8 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=pnetcdf =| 1 |     |    |   |
 |=pspline =| 1 | ttl548 | Required  |   |
 |=py_utils =| 1 | wml548 | Required |   |
-|=rmedtools =| 1 | wml548 | Installed |   |
-|=robodoc =| 1 | wml548 | Required |   |
+|=rmedtools =| 1 | wml548 | Installed | done |
+|=robodoc =| 1 | wml548 | Required | done |
 |=rose =| 13 |     |Required    |   |
 |=rttov =| {11.3b,12.3}_ifort1903{,-debug} | mjw548 | Required for OPS/VAR | Done |
 |=shumlib =| 7 | mrd599   | Required for UM vn10.8 to 11.1  |   |
@@ -77,12 +77,12 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=sms =| 1 | wml548 | Deprecated - to delete   |   |
 |=stash_utils =| 1 | wml548 | Required? |   |
 |=suite_audit =| 1 | wml548 | Required? |   |
-|=trui =| 2 | wml548 | Required |   |
+|=trui =| 2 | wml548 | Required | waiting for ant |
 |=um =| 1 |    | Used by some UMUI versions, incl vn7.3   |   |
 |=um2netcdf-niwa =| 1 |     |    |   |
 |=ver =| 1 | wml548 | Required - RMED/GMED |   |
 |=verify =| 4 | ttl548 | Deprecated - to delete   |   |
-|=verpy =| 3 | wml548 | Required - RMED/GMED  |   |
+|=verpy =| 3 | wml548 | Required - RMED/GMED  | done  |
 |=wrf =| 1 | aph502   | Deleted   |   |
 |=zlib =| 1 | ttl548    |Central module    |   |
 |=pythonlib/ARCCSSive =| 7 |     |Deprecated - Python modules to be replaced with CLEX/BoM Conda environments   |   |
@@ -100,7 +100,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=pythonlib/ScientificPython =| 1 |     |Deprecated - to delete |   |
 |=pythonlib/Shapely =| 2 |     |Deprecated - to delete |   |
 |=pythonlib/afterburner =| 2 |     |Deprecated - to delete |   |
-|=pythonlib/ants =| 8 | wml548 | 0.10.0 installed on Gadi  |   |
+|=pythonlib/ants =| 8 | wml548 | 0.10.0 and 0.11.0 installed on Gadi  | done |
 |=pythonlib/backports =| 1 |     |Deprecated - to delete |   |
 |=pythonlib/backports.ssl_match_hostname =| 1 |     |Deprecated - to delete |   |
 |=pythonlib/basemap =| 2 |     |Deprecated - to delete |   |
@@ -123,7 +123,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=pythonlib/functools32 =| 1 |     |Deprecated - to delete |   |
 |=pythonlib/gprof2dot =| 1 |     |Deprecated - to delete |   |
 |=pythonlib/h5netcdf =| 1 |     |Deprecated - to delete |   |
-|=pythonlib/h5py =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/h5py =| 1 | wml548 | In nwptools_py2.201911 | done  |
 |=pythonlib/ipython =| 2 |     |Deprecated - to delete |   |
 |=pythonlib/iris =| 6 |     |Deprecated - to delete |   |
 |=pythonlib/iris_grib =| 1 |     |Deprecated - to delete |   |
@@ -147,14 +147,14 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=pythonlib/pp =| 1 |     |Deprecated - to delete |   |
 |=pythonlib/previous =| 2 |     |Deprecated - to delete |   |
 |=pythonlib/psutil =| 1 |     |Deprecated - to delete |   |
-|=pythonlib/pybufr_ecmwf =| 1 | ttl548    |Deprecated - to delete |   |
+|=pythonlib/pybufr_ecmwf =| 1 | wml548, ttl548 | In nwptools_py2.201911 | done |
 |=pythonlib/pygrib =| 1 |     |Deprecated - to delete |   |
 |=pythonlib/pyhdf =| 1 |     |Deprecated - to delete |   |
 |=pythonlib/pyke =| 1 |     |Deprecated - to delete |   |
 |=pythonlib/pyshp =| 1 |     |Deprecated - to delete |   |
 |=pythonlib/pyspharm =| 1 |     |Deprecated - to delete |   |
 |=pythonlib/pytest =| 2 |     |Deprecated - to delete |   |
-|=pythonlib/python-bufr =| 1 |     |Deprecated - to delete |   |
+|=pythonlib/python-bufr =| 1 | wml548 | required | done  |
 |=pythonlib/python-common-v2 =| 1 |     |Deprecated - to delete |   |
 |=pythonlib/python2-prereqs =| 1 |     |Deprecated - to delete |   |
 |=pythonlib/pytz =| 2 |     |Deprecated - to delete |   |
