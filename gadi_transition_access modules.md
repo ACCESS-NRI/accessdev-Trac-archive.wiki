@@ -66,7 +66,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=pio =| 2 |     |    |   |
 |=pnetcdf =| 1 |     |    |   |
 |=pspline =| 1 | ttl548 | Required  |   |
-|=py_utils =| 1 | wml548 | Required |   |
+|=py_utils =| 1 | wml548 | Required? |   |
 |=rmedtools =| 1 | wml548 | Installed | done |
 |=robodoc =| 1 | wml548 | Required | done |
 |=rose =| 13 |     |Required    |   |
@@ -80,7 +80,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=trui =| 2 | wml548 | Required | waiting for ant |
 |=um =| 1 |    | Used by some UMUI versions, incl vn7.3   |   |
 |=um2netcdf-niwa =| 1 |     |    |   |
-|=ver =| 1 | wml548 | Required - RMED/GMED |   |
+|=ver =| 1 | wml548, vvk548 | Required - RMED/GMED |   |
 |=verify =| 4 | ttl548 | Deprecated - to delete   |   |
 |=verpy =| 3 | wml548 | Required - RMED/GMED  | done  |
 |=wrf =| 1 | aph502   | Deleted   |   |
