@@ -52,7 +52,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=ninja =| 1 | aph502   |  Deprecated - to delete  |   |
 |=nmlcompare =| 1 | aph502    |   Deleted |   |
 |=nmoc-utils =| 1 | ttl548    | Required - various BoM utils   |   |
-|=nwp_plot =| 4 | wml548 | Required - for NWP plotting |   |
+|=nwp_plot =| 4 | wml548 | Required - for NWP plotting | done: problems opening grib files  |
 |=nwp_pytools =| ? | wml548 | Required - for suites, model evaluation and verification | done: renamed as nwptools_py2.YYYYMM |
 |=oasis3 =| 1 |     |Requried    |   |
 |=oasis3-mct-local =| 9 | mrd599    | Required for ACCESS-CM2.   |   |
