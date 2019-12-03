@@ -30,13 +30,17 @@ Porting of modules and their applications is being tracked at [ Gadi Software St
 
 ## OPS
 
-| **Version** | **Target machine** | **Details** | **Owner** | **Status** |
-| --- | --- | --- | --- | --- |
+| **Version** | **Target machine** | **Details** | Related ticket | **Owner** | **Status** |
+| --- | --- | --- | --- | --- | --- |
 | | | | | |
-| ops-2018.02.2 | Raijin | Build using intel-fc/2019.3.199 and intel-mpi/2019.3.199; test executable on Broadwell nodes | Jin Lee | assigned |
-| " | Gadi | Build using intel-fc/2019.5.281 and intel-mpi/2019.5.281; test executable on Cascade Lake nodes; see [OPS ticket #2273](https://code.metoffice.gov.uk/trac/ops/ticket/2273) | Jin Lee |  in progress |
-| ops-2017.07.0 for older APS3 suites | gadi | | Susan | branch created from shared branch |
-| ops-2019.02.0_bom_deploy for APS3 | gadi | | Susan | branch created from shared branch |
+| ops-2018.02.2 | Raijin | Build using intel-fc/2019.3.199 and intel-mpi/2019.3.199; test executable on Broadwell nodes | | Jin Lee | assigned |
+| " | Gadi | * Using `intel-fc/2019.5.281` and `intel-mpi/2019.5.281` build succeeds 
+
+ * Submitting jobs to Cascade Lake nodes 
+
+ * All ops_create* and ops_process* rose-stem tasks succeed but rose_ana tasks fail; see [OPS ticket #2273](https://code.metoffice.gov.uk/trac/ops/ticket/2273) | | Jin Lee |  in progress |
+| ops-2017.07.0 for older APS3 suites | gadi | | | Susan | branch created from shared branch |
+| ops-2019.02.0_bom_deploy for APS3 | gadi | | | Susan | branch created from shared branch |
 
 
 ## VAR
