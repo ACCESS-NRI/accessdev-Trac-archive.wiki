@@ -33,8 +33,14 @@ Porting of modules and their applications is being tracked at [ Gadi Software St
 | **Version** | **Target machine** | **Details** | **Related ticket** | **Owner** | **Status** |
 | --- | --- | --- | --- | --- | --- |
 | | | | | |
-| ops-2018.02.2 | Raijin | Build using intel-fc/2019.3.199 and intel-mpi/2019.3.199; test executable on Broadwell nodes | [OPS ticket #2260](https://code.metoffice.gov.uk/trac/ops/ticket/2260) | Jin Lee | in progress |
-| ops-2018.02.2 | Gadi | * Using `intel-fc/2019.5.281` and `intel-mpi/2019.5.281` build succeeds 
+| ops-2018.02.2 | Raijin | * Using intel-fc/2019.3.199 and intel-mpi/2019.3.199 build succeeds 
+
+ * Submitting jobs to Broadwell nodes 
+
+ All ops_create* rose-stem tasks fail at run-time 
+
+ * Decided to use Intel 2018.3.222 and intel-mpi/2018.3.222, and for this combination build and almost all rose-stem tests succeed | [OPS ticket #2260](https://code.metoffice.gov.uk/trac/ops/ticket/2260) | Jin Lee | in progress |
+| ops-2018.02.2 | Gadi | * Using intel-fc/2019.5.281 and intel-mpi/2019.5.281 build succeeds 
 
  * Submitting jobs to Cascade Lake nodes 
 
