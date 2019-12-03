@@ -40,7 +40,7 @@ Porting of modules and their applications is being tracked at [ Gadi Software St
 
  * Submitting jobs to Cascade Lake nodes 
 
- * All ops_create* and ops_process* rose-stem tasks succeed but rose_ana tasks fail | [OPS ticket #2273](https://code.metoffice.gov.uk/trac/ops/ticket/2273) | Jin Lee |  in progress |
+ * All ops_create* and ops_process* rose-stem tasks succeed but rose_ana tasks fail; currently comparing job.stats of ops_process* tasks with their counterparts on Raijin | [OPS ticket #2273](https://code.metoffice.gov.uk/trac/ops/ticket/2273) | Jin Lee |  in progress |
 | ops-2017.07.0 for older APS3 suites | gadi | | | Susan | branch created from shared branch |
 | ops-2019.02.0_bom_deploy for APS3 | gadi | | | Susan | branch created from shared branch |
 
