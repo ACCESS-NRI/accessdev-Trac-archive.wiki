@@ -229,3 +229,13 @@ To use OpenMP and OpenMPI together:
 ```
 mpirun -np 48 --map-by node:PE=$OMP_NUM_THREADS --rank-by core $PROGRAM
 ```
+
+=== Module commands
+modulecmd is available on gadi. It was not available on raijin. This is used in some Met Office scripts.
+==== KSH scripts from BASH 
+When a KSH script is executed from a bash environment, the module command is not available. (This didn't occur on raijin, but not clear what the difference is.)
+Possible solutions (some from Dale Roberts)
+- You can have your ksh script source the ksh startup files, which will import the ksh version of the modules function, by changing the shebang line to `#!/usr/bin/env -S ksh -l`.
+- you can also run them using `ksh -l script`. 
+- Also, you can switch to a ksh environment, which will load the ksh definition of modules, before running your script by running `ksh` before `./script`
+- (From Milton) source /etc/profile.d/modules.sh in the ksh script
