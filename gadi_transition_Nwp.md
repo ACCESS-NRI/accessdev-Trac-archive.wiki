@@ -52,14 +52,16 @@ Porting of modules and their applications is being tracked at [ Gadi Software St
 | | | | | |
 | head of trunk | gadi | VAR ticket 719
 . Built on broadwell, then built with Intel19, then built on gadi  | Susan Rennie  | Almost ready to commit |
+| var-2018.02.0 | Gadi | Needed for ported PS41 global suite | | |
 
 ## SURF
 
-| **Version** | **Target machine** | **Details** | **Owner** | **Status** |
-| --- | --- | --- | --- | --- |
-| | | | | |
+| **Version** | **Target machine** | **Details** | **Related ticket** | **Owner** | **Status** |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | |
 | 2017.07.0 | gadi | Jules3.0 built - as yet untested.
- RPC issue. module command not supported from ksh. | Susan Rennie | some testing done |
+ RPC issue. module command not supported from ksh. | | Susan Rennie | some testing done |
+| surf-2018.02.0 | Gadi | Needed for ported PS41 global suite | | | |
 
 ## UM
 
