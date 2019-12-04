@@ -23,6 +23,12 @@ Porting of modules and their applications is being tracked at [ Gadi Software St
 | odbserver/0.16.2-ops-intel1903 
  odbserver/0.16.2-ops-intel1903-debug | Raijin | | Milton Woods | done |
 
+## shumlib
+
+| **Version** | **Target machine** | **Details** | **Owner** | **Status** |
+| --- | --- | --- | --- | --- |
+| shumlib/2017.10.1 | Gadi | Needed for ported PS41 global suite | | |
+
 \\\\
 
 
