@@ -63,10 +63,11 @@ Porting of modules and their applications is being tracked at [ Gadi Software St
 
 ## UM
 
-| **Version** | **Target machine** | **Details** | **Owner** | **Status** |
-| --- | --- | --- | --- | --- |
+| **Version** | **Target machine** | **Details** | **Related ticket** | **Owner** | **Status** |
+| --- | --- | --- | --- | --- | --- |
 | | | | | |
-| vn10.6_C3_bom_dev (C3) | gadi | built with openmp using u-az670 | Susan Rennie | built, not tested |
+| vn10.6_C3_bom_dev (C3) | gadi | built with openmp using u-az670 | | Susan Rennie | built, not tested |
+| vn10.9 | Gadi | | | Jin Lee | assigned |
 
 ## VER
 
