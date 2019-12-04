@@ -73,10 +73,10 @@ Porting of modules and their applications is being tracked at [ Gadi Software St
 
 ## VER
 
-| **Version** | **Target machine** | **Details** | **Owner** | **Status** |
-| --- | --- | --- | --- | --- |
-|18.1.1|Raijin|Build using intel-fc/2019.3.199, gcom/6.8_serial, netcdf/4.7.1, hdf5/1.10.5p and fcm/2019.05.0; test executable on Broadwell nodes|Vinod Kumar|in progress|
-|18.1.1|Gadi|Build using same libraries used on Raijin; test the executable on Broadwell nodes using RES|Vinod Kumar|assigned|
+|**Version**|**Target machine**|**Details**|**Related ticket**|**Owner**|**Status**|
+| --- | --- | --- | --- | --- | --- |
+|18.1.1|Raijin|Build using libraries common to Gadi; test executable on Broadwell nodes|[VER ticket #467](https://code.metoffice.gov.uk/trac/ver/ticket/467)|Vinod Kumar|in progress|
+|18.1.1|Gadi|Build using same libraries used on Raijin; test the executable on Broadwell nodes using RES|[VER ticket #467](https://code.metoffice.gov.uk/trac/ver/ticket/467)|Vinod Kumar|in progress|
 
 \\\\
 
