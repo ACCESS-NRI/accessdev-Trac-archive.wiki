@@ -27,7 +27,7 @@ Porting of modules and their applications is being tracked at [ Gadi Software St
 
 | **Version** | **Target machine** | **Details** | **Owner** | **Status** |
 | --- | --- | --- | --- | --- |
-| shumlib/2017.10.1 | Gadi | Needed to build UM10.9 which is used in ported PS41 global suite | | |
+| shumlib/2017.10.1 | Gadi | Needed to build UM10.9 which is used in ported PS41 global suite | Martin Dix | done |
 
 \\\\
 
