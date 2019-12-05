@@ -169,3 +169,6 @@ More complicated tests will be done by Vinod.
 
 
 == Issues
+```
+import gdal fails
+```
