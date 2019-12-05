@@ -158,6 +158,9 @@ import mule/projects/access/apps/miniconda/4.6/envs/nwptools_py2.201911/lib/pyth
 >>> import numpy
 >>> import scipy
 >>> import cartopy
+>>> import matplotlib
+>>> import mpl_toolkits
+>>> import mpl_toolkits.basemap
 >>> 
 
 ```
