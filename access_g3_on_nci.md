@@ -1,8 +1,10 @@
-## near real time trial ACCESS-G3/GE3 data on NCI
+## near real time ACCESS-G3/GE3 data on NCI
 
 **1. ACCESS-G3**
 
-*/g/data/ja4/dev_aps3/access-g/3001/yyyymmdd/hh00/*
+*/g/data/ja4/dev_aps3/access-g/1/yyyymmdd/hh00/* (pre-operational 1/11/2018 - 22/7/2019)
+
+*/g/data/wr45/ops_aps3/access-g/3001/yyyymmdd/hh00/* (operational 23/7/2019 - present)
 
 an/
 
