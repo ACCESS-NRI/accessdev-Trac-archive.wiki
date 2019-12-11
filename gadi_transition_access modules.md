@@ -10,7 +10,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=bufrdc =| 1 |     |    |   |
 |=cap =| 9 | mrd599, wml548 |Required for ancil generation -saw; 9.1 ported-wml548 | under testing  |
 |=cawcr-utils =| 1 | ttl548    | Required - various BoM utils   |   |
-|=cdat-lite =| 4 |     |Is this in conda? -saw    |   |
+|=cdat-lite =| 4 |     |Is this in conda? -saw    | cdat6 in bom_envs/python_2.7.16-lwenming   |
 |=cmake =| 1 |     |Should be a central module -saw    |   |
 |=cms =| 1 |clex     | Delteted   |   |
 |=conda =| 1 | wml548 | See miniconda |   |
