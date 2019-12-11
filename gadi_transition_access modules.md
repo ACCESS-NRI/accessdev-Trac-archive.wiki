@@ -28,7 +28,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=hdf5 =| 1 |     |Central module    |   |
 |=imagej =| 1 | aph502  |  Deprecated - to delete   |   |
 |=iris =| 6 |     |Available in Conda    |   |
-|=java =| 2 | wml548 |Central module: required by trui    | will use /apps/java first |
+|=java =| 2 | wml548 |Central module: required by trui    | java8 works so not required |
 |=libmo_unpack =| 1 |    |  Only used by iris so now replaced by conda |   |
 |=libpng =| 1 |     |    |   |
 |=magics++ =| 1 | ttl548 | Required for Metview, ../apps/magics2 to be deleted    |   |
@@ -77,7 +77,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=sms =| 1 | wml548 | Deprecated - to delete   |   |
 |=stash_utils =| 1 | wml548 | Required? |   |
 |=suite_audit =| 1 | wml548 | Required? |   |
-|=trui =| 2 | wml548 | Required | waiting for ant |
+|=trui =| 2 | wml548 | Required | done |
 |=um =| 1 |    | Used by some UMUI versions, incl vn7.3   |   |
 |=um2netcdf-niwa =| 1 |     |    |   |
 |=ver =| 1 | wml548, vvk548 | Required - RMED/GMED |   |
