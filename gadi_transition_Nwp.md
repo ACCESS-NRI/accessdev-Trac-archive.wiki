@@ -96,6 +96,13 @@ https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.0
 
  Successfully built and now testing executables for correctness | Jin Lee | in progress |
 
+## UM UTILS 
+| **Version** | **Target machine** | **Details** | **Related ticket** | **Owner** | **Status** |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | |
+| 10.6 | gadi | /projects/access/umdir/vn10.6/linux/utilities | N/A | Martin Dix | done |
+| 11.1 | gadi | /projects/access/umdir/vn11.1/linux/utilities | N/A | Martin Dix | done |
+
 ## JULES
 | **Version** | **Target machine** | **Details** | **Related ticket** | **Owner** | **Status** |
 | --- | --- | --- | --- | --- | --- |
