@@ -77,13 +77,13 @@ Porting of modules and their applications is being tracked at [ Gadi Software St
 | --- | --- | --- | --- | --- | --- |
 | | | | | | |
 | 2017.07.0 | gadi | Jules3.0 built 
- RPC issue. module command not supported from ksh.
-https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.07.0_nci_gadi | https://code.metoffice.gov.uk/trac/surf/ticket/256 #256] | Susan Rennie | done |
+ RPC issue. module command not supported from ksh. 
+https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.07.0_nci_gadi | [#256](https://code.metoffice.gov.uk/trac/surf/ticket/256) | Susan Rennie | done |
 | surf-2018.02.0 | Gadi | Needed for ported PS41 global suite | [SURF ticket #260](https://code.metoffice.gov.uk/trac/surf/ticket/260) | Jin Lee | in progress |
-| 2019.02.0 | gadi | https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2019.02.0_bom_nci
- waiting for Jules4.4 | https://code.metoffice.gov.uk/trac/surf/ticket/256 #256] | Susan Rennie | built, half tested|
+| 2019.02.0 | gadi | https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2019.02.0_bom_nci 
+ waiting for Jules4.4 | [#256](https://code.metoffice.gov.uk/trac/surf/ticket/256) | Susan Rennie | built, half tested|
 | head of trunk | gadi | https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/r1907_256_nci_gadi 
- waiting for jules4.4 to finish stem tests | https://code.metoffice.gov.uk/trac/surf/ticket/256 #256] | Susan Rennie | built, half tested |
+ waiting for jules4.4 to finish stem tests | [#256](https://code.metoffice.gov.uk/trac/surf/ticket/256) | Susan Rennie | built, half tested |
 
 
 ## UM
