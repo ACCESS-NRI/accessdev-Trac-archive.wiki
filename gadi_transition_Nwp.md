@@ -57,8 +57,8 @@ Porting of modules and their applications is being tracked at [ Gadi Software St
  * Submitting jobs to Cascade Lake nodes 
 
  * All ops_create* and ops_process* rose-stem tasks succeed but rose_ana tasks fail; job.stats from ops_process* tasks are identical to their counterparts on Raijin | [OPS ticket #2273](https://code.metoffice.gov.uk/trac/ops/ticket/2273) | Jin Lee | done |
-| ops-2017.07.0 for older APS3 suites | gadi | | | Susan | branch created from shared branch |
-| ops-2019.02.0_bom_deploy for APS3 | gadi | | | Susan | branch created from shared branch |
+| ops-2017.07.0 for older APS3 suites | gadi | https://code.metoffice.gov.uk/svn/ops/main/branches/dev/susanrennie/r11408_ops-2017.07.0_bomdep_gadi |[OPS ticket #2265](https://code.metoffice.gov.uk/trac/ops/ticket/2265) | Susan | built and stem tests succeeded |
+| ops-2019.02.0_bom_deploy for APS3 | gadi | https://code.metoffice.gov.uk/svn/ops/main/branches/dev/susanrennie/r11912_ops-2019.02.0_bomdep_gadi | [OPS ticket #2265](https://code.metoffice.gov.uk/trac/ops/ticket/2265) | Susan | built but stemtests segfault |
 
 
 ## VAR
@@ -67,18 +67,24 @@ Porting of modules and their applications is being tracked at [ Gadi Software St
 | --- | --- | --- | --- | --- | --- |
 | | | | | | |
 | head of trunk | gadi | VAR ticket 719
-. Built on broadwell, then built with Intel19, then built on gadi  | | Susan Rennie  | Almost ready to commit |
+. Built on broadwell, then built with Intel19, then built on gadi  | [#719](https://code.metoffice.gov.uk/trac/var/ticket/719) | Susan Rennie  | committed |
 | var-2018.02.0 | Gadi | Needed for ported PS41 global suite | | | |
-| var-2018.07.0 | Gadi | Needed for NAS suite                | [#735](https://code.metoffice.gov.uk/trac/var/ticket/735) | Monika Krysta | Built successfully. Not tested|  |
+| var-2018.07.0 | Gadi | Needed for NAS suite                | [#735](https://code.metoffice.gov.uk/trac/var/ticket/735) | Monika Krysta | Built successfully. Not tested |  |
 
 ## SURF
 
 | **Version** | **Target machine** | **Details** | **Related ticket** | **Owner** | **Status** |
 | --- | --- | --- | --- | --- | --- |
 | | | | | | |
-| 2017.07.0 | gadi | Jules3.0 built - as yet untested.
- RPC issue. module command not supported from ksh. | | Susan Rennie | some testing done |
+| 2017.07.0 | gadi | Jules3.0 built 
+ RPC issue. module command not supported from ksh.
+https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.07.0_nci_gadi | https://code.metoffice.gov.uk/trac/surf/ticket/256 #256] | Susan Rennie | done |
 | surf-2018.02.0 | Gadi | Needed for ported PS41 global suite | [SURF ticket #260](https://code.metoffice.gov.uk/trac/surf/ticket/260) | Jin Lee | in progress |
+| 2019.02.0 | gadi | https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2019.02.0_bom_nci
+ waiting for Jules4.4 | https://code.metoffice.gov.uk/trac/surf/ticket/256 #256] | Susan Rennie | built, half tested|
+| head of trunk | gadi | https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/r1907_256_nci_gadi 
+ waiting for jules4.4 to finish stem tests | https://code.metoffice.gov.uk/trac/surf/ticket/256 #256] | Susan Rennie | built, half tested |
+
 
 ## UM
 
