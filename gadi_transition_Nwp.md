@@ -86,7 +86,9 @@ Porting of modules and their applications is being tracked at [ Gadi Software St
 | --- | --- | --- | --- | --- | --- |
 | | | | | |
 | vn10.6_C3_bom_dev (C3) | gadi | built with openmp using u-az670 | | Susan Rennie | built, not tested |
-| vn10.9 | Gadi | Needed for ported PS41 global suite | [UM ticket #5314](https://code.metoffice.gov.uk/trac/um/ticket/5314) | Jin Lee | in progress |
+| vn10.9 | Gadi | Needed for ported PS41 global suite | [UM ticket #5314](https://code.metoffice.gov.uk/trac/um/ticket/5314) 
+
+ Successfully built and now testing executables for correctness | Jin Lee | in progress |
 
 ## VER
 
