@@ -90,11 +90,17 @@ https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.0
 
 | **Version** | **Target machine** | **Details** | **Related ticket** | **Owner** | **Status** |
 | --- | --- | --- | --- | --- | --- |
-| | | | | |
+| | | | | | |
 | vn10.6_C3_bom_dev (C3) | gadi | built with openmp using u-az670 | | Susan Rennie | built, not tested |
 | vn10.9 | Gadi | Needed for ported PS41 global suite | [UM ticket #5314](https://code.metoffice.gov.uk/trac/um/ticket/5314) 
 
  Successfully built and now testing executables for correctness | Jin Lee | in progress |
+
+## JULES
+| **Version** | **Target machine** | **Details** | **Related ticket** | **Owner** | **Status** |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | |
+| Jules3.0 | gadi | Built using an old surf31.2  branch from /g/data/dp9/sjr548/surf/intelmpi_r540_gadi | N/A | Susan | Built and tested with surf-2017.07.0 |
 
 ## VER
 
@@ -128,6 +134,7 @@ https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.0
 | | | | | |
 | u-aq055 | Gadi | Precursor suite is u-al072; used in GeoCloud assimilation; uses ops-2016.11.0, var-2016.11.2, surf-2016.07.0, UM10.6 | | |
 | u-aw499 | Gadi | | | |
+| u-ba539 | gadi | C3 in R2, using 2017 versions of components | Susan | awaiting components |
 
 ## Regional Evaluation Suite (RES)
 
@@ -147,3 +154,8 @@ https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.0
 | --- | --- | --- | --- | --- | --- |
 |  u-ap458       |    Gadi              |  RA1 setting, UM10.6  | | Hongyan Zhu   | done |
 |  u-bl615       |    Gadi              |  RA2M setting, UM11.1 | To come | Monika Krysta | in progress |
+
+## C3 Downscaler
+| **Suite ID** | **Target machine** | **Details** | **Ticket** | **Owner** | **Status** |
+| --- | --- | --- | --- | --- | --- |
+| u-as385 | gadi | Builds own UM 10.6 with openmpi | N/A | Susan  | g2nc2 fails in archiving |
