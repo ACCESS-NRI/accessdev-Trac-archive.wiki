@@ -142,8 +142,8 @@ https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.0
 | **Version** | **Target machine** | **Details** | **Owner** | **Status** |
 | --- | --- | --- | --- | --- |
 | | | | | |
-| u-aq055 | Gadi | Precursor suite is u-al072; control in GeoCloud assimilation; uses ops-2016.11.0, var-2016.11.2, surf-2016.07.0, UM10.6 | | |
-| u-aw499 | Gadi | for testing locally made HIMRAD Bufr files in GeoCloud assimilation | | |
+| u-aq055 | Gadi | Precursor suite is u-al072; control in GeoCloud assimilation; uses ops-2016.11.0, var-2016.11.2, surf-2016.07.0, UM10.6 | Jin Lee | assigned |
+| u-aw499 | Gadi | Derived from u-aq055; for testing locally made HIMRAD Bufr files in GeoCloud assimilation | Jin Lee | assigned |
 | u-ba539 | gadi | C3 in R2, using 2017 versions of components | Susan | awaiting components |
 
 ## Regional Evaluation Suite (RES)
