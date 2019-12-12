@@ -171,9 +171,10 @@ https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.0
 | --- | --- | --- | --- | --- | --- |
 | u-as385 | gadi | Builds own UM 10.6 with openmpi | N/A | Susan  | g2nc2 fails in archiving |
 
-## BARPA-RCM suites
+## BARPA suites
 | **Suite ID** | **Target machine** | **Details** | **Ticket** | **Owner** | **Status** |
 | --- | --- | --- | --- | --- | --- |
-|  u-bm002       |    Gadi              |  GA7.1 setting  | | Chun-Hsu Su   | done |
+|  u-bm002       |    Gadi              |  BARPA-RCM/12 km suite with GA7.1 setting  | | Chun-Hsu Su   | in progress |
 |  u-bl324       |    Gadi              |  Creates frames from ERA-Interim and CMIP5 GCMs  | | Chun-Hsu Su   | done |
 |  u-bk244       |    Gadi              |  Creates ancillaries for u-bm002  | | Chun-Hsu Su   | done |
+|  u-bp493 |    Gadi              |  BARPA-CPM suite with RA1 setting | | Greg Roff, Chun-Hsu Su   | in progress |
