@@ -97,6 +97,7 @@ https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.0
 | vn10.9 | Gadi | Needed for ported PS41 global suite | [UM ticket #5314](https://code.metoffice.gov.uk/trac/um/ticket/5314) 
 
  Successfully built and now testing executables for correctness | Jin Lee | in progress |
+| vn11.6 | Gadi | Needed for ported BARPA-RCM suite. Built with u-bm002. | Successfully built and to be tested for correctness | Chun-Hsu Su | built, still testing. |
 
 ## UM UTILS 
 | **Version** | **Target machine** | **Details** | **Related ticket** | **Owner** | **Status** |
@@ -169,3 +170,10 @@ https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.0
 | **Suite ID** | **Target machine** | **Details** | **Ticket** | **Owner** | **Status** |
 | --- | --- | --- | --- | --- | --- |
 | u-as385 | gadi | Builds own UM 10.6 with openmpi | N/A | Susan  | g2nc2 fails in archiving |
+
+## BARPA-RCM suites
+| **Suite ID** | **Target machine** | **Details** | **Ticket** | **Owner** | **Status** |
+| --- | --- | --- | --- | --- | --- |
+|  u-bm002       |    Gadi              |  GA7.1 setting  | | Chun-Hsu Su   | done |
+|  u-bl324       |    Gadi              |  Creates frames from ERA-Interim and CMIP5 GCMs  | | Chun-Hsu Su   | done |
+|  u-bk244       |    Gadi              |  Creates ancillaries for u-bm002  | | Chun-Hsu Su   | done |
