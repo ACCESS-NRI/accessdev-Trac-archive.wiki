@@ -239,3 +239,4 @@ Possible solutions (some from Dale Roberts)
 - you can also run them using `ksh -l script`. 
 - Also, you can switch to a ksh environment, which will load the ksh definition of modules, before running your script by running `ksh` before `./script`
 - (From Milton) source /etc/profile.d/modules.sh in the ksh script
+- (From Yue Sun, NCI help) set `FPATH=/opt/Modules/v4.3.0/init/ksh-functions` within the KSH script
