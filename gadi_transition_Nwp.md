@@ -119,7 +119,7 @@ https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.0
 |**Version**|**Target machine**|**Details**|**Related ticket**|**Owner**|**Status**|
 | --- | --- | --- | --- | --- | --- |
 | | | | | | |
-|18.1.1|Raijin|Build using libraries common to Gadi; test executable on Broadwell nodes|[VER ticket #467](https://code.metoffice.gov.uk/trac/ver/ticket/467)|Vinod Kumar|under review|
+|18.1.1|Raijin|Build using libraries common to Gadi; test executable on Broadwell nodes|[VER ticket #467](https://code.metoffice.gov.uk/trac/ver/ticket/467)|Vinod Kumar|in review|
 |18.1.1|Gadi|Build using same libraries used on Raijin; test the executable on Broadwell nodes using RES|[VER ticket #467](https://code.metoffice.gov.uk/trac/ver/ticket/467)|Vinod Kumar|completed|
 
 \\\\
