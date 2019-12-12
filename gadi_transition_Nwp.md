@@ -131,7 +131,7 @@ https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.0
 | --- | --- | --- | --- | --- | --- |
 | | | | | | |
 | u-al457 | Gadi | This is equivalent to PS39 global suite | | Jin Lee | assigned |
-| u-bp659 | Gadi | This is equivalent to PS41 global standard suite: the parent suite that was for Raijin is u-bp612 (which in turn was derived from u-ay357) 
+| u-bp659 | Gadi | This is equivalent to PS41 global standard suite: the parent suite that was for Raijin is u-bp612 (which was derived from u-ay357; this in turn is derived from UKMO PS41 global suite, u-aw771) 
 
  [Further details](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/gadi/transition/Nwp/SuitesGlobalNwpSuites/u-bp659#) | | Jin Lee | assigned |
 
