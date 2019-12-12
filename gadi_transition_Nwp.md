@@ -156,7 +156,7 @@ https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.0
 
 | **Suite ID** | **Target machine** | **Details** | **Owner** | **Status** |
 | --- | --- | --- | --- | --- |
-| u-at789 | Gadi | | Vinod Kumar | assigned |
+| u-at789 | Gadi | branch: [@[141818]](https://code.metoffice.gov.uk/trac/roses-u/browser/a/t/7/8/9/res_nci_port?rev=141818); testing: [job outputs](https://accessdev.nci.org.au/~vvk548/toolbox); [job logs](https://accessdev.nci.org.au/rose-bush/cycles/vvk548/?suite=u-at789-res_nci_port) | Vinod Kumar | assigned |
 | | | | | |
 
 ## NAS suite
