@@ -117,6 +117,7 @@ https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.0
 
 |**Version**|**Target machine**|**Details**|**Related ticket**|**Owner**|**Status**|
 | --- | --- | --- | --- | --- | --- |
+| | | | | | |
 |18.1.1|Raijin|Build using libraries common to Gadi; test executable on Broadwell nodes|[VER ticket #467](https://code.metoffice.gov.uk/trac/ver/ticket/467)|Vinod Kumar|in progress|
 |18.1.1|Gadi|Build using same libraries used on Raijin; test the executable on Broadwell nodes using RES|[VER ticket #467](https://code.metoffice.gov.uk/trac/ver/ticket/467)|Vinod Kumar|in progress|
 
@@ -126,10 +127,11 @@ https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.0
 
 ## Global NWP suites
 
-| **Suite ID** | **Target machine** | **Details** | **Owner** | **Status** |
-| --- | --- | --- | --- | --- |
-| u-al457 | Gadi | This is equivalent to PS39 global suite | Jin Lee | assigned |
-| u-ay357 | Gadi | This is equivalent to PS41 global standard suite | Jin Lee | assigned |
+| **Suite ID** | **Target machine** | **Details** | **Related ticket** | **Owner** | **Status** |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | |
+| u-al457 | Gadi | This is equivalent to PS39 global suite | | Jin Lee | assigned |
+| u-bp659 | Gadi | This is equivalent to PS41 global standard suite: the parent suite that was for Raijin is u-bp612 (which in turn was derived from u-ay357) | [Further details](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/gadi/transition/Nwp/SuitesGlobalNwpSuites/u-bp659#) | Jin Lee | assigned |
 
 ## Global Evaluation Suite (GES)
 
