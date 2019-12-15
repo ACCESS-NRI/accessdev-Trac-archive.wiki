@@ -150,8 +150,8 @@ https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.0
 | **Version** | **Target machine** | **Details** | **Owner** | **Status** |
 | --- | --- | --- | --- | --- |
 | | | | | |
-| u-bp794 | Gadi | This is Gadi-ported equivalent of u-aq055 whose parent is u-al072; control in GeoCloud assimilation; uses ops-2016.11.0, var-2016.11.2, surf-2016.07.0, UM10.6 | Jin Lee | in progress |
-| u-aw499 | Gadi | Derived from u-aq055; for testing locally made HIMRAD Bufr files in GeoCloud assimilation | Jin Lee | assigned |
+| u-bp794 | Gadi | This is Gadi-ported equivalent of u-aq055 whose parent is u-al072; control in GeoCloud assimilation; only ported ukv_ops_process_background_geocloud task; instead of ops-2016.11.0 using ops-2017.07.0 | Jin Lee | done |
+| u-bp825 | Gadi | This is Gadi-ported equivalent of u-aw499; for testing locally made HIMRAD Bufr files in GeoCloud assimilation; see details under u-bp794 | Jin Lee | done |
 | u-ba539 | gadi | C3 in R2, using 2017 versions of components | Susan | awaiting components |
 
 ## Regional Evaluation Suite (RES)
