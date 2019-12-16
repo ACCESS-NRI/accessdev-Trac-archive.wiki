@@ -100,6 +100,7 @@ https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.0
 | vn10.9 | Gadi | Needed for ported PS41 global suite | [UM ticket #5314](https://code.metoffice.gov.uk/trac/um/ticket/5314) 
 
  Successfully built and now testing executables for correctness | Jin Lee | in progress |
+| vn11.1 | gadi | Needed for u-bn849_gadi_branch | [#318](https://code.metoffice.gov.uk/trac/roses-u/ticket/318) as part of the NAS nesting suite u-bl615-gadi_branch | Monika Krysta | built and ran successfully |
 | vn11.6 | Gadi | Needed for ported BARPA-RCM suite. Built with u-bm002. | Successfully built and to be tested for correctness | Chun-Hsu Su | built, still testing. |
 
 ## UM UTILS 
@@ -165,7 +166,7 @@ https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.0
 ## NAS suite
 | **Suite ID** | **Target machine** | **Details** | **Ticket** | **Owner** | **Status** |
 | --- | --- | --- | --- | --- | --- |
-| u-bn849_gadi_branch | Gadi | | [roses-u #322](https://code.metoffice.gov.uk/trac/roses-u/ticket/322#ticket) | Monika Krysta | work initiated |
+| u-bn849_gadi_branch | Gadi | | [roses-u #322](https://code.metoffice.gov.uk/trac/roses-u/ticket/322#ticket) | Monika Krysta | stuck on lack of ops-2019.02.0 build |
 
 
 ## Nesting Suite  
