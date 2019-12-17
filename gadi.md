@@ -66,6 +66,8 @@ IdentityFile ~/.ssh/id_rsa.accessdev
 
 The ACCESS support team will be providing instructions for running ACCESS on Gadi once we have more information. You can contact us by emailing cws_help@nci.org.au
 
+**NOTE** - cylc problems may occur if you define `CYLC_VERSION` in your login scripts or rose-suite.conf files. To use a supported version of cylc, please either set `CYLC_VERSION=7.8.3` or remove the definition from your files.
+
 #### Rose/Cylc (UM vn10 / ACCESS 2 or later)
 
 The exact settings required to run a Rose/Cylc suite on Gadi will depend on the initial setup of the suite. There are two things you must do - first set up Rose to run suites on Gadi's /scratch disk, which only needs to be done once, second set up the Cylc configuration of each suite you want to run to talk to Gadi.
