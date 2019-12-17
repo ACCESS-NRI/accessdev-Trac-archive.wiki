@@ -245,6 +245,8 @@ Possible solutions (some from Dale Roberts)
 - (From Milton) source /etc/profile.d/modules.sh in the ksh script
 - (From Yue Sun, NCI help) set `FPATH=/opt/Modules/v4.3.0/init/ksh-functions` within the KSH script
 
+**Note.** Dale Roberts advised Jin Lee that this problem is now resolved.
+
 ### Common Problems and Solutions
 
   1. Cylc communication problems: remove `CYLC_VERSION` definition from login scripts and rose-suite.conf (or set the value to '7.8.3').
