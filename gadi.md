@@ -260,7 +260,7 @@ mpirun -np $NP --map-by node:PE=$OMP_NUM_THREADS --rank-by core $EXEC
   4. Fortran problems with hdf5: try different versions of hdf5 module
   5. Missing rpc/rpc.h: use `-I/usr/include/tirpc` for compilation and `-ltirpc` for linking
   6. Missing `module` function in `ksh` scripts: see options in dedicated section above.
-  7. UM11.4 no longer seems to support grib_api. Suggest switching to eccodes:
+  7. UM11.4 no longer seems to support grib_api (change actually with vn11.2, see https://code.metoffice.gov.uk/trac/um/ticket/4163). Suggest switching to eccodes:
 ```
 module use ~access/modules
 module load eccodes
