@@ -244,3 +244,22 @@ Possible solutions (some from Dale Roberts)
 - Also, you can switch to a ksh environment, which will load the ksh definition of modules, before running your script by running `ksh` before `./script`
 - (From Milton) source /etc/profile.d/modules.sh in the ksh script
 - (From Yue Sun, NCI help) set `FPATH=/opt/Modules/v4.3.0/init/ksh-functions` within the KSH script
+
+### Common Problems and Solutions
+
+  1. Cylc communication problems: remove `CYLC_VERSION` definition from login scripts and rose-suite.conf (or set the value to '7.8.3').
+  2. Currently recommended MPI is openmpi; investigations of intel-mpi are continuing.
+```
+module load openmpi/4.0.2
+export KMP_AFFINITY=compact
+mpirun -np $NP --map-by node:PE=$OMP_NUM_THREADS --rank-by core $EXEC
+```
+  3. Using `rose mpi-launch` allows software-agnostic UM command rendering only if variable `ROSE_LAUNCHER_ULIMIT_OPTS` is unset
+  4. Fortran problems with hdf5: try different versions of hdf5 module
+  5. Missing rpc/rpc.h: use `-I/usr/include/tirpc` for compilation and `-ltirpc` for linking
+  6. Missing `module` function in `ksh` scripts: see options in dedicated section above.
+  7. UM11.4 no longer seems to support grib_api. Suggest switching to eccodes:
+```
+module use ~access/modules
+module load eccodes
+```
