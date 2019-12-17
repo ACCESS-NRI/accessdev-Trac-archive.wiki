@@ -11,10 +11,11 @@ Porting of modules and their applications is being tracked at [ Gadi Software St
 | **Version** | **Target machine** | **Details** | **Owner** | **Status** |
 | --- | --- | --- | --- | --- |
 | | | | | |
-| gcom/6.4_ompi.4.0.2 | Gadi | Needed by UM10.9 which is used in ported PS41 global suite | | Request for installation sent to cws_help@nci.org.au |
+| gcom/6.4_ompi.4.0.2 | Gadi | Needed by UM10.9 which is used in ported PS41 global suite | | Request for installation sent to cws_help@nci.org.au. \\ GCOM backwards compatibility means should be able to use 7.0 with UM10.9 |
 | gcom/7.0_ompi.2.1.6 | Gadi | | Martin Dix | done |
 | gcom/7.0_ompi.3.1.4 | Gadi | | Martin Dix | done |
 | gcom/7.0_ompi.4.0.1 | Gadi | | Martin Dix | done |
+| gcom/7.0_ompi.4.0.2 | Gadi | | Martin Dix | done |
 
 ## RTTOV
 
@@ -38,6 +39,8 @@ Porting of modules and their applications is being tracked at [ Gadi Software St
 | **Version** | **Target machine** | **Details** | **Owner** | **Status** |
 | --- | --- | --- | --- | --- |
 | shumlib/2017.10.1 | Gadi | Needed to build UM10.9 which is used in ported PS41 global suite | Martin Dix | done |
+| shumlib/2018.6.1 | Gadi |  | Martin Dix | done |
+| shumlib/2019.10.1 | Gadi |  | Martin Dix | done |
 
 \\\\
 
