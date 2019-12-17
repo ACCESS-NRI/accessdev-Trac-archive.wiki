@@ -210,6 +210,8 @@ gadi-dm.nci.org.au      or if needing to reference a specific one   gadi-dm-[01-
 
 #### UKMO / JASMIN
 
+Jasmin logins are rejected from gadi-login nodes, due to problems with the Gadi DNS records. This problem is being investigated by NCI. Jasmin transfers may work from gadi-dm nodes, but I haven't tested this. [Milton Woods - 2019-12-18]
+
 I have no information at this time and I will be discussing the issue with Milton Woods.  I populate this section when I get it.  I have sent a friendly email to Joao Teixeira as an intial step.  Griff.  2019-11-21.
 
 Joao Teixeira has responded with an invitation to review the "set of instructions to help UM Partners into joining JASMIN and access MASS ahead of the GC4 assessment.".  
@@ -220,8 +222,8 @@ https://code.metoffice.gov.uk/trac/jumps/wiki/JASMIN
 ```
 
 [Jin LEE] Some tasks of some Rose suites need to access the main MOSRS repositories or the mirrors of the MOSRS repositories when they run on Gadi. To allow this access there are a few things that need to be done: 
-   * Most tasks access the main MOSRS repositories or their mirrors using FCM keywords. These keywords need to be set up on Gadi. Talk to Martin
-   * Mirrors of the MOSRS repositories need to be set up on Gadi. The easiest is to mirror the mirrors on accessdev. Talk to Scott Wales.
+   * Most tasks access the main MOSRS repositories or their mirrors using FCM keywords. These keywords need to be set up on Gadi. [Done - Milton Woods]
+   * Mirrors of the MOSRS repositories need to be set up on Gadi. The easiest is to mirror the mirrors on accessdev. [Selected mirrors have been created; please request others via cws_help@nci.org.au].
 
 ### OpenMP
 
