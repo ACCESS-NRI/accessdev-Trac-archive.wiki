@@ -129,7 +129,8 @@ https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.0
 | --- | --- | --- | --- | --- | --- |
 | | | | | | |
 |18.1.1|Raijin|Build using libraries common to Gadi; test executable on Broadwell nodes|[VER ticket #467](https://code.metoffice.gov.uk/trac/ver/ticket/467)|Vinod Kumar|in review|
-|18.1.1|Gadi|Build using same libraries used on Raijin; test the executable on Broadwell nodes using RES|[VER ticket #467](https://code.metoffice.gov.uk/trac/ver/ticket/467)|Vinod Kumar|completed|
+|18.1.1|Gadi|Build using same libraries used on Raijin; test the executable using RES|[VER ticket #467](https://code.metoffice.gov.uk/trac/ver/ticket/467)|Vinod Kumar|completed|
+|18.3|Gadi|Build using the same libraries used for 18.1.1, test the executable using RES|[VER ticket #471](https://code.metoffice.gov.uk/trac/ver/ticket/471)|Vinod Kumar|completed|
 
 \\\\
 
@@ -166,7 +167,6 @@ https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.0
 | **Suite ID** | **Target machine** | **Details** | **Owner** | **Status** |
 | --- | --- | --- | --- | --- |
 | u-at789 | Gadi | branch: [@[141818]](https://code.metoffice.gov.uk/trac/roses-u/browser/a/t/7/8/9/res_nci_port?rev=141818); testing: [job outputs](https://accessdev.nci.org.au/~vvk548/toolbox); [job logs](https://accessdev.nci.org.au/rose-bush/cycles/vvk548/?suite=u-at789-res_nci_port) | Vinod Kumar | completed |
-| | | | | |
 
 ## NAS suite
 | **Suite ID** | **Target machine** | **Details** | **Ticket** | **Owner** | **Status** |
