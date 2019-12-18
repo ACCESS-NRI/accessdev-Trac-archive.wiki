@@ -194,3 +194,11 @@ https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.0
 |  u-bl324       |    Gadi              |  Creates frames from ERA-Interim and CMIP5 GCMs  | | Chun-Hsu Su   | done |
 |  u-bk244       |    Gadi              |  Creates ancillaries for u-bm002  | | Chun-Hsu Su   | done |
 |  u-bp493 |    Gadi              |  BARPA-CPM suite with RA1 setting | | Greg Roff, Chun-Hsu Su   | in progress |
+
+## CVT suite
+| **Suite ID** | **Target machine** | **Details** | **Ticket** | **Owner** | **Status** |
+| --- | --- | --- | --- | --- | --- |
+| u-at958 | Gadi | needs var build | to do | Monika Krysta | to do |
+
+
+
