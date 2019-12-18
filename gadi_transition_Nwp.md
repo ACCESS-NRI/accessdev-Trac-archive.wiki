@@ -185,6 +185,7 @@ https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.0
 | **Suite ID** | **Target machine** | **Details** | **Ticket** | **Owner** | **Status** |
 | --- | --- | --- | --- | --- | --- |
 | u-as385 | gadi | Builds own UM 10.6 with openmpi | N/A | Susan  | g2nc2 fails in archiving |
+| u-bl807_cvt_raining_set  | gadi | will be directly ported to gadi | [roses-u #308](https://code.metoffice.gov.uk/trac/roses-u/ticket/308#ticket) | Monika Krysta | to do |  |
 
 ## BARPA suites
 | **Suite ID** | **Target machine** | **Details** | **Ticket** | **Owner** | **Status** |
