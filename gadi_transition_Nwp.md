@@ -9,7 +9,7 @@ Porting of modules and their applications is being tracked at [ Gadi Software St
 Prebuilt NWP software packages are being installed on gadi, but please be aware that the directory structure may change in early 2020 based on feedback from suite developers. The suggested directory structure is inspired by the NWP_SHARE layout used at the Bureau:
 
 ```
-~access/NWP_SHARE/package-release/version/compiler-mpi/{bin,etc,lib,README,...}
+~access/NWP_SHARE/package-release/X.Y.Z/compiler-mpi/{bin,etc,lib,README,...}
 ```
 
 The semantic version number X.Y.Z will typically be 1.0.0, but the major (X), minor (Y) or patch (Z) numbers can be incremented if necessary. This allows for multiple installations of the same package-release, which may include different local changes (e.g. bug fixes, build options). Details about the build, such as source repository and revision, should be recorded in a README file.
