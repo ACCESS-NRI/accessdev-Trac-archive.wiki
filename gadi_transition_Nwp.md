@@ -215,4 +215,7 @@ https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.0
 | u-at958 | Gadi | needs var build | to do | Monika Krysta | to do |
 
 
-
+## LAM hybrid suite
+| **Suite ID** | **Target machine** | **Details** | **Ticket** | **Owner** | **Status** |
+| --- | --- | --- | --- | --- | --- |
+| nci_3dvar_hybrid_lam_aw264_sy | Gadi | needs component upgrades in the first place | to do | Monika Krysta | to do |
