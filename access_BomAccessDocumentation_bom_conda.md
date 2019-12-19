@@ -120,3 +120,7 @@ The python environments in Gadi will be called **nwptools_py**. The details are 
 ## Things to do	 	
 
 * Ask Mike Thurlow and Adam Martins what version of scitools were used in global and GES suites
+
+* It looks like some pythonlib/* modulefiles have been migrated to Gadi contrary to the impression that NCI will not support them
+  * For example, there is the installation, `pythonlib/mule/2019.01.1` which contains Mule-related tools. `nwptools_py2/201911` also contains Mule-related tools.
+  * In the interest of reducing the overhead resulting from duplication we should coordinate with CSIRO and CLEX in managing these tools. Perhaps Milton should initiate a discussion with Martin and Scott in early 2020
