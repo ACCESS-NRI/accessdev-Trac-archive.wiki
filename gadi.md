@@ -95,6 +95,10 @@ root-dir{work}=gadi*=/scratch/a12/abc123
 ```
 
 [ runtime ]
+
+# Add any projects you need to access here - short/$PROJECT is included by default
+{% set storage_projects = ['scratch/access', 'gdata/access', 'gdata/'+environ['PROJECT']] %}
+
     [[ HPC ]]
          init-script = """
              module purge
@@ -113,6 +117,7 @@ root-dir{work}=gadi*=/scratch/a12/abc123
              -l ncpus = 1
              -l walltime = 1:00:00
              -l mem = 4 gb
+             -l storage = [ storage_projects | join('+') ]
              -W umask = 0022
          [[[ environment ]]]
              UMDIR = ~access/umdir
