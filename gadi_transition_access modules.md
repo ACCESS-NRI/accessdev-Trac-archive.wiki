@@ -72,7 +72,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=rose =| 13 |     |Required    |   |
 |=rttov =| {11.3b,12.3}_ifort1903{,-debug} | mjw548 | Required for OPS/VAR | Done |
 |=shumlib =| 7 | mrd599   | Required for UM vn10.8 to 11.1  |   |
-|=sidl =| 1 |     |    |   |
+|=sidl =| 1 |   saw562  |  Required for high-res nesting suite  |   |
 |=smocs =| 2 | wml548 | Not sure |   |
 |=sms =| 1 | wml548 | Deprecated - to delete   |   |
 |=stash_utils =| 1 | wml548 | Required? |   |
