@@ -12,7 +12,11 @@ Prebuilt NWP software packages are being installed on gadi, but please be aware 
 ~access/NWP_SHARE/package-release/X.Y.Z/compiler-mpi/{bin,etc,lib,README,...}
 ```
 
-The semantic version number X.Y.Z will typically be 1.0.0, but the major (X), minor (Y) or patch (Z) numbers can be incremented if necessary. This allows for multiple installations of the same package-release, which may include different local changes (e.g. bug fixes, build options). Details about the build, such as source repository and revision, should be recorded in a README file.
+The semantic version number X.Y.Z will typically be 1.0.0, but the major (X), minor (Y) or patch (Z) numbers can be incremented if necessary. This allows for multiple installations of the same package-release, which may include different local changes (e.g. bug fixes, build options). Details about the build should be recorded in a README file, including the following information:
+
+* Source repository and revision
+* Commands used to build (e.g. `rose stem --task=...`)
+* Optional: cylc/rose versions, original location of the build
 
 For example, a prebuild of ops-2019.02.0 could be installed in `~access/NWP_SHARE/ops-2019.02.0/1.0.0/intel1903-ompi402`.
 
