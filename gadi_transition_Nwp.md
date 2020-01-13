@@ -138,7 +138,7 @@ https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.0
 | Jules3.0 | gadi | Built using an old surf31.2  branch from /g/data/dp9/sjr548/surf/intelmpi_r540_gadi | N/A | Susan | Built and tested with surf-2017.07.0 |
 | Jules4.4 | gadi | On Raijin JULES4.4 is installed in  /projects/access/nwpdir/share/APS3/JULES/v4.4; need to update rose-stem tests; also needed by SURF 2018.02.0 which in turn is used by PS41 global suite 
 
- JULES executable available: ~access/NWP_SHARE/jules-4.4/1.0.0/intel1903-ompi402/bin/jules.exe | [JULES ticket #971](https://code.metoffice.gov.uk/trac/jules/ticket/971) | Martin Dix | in progress |
+ JULES executable available: ~access/NWP_SHARE/jules-4.4/1.0.0/intel1903-ompi402/build/bin/jules.exe | [JULES ticket #971](https://code.metoffice.gov.uk/trac/jules/ticket/971) | Martin Dix | in progress |
 | Jules trunk | gadi | | | | Not started |
 
 ## VER
