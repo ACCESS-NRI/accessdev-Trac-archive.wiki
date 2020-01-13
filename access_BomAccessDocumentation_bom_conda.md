@@ -117,6 +117,8 @@ The python environments in Gadi will be called **nwptools_py**. The details are 
 
 * [TISD (Suites & Data) project meeting - 8 May 2019](https://code.metoffice.gov.uk/trac/TI/wiki/TISD/checkPoints/0519)
 
+* For specific advice/issues, testing, discussions, etc email ml-avd-support@metoffice.gov.uk - see a detailed reply from Anna Booton (AVD Technical Lead) on 18/10/19
+
 ## Things to do	 	
 
 * Ask Mike Thurlow and Adam Martins what version of scitools were used in global and GES suites
