@@ -76,9 +76,9 @@ For the trial period, 20190809T06-20190909T12 2 suites were set up:
 
 * switch UKMO_MASS to /scratch
 * Change MPI launcher option `-np` back to `-n`; also all other suites that run on Gadi
-* Under the family suite-runtime-gl-A-nci.rc -> [VER_SHARED] `-l jobfs=1GB
-` may be needed
+* Under the family suite-runtime-gl-A-nci.rc -> [VER_SHARED] `-l jobfs=1GB` may be needed
 * Under the family suite-runtime-gl-A-nci.rc -> [GL_ARCHIVE] PBS memory may need to be increased to 5 GB
+* In suite-runtime-gl-A-nci.rc you may need to adjust PBS resources defined by Jinja2 dictionary variable, `OBS_TASKS_DICT`
 
 ### Trial periods
 
