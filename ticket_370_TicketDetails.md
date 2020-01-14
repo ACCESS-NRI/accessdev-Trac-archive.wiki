@@ -75,6 +75,10 @@ For the trial period, 20190809T06-20190909T12 2 suites were set up:
 #### ToDo for u-bq615
 
 * switch UKMO_MASS to /scratch
+* Change MPI launcher option `-np` back to `-n`; also all other suites that run on Gadi
+* Under the family suite-runtime-gl-A-nci.rc -> [VER_SHARED] `-l jobfs=1GB
+` may be needed
+* Under the family suite-runtime-gl-A-nci.rc -> [GL_ARCHIVE] PBS memory may need to be increased to 5 GB
 
 ### Trial periods
 
