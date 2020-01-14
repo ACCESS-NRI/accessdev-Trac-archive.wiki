@@ -52,6 +52,8 @@ For each TC case we will use a control and a test. The control will assimilate a
 
 We will mainly assess the difference in track forecasts between control and  test. However a question arises as to how robust the difference in track forecasts is. It's possible that the difference arose because of the inherent chaotic nature of the data assimilation system and the forecast model. To allow us to approximately the effect of this randomness we will also create an initial condition by adding global, random perturbations to the control. 
 
+### UM N320 on Raijin
+
 For the trial period, 20180224T06-20180501T12 2 suites were set up:
    * u-bl688 - control
    * u-bm460 - experiment that excludes all observations which are not used by ACCESS-G3
@@ -59,6 +61,20 @@ For the trial period, 20180224T06-20180501T12 2 suites were set up:
 For the trial period, 20190809T06-20190909T12 2 suites were set up:
    * u-bm976 - control
    * u-bn066 - experiment that excludes all observations which are not used by ACCESS-G3
+
+### UM N??? on Gadi
+
+For the trial period, 20180224T06-20180501T12 2 suites were set up:
+   * u-bq615 - control
+   * u-????? - experiment that excludes all observations which are not used by ACCESS-G3
+
+For the trial period, 20190809T06-20190909T12 2 suites were set up:
+   * u-????? - control
+   * u-????? - experiment that excludes all observations which are not used by ACCESS-G3
+
+#### ToDo for u-bq615
+
+* switch UKMO_MASS to /scratch
 
 ### Trial periods
 
