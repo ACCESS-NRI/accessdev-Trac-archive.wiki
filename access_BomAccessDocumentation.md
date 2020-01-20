@@ -7,6 +7,7 @@
 
 == On MOSRS
 
+ * [MichaelNaughton 21/01/2020] BoM MOSRS accounts updated to new email format (Ref: [user accounts report](https://code.metoffice.gov.uk/acreport/users/) -- limited read privileges)
  * [MichaelNaughton 21/06/2017] [bomnwpscience](https://code.metoffice.gov.uk/trac/nwpscience/wiki/bomnwpscience)
 
 == Down in Melbourne
