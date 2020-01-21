@@ -80,7 +80,9 @@ For example, a prebuild of ops-2019.02.0 could be installed in `~access/NWP_SHAR
 
  * Submitting jobs to Cascade Lake nodes 
 
- * All ops_create* and ops_process* rose-stem tasks succeed but rose_ana tasks fail; job.stats from ops_process* tasks are identical to their counterparts on Raijin | [OPS ticket #2273](https://code.metoffice.gov.uk/trac/ops/ticket/2273) | Jin Lee | done |
+ * All ops_create* and ops_process* rose-stem tasks succeed but rose_ana tasks fail; job.stats from ops_process* tasks are identical to their counterparts on Raijin 
+
+ [* Some issues](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/gadi/transition/Nwp/Issues_ops-2018.02.2#) | [OPS ticket #2273](https://code.metoffice.gov.uk/trac/ops/ticket/2273) | Jin Lee | done |
 | ops-2017.07.0 for older APS3 suites | gadi | https://code.metoffice.gov.uk/svn/ops/main/branches/dev/susanrennie/r11408_ops-2017.07.0_bomdep_gadi |[OPS ticket #2265](https://code.metoffice.gov.uk/trac/ops/ticket/2265) | Susan | built and stem tests succeeded |
 | ops-2019.02.0_bom_deploy for APS3 | gadi | https://code.metoffice.gov.uk/svn/ops/main/branches/dev/susanrennie/r11912_ops-2019.02.0_bomdep_gadi | [OPS ticket #2265](https://code.metoffice.gov.uk/trac/ops/ticket/2265) | Susan | stem tests succeeded and prebuild installed |
 
