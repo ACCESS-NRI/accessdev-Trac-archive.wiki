@@ -85,6 +85,7 @@ For example, a prebuild of ops-2019.02.0 could be installed in `~access/NWP_SHAR
  [* Some issues](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/gadi/transition/Nwp/Issues_ops-2018.02.2#) | [OPS ticket #2273](https://code.metoffice.gov.uk/trac/ops/ticket/2273) | Jin Lee | done |
 | ops-2017.07.0 for older APS3 suites | gadi | https://code.metoffice.gov.uk/svn/ops/main/branches/dev/susanrennie/r11408_ops-2017.07.0_bomdep_gadi |[OPS ticket #2265](https://code.metoffice.gov.uk/trac/ops/ticket/2265) | Susan | built and stem tests succeeded |
 | ops-2019.02.0_bom_deploy for APS3 | gadi | https://code.metoffice.gov.uk/svn/ops/main/branches/dev/susanrennie/r11912_ops-2019.02.0_bomdep_gadi | [OPS ticket #2265](https://code.metoffice.gov.uk/trac/ops/ticket/2265) | Susan | stem tests succeeded and prebuild installed |
+| Head of trunk | gadi |  [https://code.metoffice.gov.uk/trac/ops/ticket/2265 OPS ticket #2265 | Milton | done |
 
 
 ## VAR
@@ -111,7 +112,7 @@ https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.0
 | 2019.02.0 | gadi | https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2019.02.0_bom_nci 
  waiting for Jules4.4 | [#256](https://code.metoffice.gov.uk/trac/surf/ticket/256) | Susan Rennie | built, half tested|
 | head of trunk | gadi | https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/r1907_256_nci_gadi 
- waiting for jules4.4 to finish stem tests | [#256](https://code.metoffice.gov.uk/trac/surf/ticket/256) | Susan Rennie | built, half tested |
+ waiting for jules4.4 to finish stem tests | [#256](https://code.metoffice.gov.uk/trac/surf/ticket/256) | Susan Rennie | done |
 
 
 ## UM
