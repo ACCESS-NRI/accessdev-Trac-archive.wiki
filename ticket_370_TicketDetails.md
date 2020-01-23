@@ -50,6 +50,9 @@ Note 1. For satwind and surface obstypes I could not come up with apps that woul
 
 For each TC case we will use a control and a test. The control will assimilate all observation types including those that we currently do not assimilation but are used by UKMO; the test will use only the observations used operationally in ACCESS-G3.
 
+In order to test whether the trial was set up correctly (in fact the first trial gave null result: i.e. the additional observations did not have much impact) I ran a trial which should show differences ([sanity check](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketDetails/SanityCheck#)).
+
+  
 We will mainly assess the difference in track forecasts between control and  test. However a question arises as to how robust the difference in track forecasts is. It's possible that the difference arose because of the inherent chaotic nature of the data assimilation system and the forecast model. To allow us to approximately the effect of this randomness we will also create an initial condition by adding global, random perturbations to the control. 
 
 ### UM N320 on Raijin
