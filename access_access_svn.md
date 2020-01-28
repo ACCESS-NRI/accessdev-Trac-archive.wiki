@@ -51,7 +51,7 @@ Current repos and administration information are listed in the table below.  Not
 | ops | Asri Sulaiman, Robin Bowen, Zhihong Li | Asri Sulaiman, Ilia Bermous, Jin Lee, Robin Bowen, Yi Xiao, Zhihong Li |
 | poama | Griffith Young, Robin Wedd | xx |
 | rcm | Marcus Thatcher, Peter Dobrohotoff | xx |
-| surf | Asri Sulaiman, Robin Bowen, Zhihong Li | Asri Sulaiman, Imtiaz, Dharssi, Robin Bowen, Zhihong Li |
+| surf | Asri Sulaiman, Robin Bowen, Zhihong Li | Asri Sulaiman, Imtiaz Dharssi, Robin Bowen, Zhihong Li |
 | access-svn:um | [LINK](https://access-svn.nci.org.au/trac/um/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen, Asri Sulaiman, Wenming Lu | 
 Asri Sulaiman, Jhan Srbinovsky, Kai Lu, Martin Dix, Mike Rezny, Rachel Law, Scott Wales |
 | access-svn:UM_Admin | [LINK](https://access-svn.nci.org.au/trac/UM_Admin/admin) Robin Bowen, Martin Dix, Scott Wales, Claire Carouge, Holger Wolff, Aidan Heerdegen | xx |
