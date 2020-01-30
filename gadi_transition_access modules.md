@@ -6,9 +6,9 @@ Note there are a small number of applications in ~access/apps without modules, s
 |# **Module Name**|# **Versions**|# **Owner**|# **!Action/Notes**|# **Status**|
 | --- | --- | --- | --- | --- |
 |=DEPRECATED =| 2 | wml548 | Deprecated - to delete  |   |
-|=ancil-utils =| 1 | wml548  | Required - ancillary production for ASCA, canopy height and etc   | waiting for IDL  |
+|=ancil-utils =| 1 | wml548  | Required - ancillary production for ASCA, canopy height and etc   | canopy_height, varGrid.py OK, ASCAT not working: no conv2nc  |
 |=bufrdc =| 1 |     |    |   |
-|=cap =| 9 | mrd599, wml548 |Required for ancil generation -saw; 9.1 ported-wml548 | under testing  |
+|=cap =| 9 | mrd599, wml548 |Required for ancil generation -saw; 9.1 ported-wml548 | works for everything except the climatology dataset for variable grids; temporary solution: using raijin image technology & cap9.1 copy of Raijin |
 |=cawcr-utils =| 1 | ttl548    | Required - various BoM utils   |   |
 |=cdat-lite =| 4 |     |Is this in conda? -saw    | cdat6 in bom_envs/python_2.7.16-lwenming   |
 |=cmake =| 1 |     |Should be a central module -saw    |   |
@@ -100,7 +100,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=pythonlib/ScientificPython =| 1 |     |Deprecated - to delete |   |
 |=pythonlib/Shapely =| 2 |     |Deprecated - to delete |   |
 |=pythonlib/afterburner =| 2 |     |Deprecated - to delete |   |
-|=pythonlib/ants =| 8 | wml548 | 0.9.0, 0.10.0 and 0.11.0 installed on Gadi  | done |
+|=pythonlib/ants =| 8 | wml548 | 0.8.0, 0.9.0, 0.10.0 and 0.11.0 installed on Gadi  | 0.8.0 under testing |
 |=pythonlib/backports =| 1 |     |Deprecated - to delete |   |
 |=pythonlib/backports.ssl_match_hostname =| 1 |     |Deprecated - to delete |   |
 |=pythonlib/basemap =| 2 |     |Deprecated - to delete |   |
