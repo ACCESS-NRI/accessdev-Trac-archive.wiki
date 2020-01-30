@@ -35,7 +35,7 @@ Note there are a small number of applications in ~access/apps without modules, s
 |=mars =| 6 | ttl548 | Required for mars-like interface to grib archive |   |
 |=mdssdiff =| 1 | CLEX  |   Now in conda - deleted |   |
 |=metview =| 1 | ttl548   | Required   |   |
-|=miniconda =| 5 | wml548 | 4.3, 4.4, 4.5, 4.6 and 4.7 installed |   |
+|=miniconda =| 5 | wml548 | 4.3, 4.4, 4.5, 4.6, 4.7  and latest=>4.8 installed |   |
 |=miniconda3 =| 1 | wml548 | Deprecated - to be replaced by  miniconda |   |
 |=mnctools =| 1 | CLEX   |  Now in conda - to be deleted  |   |
 |=moose-client-wrapper =| 4 | wml548 | Required   | done |
