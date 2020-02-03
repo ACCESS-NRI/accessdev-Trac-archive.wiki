@@ -188,6 +188,10 @@ My thoughts on thinning of satellite observations,
   * alternatively hybrid uncouple 4DVar with error modes from an archive of a single run
 
 * PFM resolutions are N108 and N216
+  * N108 - 185 x 124 km at equator decreasing to 142 x 124 near 40 deg S
+  * N144 - 140 x 93 km at equator decreasing to 106 x 93 km near 40 deg S
+  * N216 - 93 x 62 km at equator decreasing to 71 x 62 km near 40 deg S
+  * N320 - 63 x 42 km at equator decreasing to 48 x 42 km near 40 deg S
 
 * used a new VAR build to get around a bug that incorrectly opens RTTOV coefficients - details [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket/370/TicketDetails/FixOpenRTTOVCoeffsFiles#)
  
