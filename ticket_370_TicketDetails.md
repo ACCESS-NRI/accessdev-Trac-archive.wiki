@@ -131,7 +131,7 @@ Tropical cyclones for case study,
 
 ### Configuration
 
-As one of the verification measures to be used in this experiment is the ability of the trials to predict TC tracks it is important to resolve the inner core structure of a TC; even better, to have a few gridpoints within the eye of a storm (Q. In order to model the interaction between a TC and its environment in related to TC movement do we need to resolve the eye?). To achieve this I would like to run UM at N640 resolution (see [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketDetails/SuiteChangesForN640#) for some issues encountered when changing the resolution of the ported PS41 suite from N320 to N640). However, running at this resolution for a trial lasting for more than 3 months is unaffordable at NCI. So as a compromise I decided to run at N320 UM resolution.
+As one of the verification measures to be used in this experiment is the ability of the trials to predict TC tracks it is important to resolve the inner core structure of a TC; even better, to have a few gridpoints within the eye of a storm (Q. In order to model the interaction between a vortex and its environment for the purpose of accurately predicting the movement of the vortex do we need to resolve the eye?). To achieve this I would like to run UM at N640 resolution (see [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketDetails/SuiteChangesForN640#) for some issues encountered when changing the resolution of the ported PS41 suite from N320 to N640). However, running at this resolution for a trial lasting for more than 3 months is unaffordable at NCI. So as a compromise I decided to run at N320 UM resolution.
 
 #### OPS
 
