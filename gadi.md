@@ -159,7 +159,7 @@ root-dir{work}=gadi*=/scratch/a12/abc123
 
 NCI configurations before vn11.2 used `-openmp` which is no longer supported, so this needs to be changed to `-qopenmp`. Branches with this change have been created for several versions and more will be done on request. See https://code.metoffice.gov.uk/trac/um/ticket/5299. To use this, modify the suite's `app/fcm_make_um/rose-app.conf` to use (with vn10.7 for example)
 ```
-config_revision=@81623
+config_revision=@81627
 config_root_path=fcm:um.xm_br/dev/martindix/vn10.7_nci_gadi
 ```
 
