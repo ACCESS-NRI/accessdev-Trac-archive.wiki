@@ -170,7 +170,7 @@ config_root_path=fcm:um.xm_br/dev/martindix/vn10.7_nci_gadi
 
 #### 2019.5.281 and later compilers
 
-Builds with the most recent Intel compilers (2019.5.181) and later fail because an intrinsic function name is used as a variable in `getobs.F90`. See https://code.metoffice.gov.uk/trac/um/ticket/5328 for Ilia's fix. 
+Builds with the most recent Intel compilers (2019.5.181) and later fail because an intrinsic function name is used as a variable in `getobs.F90`. See https://code.metoffice.gov.uk/trac/um/ticket/5328 for Ilia's fix. This fix has been backported to the various vnX.Y_nci_gadi branches.
 
 #### UMUI (UM vn7 / ACCESS 1)
 
