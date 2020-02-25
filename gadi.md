@@ -96,7 +96,7 @@ root-dir{work}=gadi*=/scratch/a12/abc123
 
 [ runtime ]
 
-# Add any projects you need to access here - short/$PROJECT is included by default
+# Add any projects you need to access here - scratch/$PROJECT is included by default
 {% set storage_projects = ['scratch/access', 'gdata/access', 'gdata/'+environ['PROJECT']] %}
 
     [[ HPC ]]
