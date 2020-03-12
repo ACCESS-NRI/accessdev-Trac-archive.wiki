@@ -200,7 +200,7 @@ https://code.metoffice.gov.uk/svn/surf/main/branches/dev/susanrennie/surf-2017.0
 | --- | --- | --- | --- | --- | --- |
 |  u-ap458       |    Gadi              |  RA1 setting, UM10.6  | | Hongyan Zhu   | done |
 |  u-bl615       |    Gadi              |  RA2M setting, UM11.1 | To come | Monika Krysta | in progress |
-|  u-bi769       |    Gadi              |  All configs, UM11.4  |         | Zhihong Li    | in progress |   |
+|  u-bi769       |    Gadi              |  All configs, UM11.4  |         | Zhihong Li    | Working, but issues with Gadi's ants/0.8.0. Will decide to use Raijin's ants/0.8.0 or Gadi's ants/0.8.0 |   |
 
 ## C3 Downscaler
 | **Suite ID** | **Target machine** | **Details** | **Ticket** | **Owner** | **Status** |
