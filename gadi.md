@@ -40,6 +40,8 @@ Gadi is NCI's new high performance computer, expected to come online in November
 
 ### SSH Setup
 
+At the moment the remote-job-submission system that was on raijin is not working on gadi. Therefore you need  to set up passphraseless SSH between accessdev and gadi in both directions.
+
 #### Cylc connection gadi to accessdev
 
 You will need to set up a passphraseless SSH key for Cylc jobs running on Gadi to communicate back to Accessdev
@@ -59,6 +61,26 @@ Configure Gadi to use the key when connecting to Accessdev by adding a new secti
 ```
 Host accessdev.nci.org.au
 IdentityFile ~/.ssh/id_rsa.accessdev
+```
+
+#### Cylc connection accessdev to gadi
+
+On accessdev, run 
+```
+ssh-keygen -f ~/.ssh/id_rsa.gadi
+```
+Just press 'enter' when prompted for a passphrase 
+
+Copy the public key to gadi with 
+```
+ssh-copy-id -i ~/.ssh/id_rsa.gadi.pub gadi.nci.org.au
+```
+
+Configure accessdev to use the key when connecting to gadi by adding a new section to '~/.ssh/config': 
+```
+Host gadi.nci.org.au gadi
+IdentityFile ~/.ssh/id_rsa.gadi
+IdentitiesOnly yes
 ```
 
 
