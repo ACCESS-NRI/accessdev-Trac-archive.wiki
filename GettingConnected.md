@@ -58,7 +58,7 @@ While we don't provide support for your workstation the following software enabl
 
 ### VNC Access
 
-If you are on a high latency connection, for instance when connecting from overseas, X11 may become extremely slow. In this case you can try using [CWSLab](http://cwslab.nci.org.au)'s VNC desktops, which are more efficient on slow connections. Once connected to a virtual desktop you can then connect to Accessdev. http://vdi.nci.org.au/help
+If you are on a high latency connection, for instance when connecting from overseas, X11 may become extremely slow. In this case you can try using the NCI virtual desktop environment which is more efficient on slow connections (http://vdi.nci.org.au/help). Once connected to a virtual desktop you can then connect to accessdev. 
 
 ### SSH & SSH Agent
 
