@@ -18,7 +18,7 @@ The core purpose of the AOC is to provide and/or promote:
 
 == Membership
 
-The committee comprises representatives from the Bureau of Meteorology, CSIRO's Climate Science Centre, the ARC Centre of Excellence for Climate Extremes, the NESP Earth Systems and Climate Change Hub, NCI and COSIMA.
+The committee comprises representatives from the Bureau of Meteorology, CSIRO's Climate Science Centre, the ARC Centre of Excellence for Climate Extremes, the NESP Earth Systems and Climate Change Hub, NCI and COSIMA. Domain experts will be invited as needed. Please contact one of the committee members if you would like anything included on the AOC agenda.
 
 Current members are
  * Rachel Law, CSIRO CSC
