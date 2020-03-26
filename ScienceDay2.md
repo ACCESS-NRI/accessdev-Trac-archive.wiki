@@ -78,7 +78,7 @@ Central Station but the new light rail system is making this hard.
 |16:30	|	|**Drinks - Aspendale**|
 
 ----
-Back to [Events](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
+Back to [Previous Events](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/PreviousEvents#)
 # Attachments
 
 - [02 Brunet ACCESS_BoM_2019_Final.pptx](https://accessdev.nci.org.au/trac/attachment/ScienceDay2/02 Brunet ACCESS_BoM_2019_Final.pptx)
