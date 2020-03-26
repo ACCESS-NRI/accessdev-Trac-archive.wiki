@@ -33,3 +33,10 @@ superposition of mean advective and eddy-induced transports in global ocean heat
 
 Pilo, G.S., N.J. Holbrook, A.E. Kiss, and A.McC. Hogg: Sensitivity of Marine Heatwave Metrics to Ocean Model
 Resolution, Geophys. Res. Lett., 46(24), 14604-14612, https://doi.org/10.1029/2019GL084928, 2019.
+
+---
+
+[Back to AOC meeting notes](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AocMeetingNotes#)
+
+[Back to main ACCESS wiki page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
+
