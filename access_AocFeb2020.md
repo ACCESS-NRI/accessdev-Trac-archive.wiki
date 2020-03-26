@@ -16,8 +16,8 @@ Kiss, A. E., Hogg, A. McC., Hannah, N., Boeira Dias, F., Brassington, G. B., Cha
 Dobrohotoff, P., Domingues, C. M., Duran, E. R., England, M. H., Fiedler, R., Griffies, S. M., Heerdegen, A., Heil,
 P., Holmes, R. M., Klocker, A., Marsland, S. J., Morrison, A. K., Munroe, J., Nikurashin, M., Oke, P. R., Pilo, G. S.,
 Richet, O., Savita, A., Spence, P., Stewart, K. D., Ward, M. L., Wu, F., and Zhang, X.: ACCESS-OM2 v1.0: a global
-ocean–sea ice model at three resolutions, Geosci. Model Dev., 13, 401–442, https://doi.org/10.5194/gmd-13-
-401-2020, 2020.
+ocean–sea ice model at three resolutions, Geosci. Model Dev., 13, 401–442, 
+https://doi.org/10.5194/gmd-13-401-2020, 2020.
 
 Stewart, K.D. and A.McC. Hogg, 2019. Southern Ocean heat and momentum uptake are sensitive to the
 vertical resolution at the ocean surface, Ocean Modelling,
