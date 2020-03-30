@@ -8,7 +8,7 @@ CSIRO is continuing CMIP6 runs for RFMIP (AMIP). An EOI prepared for ALGC comput
 
 CLEX has noted an intent to retire ACCESS version 1.0 for support from CLEX for new projects. Questions around capability to nudge ACCESS were raised and there seems to be capability linked with chemistry simulations in CSIRO. COSIMA – 1/10th degree model is going ok on gadi with simulations running at 2.5 years per day. Plans to try to do OMIP runs. 
 
-BoM notes their upgraded tropical cyclone model becoming operational (4 km relocatable). ACCESS-S2 seasonal system now runs with their own ocean assimilation – hindcasts are back on track after ozone bug was fixed. 38 years planned, 1982 to present. Oscar Alves is the point of contact if interested. The UM 11.4 nesting suite is now on gadi.
+BoM notes the upgraded tropical cyclone model becoming operational (4 km relocatable). ACCESS-S2 seasonal system now runs with a locally developed ocean assimilation – hindcasts are back on track after ozone bug was fixed. 38 years planned, 1982 to present. Oscar Alves is the point of contact if interested. The UM 11.4 nesting suite is now on gadi.
 
 NCI noted that the Climate DEVL project will wind up soon. They will be collating impacts statements of the value of the CMIP6 infrastructure to include in a report to ARDC for their stage of funding. ESMValTool – users can install on NCI if they want to use. There is currently no community-wide consensus on which evaluation packages would best suit the community. 
 Can anyone with an interest / need for any specific evaluation package please advise their AOC member.
