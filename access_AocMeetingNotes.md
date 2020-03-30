@@ -4,6 +4,7 @@ Following each meeting, summary notes are prepared and distributed to the ACCESS
  * [March 2020](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AocMar2020#)
  * [February 2020](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AocFeb2020#)
  * [January 2020](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AocJan2020#)
+ * [October 2019](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AocOct2019#)
  * [July 2019](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AocJul2019#)
 
 ----
