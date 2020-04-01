@@ -1,6 +1,6 @@
 # ACCESS CM2 prototype suite
 
-Initial development of ACCESS CM2 coupled model configuration used the Met Offce GA6.0 atmosphere with UM vn8.5. An AMIP job with this configuration is vaamc.
+Initial development of ACCESS CM2 coupled model configuration used the Met Office GA6.0 atmosphere with UM vn8.5. An AMIP job with this configuration is vaamc.
 
 The coupled model also uses MOM5, CICE5 and oasis-mct.
 
