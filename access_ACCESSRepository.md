@@ -1,12 +1,14 @@
 # Organization of the ACCESS UM svn repository
 
+***This page is now outdated and is only relevant for models versions before vn10.0 and the move to MOSRS.***
+
 The trunk of our repository is kept in sync with the Met Office repository, applying the patches that come with each external release. After this patch an exported copy of our repository should be identical to the exported UM code in the release.
 
 Trunk revision numbers corresponding to model versions are stored in the svn property fcm:revision (`svn propget fcm:revision https://access-svn.nci.org.au/svn/um`). FCM can use these directly (e.g. `fcm co fcm:um_tr@vn8.0`).
 
 Met Office parallel suites generally include a configuration patch for each model (possibly in different model versions). These are installed on branches from the trunk, e.g. source:/branches/dev/Share/VN7.9_PS27_Global_Configuration, source:/branches/dev/Share/VN7.8_PS27_NAE_Configuration, source:/branches/dev/Share/VN7.8_PS27_UKV_Configuration)
 
-Some external releases include an extra set of Met Office patches to fix problems found since the version was frozen internally (described in Appendix F of UMDP X4 "Guidelines for Building the Unified Model" that also comes with each release).
+Some external releases include an extra set of Met Office patches to fix problems found since the version was frozen internally (described in Appendix F of UMDP X4 "Guidelines for Building the Unified Model" that also comes with each release).
 
 Prior to vn8.0, I've created a branch from the trunk called VNm.n_local_changes, e.g. [1619]). This has included the Met Office fixes ([2705]), local configuration changes (compiler options, library paths, scripts, e.g. [1648], [1660]), simple local fixes (e.g. trivial problems that upset the Intel compiler, e.g. [1687]) and sometimes more substantial  bug fixes, either locally developed or from the Met Office (e.g. fixes to surface radiation diagnostics, [3024]).
 
