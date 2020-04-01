@@ -9,7 +9,7 @@ The atmospheric model land fraction file was set to match the MOM grid and so is
 
 See Hailin Yan's evaluation workshop presentation, https://accessdev.nci.org.au/trac/wiki/access/ModelEvaluation/MEWS17
 
-The original ACCESS CM2 build instructions are in [ACCESS_CM2_Build](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESS_CM2_Build#). Running used a set of scripts similar to those in ACCESS 1.0 and 1.3.
+The original ACCESS CM2 build instructions are in [ACCESS_CM2_Prototype_Build](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESS_CM2_Prototype_Build#). Running used a set of scripts similar to those in ACCESS 1.0 and 1.3.
 
 ## Rose/Cylc suite at UM vn10.1
 
