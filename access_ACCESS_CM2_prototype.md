@@ -30,4 +30,4 @@ All component builds use a prebuilt library for oasis and the UM uses a prebuilt
 
  * bin/access_coupled and suite.rc have partially duplicated calculations of number of nodes required
  * Add IO server (will require changes to node calculation in bin/access_coupled and suite.rc 
- * Upodate CICE to 5.1.2
+ * Update CICE to 5.1.2
