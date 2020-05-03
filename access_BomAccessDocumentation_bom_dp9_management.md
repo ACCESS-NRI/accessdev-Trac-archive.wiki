@@ -41,3 +41,8 @@ These procedures are managed by the *dp9* resource manager and Wenming Lu is cur
 ### Click for 
 [Policy: dp9 Resource Management](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-dp9-management/policy#)
 
+
+
+
+## Check and Manage Your dp9 Usage
+[User Guide](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-dp9-management/user_guide#)
