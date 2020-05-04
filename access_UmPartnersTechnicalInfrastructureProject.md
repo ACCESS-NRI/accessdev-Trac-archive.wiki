@@ -4,12 +4,7 @@
 
 == Revision status
 
- * [Michael Naughton 24/09/2019] **Update:** Info completed for Jun-Sep 2019 BoM UMTIP contributions for Sep-2019 TAG and UMPB meetings; see link below.
- * [Michael Naughton 09/09/2019] **Work in progress:** Add page for progress on 2019-20 BoM UMTIP contributions. 
- * [Michael Naughton 15/08/2019] **Work in progress:** Update TICT items. 
- * [Michael Naughton 04/06/2019] **Work in progress:** BoM 2019-20 plans are being updated in preparation for June 2019 UM Users Workshop meetings and discussions. 
- * [Michael Naughton 21/02/2019] **Update:** A number of key BoM managers and staff have been consulted.  This submission has been verbally endorsed by Tony Hirst, as Science to Services (STS) Earth System Modelling (ESM) Research Program Leader, in preparation for March UMPB Meeting.
- * [Michael Naughton 18/02/2019] **Work in progress:** This page has been updated with draft version of BoM 2019-20 plans.  These plans are being provided to UMTIP Project Manager and BoM staff to review their sections, and make changes as required.  Information below is subject to change.  This update is for Bureau parts only; CSIRO contributions have been preserved unchanged, moved into separate section from BoM contributions.
+ * [Michael Naughton 05/05/2020] **Work in progress:** This page is being updated with draft version of BoM 2020-21 plans.  2019-20 plans are at link below.  
 
 ## Overview
 
@@ -263,6 +258,7 @@ For reference, here are sections of last year's version of this document where C
 
 == Previous years 
 
+ * [2019-20](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject?version=106#) Sep 2019 version of this page, including Sep-2019 progress update.
  * [2019-20](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject?version=100#) Jun 2019 version of this page
  * [2019-20](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject?version=98#) Feb 2019 version of this page
  * [2018-19](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject?version=85#) Feb 2018 version of this page
