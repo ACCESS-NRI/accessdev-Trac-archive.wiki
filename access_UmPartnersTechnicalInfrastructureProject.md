@@ -10,30 +10,28 @@
 
 The UM Partnership Technical Infrastructure Project (UMTIP) is a collaborative project involving the core and associate UM Partnership members.  Project documentation is available on the [Technical Infrastructure TRAC wiki](https://code.metoffice.gov.uk/trac/TI), which contains a list of the UMTIP Work Packages.  Further top-level programme information is contained in the [Technical Advisory Group (TAG)](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG) sub-page.  The project [vision statement](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG/ProgrammeVisionStatement) therein gives the context, purpose, scope and goals of the project.
 
-Participation of core members (UK Met Office, Bureau-CSIRO, KMA, NCMRWF and NIWA) is part of the UM Licence Agreement.  Under the terms of the UM Licence Agreement, the UM core partners have each agreed to 4 Full Time Equivalent (FTE) staff commitment to this programme.  In the ACCESS case, the commitment is 2 FTEs each for BoM and CSIRO.  The ARCCSS/CLEX is not required to have a formal resource commitment to the partnership, but they are also involved in the project as an UM associate member.
+Participation of core members (UK Met Office, Bureau-CSIRO, KMA, NCMRWF and NIWA) is part of the UM Licence Agreement.  Under the terms of the UM Licence Agreement, the UM core partners have each agreed to 4 Full Time Equivalent (FTE) staff commitment to this programme.  In the ACCESS case, the commitment is 2 FTEs each for BoM and CSIRO; half of which is expected to be collaboration development work.  The ARCCSS/CLEX is not required to have a formal resource commitment to the partnership, but they are also involved in the project as an UM associate member.
 
-**Bureau planned 2019-20 activities are provided below.  As far as possible, these contributions have been discussed and agreed with relevant managers in each of the work areas.** 
+**Bureau planned 2020-21 activities are provided below.  As far as possible, these contributions have been discussed and agreed with relevant managers in each of the work areas.** 
 
-## BoM 2019-2020 contributions
+## BoM 2020-21 contributions
 
-For 2019-20, a number of high priority work packages are the main focus of planning activity.  These will have regular video-conferences and progress highlight reports.  Further information on TAG planning is available in the TAG section of the MOSRS TI project.
+For 2020-21, a number of high priority work packages are the main focus of planning activity.  These will have regular video-conferences and progress highlight reports.  Further information on TAG planning is available in the TAG section of the MOSRS TI project.
 
-[Sep-2019]: wiki:UMTIPBoMProgress page is a notes page re BoM UMTIP progress for the 2019-20 year. 
-
-**In the lists below, work is classified into Consortium Development (CD) and Local Implementation (LI) components.** 
+**In the lists below, work is classified into Collaboration Development (CD) and Local Implementation (LI) components.** 
 
 Nominal contributions are rounded up to 0.1, since we are not trying to track contributions to finer than this scale.
 
 === TIAG: TAG Advisory Group (and other management contributions)
 
  * [MOSRS TIAG link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG)
- * WP leads: Keir Bovis, Hilary Oliver, Mick Carter
- * BoM ACCESS contacts and contributors: Michael Naughton, Tony Hirst, Peter May, Robin Bowen, Justin Freeman, Milton Woods 
+ * WP leads: Douglas Boyd, Glenn Greed, Hilary Oliver
+ * BoM ACCESS contacts and contributors: Michael Naughton, Tony Hirst, Justin Freeman, Milton Woods 
  * Manage BoM contribution to UMTIP program
  * BoM FTE's: 0.2 (CD: 0.1, LI: 0.1)
    * CD: Michael Naughton perform role as Bureau TAG contact. (0.1)
-   * LI: Michael Naughton, Peter May, Tony Hirst, Robin Bowen engage in management activities to plan and deliver Bureau TIP contribution. (0.1)
- * CSIRO contacts and contributors: Martin Dix, Rachel Law, Helen Cleugh
+   * LI: Michael Naughton, Tony Hirst, Justin Freeman, Milton Woods engage in management activities to plan and deliver Bureau TIP contribution. (0.1)
+ * CSIRO contacts and contributors: Martin Dix, Rachel Law
  * CLEX contacts and contributors: Scott Wales
 
 === High priority work packages
@@ -41,94 +39,80 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 === TIAN: Stabilising and re-engineering ancillary file system
 
  * [MOSRS TIAN link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAN)
- * WP leads: Jamie Kettleborough, Keir Bovis
- * BoM contacts and contributors: Imtiaz Dharssi, Wenming Lu
- * BoM FTE's: 0.3 (CD: 0.2; LI: 0.1)
-   * CD: Wenming ANTS collaboration with Met Office: remote and visit (0.2)
-   * CD: Review and provide scientific comment on ANTS work
-   * LI: Implement and test ANTS software for Bureau applications (0.1)
- * CSIRO contacts and contributors: Martin Dix, Arnold Sullivan, Peter Dobrohotoff
+ * WP leads: Andy Clark
+ * BoM contacts and contributors: Wenming Lu, Imtiaz Dharssi
+ * BoM FTE's: 0.2 (CD: 0.1; LI: 0.1)
+   * CD: Wenming ANTS collaboration with Met Office. (0.1)
+   * LI: Implement and test ANTS software for Bureau applications. (0.1)
  
 === TICT: UM Configuration Testing and system refresh 
 
  * [MOSRS TICT link](https://code.metoffice.gov.uk/trac/TI/wiki/TICT)
- * WP leads: Michael Naughton, Richard Glover
- * BoM contacts and contributors: Michael Naughton, Ilia Bermous, Milton Woods and others
- * BoM continue to provide UM code improvements to UM releases in 2019-20.
-   * https://code.metoffice.gov.uk/trac/um/wiki/BoM_UM_Optimisation_Summary
- * Create a BoM build configuration in the trunk (Target: Dec 2019).
- * Provide prototype all-in-one version of UM builds; i.e. incorporating GCOM build with UM to ensure same compiler settings as UM build (Target: Dec 2019).
- * Create prototype initial version for regular BoM Rose-stem testing for UM (Target: Mar 2020).
+ * WP leads: Richard Glover
+ * BoM contacts and contributors: Milton Woods, Ilia Bermous
+ * BoM continue to provide UM code improvements to UM releases.
+ * Create a BoM build configuration in the trunk.
+ * Provide prototype all-in-one version of UM builds; i.e. incorporating GCOM build with UM to ensure same compiler settings as UM build.
+ * Create prototype initial version for regular BoM Rose-stem testing for UM.
  * Includes High Performance Optimisation and Benchmarking work previously recorded under TIHP work package (ref. [MOSRS TIHP link](https://code.metoffice.gov.uk/trac/TI/wiki/TIHP))
  * BoM FTE's: BoM 0.3 (CD: 0.2, LI: 0.1)
    * CD: Contributions as per list. (0.2)
    * LI: Keep up with cycle of UM releases. (0.1)
- * CSIRO contacts and contributors: Martin Dix
- * CLEX contacts and contributors: Scott Wales
- * NCI contacts and contributors: Ben Evans
+ * NCI contact: Ben Evans
 
 === TIDA: Data Assimilation and observations capability 
 
  * [MOSRS TIDA link](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA)
  * WP leads: Peter Steinle, Adam Maycock
- * BoM points of contact and contributors: Andy Smith, Peter Steinle, Fiona Smith, Tan Le et al.
- * Andy Smith work on observations processing and monitoring (CD/LI)
- * Fiona Smith et al. work on DA control files (CD/LI)
- * Peter Steinle, Jin Lee, Monika Krysta, Susan Rennie participate in RMED DA WG activities (CD/LI)
- * BoM points of contact and contributors: Andy Smith (0.8), Peter Steinle (0.1), Tan Le (0.2)
+ * BoM points of contact and contributors: Andy Smith, Peter Steinle, Fiona Smith, Jin Lee, et al.
+ * Andy Smith work on observations processing and monitoring. (CD/LI)
+ * Fiona Smith et al. work on DA control files. (CD/LI)
+ * BoM collaborate on NG-OPS. (CD/LI).
+ * BoM points of contact and contributors: Andy Smith (0.8), Peter Steinle (0.1)
  * BoM FTE's: 1.1 (CD: 0.9, LI: 0.2) 
-   * CD: Contributions as per list. (0.9)
+   * CD: Contributions as per list (0.9)
    * LI: Local tailoring of above system (0.2)
 
 === TISD: Suite Development and Design 
 
  * [MOSRS TISD link](https://code.metoffice.gov.uk/trac/TI/wiki/TISD)
- * WP leads: Douglas Boyd, Fiona Smith
+ * WP leads: Fiona Smith, Douglas Boyd
  * BoM points of contact and contributors: Fiona Smith, Yi Xiao, Michael Naughton, Peter Steinle, Jin Lee, Susan Rennie, Shaun Cooper
- * Collaborate on design, implementation and testing of shared portable versions of the main global and regional NWP and Seasonal Prediction suites. (CD/LI)
- * Take lead role in design and implementation of task-by-task documentation for suites. (CD/LI)
+ * Collaborate on design, implementation and testing of shared portable versions of the main global and regional NWP suites. (CD/LI)
+ * Implement task-by-task documentation for main NWP suites. (CD/LI)
  * BOM FTE's: BoM 0.4 (CD: 0.2, LI: 0.2)
    * CD: Contributions as per list. (0.2)
-   * LI: Keep in step with latest versions of Met Office NWP and Seasonal suites. (0.2)
- * CSIRO points of contact and contributors: Martin Dix
- * CLEX points of contact and contributors: Scott Wales
+   * LI: Keep in step with latest versions of Met Office NWP suites. (0.2)
 
 === TIRS: Rose & Cylc Development
+ * WP leads: Hilary Oliver, David Matthews
+ * BoM points of contact and contributors: Jacinta Richardson, Milton Woods
+ * BoM Cylc 8 Development Project to collaborate and contribute to Cylc 8 Development Project
+ * BoM Cylc Project possible contributions (CD):
+   * [Details to come from BoM Cylc 8 work plans]
+   * [Examples of some possible dot points] 
+   * Jacinta Richardson to work on security aspects of Cylc 8 Development
+   * Bureau to contribute to documentation of Cylc 8 security architecture and authentication
+   * Bureau to perform assessment of security, provide report to Cylc 8 project
+   * Bureau to collaborate with other ACCESS partners on Cylc 8 installation at NCI for ACCESS research
+   * Bureau to demonstrate Cylc 8 installation in environment suitable as candidate for operational Bureau work
+ * BoM other Cylc-related work (LI):
+   * [Details to come from BoM Cylc 8 work plans]
+   * [Examples of some possible dot points] 
+   * Bureau to replace SMS suites with Cylc suites for operational systems
+   * Bureau to plan full transition from Cylc 7 to Cylc 8 for all operational and research activities
+ * BoM FTE's: 1.0 (CD: 0.5, LI: 0.5)
 
- * WP leads: David Matthews, Hilary Oliver
- * BoM points of contact and contributors: Alan Riley, Tim Pugh, Jacinta Richardson, Damian Agius, Martin Ryan, Milton Woods, Tom Coleman, Chris Down
- * BoM to collaborate and contribute to Rose and Cylc.  
- * BoM-Altair Cylc Project possible contributions:
-   * Funding Hilary Oliver development work through Altair contract (CD)
-   * Message broker development
-   * Dashboard and reporting functionality
-   * Rose and Cylc security evaluation and hardening
-   * Enterprise Rose-Cylc support developments
-   * BoM Cylc developer involvement in Cylc development (CD)
- * BOM FTE's: BoM 1.3 (CD: 0.8, LI: 0.5)
-   * CD: Contributions as per list. (0.8)
-   * LI: BoM-Altair developments and keeping in step with latest versions of Rose & Cylc. (0.5)
-
-=== TIEX: Exascale/LFRic activities
+=== TING: Next-Generation Modelling System activities
 
  * [MOSRS LFRic link](https://code.metoffice.gov.uk/trac/lfric) [MOSRS TIAV link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAV)
  * WP lead: 
  * BoM contacts and contributors: Justin Freeman, Joerg Henrichs, Milton Woods, Mirko Velic 
    * BoM FTE's: TBD (CD: 1.1; LI: ) 
    * Freeman (0.2), Henrichs (0.5), New person (0.5); subject to gaining funding
-   * Ref. Separate LFRIC/TIEX planning documents 
+   * Ref. Separate NGMS/TING planning documents 
 
-=== Lower priority work packages
-
-=== TIDS: Data Sharing
-
- * [MOSRS TIDS link](https://code.metoffice.gov.uk/trac/TI/wiki/TIDS)
- * WP leads: Fiona Smith, Douglas Boyd
- * BoM contacts and contributors: Fiona Smith
- * Currently reviewing options for having this work package as a separate activity, or addressing data sharing issues through other avenues.
- * BoM FTE's: 0.2 (CD: 0.1; LI: 0.1) 
- * CSIRO contacts and contributors: Martin Dix
- * CLEX contacts and contributors: Scott Wales
+=== Other work packages
 
 === TIPP: IMPROVER -- NWP probabilistic post-processing and supporting verification
  * MOSRS TIPP link
@@ -149,19 +133,6 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * Contribute to IMPROVER development at the Met office.
    * Tom play lead role in training other Bureau GPP staff to develop with IMPROVER.
 
-=== TILS: Land surface model interoperability
-
- * [MOSRS TILS link](https://code.metoffice.gov.uk/trac/TI/wiki/TILS)
- * WP lead: Rachel Law
- * ACCESS contacts and contributors: Rachel Law, Jhan Srbinovsky, Ian Harman, Tilo Ziehn, Bernard Pak
- * BoM FTE's: 0.0
-   * CD 
-   * LI
- 
-=== Inactive and other work packages 
-
-These may not currently exist as official TI projects.
-  
 === TIVE: Verification 
 
  * [MOSRS TIVE link](https://code.metoffice.gov.uk/trac/TI/wiki/TIVE)
@@ -180,72 +151,6 @@ These may not currently exist as official TI projects.
    * BoM FTE's: 0.0 
    * Technical activities in support of transition to NASA LIS.
    * Placeholder -- identified to become a UMTIP project, but not yet active.
-
-=== TIRA: Regional reanalysis
-
- * WP lead: Chun-Hsu Su
- * ACCESS contacts and contributors: Nathan Eizenberg, Peter Steinle
- * BoM FTE's: 0.2 (CD: 0.1; LI: 0.1) 
-   * BARRA Bureau Australian Region Reanalysis project.
-   * Reanalysis production run over the Australian domain for period 2000-2016, and report regional evaluation results for comparisons with other regional reanalysis projects.
-   * BoM and NIWA have joint interest, other UM Partners may also have interest, benefit from this activity.
-
-=== TIAV: Data processing and visualisation 
-
- * [MOSRS TIAV link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAV)
- * Bureau to implement, test and review IRIS tools and developments. 
- * BOM FTE's: 0.0 
- 
-## CSIRO contributions
-
-For reference, here are sections of last year's version of this document where CSIRO contributions were referenced.  Note that these were not updated since May 2017.
-
-=== TIAG: TAG Advisory Group (and other management contributions)
-
- * [MOSRS TIAG link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG)
- * WP leadis: Keir Bovis, Hilary Oliver, Mick Carter
- * CSIRO contacts and contributors: Martin Dix, Rachel Law, Helen Cleugh
- * CSIRO FTE's: 0.1 (CD: 0.1)
-   * CD: Martin Dix contribution to TAG (0.1)
-
-=== Primary Work Packages
-
-=== TIAN: Stabilising and re-engineering ancillary file system
-
- * [MOSRS TIAN link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAN)
- * WP leads: Jamie Kettleborough, Keir Bovis
- * CSIRO contacts and contributors: Martin Dix, Arnold Sullivan, Peter Dobrohotoff
- * CSIRO FTE's: 0.2-0.3
-   * CD: Review and provide scientific comment on ANTS work
-   * LI: 
-
-=== TICT: UM Configuration Testing and system refresh 
-
- * [MOSRS TICT link](https://code.metoffice.gov.uk/trac/TI/wiki/TICT)
- * WP leads: Michael Naughton, Glenn Greed
- * CSIRO contacts and contributors: Martin Dix
-
-=== TISD: Suite Development and Design 
-
- * [MOSRS TISD link](https://code.metoffice.gov.uk/trac/TI/wiki/TISD)
- * WP leads: David Matthews, Hilary Oliver
- * CSIRO points of contact and contributors: Martin Dix
-
-=== Secondary Work Packages
-
-=== TIDS: Data Sharing
-
- * [MOSRS TIDS link](https://code.metoffice.gov.uk/trac/TI/wiki/TIDS)
- * CSIRO contacts and contributors: Martin Dix
-
-=== TILS: Land surface model interoperability
-
- * [MOSRS TILS link](https://code.metoffice.gov.uk/trac/TI/wiki/TILS)
- * WP lead: Rachel Law
- * ACCESS contacts and contributors: Rachel Law, Jhan Srbinovsky, Ian Harman, Tilo Ziehn, Bernard Pak
- * CSIRO FTE's: 1.5 (CD: 0.6, LI: 0.9)
-   * CD: Coupling meets JULES/UM standards and incorporated into trunk. CABLE in JULES offline as initial case.
-   * LI: Coupling of CABLE to UM10.6+ and testing
 
 == Working tables and other associated pages
 
