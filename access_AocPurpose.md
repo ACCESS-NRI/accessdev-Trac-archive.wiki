@@ -21,7 +21,13 @@ The core purpose of the AOC is to provide and/or promote:
 The committee comprises representatives from the Bureau of Meteorology, CSIRO's Climate Science Centre, the ARC Centre of Excellence for Climate Extremes, the NESP Earth Systems and Climate Change Hub, NCI and COSIMA. Domain experts will be invited as needed. Please contact one of the committee members if you would like anything included on the AOC agenda.
 
 Current members are
- * Rachel Law, CSIRO CSC
+ * Jaci Brown and Rachel Law, CSIRO CSC
+ * Andy Pitman, UNSW
+ * Christian Jakob, Monash
+ * Tony Hirst, Beth Ebert, Charmaine Franklin, Peter Steinle, Bureau of Meteorology
+ * Ben Evans, NCI
+ * Andy Hogg, ANU and Richard Matear, CSIRO (representing COSIMA)
+ * David Karoly, NESP Earth System and Climate Change Hub
 
 --------------------------------------
 [Back to ACCESS Wiki main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
