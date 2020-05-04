@@ -61,6 +61,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * LI: Keep in step with latest versions of Met Office NWP suites. (0.2)
 
 === TIRS: Rose & Cylc Development
+
  * WP leads: Hilary Oliver, David Matthews
  * BoM points of contact and contributors: Jacinta Richardson, Milton Woods
  * BoM Cylc 8 Development Project to collaborate and contribute to Cylc 8 Development Project
@@ -79,7 +80,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * Bureau to plan full transition from Cylc 7 to Cylc 8 for all operational and research activities
  * BoM FTE's: 1.0 (CD: 0.5, LI: 0.5)
 
-=== TING: Next-Generation Modelling System activities
+=== TING: Next-Generation Modelling System
 
  * [MOSRS LFRic link](https://code.metoffice.gov.uk/trac/lfric) [MOSRS TIAV link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAV)
  * WP lead: 
