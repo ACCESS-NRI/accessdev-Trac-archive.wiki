@@ -36,30 +36,6 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 
 === High priority work packages
 
-=== TIAN: Stabilising and re-engineering ancillary file system
-
- * [MOSRS TIAN link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAN)
- * WP leads: Andy Clark
- * BoM contacts and contributors: Wenming Lu, Imtiaz Dharssi
- * BoM FTE's: 0.2 (CD: 0.1; LI: 0.1)
-   * CD: Wenming ANTS collaboration with Met Office. (0.1)
-   * LI: Implement and test ANTS software for Bureau applications. (0.1)
- 
-=== TICT: UM Configuration Testing and system refresh 
-
- * [MOSRS TICT link](https://code.metoffice.gov.uk/trac/TI/wiki/TICT)
- * WP leads: Richard Glover
- * BoM contacts and contributors: Milton Woods, Ilia Bermous
- * BoM continue to provide UM code improvements to UM releases.
- * Create a BoM build configuration in the trunk.
- * Provide prototype all-in-one version of UM builds; i.e. incorporating GCOM build with UM to ensure same compiler settings as UM build.
- * Create prototype initial version for regular BoM Rose-stem testing for UM.
- * Includes High Performance Optimisation and Benchmarking work previously recorded under TIHP work package (ref. [MOSRS TIHP link](https://code.metoffice.gov.uk/trac/TI/wiki/TIHP))
- * BoM FTE's: BoM 0.3 (CD: 0.2, LI: 0.1)
-   * CD: Contributions as per list. (0.2)
-   * LI: Keep up with cycle of UM releases. (0.1)
- * NCI contact: Ben Evans
-
 === TIDA: Data Assimilation and observations capability 
 
  * [MOSRS TIDA link](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA)
@@ -111,6 +87,30 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * BoM FTE's: TBD (CD: 1.1; LI: ) 
    * Freeman (0.2), Henrichs (0.5), New person (0.5); subject to gaining funding
    * Ref. Separate NGMS/TING planning documents 
+
+=== TIAN: Development of ANTS ancillary generation system
+
+ * [MOSRS TIAN link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAN)
+ * WP leads: Andy Clark
+ * BoM contacts and contributors: Wenming Lu, Imtiaz Dharssi
+ * BoM FTE's: 0.2 (CD: 0.1; LI: 0.1)
+   * CD: Wenming ANTS collaboration with Met Office. (0.1)
+   * LI: Implement and test ANTS software for Bureau applications. (0.1)
+ 
+=== TICT: UM model development and HPC performance
+
+ * [MOSRS TICT link](https://code.metoffice.gov.uk/trac/TI/wiki/TICT)
+ * WP leads: Richard Glover
+ * BoM contacts and contributors: Milton Woods, Ilia Bermous
+ * BoM continue to provide UM code improvements to UM releases.
+ * Create a BoM build configuration in the trunk.
+ * Provide prototype all-in-one version of UM builds; i.e. incorporating GCOM build with UM to ensure same compiler settings as UM build.
+ * Create prototype initial version for regular BoM Rose-stem testing for UM.
+ * Includes High Performance Optimisation and Benchmarking work previously recorded under TIHP work package (ref. [MOSRS TIHP link](https://code.metoffice.gov.uk/trac/TI/wiki/TIHP))
+ * BoM FTE's: BoM 0.3 (CD: 0.2, LI: 0.1)
+   * CD: Contributions as per list. (0.2)
+   * LI: Keep up with cycle of UM releases. (0.1)
+ * NCI contact: Ben Evans
 
 === Other work packages
 
