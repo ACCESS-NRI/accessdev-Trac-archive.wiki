@@ -15,7 +15,7 @@
 === BoM
  * Trials of city-scale models with 1.5 km resolution and 12 member ensemble at 2.2 km resolution. Operational in a month or two.
  * Running a summer hindcast at this resolution (Dec to end January) to cover period of bushfires and hail storms. If useful may move data to NCI for wider use.
- * Plans for polar modelling, Antarctic region to support new airport. Considering boundary layer and physics. Focus is on 24 hour forecasts.
+ * Plans for polar modelling, Antarctic region to support new airport. Considering boundary layer and other atmospheric physics and data assimilation. Focus is on 24 hour forecasts.
  * Accessdev issues have been hindering ability to use gadi. 
 
 === CLEX
