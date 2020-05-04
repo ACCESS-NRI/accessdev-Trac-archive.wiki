@@ -115,7 +115,8 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 
 === Other work packages
 
-=== TIPP: IMPROVER -- NWP probabilistic post-processing and supporting verification
+=== TIPP: IMPROVER -- NWP probabilistic post-processing
+
  * MOSRS TIPP link
  * WP lead: Nigel Roberts
  * BoM contacts and contributors: Gary Weymouth, Tom Gale, James Canvin, Anja Schubert
