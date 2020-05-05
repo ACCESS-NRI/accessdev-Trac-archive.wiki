@@ -42,7 +42,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 
  * [MOSRS TIDA link](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA)
  * WP leads: Peter Steinle, Adam Maycock
- * BoM points of contact and contributors: Andy Smith, Peter Steinle, Fiona Smith, Jin Lee, et al.
+ * BoM points of contact and contributors: Andy Smith, Fiona Smith, Jin Lee, Chris Tingwell, Monika Krysta, Peter Steinle et al.
  * Andy Smith work on observations processing and monitoring. (CD/LI)
  * Fiona Smith et al. work on DA control files. (CD/LI)
  * BoM collaborate on NG-OPS Next-Generation observations processing and other DA aspects. (CD/LI).
