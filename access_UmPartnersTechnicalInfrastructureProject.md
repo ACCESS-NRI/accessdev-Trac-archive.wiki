@@ -141,7 +141,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 === TIVE: Verification 
 
  * [MOSRS TIVE link](https://code.metoffice.gov.uk/trac/TI/wiki/TIVE)
- * WP leads: Phil Gill 
+ * WP leads: Marion Mittermeier
  * BoM contacts: Chris Bridge, Vinod Kumar, Jin Lee
  * BoM FTE's: 0.5 (CD: 0.3; LI: 0.2) 
    * CD: Participate in TIVE discussions and activities. (0.1) 
