@@ -9,7 +9,7 @@ The ACCESS research model is exclusively run at [NCI](http://nci.org.au/), the N
 
 Through the account management system you can also request to join project groups, which is how compute and storage grants are managed. This is where you can connect to your group's compute project. For details on how to create a new project please see NCI's information pages.
 
-For information on how to use NCI's facilities, including how to log in, the different storage systems and how to submit jobs to the supercomputer queue see NCI's [supercomputer user's guide](http://nci.org.au/user-support/getting-help/raijin-user-guide/).
+For information on how to use NCI's facilities, including how to log in, the different storage systems and how to submit jobs to the supercomputer queue see NCI's [supercomputer user's guide](https://opus.nci.org.au/display/Help/Raijin+User+Guide).
 
 NCI provide support to users via an email helpdesk to assist with general issues at `help@nf.nci.org.au`. The ACCESS community also has a specialist helpdesk at `access_help@nf.nci.org.au` for issues specific to the ACCESS model.
 
