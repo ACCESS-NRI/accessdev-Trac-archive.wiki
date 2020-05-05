@@ -169,17 +169,9 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 
 == Previous years 
 
-
  * [UMTIP_PreviousYears](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIP_PreviousYears#) Previous years versions of this page.
 
  * [2019-20](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject?version=106#) Sep 2019 version of this page, including Sep-2019 progress update.
- * [2019-20](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject?version=100#) Jun 2019 version of this page
- * [2019-20](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject?version=98#) Feb 2019 version of this page
- * [2018-19](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject?version=85#) Feb 2018 version of this page
- * [2017-18](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject?version=75#) Jul 2017 version of this page
- * [2016-17](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject?version=30#) Nov 2016 version of this page
- * [2015-16](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject?version=6#) Aug 2015 version of this page
- * [2014-15](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject?version=3#) Mar 2015 version of this page
 
 ## Links
 
