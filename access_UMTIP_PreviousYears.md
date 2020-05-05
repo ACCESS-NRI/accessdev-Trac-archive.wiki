@@ -2,19 +2,7 @@
 
 = UM Consortium Technical Infrastructure Collaboration Project
 
-== Working tables and other associated pages
-
- * [BoM Contributions Work Table](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPBoMWorkingTable#) 
- * [BoM TAG Planning pages](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPBoMTagPlanning#)
-
-== Partnership Work Plan document links
-
- * [TAG_20180206/UM_Partner_Tech_WP2018-19_v0.1.docx](https://code.metoffice.gov.uk/trac/TI/attachment/wiki/TIAG/TAG_20180206/UM_Partner_Tech_WP2018-19_v0.1.docx)
-
-== Previous years 
-
-
- * [UMTIP_PreviousYears](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIP_PreviousYears#) Previous years versions of this page.
+== Previous years versions of this page 
 
  * [2019-20](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject?version=106#) Sep 2019 version of this page, including Sep-2019 progress update.
  * [2019-20](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject?version=100#) Jun 2019 version of this page
