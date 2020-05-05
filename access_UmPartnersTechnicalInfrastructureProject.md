@@ -85,8 +85,8 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 
 === TING: Next-Generation Modelling System
 
- * [MOSRS LFRic link](https://code.metoffice.gov.uk/trac/lfric) [MOSRS TIAV link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAV)
- * WP lead: 
+ * [MOSRS TING link](https://code.metoffice.gov.uk/trac/TI/wiki/TING) 
+ * WP lead: Keir Bovis, Douglas Boyd
  * BoM contacts and contributors: Justin Freeman, Joerg Henrichs, Milton Woods, Mirko Velic 
    * BoM FTE's: TBD (CD: 1.2; LI: ) 
    * Freeman (0.2), Henrichs (0.5), New person (0.5); subject to gaining funding
