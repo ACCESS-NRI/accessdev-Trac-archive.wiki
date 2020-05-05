@@ -4,7 +4,7 @@
 
 == Revision status
 
- * [Michael Naughton 05/05/2020] **Work in progress:** This page is being updated with draft version of BoM 2020-21 plans.  2019-20 plans are at link below.  
+ * [Michael Naughton 05/05/2020] **Work in progress:** This page is being updated with draft version of BoM 2020-21 plans.  2019-20 and other previous years plans are at link below.  
 
 ## Overview
 
@@ -22,28 +22,28 @@ For 2020-21, a number of high priority work packages are the main focus of plann
 
 Nominal contributions are rounded up to 0.1, since we are not trying to track contributions to finer than this scale.
 
-=== TIAG: TAG Advisory Group (and other management contributions)
+=== TIAG: TAG Advisory Group and other management contributions
 
  * [MOSRS TIAG link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG)
  * WP leads: Douglas Boyd, Glenn Greed, Hilary Oliver
- * BoM ACCESS contacts and contributors: Michael Naughton, Tony Hirst, Justin Freeman, Milton Woods 
+ * BoM ACCESS contacts and contributors: Michael Naughton, Tony Hirst, Justin Freeman, Milton Woods, Rob Argent, Beth Ebert
  * Manage BoM contribution to UMTIP program
  * BoM FTE's: 0.2 (CD: 0.1, LI: 0.1)
    * CD: Michael Naughton perform role as Bureau TAG contact. (0.1)
-   * LI: Michael Naughton, Tony Hirst, Justin Freeman, Milton Woods engage in management activities to plan and deliver Bureau TIP contribution. (0.1)
+   * LI: Michael Naughton, Tony Hirst, Justin Freeman, Milton Woods, Rob Argent, Beth Ebert  engage in management activities to plan and deliver Bureau UMTIP contribution. (0.1)
  * CSIRO contacts and contributors: Martin Dix, Rachel Law
  * CLEX contacts and contributors: Scott Wales
 
 === High priority work packages
 
-=== TIDA: Data Assimilation and observations capability 
+=== TIDA: Data Assimilation and observations capability, including NG-OPS 
 
  * [MOSRS TIDA link](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA)
  * WP leads: Peter Steinle, Adam Maycock
  * BoM points of contact and contributors: Andy Smith, Peter Steinle, Fiona Smith, Jin Lee, et al.
  * Andy Smith work on observations processing and monitoring. (CD/LI)
  * Fiona Smith et al. work on DA control files. (CD/LI)
- * BoM collaborate on NG-OPS. (CD/LI).
+ * BoM collaborate on NG-OPS Next-Generation observations processing and other DA aspects. (CD/LI).
  * BoM points of contact and contributors: Andy Smith (0.8), Peter Steinle (0.1)
  * BoM FTE's: 1.1 (CD: 0.9, LI: 0.2) 
    * CD: Contributions as per list (0.9)
@@ -55,6 +55,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * WP leads: Fiona Smith, Douglas Boyd
  * BoM points of contact and contributors: Fiona Smith, Yi Xiao, Michael Naughton, Peter Steinle, Jin Lee, Susan Rennie, Shaun Cooper
  * Collaborate on design, implementation and testing of shared portable versions of the main global and regional NWP suites. (CD/LI)
+ * Collaborate on development and testing of portal for sharing NWP trial results. (CD/LI)
  * Implement task-by-task documentation for main NWP suites. (CD/LI)
  * BOM FTE's: BoM 0.4 (CD: 0.2, LI: 0.2)
    * CD: Contributions as per list. (0.2)
@@ -85,7 +86,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * [MOSRS LFRic link](https://code.metoffice.gov.uk/trac/lfric) [MOSRS TIAV link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAV)
  * WP lead: 
  * BoM contacts and contributors: Justin Freeman, Joerg Henrichs, Milton Woods, Mirko Velic 
-   * BoM FTE's: TBD (CD: 1.1; LI: ) 
+   * BoM FTE's: TBD (CD: 1.2; LI: ) 
    * Freeman (0.2), Henrichs (0.5), New person (0.5); subject to gaining funding
    * Ref. Separate NGMS/TING planning documents 
 
@@ -140,18 +141,19 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * [MOSRS TIVE link](https://code.metoffice.gov.uk/trac/TI/wiki/TIVE)
  * WP leads: Phil Gill 
  * BoM contacts: Chris Bridge, Vinod Kumar, Jin Lee
- * BoM FTE's: 0.2 (CD: 0.0; LI: 0.2) 
-   * LI: Explore Bureau use of VER/VerPy and RMED verification toolkit packages in ACCESS NWP suites. (0.1)
-   * LI: Participate in TIVE discussions and activities. (0.1)
-   * Chris Bridge to be primary Bureau contact point
-   * Vinod Kumar to implement and test RMED Toolbox
+ * BoM FTE's: 0.5 (CD: 0.3; LI: 0.2) 
+   * CD: Participate in TIVE discussions and activities. (0.1) 
+   * CD: Explore use of METplus for Bureau NWP verification. (0.2)
+   * LI: Continue work on Bureau use of GES and RES packages in ACCESS NWP and model activities. (0.2)
+   * Chris Bridge to be primary Bureau contact point and participate in METplus development work.
+   * Vinod Kumar and Jin Lee to continue RES and GES work.
 
 === TILI: Land surface data assimilation
 
  * WP lead: 
  * ACCESS contacts and contributors: Imtiaz Dharssi
    * BoM FTE's: 0.0 
-   * Technical activities in support of transition to NASA LIS.
+   * Technical activities in support of use of NASA LIS.
    * Placeholder -- identified to become a UMTIP project, but not yet active.
 
 == Working tables and other associated pages
