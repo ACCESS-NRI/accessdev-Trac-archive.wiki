@@ -148,7 +148,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * CD: Explore use of METplus for Bureau NWP verification. (0.2)
    * LI: Continue work on Bureau use of GES and RES packages in ACCESS NWP and model activities. (0.2)
    * Chris Bridge to be primary Bureau contact point and participate in METplus development work.
-   * Vinod Kumar and Jin Lee to continue RES and GES work.
+   * Vinod Kumar, Andy Smith and Jin Lee to continue RES and GES work.
 
 === TILI: Land surface data assimilation
 
