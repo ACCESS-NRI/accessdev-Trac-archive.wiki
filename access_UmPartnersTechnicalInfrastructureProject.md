@@ -111,7 +111,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * Provide prototype all-in-one version of UM builds; i.e. incorporating GCOM build with UM to ensure same compiler settings as UM build.
  * Create prototype initial version for regular BoM Rose-stem testing for UM.
  * Includes High Performance Optimisation and Benchmarking work previously recorded under TIHP work package (ref. [MOSRS TIHP link](https://code.metoffice.gov.uk/trac/TI/wiki/TIHP))
- * BoM FTE's: BoM 0.3 (CD: 0.2, LI: 0.1)
+ * BoM FTE's: 0.3 (CD: 0.2, LI: 0.1)
    * CD: Contributions as per list. (0.2)
    * LI: Keep up with cycle of UM releases. (0.1)
  * NCI contact: Ben Evans
@@ -126,7 +126,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * BoM contacts and contributors: Gary Weymouth, Tom Gale, James Canvin, Anja Schubert, Fiona Law
  * Collaborate on Improver
    * Tom Gale collaboration secondment at Met Office from early July 2019 to late June 2020.  Tom Gale to continue working part time on Met Office priorities thereafter.
-   * BoM FTE's: 
+   * BoM FTE's: 9.0 (CD: 2.0, LI: 7.0) 
      * 2019/20 Australian Financial year: about 2.0 FTE (including IMPROVER 'trial' at BoM) 
      * 2020/21 and 2021/22 FY: circa 9 FTE (internally proposed from around Aug 2020) 
      * CD 2.0 BOM and UKMO participate code review process for each organisation;
