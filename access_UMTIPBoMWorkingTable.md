@@ -4,11 +4,11 @@
 
 == Revision status
 
- * [Michael Naughton 18/02/2019] **Work in progress:** This page has been updated with draft version of BoM 2019-20 plans, in concert with update to BoM contributions in main ACCESS UMTIP page.  
+ * [Michael Naughton 11/05/2020] **Work in progress:** This page is being updated with draft version of BoM 2020-21 plans.  2019-20 and other previous years plans are at link below.  
+ 
+== 2020-21 BoM Contribution Working Table
 
-== 2019-20 BoM Contribution Working Table
-
-Bureau contributions for each work package, and division into Consortium Development (CD) and Local Implementation (LI) components.  Notes below will record material differences between these plans and figures in UMTIP Project plan docs maintained by Met Office UMTIP Project Manager.
+Bureau contributions for each work package, and division into Collaboration Development (CD) and Local Implementation (LI) components.  Notes below will record material differences between these plans and figures in UMTIP Project plan docs maintained by Met Office UMTIP Project Manager.
 
 2019-20 Bureau contributions 
 
@@ -18,35 +18,25 @@ Bureau contributions for each work package, and division into Consortium Develop
 | **Primary Work Packages** |              |      |          |      |                                                |
 |      |                                     |      |          |      |                                                |
 | TIAG | Advisory Group                      | 0.2  | 0.1      | 0.1  |                                                |
-| TIAN | Ancillaries                         | 0.3  | 0.2      | 0.1  | ANTS                                           |
-| TICT | UM Configuration Testing            | 0.3  | 0.2      | 0.1  | incl. TIHP optimisation                        |
 | TIDA | Data Assimilation                   | 1.1  | 0.9      | 0.2  | Obs Capability                                 |  |
 | TISD | Suite Design                        | 0.4  | 0.2      | 0.2  | Portable suites, Suite docs                    |
-| TIRS | Rose-Cylc Development               | 1.3  | 0.8      | 0.5  |                                                |
-| TIEX | Exascale-LFRic                      | 1.1  | 1.1      | 0.0  | Ref. Justin Freeman TIEX email                 |
+| TIRS | Rose-Cylc Development               | 1.0  | 0.5      | 0.5  |                                                |
+| TIEX | Exascale-LFRic                      | 1.2  | 1.2      | 0.0  | Figs from last year; subject to JF input       |
+| TIAN | Ancillaries                         | 0.3  | 0.2      | 0.1  | ANTS: figs from last year                      |
+| TICT | UM Configuration Testing            | 0.3  | 0.2      | 0.1  | UM model Partner Development Group             |
 |      |                                     |      |          |      |                                                |
-| **Primary WP Sub-total** |               | **4.7** | **3.5** | **1.2** |                                     |     |
+| **Primary WP Sub-total** |               | **4.5** | **3.2** | **1.2** |                                     |     |
 |      |                                     |      |          |      |                                                |
-| **Secondary Work Packages** |            |      |          |      |                                                |
+| **Other Work Packages** |                |      |          |      |                                                |
 |      |                                     |      |          |      |                                                |
-| TIDS | Collaborative data sharing          | 0.2  | 0.1      | 0.1  | JASMIN/MASS/MOSRS                              |
-| TIHP | HPC Optimisation & Benchmarking     |      |          |      | Moved to TICT                                  |
-| TIPP | Improver NWP Processing & Verification | TBD  |       |      | New project                                    |
-| TILS | Land-surface model schemes          |      |          |      | Jules/CABLE                                    |
-|      |                                     |      |          |      |                                                |
-| **Secondary WP Sub-total** |             | **0.2** | **0.1** | **0.1** |                                     |
-|      |                                     |      |          |      |                                                |
-| **Other TI Collaboration Activities** |  |      |          |      |                                                |
-|      |                                     |      |          |      |                                                |
-| TIVE | Verification                        | 0.2  | 0.0      | 0.2  | VER/Verpy, RMED Toolbox                        |
-| TILI | Land-surface data assimilation      |      |          |      | LIS                                            |
-| TIRA | Reanalysis                          | 0.2  | 0.1      | 0.1  |                                                |
-| TIOP | Operational systems                 |      |          |      | Moved to TIRS                                  |
+| TIPP | Improver Post-processing & Verification | 9.0 | 2.0   | 7.0  | Currently only BoM-MO collaboration            |
+| TIVE | Verification                        | 0.5  | 0.3      | 0.2  | VER/Verpy, GES/RES, METplus                    |
+| TILI | Land-surface data assimilation      | 0.0  | 0.0      |      | LIS                                            |
 | TIAV | IRIS -- Diagnostics & visualisation |      |          |      |                                                |  |
 |      |                                     |      |          |      |                                                |
-| **Other TI Collab Sub-total** |          | **0.4** | **0.1** | **0.3** |                                     |
+| **Other TI Collab Sub-total** |          | **9.5** | **2.3** | **7.2** |                                     |
 |      |                                     |      |          |      |                                                |
-| **Total** |                              | **5.3** | **3.7** | **1.6** |                                     |
+| **Total** |                              | **14.0** | **5.5** | **8.4** |                                    |
 
 == Previous versions of this page
 
