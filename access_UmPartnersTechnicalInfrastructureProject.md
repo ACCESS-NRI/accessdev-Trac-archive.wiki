@@ -120,9 +120,10 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 
 === TIPP: IMPROVER -- NWP probabilistic post-processing
 
+ * [MOSRS TIPP link](https://code.metoffice.gov.uk/trac/TI/wiki/TIPP)
  * MOSRS TIPP link
  * WP lead: Nigel Roberts
- * BoM contacts and contributors: Gary Weymouth, Tom Gale, James Canvin, Anja Schubert
+ * BoM contacts and contributors: Gary Weymouth, Tom Gale, James Canvin, Anja Schubert, Fiona Law
  * Collaborate on Improver
  * Tom Gale collaboration secondment at Met Office from early July 2019 to late June 2020
  * BoM FTE's: 
@@ -138,11 +139,40 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * Contribute to IMPROVER development at the Met office.
    * Tom play lead role in training other Bureau GPP staff to develop with IMPROVER.
 
+=== TIPP: IMPROVER -- NWP probabilistic post-processing
+
+ * [MOSRS TIPP link](https://code.metoffice.gov.uk/trac/TI/wiki/TIPP)
+ * MOSRS TIPP link
+ * WP lead: Nigel Roberts
+ * BoM contacts and contributors: Gary Weymouth, Tom Gale, James Canvin, Anja Schubert, Fiona Law
+ * Collaborate on Improver
+   * Tom Gale collaboration secondment at Met Office from early July 2019 to late June 2020.  Tom Gale to continue working part time on Met Office priorities thereafter.
+   * BoM FTE's: 
+     * 2019/20 Australian Financial year: about 2.0 FTE (including IMPROVER 'trial' at BoM) 
+     * 2020/21 and 2021/22 FY: circa 9 FTE (internally proposed from around Aug 2020) 
+     * CD 2.0 BOM and UKMO participate code review process for each organisation;
+     * BOM and UKMO participate in science review process for each organisation
+       * This would include trialling Met Office algorithms on Bureau data as part of comparing IMPROVER and GOCF skill
+     * Planning for suite infrastructure work
+     * LI ~7 (i.e. anything not "CD") 
+   * Work areas include 
+     * Profile parts of IMPROVER suite on Bureau equipment (done). 
+     * Propose options for merging BoM rainfall processing with IMPROVER. 
+     * Propose one or more detailed implementation options for IMPROVER at the Bureau, including related infrastructure as applicable like Met Office 'Stage' system / data management and pre-post processing. (basic architecture has been discussed and decided – outside IMPROVER/StaGE itself it is almost the same as for GOCF internal post-processing)
+     * Define and implement detailed framework for collaboration (Legal side has been signed by respective CEOs and high level parameters are agreed for actual work). 
+     * Contribute to IMPROVER development at the Met office. 
+     * Tom play lead role in training other Bureau GPP staff to develop with IMPROVER. 
+   * Further work areas might include
+     * Change to use of MET for verification
+     * Convective forecasting
+     * Different calibration methods
+     * Situation-dependent downscaling, adjustment of grid forecasts to site data (which both organisations plan) and possibly other 'ML'-like work
+
 === TIVE: Verification 
 
  * [MOSRS TIVE link](https://code.metoffice.gov.uk/trac/TI/wiki/TIVE)
  * WP leads: Marion Mittermeier
- * BoM contacts: Chris Bridge, Vinod Kumar, Jin Lee
+ * BoM contacts: Chris Bridge, Vinod Kumar, Jin Lee, Andy Smith
  * BoM FTE's: 0.5 (CD: 0.3; LI: 0.2) 
    * CD: Participate in TIVE discussions and activities. (0.1) 
    * CD: Explore use of METplus for Bureau NWP verification. (0.2)
