@@ -125,27 +125,6 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * WP lead: Nigel Roberts
  * BoM contacts and contributors: Gary Weymouth, Tom Gale, James Canvin, Anja Schubert, Fiona Law
  * Collaborate on Improver
- * Tom Gale collaboration secondment at Met Office from early July 2019 to late June 2020
- * BoM FTE's: 
-   * 2019/20 Australian Financial year: 1.0 FTE (confirmed); 3.5 (internally proposed; likely maximum FTE)
-   * 20/21 and 21/22 FY: circa 10 FTE (internally proposed)
-   * CD 1.0
-   * LI 0.0
- * Work areas include
-   * Profile parts of IMPROVER suite on Bureau equipment.
-   * Propose options for merging BoM rainfall processing with IMPROVER.
-   * Propose one or more detailed implementation options for IMPROVER at the Bureau, including related infrastructure as applicable like Met Office 'Stage' system / data management and pre-post processing.
-   * Define and implement detailed framework for collaboration.
-   * Contribute to IMPROVER development at the Met office.
-   * Tom play lead role in training other Bureau GPP staff to develop with IMPROVER.
-
-=== TIPP: IMPROVER -- NWP probabilistic post-processing
-
- * [MOSRS TIPP link](https://code.metoffice.gov.uk/trac/TI/wiki/TIPP)
- * MOSRS TIPP link
- * WP lead: Nigel Roberts
- * BoM contacts and contributors: Gary Weymouth, Tom Gale, James Canvin, Anja Schubert, Fiona Law
- * Collaborate on Improver
    * Tom Gale collaboration secondment at Met Office from early July 2019 to late June 2020.  Tom Gale to continue working part time on Met Office priorities thereafter.
    * BoM FTE's: 
      * 2019/20 Australian Financial year: about 2.0 FTE (including IMPROVER 'trial' at BoM) 
