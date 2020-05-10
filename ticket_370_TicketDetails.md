@@ -1,6 +1,6 @@
 # Assess possible degradation of TC forecasts by ACCESS-G caused by not assimilating some observation types
 
-Bureau currently does not receive and so its models do not assimilate a large number of observation types that UKMO doesn. This is thought to degrade Bureau's global model forecasts.
+Bureau currently does not receive, and so its models do not assimilate, a large number of observation types that UKMO does. This is thought to degrade Bureau's global model forecasts.
 
 There is a view that the observation coverage is sufficient (Kelly et al. 2007).
 
@@ -35,7 +35,11 @@ Following two tables show a comparison of observations which are currently used 
 | SSMIS | DMSP17, DMSP18  | DMSP17, DMSP18 | |
 | GMI | not used | GPM | UKMO OS40 started assimilating GMI from 20180213T06 |
 | MWTS-1, MWHS-1 | not used | FY-3B, FY-3C | In OPS app config MetDB subtype is `ATOVS` for FY-3B and `MWTS` for FY-3C; Q. Does this mean MWHS is not used? |
-| Satwind | METEOSAT-8, METEOSAT-11, H-8, GOES-15, GOES-16, Aqua | METEOSAT-8, H-8, GOES-15, MetOp-1, MetOp-2, NOAA-15, NOAA-18, NOAA-19, S-NPP, Aqua, Terra, mixture of GEO/LEO | ACCESS-G3 uses METEOSAT-11 and GOES-16 which are not used by UKMO; the control and the experiment do not use these 2 satellites |
+| Satwind | METEOSAT-8,
+**METEOSAT-11,** H-8,
+ GOES-15, GOES-16, Aqua | METEOSAT-8,
+
+H-8, GOES-15, MetOp-1, MetOp-2, NOAA-15, NOAA-18, NOAA-19, S-NPP, Aqua, Terra, mixture of GEO/LEO | ACCESS-G3 uses METEOSAT-11 and GOES-16 which are not used by UKMO; the control and the experiment do not use these 2 satellites |
 | Scatwind | MetOp-1, MetOp-2, CORIOLIS | MetOp-1, MetOp-2, CORIOLIS | |
 | GPSRO | MetOp-1, MetOp-2, TerraSAR-X, FY-3C | MetOp-1, MetOp-2, TerraSAR-X, COSMIC-1, COSMIC-6, FY-3C  | **N.B.** Less satellites are used by ACCESS-G3 |
 | Ground GPS | used  | used | |
