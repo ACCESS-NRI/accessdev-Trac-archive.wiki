@@ -33,20 +33,53 @@ Following two tables show a comparison of observations which are currently used 
 | ATMS | S-NPP | S-NPP | |
 | AMSR | GCOM-W1 | GCOM-W1 | |
 | SSMIS | DMSP17, DMSP18  | DMSP17, DMSP18 | |
-| GMI | not used | GPM | UKMO OS40 started assimilating GMI from 20180213T06 |
-| MWTS-1, MWHS-1 | not used | FY-3B, FY-3C | In OPS app config MetDB subtype is `ATOVS` for FY-3B and `MWTS` for FY-3C; Q. Does this mean MWHS is not used? |
+| GMI | not used | **GPM** | UKMO OS40 started assimilating GMI from 20180213T06 |
+| MWTS-1, MWHS-1 | not used | **FY-3B, FY-3C** | In OPS app config MetDB subtype is `ATOVS` for FY-3B and `MWTS` for FY-3C; Q. Does this mean MWHS is not used? |
 | Satwind | METEOSAT-8,
-**METEOSAT-11,** H-8,
- GOES-15, GOES-16, Aqua | METEOSAT-8,
+**METEOSAT-11,**
+H-8, 
+GOES-15, 
+**GOES-16,** 
 
-H-8, GOES-15, MetOp-1, MetOp-2, NOAA-15, NOAA-18, NOAA-19, S-NPP, Aqua, Terra, mixture of GEO/LEO | ACCESS-G3 uses METEOSAT-11 and GOES-16 which are not used by UKMO; the control and the experiment do not use these 2 satellites |
+
+
+
+
+
+Aqua
+
+ | 
+METEOSAT-8,
+
+H-8, 
+GOES-15, 
+
+**MetOp-1,** 
+**MetOp-2,** 
+**NOAA-15,** 
+**NOAA-18,** 
+**NOAA-19,** 
+**S-NPP,** 
+Aqua, 
+**Terra,**
+ **mixture of GEO/LEO** | ACCESS-G3 uses METEOSAT-11 and GOES-16 which are not used by UKMO; the control and the experiment do not use these 2 satellites |
 | Scatwind | MetOp-1, MetOp-2, CORIOLIS | MetOp-1, MetOp-2, CORIOLIS | |
-| GPSRO | MetOp-1, MetOp-2, TerraSAR-X, FY-3C | MetOp-1, MetOp-2, TerraSAR-X, COSMIC-1, COSMIC-6, FY-3C  | **N.B.** Less satellites are used by ACCESS-G3 |
+| GPSRO | MetOp-1, 
+MetOp-2, 
+TerraSAR-X, 
+
+
+FY-3C | MetOp-1, 
+MetOp-2, 
+TerraSAR-X, 
+**COSMIC-1,** 
+'''COSMIC-6, 
+** FY-3C  | **N.B.''' Less satellites are used by ACCESS-G3 |
 | Ground GPS | used  | used | |
-| MT/SAPHIR | not used | MT | From some time in Dec 2017 until 20180101T00 no data in obstore; from 20180101T06 obstores contain data |
-| SEVIRI CSR | not used | METEOSAT-8, METEOSAT-10 | |
+| MT/SAPHIR | not used | **MT** | From some time in Dec 2017 until 20180101T00 no data in obstore; from 20180101T06 obstores contain data |
+| SEVIRI CSR | not used | **METEOSAT-8,** **METEOSAT-10** | |
 | AHI CSR | H-8 | H-8 | |
-| GOES CSR | not used | GOES-13, GOES-15 | |
+| GOES CSR | not used | **GOES-13,** **GOES-15** | |
 
 Note 1. For satwind and surface obstypes I could not come up with apps that would allow reading of all obs. For this I compared the numbers given by `print-obstore` with numbers in job.stats
 
