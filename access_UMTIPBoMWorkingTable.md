@@ -20,8 +20,8 @@ Bureau contributions for each work package, and division into Collaboration Deve
 | TIAG | Advisory Group                      | 0.2  | 0.1      | 0.1  |                                                |
 | TIDA | Data Assimilation                   | 1.1  | 0.9      | 0.2  | Obs Capability                                 |  |
 | TISD | Suite Design                        | 0.4  | 0.2      | 0.2  | Portable suites, Suite docs                    |
-| TIRS | Rose-Cylc Development               | 1.0  | 0.5      | 0.5  |                                                |
-| TIEX | Exascale-LFRic                      | 1.2  | 1.2      | 0.0  | Figs from last year; subject to JF input       |
+| TIRS | Rose-Cylc Development               | 1.0  | 0.5      | 0.5  | Cylc-8 Development                                              |
+| TING | Next-Gen Modelling System           | 1.2  | 1.2      | 0.0  | Figs from last year; subject to JF input       |
 | TIAN | Ancillaries                         | 0.3  | 0.2      | 0.1  | ANTS: figs from last year                      |
 | TICT | UM Configuration Testing            | 0.3  | 0.2      | 0.1  | UM model Partner Development Group             |
 |      |                                     |      |          |      |                                                |
