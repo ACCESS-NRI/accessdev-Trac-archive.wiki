@@ -44,7 +44,6 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * WP leads: Peter Steinle, Adam Maycock
  * BoM points of contact and contributors: Andy Smith, Fiona Smith, Jin Lee, Chris Tingwell, Monika Krysta, Peter Steinle et al.
  * Andy Smith work on observations processing and monitoring. (CD/LI)
- * Fiona Smith et al. work on DA control files. (CD/LI)
  * BoM collaborate on NG-OPS Next-Generation observations processing and other DA aspects. (CD/LI).
  * BoM points of contact and contributors: Andy Smith (0.8), Peter Steinle (0.1)
  * BoM FTE's: 1.1 (CD: 0.9, LI: 0.2) 
@@ -57,6 +56,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * WP leads: Fiona Smith, Douglas Boyd
  * BoM points of contact and contributors: Fiona Smith, Yi Xiao, Michael Naughton, Peter Steinle, Jin Lee, Susan Rennie, Shaun Cooper
  * Collaborate on design, implementation and testing of shared portable versions of the main global and regional NWP suites. (CD/LI)
+ * Fiona Smith et al. work on DA control files. (CD/LI)
  * Collaborate on development and testing of portal for sharing NWP trial results. (CD/LI)
  * Implement task-by-task documentation for main NWP suites. (CD/LI)
  * BOM FTE's: BoM 0.4 (CD: 0.2, LI: 0.2)
