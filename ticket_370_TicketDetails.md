@@ -140,13 +140,13 @@ when first declared | Category | Comments |
 | | | | | | |
 ||||||  **Second trial period 20190809T06-20190909T12**  |
 | | | | | | |
-|LEKIMA      |  2019080412 | 2019081212 |  17.5, 130.8| cpmin=920 | NorthWestPacific,   |
-|KROSA         |  2019080612 | 2019081600 | 18.9, 142.4| cpmin=950 |  NorthWestPacific,    |
-|BAILU         |  2019082112 | 2019082512 |  15.8, 130.7| cpmin=985  |  NorthWestPacific,   |
-|PODUL         |  2019082700 | 2019083000 |  14.7, 127.0| cpmin=992 |  NorthWestPacific,   |
-|LINGLING      |  2019090200 | 2019090712 |  15.1, 126.1| cpmin=940 |  NorthWestPacific,   |
-|KAJIKI        |  2019090300 | 2019090300 |  15.9, 107.1| cpmin=998 |  NorthWestPacific,   |
-|FAXAI        |  2019090512 | 2019091000 |  20.6, 154.6| cpmin=955 |  NorthWestPacific,   |
+|LEKIMA      |  2019080412 | 2019081212 |  17.5, 130.8| cpmin=920 |NorthWestPacific  |
+|KROSA         |  2019080612 | 2019081600 | 18.9, 142.4| cpmin=950 |NorthWestPacific  |
+|BAILU         |  2019082112 | 2019082512 |  15.8, 130.7| cpmin=985  |NorthWestPacific |
+|PODUL         |  2019082700 | 2019083000 |  14.7, 127.0| cpmin=992 |NorthWestPacific  |
+|LINGLING      |  2019090200 | 2019090712 |  15.1, 126.1| cpmin=940 |NorthWestPacific  |
+|KAJIKI        |  2019090300 | 2019090300 |  15.9, 107.1| cpmin=998 |NorthWestPacific |
+|FAXAI        |  2019090512 | 2019091000 |  20.6, 154.6| cpmin=955 |NorthWestPacific |
 
 
 Starting cycletimes are chosen 10 days prior to the dates when TC's were declared ("Start date"). ???? might need to go a little further to allow analysis of pre-storm environment ?????
