@@ -163,8 +163,8 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 
  * WP lead: 
  * ACCESS contacts and contributors: Imtiaz Dharssi
-   * BoM FTE's: 0.0 
-   * Technical activities in support of use of NASA LIS.
+   * BoM FTE's: 0.5  
+   * Technical activities in support of use of NASA Land Information System (LIS: https://lis.gsfc.nasa.gov/ ).
    * Placeholder -- identified to become a UMTIP project, but not yet active.
 
 == Working tables and other associated pages
