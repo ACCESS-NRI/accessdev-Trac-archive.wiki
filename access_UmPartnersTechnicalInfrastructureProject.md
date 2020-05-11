@@ -87,10 +87,10 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
 
  * [MOSRS TING link](https://code.metoffice.gov.uk/trac/TI/wiki/TING) 
  * WP lead: Keir Bovis, Douglas Boyd
- * BoM contacts and contributors: Justin Freeman, Joerg Henrichs, Milton Woods, Mirko Velic 
-   * BoM FTE's: TBD (CD: 1.2; LI: ) 
-   * Freeman (0.2), Henrichs (0.5), New person (0.5); subject to gaining funding
-   * Ref. Separate NGMS/TING planning documents 
+ * BoM contacts and contributors: Justin Freeman, Joerg Henrichs 
+   * BoM FTE's: TBD (CD: 0.9; LI: ) 
+   * Freeman (0.2), Henrichs (0.2), New person (0.5); subject to gaining funding.
+   * Ref. Separate NGMS/TING planning documents
 
 === TIAN: Development of ANTS ancillary generation system
 
