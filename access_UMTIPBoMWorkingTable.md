@@ -21,11 +21,11 @@ Bureau contributions for each work package, and division into Collaboration Deve
 | TIDA | Data Assimilation                   | 1.1  | 0.9      | 0.2  | Obs Capability                                 |  |
 | TISD | Suite Design                        | 0.4  | 0.2      | 0.2  | Portable suites, Suite docs                    |
 | TIRS | Rose-Cylc Development               | 1.0  | 0.5      | 0.5  | Cylc-8 Development                                              |
-| TING | Next-Gen Modelling System           | 1.2  | 1.2      | 0.0  | Figs from last year; subject to JF input       |
+| TING | Next-Gen Modelling System           | 0.9  | 0.9      | 0.0  | 0.5 subject to gaining funding |
 | TIAN | Ancillaries                         | 0.3  | 0.2      | 0.1  | ANTS: figs from last year                      |
 | TICT | UM Configuration Testing            | 0.3  | 0.2      | 0.1  | UM model Partner Development Group             |
 |      |                                     |      |          |      |                                                |
-| **Primary WP Sub-total** |               | **4.5** | **3.2** | **1.2** |                                     |     |
+| **Primary WP Sub-total** |               | **4.2** | **3.0** | **1.2** |                                     |     |
 |      |                                     |      |          |      |                                                |
 | **Other Work Packages** |                |      |          |      |                                                |
 |      |                                     |      |          |      |                                                |
@@ -36,7 +36,7 @@ Bureau contributions for each work package, and division into Collaboration Deve
 |      |                                     |      |          |      |                                                |
 | **Other TI Collab Sub-total** |          | **9.5** | **2.3** | **7.2** |                                     |
 |      |                                     |      |          |      |                                                |
-| **Total** |                              | **14.0** | **5.5** | **8.4** |                                    |
+| **Total** |                              | **13.7** | **5.3** | **8.4** |                                    |
 
 == Previous versions of this page
 
