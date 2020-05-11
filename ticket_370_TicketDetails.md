@@ -251,13 +251,13 @@ While trial still running:  [GES output](https://accessdev.nci.org.au/~jtl548/ve
 
 **Note.** Control (u-bl688) uses all the observations that UKMO use and the experiment (u-bm460) uses those observations that ACCESS-G3 uses
 
-### Verificaition of TC tracks
+### Verification of TC tracks
 
-* TC tracker needs following fields,
+* The GFDL vortex tracker needs following fields,
   * essential: MSLP; 10-m winds; 850, 700, 500 hPa u/v winds and geopotential heights (available in the archived files, "*_glm_t???.ff")
   * additional: 800, 500, 300 hPa heights
   * fields need to be in Grib1 format
-  * TC bogus files are needed to be used as first guess for the tracker
+  * The tracker requires an observed TC location (from either a TC bogus operational analysis file from RSMC Darwin suitebale for the Asian tropics, or alternatively from the NOAA global syndat files obtained from https://ftp.ncep.noaa.gov/data/nccf/com/arch/prod/syndat/) are needed to be used as first guess for the tracker
   * Jim to do an initial test of TC tracker once analysis and forecast files are available from a single basetime
     * test whether all STASH fields are output for TC tracker by cold-starting the suite from 20180306T06; long forecast from 20180306T12 should produce forecast files which can be used by the tracker
 
