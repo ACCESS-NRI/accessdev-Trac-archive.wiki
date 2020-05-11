@@ -126,29 +126,19 @@ The following is a list of Western Pacific TC's used in this experiment and the 
 
 | TC | First cycle of trial | last cycle of trial | lon/lat when first declared | Category | Comments |
 | --- | --- | --- | --- | --- | --- |
+||||||  **First trial period 20180224T06-20180501T12**  |
+| **HOLA** | 2018022406 | 2018031112 | | Cat 4 | named on 20180306 and at its naming Cat 1 |
+| **LINDA** | 2018030306 | 2018032512 | | | |
+| **MARCUS** | 2018030606 | 2018032512 | | | |
+| **NORA** | 2018030906 | 2018032712 | | | |
+| **IRIS** | 2018031406 | 2018040512 | | | |
+| **JELAWAT** | 2018031406 | 2018040112 | | | |
+| **JOSIE** | 2018032106 | 2018040212 | | | |
+| **KENI** | 2018032906 | 2018041112 | | | |
+| **FLAMBOYAN** | 2018041706 | 2018050112 | | | |
 | | | | | | |
-| KAI-TAK | 2017120406 | 2017122312 | | | |
-| TEMBIN | 2017121106 | 2017122512 | | | straight track |
-| HILDA | 2017121706 | 2017122812 | | | |
-| BOLAVEN | 2017122406 | 2018010312 | | | |
-| IRVING | 2017122706 | 2018010612 | | Cat 1 | |
-| JOYCE | 2018010106 | 2018011312 | | Cat 1 | |
-| CEBILE | 2018011806 | 2018020812 | | | |
-| FEHI | 2018011906 | 2018013012 | | | |
-| GITA | 2018013106 | 2018022212 | | Cat 4 | |
-| SANBA | 2018020106 | 2018021612 | | | |
-| KELVIN | 2018020706 | 2018021912 | | | |
+||||||  **Second trial period 20190809T06-20190909T12**  |
 | | | | | | |
-| HOLA | 2018022406 | 2018031112 | | Cat 4 | named on 20180306 and at its naming Cat 1 |
-| LINDA | 2018030306 | 2018032512 | | | |
-| MARCUS | 2018030606 | 2018032512 | | | |
-| NORA | 2018030906 | 2018032712 | | | |
-| IRIS | 2018031406 | 2018040512 | | | |
-| JELAWAT | 2018031406 | 2018040112 | | | |
-| JOSIE | 2018032106 | 2018040212 | | | |
-| KENI | 2018032906 | 2018041112 | | | |
-| FLAMBOYAN | 2018041706 | 2018050112 | | | |
-| EWINIAR | 2018052306 | 2018060912 | | | |
 
 Starting cycletimes are chosen 10 days prior to the dates when TC's were declared ("Start date"). ???? might need to go a little further to allow analysis of pre-storm environment ?????
 
