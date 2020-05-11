@@ -27,12 +27,11 @@ Bureau contributions for each work package, and division into Collaboration Deve
 |      |                                     |      |          |      |                                                |
 | **Primary WP Sub-total** |               | **4.2** | **3.0** | **1.2** |                                     |     |
 |      |                                     |      |          |      |                                                |
-| **Other Work Packages** |                |      |          |      |                                                |
+| **Other TI  Collab**     |               |      |          |      |                                                |
 |      |                                     |      |          |      |                                                |
 | TIPP | Improver Post-processing & Verification | 9.0 | 2.0   | 7.0  | Currently only BoM-MO collaboration            |
 | TIVE | Verification                        | 0.5  | 0.3      | 0.2  | VER/Verpy, GES/RES, METplus                    |
 | TILI | Land-surface data assimilation      | 0.0  | 0.0      |      | LIS                                            |
-| TIAV | IRIS -- Diagnostics & visualisation |      |          |      |                                                |  |
 |      |                                     |      |          |      |                                                |
 | **Other TI Collab Sub-total** |          | **9.5** | **2.3** | **7.2** |                                     |
 |      |                                     |      |          |      |                                                |
