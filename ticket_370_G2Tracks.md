@@ -14,6 +14,11 @@ when first declared | Category | Comments |
 | FLAMBOYAN | 2018041706 | 2018050112 | -8.6, 90.5| mincp=983 | SouthIndianOcean |
 | | | | | | |
 
+=== Comparative error plots
+| ![terr_comparison.tcvitals.alldates.bl688_bm460.all.png,400px](/ticket/370/G2Tracks/terr_comparison.tcvitals.alldates.bl688_bm460.all.png,400px)  |  ![terr.tcvitals.alldates.bl688_bm460.all.png,600px](/ticket/370/G2Tracks/terr.tcvitals.alldates.bl688_bm460.all.png,600px)  |
+| --- | --- |
+| ![cpabs_comparison.tcvitals.alldates.bl688_bm460.all.png,400px](/ticket/370/G2Tracks/cpabs_comparison.tcvitals.alldates.bl688_bm460.all.png,400px)  |  ![abscp.tcvitals.alldates.bl688_bm460.all.png,600px](/ticket/370/G2Tracks/abscp.tcvitals.alldates.bl688_bm460.all.png,600px)  |
+| ![cpbias_comparison.tcvitals.alldates.bl688_bm460.all.png,400px](/ticket/370/G2Tracks/cpbias_comparison.tcvitals.alldates.bl688_bm460.all.png,400px)  |  ![cperr.tcvitals.alldates.bl688_bm460.all.png,600px](/ticket/370/G2Tracks/cperr.tcvitals.alldates.bl688_bm460.all.png,600px)  |
 
 == Second trial period 20190809T06-20190909T12 (control=bm976, denial=bn066)
 
