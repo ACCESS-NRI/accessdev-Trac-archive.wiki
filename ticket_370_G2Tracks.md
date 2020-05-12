@@ -15,7 +15,6 @@ when first declared | Category | Comments |
 | | | | | | |
 
 
-
 == Second trial period 20190809T06-20190909T12 (control=bm976, denial=bn066)
 
 | TC | First cycle of trial | last cycle of trial | lon/lat 
@@ -30,6 +29,11 @@ when first declared | Category | Comments |
 |FAXAI        |  2019090512 | 2019091000 |  20.6, 154.6| cpmin=955 |NorthWestPacific |'''  |
 | | | | | | |
 
+
+| ![terr_comparison.tcvitals.alldates.bm976_bn066.all.png,400px](/ticket/370/G2Tracks/terr_comparison.tcvitals.alldates.bm976_bn066.all.png,400px)  |  ![terr.tcvitals.alldates.bm976_bn066.all.png,600px](/ticket/370/G2Tracks/terr.tcvitals.alldates.bm976_bn066.all.png,600px)  |
+| --- | --- |
+| ![cpabs_comparison.tcvitals.alldates.bm976_bn066.all.png,400px](/ticket/370/G2Tracks/cpabs_comparison.tcvitals.alldates.bm976_bn066.all.png,400px)  |  ![abscp.tcvitals.alldates.bm976_bn066.all.png,600px](/ticket/370/G2Tracks/abscp.tcvitals.alldates.bm976_bn066.all.png,600px)  |
+| ![cpbias_comparison.tcvitals.alldates.bm976_bn066.all.png,400px](/ticket/370/G2Tracks/cpbias_comparison.tcvitals.alldates.bm976_bn066.all.png,400px)  |  ![cperr.tcvitals.alldates.bm976_bn066.all.png,600px](/ticket/370/G2Tracks/cperr.tcvitals.alldates.bm976_bn066.all.png,600px)  |
 # Attachments
 
 - [DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_1.png](https://accessdev.nci.org.au/trac/attachment/ticket/370/G2Tracks/DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_1.png)
