@@ -22,6 +22,8 @@ when first declared | Category | Comments |
 
 NOTE: Longer outlook period averages are dominated by forecasts for TC Iris which was quite weak (mincp=987) for which ACCESS-G could simulate the intensity reasonably well.
 
+**TO-DO:** Add the combined track and intensity plots for some case studies, e.g. TC Iris...
+
 == Second trial period 20190809T06-20190909T12 (control=bm976, denial=bn066)
 
 | TC | First cycle of trial | last cycle of trial | lon/lat 
@@ -42,7 +44,9 @@ when first declared | Category | Comments |
 | ![cpabs_comparison.tcvitals.alldates.bm976_bn066.all.png,400px](/ticket/370/G2Tracks/cpabs_comparison.tcvitals.alldates.bm976_bn066.all.png,400px)  |  ![abscp.tcvitals.alldates.bm976_bn066.all.png,600px](/ticket/370/G2Tracks/abscp.tcvitals.alldates.bm976_bn066.all.png,600px)  |
 | ![cpbias_comparison.tcvitals.alldates.bm976_bn066.all.png,400px](/ticket/370/G2Tracks/cpbias_comparison.tcvitals.alldates.bm976_bn066.all.png,400px)  |  ![cperr.tcvitals.alldates.bm976_bn066.all.png,600px](/ticket/370/G2Tracks/cperr.tcvitals.alldates.bm976_bn066.all.png,600px)  |
 
-NOTE: Longer outlook period averages are dominated by forecasts for Hurricane Dorian which was quite deep (mincp=915) for which ACCESS-G did NOT simulate the intensity at all well.# Attachments
+NOTE: Longer outlook period averages are dominated by forecasts for Hurricane Dorian which was quite deep (mincp=915) for which ACCESS-G did NOT simulate the intensity at all well.
+
+**TO-DO:** Add the combined track and intensity plots for some case studies, e.g. Hurricane Dorian...# Attachments
 
 - [DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_1.png](https://accessdev.nci.org.au/trac/attachment/ticket/370/G2Tracks/DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_1.png)
 - [DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_2.png](https://accessdev.nci.org.au/trac/attachment/ticket/370/G2Tracks/DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_2.png)
