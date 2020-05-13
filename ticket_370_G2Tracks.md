@@ -50,7 +50,7 @@ NOTE: Longer outlook period averages are dominated by forecasts for Hurricane Do
 
 |  bm976_control  |  bn066_denial  |
 | --- | --- |
-| ![DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_1.png,600px](/ticket/370/G2Tracks/DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_1.png,600px) |![DORIAN.veritrk.tcvitals.alldates.glm_bbn066_denial.DORIAN.multi_intensity_1.png,600px](/ticket/370/G2Tracks/DORIAN.veritrk.tcvitals.alldates.glm_bbn066_denial.DORIAN.multi_intensity_1.png,600px) |
+| ![DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_1.png,600px](/ticket/370/G2Tracks/DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_1.png,600px) |![DORIAN.veritrk.tcvitals.alldates.glm_bn066_denial.DORIAN.multi_intensity_1.png,600px](/ticket/370/G2Tracks/DORIAN.veritrk.tcvitals.alldates.glm_bn066_denial.DORIAN.multi_intensity_1.png,600px) |
 | ![DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_2.png,600px](/ticket/370/G2Tracks/DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_2.png,600px) | ![DORIAN.veritrk.tcvitals.alldates.glm_bn066_denial.DORIAN.multi_intensity_2.png,600px](/ticket/370/G2Tracks/DORIAN.veritrk.tcvitals.alldates.glm_bn066_denial.DORIAN.multi_intensity_2.png,600px) |
 | ![DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_track.png,600px](/ticket/370/G2Tracks/DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_track.png,600px) | ![DORIAN.veritrk.tcvitals.alldates.glm_bbn066_denial.DORIAN.multi_track.png,600px](/ticket/370/G2Tracks/DORIAN.veritrk.tcvitals.alldates.glm_bbn066_denial.DORIAN.multi_track.png,600px) |
 # Attachments
