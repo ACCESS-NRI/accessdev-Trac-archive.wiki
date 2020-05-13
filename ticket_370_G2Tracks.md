@@ -26,9 +26,9 @@ NOTE: Longer outlook period averages are dominated by forecasts for TC Iris whic
 
 |  bm976_control  |  bm460_denial  |
 | --- | --- |
-| ![IRIS.veritrk.tcvitals.alldates.glm_bm976_control.IRIS.multi_intensity_1.png,600px](/ticket/370/G2Tracks/IRIS.veritrk.tcvitals.alldates.glm_bm976_control.IRIS.multi_intensity_1.png,600px) |![IRIS.veritrk.tcvitals.alldates.glm_bm460_denial.IRIS.multi_intensity_1.png,600px](/ticket/370/G2Tracks/IRIS.veritrk.tcvitals.alldates.glm_bm460_denial.IRIS.multi_intensity_1.png,600px) |
-| ![IRIS.veritrk.tcvitals.alldates.glm_bm976_control.IRIS.multi_intensity_2.png,600px](/ticket/370/G2Tracks/IRIS.veritrk.tcvitals.alldates.glm_bm976_control.IRIS.multi_intensity_2.png,600px) | ![IRIS.veritrk.tcvitals.alldates.glm_bm460_denial.IRIS.multi_intensity_2.png,600px](/ticket/370/G2Tracks/IRIS.veritrk.tcvitals.alldates.glm_bm460_denial.IRIS.multi_intensity_2.png,600px) |
-| ![IRIS.veritrk.tcvitals.alldates.glm_bm976_control.IRIS.multi_track.png,600px](/ticket/370/G2Tracks/IRIS.veritrk.tcvitals.alldates.glm_bm976_control.IRIS.multi_track.png,600px) | 
+| ![IRIS.veritrk.tcvitals.alldates.glm_bl688_control.IRIS.multi_intensity_1.png,600px](/ticket/370/G2Tracks/IRIS.veritrk.tcvitals.alldates.glm_bl688_control.IRIS.multi_intensity_1.png,600px) |![IRIS.veritrk.tcvitals.alldates.glm_bm460_denial.IRIS.multi_intensity_1.png,600px](/ticket/370/G2Tracks/IRIS.veritrk.tcvitals.alldates.glm_bm460_denial.IRIS.multi_intensity_1.png,600px) |
+| ![IRIS.veritrk.tcvitals.alldates.glm_bl688_control.IRIS.multi_intensity_2.png,600px](/ticket/370/G2Tracks/IRIS.veritrk.tcvitals.alldates.glm_bl688_control.IRIS.multi_intensity_2.png,600px) | ![IRIS.veritrk.tcvitals.alldates.glm_bm460_denial.IRIS.multi_intensity_2.png,600px](/ticket/370/G2Tracks/IRIS.veritrk.tcvitals.alldates.glm_bm460_denial.IRIS.multi_intensity_2.png,600px) |
+| ![IRIS.veritrk.tcvitals.alldates.glm_bl688_control.IRIS.multi_track.png,600px](/ticket/370/G2Tracks/IRIS.veritrk.tcvitals.alldates.glm_bl688_control.IRIS.multi_track.png,600px) | 
 ![IRIS.veritrk.tcvitals.alldates.glm_bm460_denial.IRIS.multi_track.png,600px](/ticket/370/G2Tracks/IRIS.veritrk.tcvitals.alldates.glm_bm460_denial.IRIS.multi_track.png,600px) |
 
 == Second trial period 20190809T06-20190909T12 (control=bm976, denial=bn066)
