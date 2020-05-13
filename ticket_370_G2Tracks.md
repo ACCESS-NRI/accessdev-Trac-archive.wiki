@@ -46,7 +46,13 @@ when first declared | Category | Comments |
 
 NOTE: Longer outlook period averages are dominated by forecasts for Hurricane Dorian which was quite deep (mincp=915) for which ACCESS-G did NOT simulate the intensity at all well.
 
-**TO-DO:** Add the combined track and intensity plots for some case studies, e.g. Hurricane Dorian...# Attachments
+**TO-DO:** Add the combined track and intensity plots for some case studies, e.g. Hurricane Dorian...
+
+| ![DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_1.png,600px](/ticket/370/G2Tracks/DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_1.png,600px) |
+| --- |
+| ![DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_2.png,600px](/ticket/370/G2Tracks/DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_2.png,600px) |
+| ![DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_track.png,600px](/ticket/370/G2Tracks/DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_track.png,600px) |
+# Attachments
 
 - [DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_1.png](https://accessdev.nci.org.au/trac/attachment/ticket/370/G2Tracks/DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_1.png)
 - [DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_2.png](https://accessdev.nci.org.au/trac/attachment/ticket/370/G2Tracks/DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_2.png)
