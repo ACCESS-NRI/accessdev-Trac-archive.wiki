@@ -20,9 +20,7 @@ when first declared | Category | Comments |
 | ![cpabs_comparison.tcvitals.alldates.bl688_bm460.all.png,400px](/ticket/370/G2Tracks/cpabs_comparison.tcvitals.alldates.bl688_bm460.all.png,400px)  |  ![abscp.tcvitals.alldates.bl688_bm460.all.png,600px](/ticket/370/G2Tracks/abscp.tcvitals.alldates.bl688_bm460.all.png,600px)  |
 | ![cpbias_comparison.tcvitals.alldates.bl688_bm460.all.png,400px](/ticket/370/G2Tracks/cpbias_comparison.tcvitals.alldates.bl688_bm460.all.png,400px)  |  ![cperr.tcvitals.alldates.bl688_bm460.all.png,600px](/ticket/370/G2Tracks/cperr.tcvitals.alldates.bl688_bm460.all.png,600px)  |
 
-NOTE: Longer outlook period averages are dominated by forecasts for TC Iris which was quite weak (mincp=987) for which ACCESS-G could simulate the intensity reasonably well.
-
-**TO-DO:** Add the combined track and intensity plots for some case studies, e.g. TC Iris...
+NOTE: Longer outlook period averages are dominated by forecasts for the long-lived TC Iris which was quite weak (mincp=987) for which ACCESS-G could simulate the intensity reasonably well.
 
 |  bm976_control  |  bm460_denial  |
 | --- | --- |
@@ -50,9 +48,9 @@ when first declared | Category | Comments |
 | ![cpabs_comparison.tcvitals.alldates.bm976_bn066.all.png,400px](/ticket/370/G2Tracks/cpabs_comparison.tcvitals.alldates.bm976_bn066.all.png,400px)  |  ![abscp.tcvitals.alldates.bm976_bn066.all.png,600px](/ticket/370/G2Tracks/abscp.tcvitals.alldates.bm976_bn066.all.png,600px)  |
 | ![cpbias_comparison.tcvitals.alldates.bm976_bn066.all.png,400px](/ticket/370/G2Tracks/cpbias_comparison.tcvitals.alldates.bm976_bn066.all.png,400px)  |  ![cperr.tcvitals.alldates.bm976_bn066.all.png,600px](/ticket/370/G2Tracks/cperr.tcvitals.alldates.bm976_bn066.all.png,600px)  |
 
-NOTE: Longer outlook period averages are dominated by forecasts for Hurricane Dorian which was quite deep (mincp=915) for which ACCESS-G did NOT simulate the intensity at all well.
+NOTE: Longer outlook period averages are dominated by forecasts for the long-lived Hurricane Dorian which was quite deep (mincp=915) for which ACCESS-G did NOT simulate the intensity at all well.
 
-**TO-DO:** Add the combined track and intensity plots for some case studies, e.g. Hurricane Dorian...
+
 
 |  bm976_control  |  bn066_denial  |
 | --- | --- |
