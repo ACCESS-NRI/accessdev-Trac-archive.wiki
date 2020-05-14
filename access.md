@@ -80,8 +80,8 @@ This is the main landing page for all general users and developers of the Austra
 = Joint Effort for Data Assimilation Integration (JEDI)
 
  * [JCSDA GitHub repositories](https://github.com/JCSDA)
- * [Project wiki](https://wiki.ucar.edu/display/JEDI)
- * [The main user documentation](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/index.html)
+ * [JEDI project wiki](https://wiki.ucar.edu/display/JEDI)
+ * [The main JEDI user documentation](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/index.html)
  * [JEDI at NCI](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/JEDIAtNCI#)
 
 = Old pages 
