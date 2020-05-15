@@ -33,3 +33,7 @@ module loads
 You might like to put the commands above in your start-up script. Note that jedi-stack has its own set of Python packages (exclusively Python3).
 
 Try building and running `ufo-bundle` (In JEDI a group of packages is referred to as a bundle)
+
+== Documentation
+
+**ToDo.**Upload various documents under ~access/public_html/jedi/doc
