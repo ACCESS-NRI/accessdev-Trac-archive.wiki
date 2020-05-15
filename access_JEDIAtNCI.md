@@ -21,6 +21,8 @@ First obtain a github account. However, this will not allow you to access all th
 
 JEDI Academy temporary account.
 
+Create .gitcredentials (Q. Ask Luke if this is the best way)
+
 Set up  your environment by starting jedi-stack,
 
 ```
