@@ -26,25 +26,37 @@ Jin LEE and Wenming LU completed the initial build and installation of jedi-stac
 
 == Running JEDI subsystems and applications
 
-First obtain a github account. However, this will not allow you to access all the private repositories.
+First obtain a github account. However, this will not allow you to access the private repositories used by common JEDI subsystems and applications. JEDI Academy has kindly provided a temporary github user account for us to use. Follow the steps below,
 
-JEDI Academy temporary account.
-
-Create .gitcredentials (Q. Ask Luke if this is the best way)
-Create .gitconf (**ToDo** see JEDI doc)
-
-Set up  your environment by starting jedi-stack,
+1. Create a Git credentials file, `${HOME}/.git-credentials` and put details of JEDI Academy temporary account,
 
 ```
+https://jedi-ac06:UKxq243fKm4nwgs@github.com
+```
+
+2. Follow [this link](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/building_and_testing/building_jedi.html#precursor-system-configuration) in the main JEDI user documentation to configure Git.
+
+3. Set up your environment by loading the jedi-stack meta-module,
+
+```
+export OPT=/projects/access/da/jedi
 unset PYTHONPATH
-OPT
-module use
-module loads
+module purge
+module use ${OPT}/modulefiles/apps
+module load jedi/gcc-system_openmpi-3.1.4
 ```
 
-You might like to put the commands above in your start-up script. Note that jedi-stack has its own set of Python packages (exclusively Python3).
+   Note that jedi-stack has its own set of Python packages (exclusively Python3).
 
-Try building and running `ufo-bundle` (In JEDI a group of packages is referred to as a bundle)
+4. Try building and running `ufo-bundle`: see [this link](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/building_and_testing/building_jedi.html) in the main JEDI user documentation
+
+== 2020 JEDI Academy tutorial
+
+Now, you are ready to get your hands dirty! Try the tutorial exercises from the JEDI Academy held in Monterey in 2020. All the lecture and tutorial instructions are in [http://academy.jcsda.org/2020-02/index.html](http://academy.jcsda.org/2020-02/index.html).
+
+Read the `Presentation Slides` given on each day and then attempt `Interactive Activities` listed under the same day. lly you will be able to get through 
+
+During the Academy all the lectures and tutorials were completed in 4 days but this will not be the case when you are doing self-paced learning. Please contact Jin LEE (`jin.lee@bom.gov.au`) when you get stuck. Good luck and may the force the with you!
 
 == Documentation
 
