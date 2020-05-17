@@ -16,7 +16,7 @@ Jin LEE and Wenming LU completed the initial build and installation of jedi-stac
 
 * The environment variable, OPT determines the top-level of the installation directory. We decided to use,
   ```
-  export OPT=/projects/access/da/jedi
+  export OPT=/projects/access/da/jedi/jedi-stack
   ```
 
 * The official releases of jedi-stack are now tagged. However we decided not to affix to modulefiles the tag as our jedi-stack pre-dates the decision to start tagging. We have need to use tags later to improve traceability (see further discussion in the github issue [#93](https://github.com/JCSDA/jedi-stack/issues/93) .
