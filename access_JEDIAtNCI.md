@@ -60,8 +60,8 @@ I recommend that you read `Presentation Slides` given on each day and then attem
 
 **ToDo.**Upload various documents under ~access/public_html/jedi/doc
 
-== ToDo
+== Next Step: lfric-bundle
 
-Marek Wlasak (UKMO) put together a rose-stem test suite for running LFRic in JEDI. The suite also runs 4DEnVar, 3DVar etc. The suite is hosted on one of the JCSDA repositories and is named `lfric-bundle`.
+Marek Wlasak (UKMO) put together a rose-stem test suite for running LFRic in JEDI. The suite also runs 4DEnVar, 3DVar etc. The suite is hosted on one of the private JCSDA repositories and is named `lfric-bundle`.
 
 Most likely our involvement with JEDI will be through the UKMO's projects, NG-OPS and NG-DA. So we will need to become familiarised with `lfric-bundle`.
