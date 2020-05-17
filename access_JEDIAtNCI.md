@@ -58,6 +58,16 @@ I recommend that you read `Presentation Slides` given on each day and then attem
 
 == Documentation
 
+There are various tools used in JEDI and many of them are third-party software. For most JEDI subsystems documentation can be built by supplying suitable variables to ecbuild and targets to make. Provisionally we will store those documents under the following directory on accessdev,
+
+```
+
+/project/access/public_html/jedi/doc
+```
+
+
+so that people are able to browse the documents using their browser.
+
 **ToDo.**Upload various documents under ~access/public_html/jedi/doc
 
 == Next Step: lfric-bundle
