@@ -172,10 +172,6 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * [BoM Contributions Work Table](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPBoMWorkingTable#) 
  * [BoM TAG Planning pages](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPBoMTagPlanning#)
 
-== Partnership Work Plan document links
-
- * [TAG_20180206/UM_Partner_Tech_WP2018-19_v0.1.docx](https://code.metoffice.gov.uk/trac/TI/attachment/wiki/TIAG/TAG_20180206/UM_Partner_Tech_WP2018-19_v0.1.docx)
-
 == Previous years 
 
  * [UMTIP_PreviousYears](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIP_PreviousYears#) Previous years versions of this page.
