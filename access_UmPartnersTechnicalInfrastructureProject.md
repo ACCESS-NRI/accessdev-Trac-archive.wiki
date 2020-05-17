@@ -1,10 +1,10 @@
 [[PageOutline]]
 
-= UM Consortium Technical Infrastructure Collaboration Project
+= UM Partnership Technical Infrastructure Programme
 
 == Revision status
 
- * [Michael Naughton 05/05/2020] **Work in progress:** This page is being updated with draft version of BoM 2020-21 plans.  2019-20 and other previous years plans are at link below.  
+ * [Michael Naughton 18/05/2020] This page contains the BoM 2020-21 project plan submission. It has been provided to the UMTIP Project Manager.  Key BoM managers and staff have been consulted.   
 
 ## Overview
 
