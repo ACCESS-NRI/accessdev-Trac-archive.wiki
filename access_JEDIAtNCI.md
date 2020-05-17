@@ -52,11 +52,9 @@ module load jedi/gcc-system_openmpi-3.1.4
 
 == 2020 JEDI Academy tutorial
 
-Now, you are ready to get your hands dirty! Try the tutorial exercises from the JEDI Academy held in Monterey in 2020. All the lecture and tutorial instructions are in [http://academy.jcsda.org/2020-02/index.html](http://academy.jcsda.org/2020-02/index.html).
+Now, you are ready to get your hands dirty! Try the tutorial exercises from the JEDI Academy held in Monterey in 2020. All the lecture slides and tutorial instructions are in [http://academy.jcsda.org/2020-02/index.html](http://academy.jcsda.org/2020-02/index.html).
 
-Read the `Presentation Slides` given on each day and then attempt `Interactive Activities` listed under the same day. lly you will be able to get through 
-
-During the Academy all the lectures and tutorials were completed in 4 days but this will not be the case when you are doing self-paced learning. Please contact Jin LEE (`jin.lee@bom.gov.au`) when you get stuck. Good luck and may the force the with you!
+I recommend that you read `Presentation Slides` given on each day and then attempt `Interactive Activities` listed under the same day. The course at the Academy was 4 days long but this will not be the case when you are doing self-paced learning. Please contact Jin LEE (`jin.lee@bom.gov.au`) when you get stuck. Good luck and may the force be with you!
 
 == Documentation
 
