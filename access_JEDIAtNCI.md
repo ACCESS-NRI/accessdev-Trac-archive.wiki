@@ -35,6 +35,7 @@ https://jedi-ac06:UKxq243fKm4nwgs@github.com
 ```
 
 2. Follow [this link](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/building_and_testing/building_jedi.html#precursor-system-configuration) in the main JEDI user documentation to configure Git.
+  a. To use Git LFS use git/2.24.1 or later
 
 3. Set up your environment by loading the jedi-stack meta-module,
 
@@ -62,13 +63,17 @@ There are various tools used in JEDI and many of them are third-party software. 
 
 ```
 
-/project/access/public_html/jedi/doc
+/project/access/public_html/doc/jedi
 ```
 
 
-so that people are able to browse the documents using their browser.
+To be able to browse the documents using your browser go to the URL,
 
-**ToDo.**Upload various documents under ~access/public_html/jedi/doc
+```
+https://accessdev.nci.org.au/~access/doc/jedi
+```
+
+and then look for the relevant JEDI component.
 
 == Next Step: lfric-bundle
 
