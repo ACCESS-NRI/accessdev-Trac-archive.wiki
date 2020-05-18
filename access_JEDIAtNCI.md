@@ -39,7 +39,7 @@ https://jedi-ac06:UKxq243fKm4nwgs@github.com
 3. Set up your environment by loading the jedi-stack meta-module,
 
 ```
-export OPT=/projects/access/da/jedi
+export OPT=/projects/access/da/jedi/jedi-stack
 unset PYTHONPATH
 module purge
 module use ${OPT}/modulefiles/apps
