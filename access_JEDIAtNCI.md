@@ -75,8 +75,28 @@ https://accessdev.nci.org.au/~access/doc/jedi
 
 and then look for the relevant JEDI tools and components.
 
+**Note.** Anyone who needs a particular document which is not yet available on `/project/access/public_html/doc/jedi`, can you please build the document and copy it to the `~access/public_html` location. Afterwards, please update `/project/access/public_html/doc/jedi/index.html` by inserting a hyperlink linking it to the correct document.
+
 == Next Step: lfric-bundle
 
 Marek Wlasak (UKMO) put together a rose-stem test suite for running LFRic in JEDI. The suite also runs 4DEnVar, 3DVar etc. The suite is hosted on one of the private JCSDA repositories and is named `lfric-bundle`.
 
 Most likely our involvement with JEDI will be through the UKMO's projects, NG-OPS and NG-DA. So we will need to become familiarised with `lfric-bundle`.
+
+## The JEDI core development team (JCSDA)
+
+| Name | role |
+| --- | --- |
+| | |
+| Yannick Tremolet | JEDI project lead |
+
+## People in UKMO working on NG-OPS and NG-DA
+
+| Name | role |
+| --- | --- |
+| | |
+| Chiara Piccolo | NG-OPS project lead |
+| Stefano Migliorini | NG-DA project lead |
+| Marek Wlasak | lfric-bundle, um-jedi |
+| Wojciech Smigaj | C++ expert |
+| David Davies | maintains UKMO JEDI software stack to run lfric-bundle |
