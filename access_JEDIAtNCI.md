@@ -73,7 +73,7 @@ To be able to browse the documents using your browser go to the URL,
 https://accessdev.nci.org.au/~access/doc/jedi
 ```
 
-and then look for the relevant JEDI component.
+and then look for the relevant JEDI tools and components.
 
 == Next Step: lfric-bundle
 
