@@ -270,8 +270,9 @@ The conclusion from the first set of results - that the added satellite observat
     * Relative percentage changes in RMSE is greater than 0 % 
     * When verifying truth was changed from observations to ECMWF analyses the results are very similar (Jin has plots for these)
 
-  * SAPHIR impact experiment ()
-    *
+  * SAPHIR impact experiment ([attachment:QJRMS_SAPHIR_MO_Pub.pdf])
+    * SAPHIR alone produced 1-2 % improvement in mid to upper tropospheric temperature and humidity and a smaller improvement in winds. That result is for the tropics.
+    * If this result translates directly to my denial trial where not only SAPHIR but a bunch of obstypes were removed then I should be seeing an impact at least that magnitude. But we have zero impact. Why?
 
 ## Resources
 
