@@ -241,8 +241,8 @@ My thoughts on thinning of satellite observations,
 
 ### Overall verification
 
-While trial still running:  [GES output](https://accessdev.nci.org.au/~jtl548/verification/ges_impact_tc/html/imt/page.html) 
-  * Score cards show the experiment run has degraded forecasts - blue dominates over green
+The trial was evaluated using GES. [The GES outpput](https://accessdev.nci.org.au/~jtl548/verification/ges_impact_tc_u-bl688_vs_u-bm460/html/imt/page.html) shows, 
+  * Score cards for the deterministic runs show the experiment produced slightly degraded forecasts - blue dominates over green. However the percentage change is 0.0 %
   * Reduced first-guess departures for the control,
     * IASI - more pronounced improvement around MetDB ch 120 which are mid- to lower tropospheric channels (weak, ozone channels), some window channels, around ch 270 (low-peaking, water vapour channels)
     * similar trend for other IR and MW instruments
@@ -260,11 +260,16 @@ While trial still running:  [GES output](https://accessdev.nci.org.au/~jtl548/ve
   * Jim to do an initial test of TC tracker once analysis and forecast files are available from a single basetime
     * test whether all STASH fields are output for TC tracker by cold-starting the suite from 20180306T06; long forecast from 20180306T12 should produce forecast files which can be used by the tracker
 
-Refer to [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/G2Tracks#) for a summary of the track verification results.  (Apologies for the misnamed "G2Tracks" wikipage!  Is there a way to rename a trac wiki page?)
+Refer to [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/G2Tracks#) for a summary of the track verification results.  (Apologies for the misnamed "G2Tracks" wikipage!  Is there a way to rename a trac wiki page?). In short there is very little difference in the TC tracks between the control and the test runs.
 
+### Comparison with similar experiments conducted by UKMO
 
+The conclusion from this first experiment - that the added observations do not produce better forecasts - is unexpected (and disappointing). To discount any possibility that this result is due to an error in the experimental set-up I asked Stuart Newman (SA, UKMO) to send comparable plots. He sent me 2 groups of trials results,
+  * A series of denial experiments where different satellite observations were removed ([TicketDetails/UkmoDenialExptPS37](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketDetails/UkmoDenialExptPS37#))
+    * 
 
-
+  * SAPHIR impact experiment ()
+    *
 
 ## Resources
 
