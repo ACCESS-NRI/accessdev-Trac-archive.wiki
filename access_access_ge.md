@@ -2,9 +2,15 @@
 
 = BoM ACCESS Global NWP Ensemble Prediction System
 
-This is ACCESS NCI home page for ACCESS-GES home pagensemble Predicsiont System Documentation
+This is the NCI home page for ACCESS-GE.  At this stage it is largely just copies and links of material from BoM internal and MOSRS locations.
 
-== MOGREPS-G documentation
+== ACCESS GE archives
+
+ * [GE3 NCI RDS archive documentation](https://accessdev.nci.org.au/trac/wiki/access/opdata_on_nci_2019) 2019 onwards
+ * [ACCESS-GE WMO TIGGE archive](https://www.ecmwf.int/en/research/projects/tigge) 1-Jan-2020 onwards
+ * [GE2 NCI RDS archive documentation] 2016-2019
+
+== MOGREPS-G documentation and presentations
 
  * [ETKF documentation](https://code.metoffice.gov.uk/trac/nwpscience/wiki/ModelInfo/mogrepsg/ETKFDocumentation) Copy of Neill Bowler's ETKF Documentation wiki page from MOSRS site ([ETKFDocumentation (MOSRS link)](https://code.metoffice.gov.uk/trac/nwpscience/wiki/ModelInfo/mogrepsg/ETKFDocumentation).
  
