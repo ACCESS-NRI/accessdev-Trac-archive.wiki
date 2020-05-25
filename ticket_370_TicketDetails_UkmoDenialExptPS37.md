@@ -2,7 +2,7 @@
 
 PS38 global suite configuration was used.
 
-![RMSE_Scorecard-u-ac111-GM_0-u-ac494-GM_1.png](/ticket/370/TicketDetails/UkmoDenialExptPS37/RMSE_Scorecard-u-ac111-GM_0-u-ac494-GM_1.png)
+![RMSE_Scorecard-u-ac111-GM_0-u-ac494-GM_1.png, 50%](/ticket/370/TicketDetails/UkmoDenialExptPS37/RMSE_Scorecard-u-ac111-GM_0-u-ac494-GM_1.png, 50%)
 
 
 
