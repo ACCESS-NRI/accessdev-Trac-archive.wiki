@@ -264,9 +264,11 @@ Refer to [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/G2Trac
 
 ### Comparison with similar experiments conducted by UKMO
 
-The conclusion from this first experiment - that the added observations do not produce better forecasts - is unexpected (and disappointing). To discount any possibility that this result is due to an error in the experimental set-up I asked Stuart Newman (SA, UKMO) to send comparable plots. He sent me 2 groups of trials results,
+The conclusion from the first set of results - that the added satellite observations do not produce better forecasts - is unexpected (and disappointing). To eliminate the possibility that this result is due to an error in the experimental set-up I asked Stuart Newman (SA, UKMO) to send comparable plots. He sent me 2 groups of trials results,
   * A series of denial experiments where different satellite observations were removed ([TicketDetails/UkmoDenialExptPS37](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketDetails/UkmoDenialExptPS37#))
-    * 
+    * There is a consistent degradation of forecasts as different satellite observations were removed
+    * Relative percentage changes in RMSE is greater than 0 % 
+    * When verifying truth was changed from observations to ECMWF analyses the results are very similar (Jin has plots for these)
 
   * SAPHIR impact experiment ()
     *
