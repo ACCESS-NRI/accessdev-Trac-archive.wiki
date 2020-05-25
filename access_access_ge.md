@@ -12,7 +12,7 @@ This is the NCI home page for ACCESS-GE.  At this stage it is largely just copie
 
 == MOGREPS-G documentation and presentations
 
- * [ETKF documentation](https://code.metoffice.gov.uk/trac/nwpscience/wiki/ModelInfo/mogrepsg/ETKFDocumentation) Copy of Neill Bowler's ETKF Documentation wiki page from MOSRS site ([ETKFDocumentation (MOSRS link)](https://code.metoffice.gov.uk/trac/nwpscience/wiki/ModelInfo/mogrepsg/ETKFDocumentation).
+ * [ETKF documentation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/access_ge/ETKFDocumentation#) Copy of Neill Bowler's ETKF Documentation wiki page from MOSRS site ([ETKFDocumentation](https://code.metoffice.gov.uk/trac/nwpscience/wiki/ModelInfo/mogrepsg/ETKFDocumentation) (original MOSRS link)]
  
  * Warren Tennant's UM Users Tutorial Global NWP presentations 
    * [UMUT_2017]
