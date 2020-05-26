@@ -43,7 +43,23 @@ As we use libraries that are built natively we don't have the need to use the JE
 
 ### Step 6
 
-You should be able to do this step as it is.
+You should be able to do this step as it is. One additional step you will have to do is to install the run-time libraries built by `make`. To do this run `ecbuild` with the following commandline option,
+
+```
+ecbuild --prefix=$WHERE_YOU_WANT_INSTALL_TO_BE ../src/fv3-bundle
+```
+
+where $WHERE_YOU_WANT_INSTALL_TO_BE is the location where you want the libraries to be installed. I suggest,
+
+```
+academy/jedi/install
+```
+
+And then add the location of the installed libraries to the run-time library search path environment variable,
+
+```
+export LD_LIBRARY_PATH=$WHERE_YOU_WANT_INSTALL_TO_BE/lib
+```
 
 \\\\
 
@@ -52,8 +68,23 @@ You should be able to do this step as it is.
 This covers "Monday B: Running an Application, Git Flow, and ZenHub"
 
 
+### Steps 1
 
+In the original tutorial all the scripts, configurations and data files were installed on AWS instances. Unfortunately these are not available and so we will have to manually copy files to run the example applications. Prepare by running following commands,
 
+```
+cd academy/jedi/build  # go to the build directory
+cd fv3-jedi            # this is where fv3-jedi component was built
+cd test                # where ctest tests
+mkdir mytest           # where we will set up our tests
+cd mytest              #
+cp ../../../bin/fv3jedi_var.x .       # copy one of the executables built
+cp ../testinput/hyb-3dvar_gfs.yaml .  # copy a config file
+cp -r ../Data .                       # copy all the input data files
+????
+```
+
+\\\\
 
 ## Help
 
