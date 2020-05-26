@@ -7,10 +7,13 @@ All the lecture slides and tutorial instructions are in [http://academy.jcsda.or
 
 * Read preparation
 * Follow the instruction under the heading, "Running JEDI subsystems and applications" to set up the environment to run JEDI.
+* Read the lecture presentation slides for each day before starting on interactive activities. Sometimes the link between the lecture slides and the activities are a little tenuous but the slides should give you important background.
+
+\\\\
 
 ## Interactive activity - Day1
 
-Read the lecture presentation slides for Monday, Feb 24
+This covers "Monday A: Getting Started with AWS, Singularity, and JEDI"
 
 ### Steps 1 and 2
 
@@ -39,6 +42,17 @@ After the commands go to the `fv3-bundle` source directory and you should see va
 As we use libraries that are built natively we don't have the need to use the JEDI container. So skip these two steps.
 
 ### Step 6
+
+You should be able to do this step as it is.
+
+\\\\
+
+## Interactive activity - Day2
+
+This covers "Monday B: Running an Application, Git Flow, and ZenHub"
+
+
+
 
 
 ## Help
