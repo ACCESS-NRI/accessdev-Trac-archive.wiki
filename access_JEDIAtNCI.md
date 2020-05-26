@@ -53,9 +53,17 @@ module load jedi/gcc-system_openmpi-3.1.4
 
 == 2020 JEDI Academy tutorial
 
-Now, you are ready to get your hands dirty! Try the tutorial exercises from the JEDI Academy held in Monterey in 2020. All the lecture slides and tutorial instructions are in [http://academy.jcsda.org/2020-02/index.html](http://academy.jcsda.org/2020-02/index.html).
+Now, you are ready to get your hands dirty! Try the tutorial exercises from the JEDI Academy held in Monterey in 2020. Before you start a word of warning: the academy activities were designed to be done interactively using the code and the computing infrastructure that JCSDA set up in Monterey in February. The code has changed substantially since then, so there is no guarantee that everything will work as described in the activities. I will point out what you need to do to get around the problem and what is different from the tutorial slides.
+
+[Dive into the Mini JEDI Academy - June 2020](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/JEDIAtNCI/MiniAcademyJune2020#)
+
+
+All the lecture slides and tutorial instructions are in [http://academy.jcsda.org/2020-02/index.html](http://academy.jcsda.org/2020-02/index.html). 
 
 I recommend that you read `Presentation Slides` given on each day and then attempt `Interactive Activities` listed under the same day. The course at the Academy was 4 days long but this will not be the case when you are doing self-paced learning. Please contact Jin LEE (`jin.lee@bom.gov.au`) when you get stuck. Good luck and may the force be with you!
+
+### Mini JEDI Academy - June 2020
+
 
 == Documentation
 
