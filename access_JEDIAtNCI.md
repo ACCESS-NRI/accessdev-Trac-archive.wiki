@@ -57,14 +57,6 @@ Now, you are ready to get your hands dirty! Try the tutorial exercises from the 
 
 [Dive into the Mini JEDI Academy - June 2020](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/JEDIAtNCI/MiniAcademyJune2020#)
 
-
-All the lecture slides and tutorial instructions are in [http://academy.jcsda.org/2020-02/index.html](http://academy.jcsda.org/2020-02/index.html). 
-
-I recommend that you read `Presentation Slides` given on each day and then attempt `Interactive Activities` listed under the same day. The course at the Academy was 4 days long but this will not be the case when you are doing self-paced learning. Please contact Jin LEE (`jin.lee@bom.gov.au`) when you get stuck. Good luck and may the force be with you!
-
-### Mini JEDI Academy - June 2020
-
-
 == Documentation
 
 There are various tools used in JEDI and many of them are third-party software. For most JEDI subsystems documentation can be built by supplying suitable variables to ecbuild and targets to make. Provisionally we will store those documents under the following directory on accessdev,
