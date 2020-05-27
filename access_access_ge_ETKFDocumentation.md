@@ -1,4 +1,8 @@
 [[PageOutline]]
+
+
+ * [MichaelNaughton 28/05/2020] This page is a copy of Neill Bowler's ETKF Documentation wiki page from MOSRS site [ETKFDocumentation](https://code.metoffice.gov.uk/trac/nwpscience/wiki/ModelInfo/mogrepsg/ETKFDocumentation).
+ 
 # ETKF Documentation
 
 This page describes the Ensemble Transform Kalman Filter (ETKF) program, `EnsProg_ETKF`, which runs within the MOGREPS-G ensemble suites to generate the initial condition perturbations. This version of the documentation describes the ETKF valid at PS39, which corresponds to [ops:browser/main/trunk/src/code@5685](https://code.metoffice.gov.uk/trac/ops/browser/main/trunk/src/code?rev=5685).
@@ -324,3 +328,10 @@ Houtekamer PL, Mitchell HL (1998) Data assimilation using an ensemble Kalman fil
 Wang X, Bishop CH (2003) A comparison of breeding and ensemble transform Kalman Filter ensemble forecast systems. J Atmos Sci 60: 1140-1158
 
 Wang X, Bishop CH, Julier SJ (2004) Which is better, an ensemble of positive-negative pairs or a centred spherical simplex ensemble? Mon Wea Rev 132: 1590-1605
+
+
+== Links
+
+ * [ACCESS wiki main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
+ * [BoM ACCESS documentation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation#)
+ * [BoM ACCESS-GE global NWP ensemble wiki page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/access_ge#)
