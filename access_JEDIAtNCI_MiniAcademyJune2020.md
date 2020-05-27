@@ -98,8 +98,9 @@ With the executable, config and data files ready instead of running `./run.bash 
 qsub run_fv3jedi_var.bash
 ```
 
-Then follow the rest of Step 1 noting that the outputs come out in the CWD.
+????Then follow the rest of Step 1 noting that the outputs come out in the CWD.
 
+To produce diagnostic plots????
 
 ????
 One additional complication is that in the original academy participants used AWS instances to run non-parallel and MPI processes. Gadi is different and so we will have to launch MPI processes differently. Try running an execu  
