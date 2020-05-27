@@ -86,7 +86,7 @@ This covers "Monday B: Running an Application, Git Flow, and ZenHub"
 
 ### Steps 1
 
-In the original tutorial all the scripts, configurations and data files were installed on AWS instances. Unfortunately these are not available and so we will have to manually copy files to run the example applications. Prepare by running following commands,
+In the original tutorial all the scripts, configurations and data files were installed on AWS instances. Unfortunately these are not available and so we will have to manually copy files to run the example applications. Prepare by running the following commands,
 
 ```
 cd academy/jedi/build  # go to the build directory
@@ -97,8 +97,19 @@ cd mytest              #
 cp ../../../bin/fv3jedi_var.x .       # copy one of the executables built
 cp ../testinput/hyb-3dvar_gfs.yaml .  # copy a config file
 cp -r ../Data .                       # copy all the input data files
-cp 
+cp /home/548/jtl548/academy/public/activity2/scripts/run_fv3jedi_var.bash .  # copy script that runs fv3jedi_var.x
 ```
+
+With the executable, config and data files ready instead of running `./run.bash hyb-3dvar` as suggested in the tutorial use the script you copied to launch MPI processes,
+
+```
+qsub run_fv3jedi_var.bash
+```
+
+Then follow the rest of Step 1 noting that the outputs come out in the CWD.
+
+### Steps 2
+
 
 \\\\
 
