@@ -7,16 +7,16 @@ All the lecture slides and tutorial instructions are in [http://academy.jcsda.or
 
 * Go to the official JEDI academy held at Monterey (http://academy.jcsda.org/2020-02/index.html). Follow the link, "Preparation and Resources" and read as much as you can.
 * Make sure your user environment on Gadi is set up properly to run JEDI applications. Go back and follow the instructions under the heading, "Running JEDI subsystems and applications" on the JEDIAtNCI wiki if you haven't done so already.
-* Read the lecture presentation slides for each day before starting on interactive activities. Sometimes the link between the lecture slides and the activities are a little tenuous but the slides should give you important background.
+* Read the lecture presentation slides for each day before starting on interactive activities. Sometimes the link between the lecture slides and the activities may seem a little tenuous but the slides should give you important background information. Don't feel discouraged if you don't understand the lecture slides fully. Understanding will come slowly later as you learn more about various aspects of JEDI and the C++ language.
 
 \\\\
 
 ## How the online training will run
 
-Most of the communication leading up to and on the day of the tutorial will be through MW Teams channel, JEDI. Check on MS Teams whether you can see `JEDI` channel. If you can't then let me know so that we can add your name on the membership.  
+Most of the communication leading up to and on the day of the tutorial will be through MS Teams channel, JEDI. Check on MS Teams whether you can see the JEDI channel. If you can't then let me know so that we can add your name on its membership list.  
 
 Here's a few guidelines on how we will use MS Teams,
-  * While reading the lecture slides or attempting tutorial exercises on your own if you want to discuss something and if you think it is of general interest please invite everyone on JEDI channel. This will help others [????]
+  * While reading the lecture slides or attempting tutorial exercises on your own if you want to discuss something and if you think it is of general interest please start an MS Teams meeting. This type of meeting could be started after writing a short summary of what you want to discuss so that people can decide whether to join the meeting based on the topic. A meeting like this can help others [????]
   * On the day of the training please leave MS Teams running. Training will be conducted as if every participant is in the same (physical) room. This means there will be some interruptions.
 
 \\\\
