@@ -3,10 +3,10 @@
 All the lecture slides and tutorial instructions are in [http://academy.jcsda.org/2020-02/index.html](http://academy.jcsda.org/2020-02/index.html).
 
 
-## Before the tutorial read
+## Preparation for the tutorial
 
-* Read preparation
-* Follow the instruction under the heading, "Running JEDI subsystems and applications" to set up the environment to run JEDI.
+* Go to the official JEDI academy held at Monterey (http://academy.jcsda.org/2020-02/index.html). Follow the link, "Preparation and Resources" and read as much as you can.
+* Make sure your user environment on Gadi is set up properly to run JEDI applications. Go back and follow the instructions under the heading, "Running JEDI subsystems and applications" on the JEDIAtNCI wiki if you haven't done so already.
 * Read the lecture presentation slides for each day before starting on interactive activities. Sometimes the link between the lecture slides and the activities are a little tenuous but the slides should give you important background.
 
 \\\\
@@ -32,7 +32,7 @@ cd ..                      # we are now on academy/jedi
 mkdir build                # a build directory that is separate from the source
 cd build                   # we are now in the build directory
 ecbuild ../src/fv3-bundle  # configure build - this is a step before compile/link
-                           # this step clones repos that fv3-bundle requires
+                           # this step clones repos that fv3-bundle requires, among other things
 ```
 
 After the commands go to the `fv3-bundle` source directory and you should see various repositories that are cloned. Follow the rest of Step 3.
