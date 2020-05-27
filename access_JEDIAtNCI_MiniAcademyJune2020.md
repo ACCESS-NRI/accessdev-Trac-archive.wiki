@@ -70,14 +70,6 @@ To install the newly built libraries of fv3-bundle use the following command,
 make install
 ```
 
-One additional complication is that in the original academy participants used AWS instances to run non-parallel and MPI processes. Gadi is different and so we will have to launch MPI processes differently. Try running an execu  
-
-And then add the location of the installed libraries to the run-time library search path environment variable,
-
-```
-export LD_LIBRARY_PATH=$WHERE_YOU_WANT_INSTALL_TO_BE/lib
-```
-
 \\\\
 
 ## Interactive activity 2
@@ -107,6 +99,17 @@ qsub run_fv3jedi_var.bash
 ```
 
 Then follow the rest of Step 1 noting that the outputs come out in the CWD.
+
+
+????
+One additional complication is that in the original academy participants used AWS instances to run non-parallel and MPI processes. Gadi is different and so we will have to launch MPI processes differently. Try running an execu  
+
+And then add the location of the installed libraries to the run-time library search path environment variable,
+
+```
+export LD_LIBRARY_PATH=$WHERE_YOU_WANT_INSTALL_TO_BE/lib
+```
+????
 
 ### Steps 2
 
