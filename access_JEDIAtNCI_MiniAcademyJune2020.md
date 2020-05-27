@@ -21,14 +21,13 @@ Here's a few guidelines on how we will use MS Teams,
 
 \\\\
 
-## Interactive activity - Day1
+## Interactive activity 1
 
 This covers "Monday A: Getting Started with AWS, Singularity, and JEDI"
 
 ### Steps 1 and 2
 
 As `jedi-stack`, the software stack for running JEDI applications is already set up on Gadi you can skip Steps 1 and 2.
-
 
 ### Step 3
 
@@ -49,7 +48,7 @@ After the commands go to the `fv3-bundle` source directory and you should see va
 
 ### Steps 4 and 5
 
-As we use libraries that are built natively we don't have the need to use the JEDI container. So skip these two steps.
+As we use libraries that were built natively we don't have the need to use the JEDI container. So skip these two steps.
 
 ### Step 6
 
@@ -65,6 +64,14 @@ where $WHERE_YOU_WANT_INSTALL_TO_BE is the location where you want the libraries
 academy/jedi/install
 ```
 
+To install the newly built libraries of fv3-bundle use the following command,
+
+```
+make install
+```
+
+One additional complication is that in the original academy participants used AWS instances to run non-parallel and MPI processes. Gadi is different and so we will have to launch MPI processes differently. Try running an execu  
+
 And then add the location of the installed libraries to the run-time library search path environment variable,
 
 ```
@@ -73,10 +80,9 @@ export LD_LIBRARY_PATH=$WHERE_YOU_WANT_INSTALL_TO_BE/lib
 
 \\\\
 
-## Interactive activity - Day2
+## Interactive activity 2
 
 This covers "Monday B: Running an Application, Git Flow, and ZenHub"
-
 
 ### Steps 1
 
@@ -85,13 +91,13 @@ In the original tutorial all the scripts, configurations and data files were ins
 ```
 cd academy/jedi/build  # go to the build directory
 cd fv3-jedi            # this is where fv3-jedi component was built
-cd test                # where ctest tests
+cd test                # where ctest tests are
 mkdir mytest           # where we will set up our tests
 cd mytest              #
 cp ../../../bin/fv3jedi_var.x .       # copy one of the executables built
 cp ../testinput/hyb-3dvar_gfs.yaml .  # copy a config file
 cp -r ../Data .                       # copy all the input data files
-????
+cp 
 ```
 
 \\\\
