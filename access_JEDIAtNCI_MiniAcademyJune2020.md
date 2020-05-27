@@ -11,6 +11,16 @@ All the lecture slides and tutorial instructions are in [http://academy.jcsda.or
 
 \\\\
 
+## How the online training will run
+
+Most of the communication leading up to and on the day of the tutorial will be through MW Teams channel, JEDI. Check on MS Teams whether you can see `JEDI` channel. If you can't then let me know so that we can add your name on the membership.  
+
+Here's a few guidelines on how we will use MS Teams,
+  * While reading the lecture slides or attempting tutorial exercises on your own if you want to discuss something and if you think it is of general interest please invite everyone on JEDI channel. This will help others [????]
+  * On the day of the training please leave MS Teams running. Training will be conducted as if every participant is in the same (physical) room. This means there will be some interruptions.
+
+\\\\
+
 ## Interactive activity - Day1
 
 This covers "Monday A: Getting Started with AWS, Singularity, and JEDI"
