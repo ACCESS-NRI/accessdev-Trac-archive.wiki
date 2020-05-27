@@ -8,7 +8,7 @@ In this wiki page and the links in it we attempt to record various JEDI-related 
 
 == Building and installing software stack for running JEDI applications
 
-This section is for scientific computing support who will be maintaining the software stack used in running JEDI. Developers and users of JEDI subsystems and applications can skip this section.
+This section is for scientific computing support who will be maintaining the software stack used in running JEDI. **Developers and users of JEDI subsystems and applications can skip this section**.
 
 JEDI applications depend on a large number of software packages. The group of packages needed to run various JEDI applications is referred to as jedi-stack. The scripts used to build the packages are hosted in one of the JCSDA github repositories (https://github.com/JCSDA/jedi-stack).
 
