@@ -117,10 +117,11 @@ The outputs come out in CWD and subdirectories underneath. Browse through some o
 In the Monterey academy participants used AWS instances where all the software packages were pre-installed. We don't have access to AWS so we will have to do this step differently.
 
 All the Python scripts used in this step are available from the `feature/academy` branch of fv3-jedi. I have copied them so that participants can use them without checking them out. To use the Python scripts do,
- 
+
 ```
 export PATH=/home/548/jtl548/academy/public/activity2/step2/scripts:${PATH}  # add location of tools to PATH
 ```
+**ToDo.** May need to change location by removing step?
 
 Now use `convergence.py` to plot how cost function changes during inner-loop iteration,
 
@@ -141,6 +142,8 @@ And then add the location of the installed libraries to the run-time library sea
 export LD_LIBRARY_PATH=$WHERE_YOU_WANT_INSTALL_TO_BE/lib
 ```
 ????
+
+### Steps 4
 
 
 
