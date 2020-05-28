@@ -5,9 +5,9 @@ All the lecture slides and tutorial instructions are in [http://academy.jcsda.or
 
 ## Preparing for the tutorial
 
-* Go to the official JEDI academy held at Monterey (http://academy.jcsda.org/2020-02/index.html). Follow the link, "Preparation and Resources" and read as much as you can.
+* Go to the official page of the JEDI academy held at Monterey (http://academy.jcsda.org/2020-02/index.html). Follow the link, "Preparation and Resources" and read as much as you can.
 * Make sure your user environment on Gadi is set up properly to run JEDI applications. Go back and follow the instructions under the heading, "Running JEDI subsystems and applications" on the JEDIAtNCI wiki if you haven't done so already.
-* Read the lecture presentation slides for each day before starting on interactive activities. Sometimes the link between the lecture slides and the activities may seem a little tenuous but the slides should give you important background information. Don't feel discouraged if you don't understand the lecture slides fully. Understanding will come slowly later as you learn more about various aspects of JEDI and the C++ language.
+* Read the lecture presentation slides for each day before starting on interactive activities. You will most likely go back and forth between the lecture slides and the interactive exercises. Don't feel discouraged if you don't understand the lecture slides fully. Understanding will come slowly over time as you learn more about various aspects of JEDI and the C++ language.
 
 \\\\
 
@@ -15,9 +15,10 @@ All the lecture slides and tutorial instructions are in [http://academy.jcsda.or
 
 Most of the communication leading up to and on the day of the tutorial will be through MS Teams channel, JEDI. Check on MS Teams whether you can see the JEDI channel. If you can't then let me know so that we can add your name on its membership list.  
 
-Here's a few guidelines on how we will use MS Teams,
-  * While reading the lecture slides or attempting tutorial exercises on your own if you want to discuss something and if you think it is of general interest please start an MS Teams meeting. This type of meeting could be started after writing a short summary of what you want to discuss so that people can decide whether to join the meeting based on the topic. A meeting like this can help others [????]
-  * On the day of the training please leave MS Teams running. Training will be conducted as if every participant is in the same (physical) room. This means there will be some interruptions.
+Here're some guidelines on how we will use MS Teams,
+  * On each day of training please leave MS Teams running. Training will be conducted as if every participant is in a same (physical) room. This means there will be some interruptions.
+  * During any training session if you have any question or want to discuss something which you think is of general interest please start an MS Teams meeting. This type of meeting could be started after writing a short summary of what you want to discuss so that people can decide whether to join the meeting based on the topic.
+  * While reading the lecture slides or attempting tutorial exercises on your own outside of the tutorial sessions Jin will be available. Use `@Jin Lee` to draw my attention or other mini JEDI academy participant who you think will be able to answer your question.
 
 \\\\
 
@@ -48,7 +49,7 @@ After the commands go to the `fv3-bundle` source directory and you should see va
 
 ### Steps 4 and 5
 
-As we use libraries that were built natively we don't have the need to use the JEDI container. So skip these two steps.
+As we use those libraries that were built natively we don't have the need to use the JEDI container. So skip these two steps.
 
 ### Step 6
 
@@ -78,7 +79,11 @@ This covers "Monday B: Running an Application, Git Flow, and ZenHub"
 
 ### Steps 1
 
-In the original tutorial all the scripts, configurations and data files were installed on AWS instances. Unfortunately these are not available and so we will have to manually copy files to run the example applications. Prepare by running the following commands,
+In the original tutorial all the scripts, configurations and data files were installed on AWS instances. Unfortunately these are not available and so we will have to manually copy files to run the example applications.
+
+Here we will run an executable built during `Interactive activity 1` (fv3jedi_var.x) using a yaml configuration file (hyb-3dvar_gfs.yaml) that is used in one of the ctest tests. A script to be qsub'ed (run_fv3jedi_var.bash) is provided. All the input files are under `Data/` directory.
+
+Prepare by running the following commands,
 
 ```
 cd academy/jedi/build  # go to the build directory
@@ -92,15 +97,44 @@ cp -r ../Data .                       # copy all the input data files
 cp /home/548/jtl548/academy/public/activity2/scripts/run_fv3jedi_var.bash .  # copy script that runs fv3jedi_var.x
 ```
 
-With the executable, config and data files ready instead of running `./run.bash hyb-3dvar` as suggested in the tutorial use the script you copied to launch MPI processes,
+Have a look at the yaml configuration file (explanation on yaml is in Lecture Tuesday, Feb 25 - System Configuration) and identify various input files including observations. 
+
+Instead of running `./run.bash hyb-3dvar` as suggested in the Monterey tutorial use the script you copied to launch MPI processes,
 
 ```
 qsub run_fv3jedi_var.bash
 ```
 
-????Then follow the rest of Step 1 noting that the outputs come out in the CWD.
+The outputs come out in the CWD. Browse through some of the output files,
 
-To produce diagnostic plots????
+* hyb-3dvar_gfs.run and hyb-3dvar_gfs.run.* - log output
+* Data/analysis - analysis
+
+### Steps 2
+
+In the Monterey academy participants used AWS instances where all the software packages were pre-installed. We don't have access to AWS so we will have to do this step differently.
+
+The Python script we need to use, `convergence.py` is only available on a branch
+of fv3-jedi. To be able to access the script check out `feature/academy` branch,
+
+```
+git br         # check which branch you're currently using - `develop` most likely
+git remote -v  # check to see if `feature/academy` branch is available
+git checkout feature/academy        # this branch has scripts that we need
+```
+
+To use the scripts,
+```
+ls test/diagnostics/convergence.py      # make sure the script we need is available
+cd ../../../build/fv3-jedi/test/mytest  # where we are running JEDI applications
+export 
+```
+
+
+
+
+
+To produce diagnostic plots.
 
 ????
 One additional complication is that in the original academy participants used AWS instances to run non-parallel and MPI processes. Gadi is different and so we will have to launch MPI processes differently. Try running an execu  
@@ -112,7 +146,7 @@ export LD_LIBRARY_PATH=$WHERE_YOU_WANT_INSTALL_TO_BE/lib
 ```
 ????
 
-### Steps 2
+
 
 
 \\\\
