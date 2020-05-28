@@ -13,7 +13,7 @@ All the lecture slides and tutorial instructions are in [http://academy.jcsda.or
 
 ## How the online training will run
 
-Most of the communication leading up to and on the day of the tutorial will be through MS Teams channel, JEDI. Check on MS Teams whether you can see the JEDI channel. If you can't then let me know so that we can add your name on its membership list.  
+Most of the communication leading up to and on the day of the tutorial will be through the MS Teams channel, "JEDI" which is under the "Resarch Program" team. Check on MS Teams whether you can see the JEDI channel. If you can't then let me know so that we can add your name on its membership list.  
 
 Here're some guidelines on how we will use MS Teams,
   * On each day of training please leave MS Teams running. Training will be conducted as if every participant is in a same (physical) room. This means there will be some interruptions.
@@ -45,11 +45,13 @@ ecbuild ../src/fv3-bundle                          # configure build - this is a
                                                    # this step clones repos that fv3-bundle requires, among other things
 ```
 
+`${TOP_DIR}` is where you would prefer to work in. Make sure the location has a plenty of disk space. An example might be `$TOP_DIR=/g/data/dp9/${USER}`.
+
 After the commands go to the `fv3-bundle` source directory and you should see various repositories that are cloned. Follow the rest of Step 3.
 
 ### Steps 4 and 5
 
-As we use those libraries that were built natively we don't have the need to use the JEDI container. So skip these two steps.
+Since we use libraries that were built natively we don't have the need to use the JEDI container. So skip these two steps.
 
 ### Step 6
 
