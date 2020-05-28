@@ -130,7 +130,7 @@ To use the script,
 ```
 ls test/diagnostics/convergence.py      # make sure the script we need is available
 cd ../../../build/fv3-jedi/test/mytest  # where we are running JEDI applications
-export PATH=${TOP_DIR}/academy/jedi/src/fv3-bundle/fv3-jedi/test/diagnostics:${PATH}
+export PATH=${TOP_DIR}/academy/jedi/src/fv3-bundle/fv3-jedi/test/diagnostics:${PATH}  # add location of tools to PATH
 convergence.py --help                   # help on commandline options
 convergence.py -l hyb-3dvar_gfs.run     # produce convergence plot
 ```
@@ -138,11 +138,7 @@ convergence.py -l hyb-3dvar_gfs.run     # produce convergence plot
 Use ImageMagick or your favourite graphics viewer to look at the plot.
 
 
-
-To produce diagnostic plots.
-
 ????
-One additional complication is that in the original academy participants used AWS instances to run non-parallel and MPI processes. Gadi is different and so we will have to launch MPI processes differently. Try running an execu  
 
 And then add the location of the installed libraries to the run-time library search path environment variable,
 
