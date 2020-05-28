@@ -47,7 +47,7 @@ module use ${OPT}/modulefiles/apps
 module load jedi/gcc-system_openmpi-3.1.4
 ```
 
-  Note that jedi-stack has its own set of Python packages (exclusively Python3). Note also that the jedi-stack meta-module (`jedi/gcc-system_openmpi-3.1.4`) loads in turn a number of modulefiles that make available many software packages that JEDI rely on. 
+  Note that jedi-stack has its own set of Python packages (exclusively Python3). Note also that the jedi-stack meta-module (`jedi/gcc-system_openmpi-3.1.4`) loads in turn a number of modulefiles that make available many software packages that JEDI relies on.
 
 4. Try building and running `ufo-bundle`: see [this link](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/building_and_testing/building_jedi.html) in the main JEDI user documentation
 
