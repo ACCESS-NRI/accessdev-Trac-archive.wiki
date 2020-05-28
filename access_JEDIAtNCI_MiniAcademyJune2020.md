@@ -35,14 +35,14 @@ As `jedi-stack`, the software stack for running JEDI applications is already set
 We will have to make a slight change with this step as the tutorial assumes the code is available on disk. I suggest you do the following,
 
 ```
-mkdir -p ${TOP_DIR}/academy/jedi/src  # preferably on /g/data
-cd ${TOP_DIR}/academy/jedi/src        # underneath this directory fv3-bundle repo will be cloned
+mkdir -p ${TOP_DIR}/academy/jedi/src               # preferably on /g/data
+cd ${TOP_DIR}/academy/jedi/src                     # underneath this directory fv3-bundle repo will be cloned
 git clone https://github.com/JCSDA/fv3-bundle.git  # clone a bundle
-cd ..                      # we are now on academy/jedi
-mkdir build                # a build directory that is separate from the source
-cd build                   # we are now in the build directory
-ecbuild ../src/fv3-bundle  # configure build - this is a step before compile/link
-                           # this step clones repos that fv3-bundle requires, among other things
+cd ..                                              # we are now on academy/jedi
+mkdir build                                        # a build directory that is separate from the source
+cd build                                           # we are now in the build directory
+ecbuild ../src/fv3-bundle                          # configure build - this is a step before compile/link
+                                                   # this step clones repos that fv3-bundle requires, among other things
 ```
 
 After the commands go to the `fv3-bundle` source directory and you should see various repositories that are cloned. Follow the rest of Step 3.
@@ -96,7 +96,7 @@ cd mytest              #
 cp ../../../bin/fv3jedi_var.x .       # copy one of the executables built
 cp ../testinput/hyb-3dvar_gfs.yaml .  # copy a config file
 cp -r ../Data .                       # copy all the input data files
-cp /home/548/jtl548/academy/public/activity2/scripts/run_fv3jedi_var.bash .  # copy script that runs fv3jedi_var.x
+cp /home/548/jtl548/academy/public/activity2/step1/scripts/run_fv3jedi_var.bash .  # copy script that runs fv3jedi_var.x
 ```
 
 Have a look at the yaml configuration file (explanation on yaml is in Lecture Tuesday, Feb 25 - System Configuration) and identify various input files including observations. 
@@ -116,26 +116,21 @@ The outputs come out in CWD and subdirectories underneath. Browse through some o
 
 In the Monterey academy participants used AWS instances where all the software packages were pre-installed. We don't have access to AWS so we will have to do this step differently.
 
-The Python script we need to use, `convergence.py` is only available on a branch
-of fv3-jedi. To be able to access the script check out `feature/academy` branch,
-
+All the Python scripts used in this step are available from the `feature/academy` branch of fv3-jedi. I have copied them so that participants can use them without checking them out. To use the Python scripts do,
+ 
 ```
-cd ${TOP_DIR}/academy/jedi/src/fv3-bundle/fv3-jedi  # fv3-jedi source
-git br                                              # check which branch you're currently using - `develop` most likely
-git remote -v                                       # check to see if `feature/academy` branch is available
-git checkout feature/academy                        # this branch has scripts that we need
+export PATH=/home/548/jtl548/academy/public/activity2/step2/scripts:${PATH}  # add location of tools to PATH
 ```
 
-To use the script,
+Now use `convergence.py` to plot how cost function changes during inner-loop iteration,
+
 ```
-ls test/diagnostics/convergence.py      # make sure the script we need is available
-cd ../../../build/fv3-jedi/test/mytest  # where we are running JEDI applications
-export PATH=${TOP_DIR}/academy/jedi/src/fv3-bundle/fv3-jedi/test/diagnostics:${PATH}  # add location of tools to PATH
 convergence.py --help                   # help on commandline options
 convergence.py -l hyb-3dvar_gfs.run     # produce convergence plot
 ```
 
-Use ImageMagick or your favourite graphics viewer to look at the plot.
+Use ImageMagick or your favourite graphics viewer to look at the plot. Try plotting other cost functions.
+
 
 
 ????
