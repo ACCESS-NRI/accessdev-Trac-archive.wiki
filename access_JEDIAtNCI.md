@@ -34,10 +34,10 @@ First obtain a github account. However, this will not allow you to access the pr
 https://jedi-ac06:UKxq243fKm4nwgs@github.com
 ```
 
-2. Follow [this link](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/building_and_testing/building_jedi.html#precursor-system-configuration) in the main JEDI user documentation to configure Git.
+2. Follow [this link](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/building_and_testing/building_jedi.html#precursor-system-configuration) in the main JEDI user documentation to configure Git: follow the steps up to and including `git lfs install`
   a. To use Git LFS use git/2.24.1 or later
 
-3. Set up your environment by loading the jedi-stack meta-module,
+3. Set up your user environment on Gadi,
 
 ```
 export OPT=/projects/access/da/jedi/jedi-stack
@@ -47,7 +47,7 @@ module use ${OPT}/modulefiles/apps
 module load jedi/gcc-system_openmpi-3.1.4
 ```
 
-   Note that jedi-stack has its own set of Python packages (exclusively Python3).
+  Note that jedi-stack has its own set of Python packages (exclusively Python3). Note also that the jedi-stack meta-module (`jedi/gcc-system_openmpi-3.1.4`) loads in turn a number of modulefiles that make available many software packages that JEDI rely on. 
 
 4. Try building and running `ufo-bundle`: see [this link](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/building_and_testing/building_jedi.html) in the main JEDI user documentation
 
