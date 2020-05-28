@@ -35,8 +35,8 @@ As `jedi-stack`, the software stack for running JEDI applications is already set
 We will have to make a slight change with this step as the tutorial assumes the code is available on disk. I suggest you do the following,
 
 ```
-mkdir -p academy/jedi/src  # preferably on /g/data
-cd academy/jedi/src        # underneath this directory fv3-bundle repo will be cloned
+mkdir -p ${TOP_DIR}/academy/jedi/src  # preferably on /g/data
+cd ${TOP_DIR}/academy/jedi/src        # underneath this directory fv3-bundle repo will be cloned
 git clone https://github.com/JCSDA/fv3-bundle.git  # clone a bundle
 cd ..                      # we are now on academy/jedi
 mkdir build                # a build directory that is separate from the source
@@ -62,7 +62,7 @@ ecbuild --prefix=$WHERE_YOU_WANT_INSTALL_TO_BE ../src/fv3-bundle
 where $WHERE_YOU_WANT_INSTALL_TO_BE is the location where you want the libraries to be installed. I suggest,
 
 ```
-academy/jedi/install
+${TOP_DIR}/academy/jedi/install
 ```
 
 To install the newly built libraries of fv3-bundle use the following command,
@@ -72,6 +72,8 @@ make install
 ```
 
 \\\\
+
+= [[span(style=color:#FF0000, **Under Construction!!!!)]]
 
 ## Interactive activity 2
 
@@ -86,7 +88,7 @@ Here we will run an executable built during `Interactive activity 1` (fv3jedi_va
 Prepare by running the following commands,
 
 ```
-cd academy/jedi/build  # go to the build directory
+cd ${TOP_DIR}/academy/jedi/build  # go to the build directory
 cd fv3-jedi            # this is where fv3-jedi component was built
 cd test                # where ctest tests are
 mkdir mytest           # where we will set up our tests
@@ -105,10 +107,10 @@ Instead of running `./run.bash hyb-3dvar` as suggested in the Monterey tutorial 
 qsub run_fv3jedi_var.bash
 ```
 
-The outputs come out in the CWD. Browse through some of the output files,
+The outputs come out in CWD and subdirectories underneath. Browse through some of the output files,
 
-* hyb-3dvar_gfs.run and hyb-3dvar_gfs.run.* - log output
-* Data/analysis - analysis
+* `hyb-3dvar_gfs.run` and `hyb-3dvar_gfs.run.*` - log output
+* `Data/analysis` - analysis
 
 ### Steps 2
 
@@ -118,19 +120,22 @@ The Python script we need to use, `convergence.py` is only available on a branch
 of fv3-jedi. To be able to access the script check out `feature/academy` branch,
 
 ```
-git br         # check which branch you're currently using - `develop` most likely
-git remote -v  # check to see if `feature/academy` branch is available
-git checkout feature/academy        # this branch has scripts that we need
+cd ${TOP_DIR}/academy/jedi/src/fv3-bundle/fv3-jedi  # fv3-jedi source
+git br                                              # check which branch you're currently using - `develop` most likely
+git remote -v                                       # check to see if `feature/academy` branch is available
+git checkout feature/academy                        # this branch has scripts that we need
 ```
 
-To use the scripts,
+To use the script,
 ```
 ls test/diagnostics/convergence.py      # make sure the script we need is available
 cd ../../../build/fv3-jedi/test/mytest  # where we are running JEDI applications
-export 
+export PATH=${TOP_DIR}/academy/jedi/src/fv3-bundle/fv3-jedi/test/diagnostics:${PATH}
+convergence.py --help                   # help on commandline options
+convergence.py -l hyb-3dvar_gfs.run     # produce convergence plot
 ```
 
-
+Use ImageMagick or your favourite graphics viewer to look at the plot.
 
 
 
