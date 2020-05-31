@@ -4,7 +4,7 @@ Present: Chiara Piccolo, Stefano Migliorini, David Simonin, Peter Steinle, Fiona
 
 ## Broad outline of NG-OPS and NG-DA - Chiara
 
-* NG-OPS is the name of the project; the actual software will be called JOPA (JEDI Observation Processing <something>)
+* NG-OPS is the name of the project; the actual software will be called JOPA (JEDI Observation Processing Application)
 * After or with PS45 any further development of OPS will freeze
 * Timeline and plans for NG-OPS
   * first phase finishing in early 2023
