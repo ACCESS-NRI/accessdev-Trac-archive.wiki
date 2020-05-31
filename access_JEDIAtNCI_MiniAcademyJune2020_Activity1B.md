@@ -4,9 +4,9 @@ This covers "Monday B: Running an Application, Git Flow, and ZenHub"
 
 ### Steps 1
 
-In the original tutorial all the scripts, configurations and data files were installed on AWS instances. Unfortunately these are not available. What we will do instead is to use some of the CTest tests which you built in "Interactive activity 1A". To do this you will manually copy some files and then run the example applications.
+In the original tutorial all the scripts, configurations and data files were installed on AWS instances. Unfortunately these are not available. What we will do instead is to use some of the CTest unit tests which you built and ran in "Interactive activity 1A". To do this you will manually copy some files and then run example applications.
 
-Here we will run an executable built (`fv3jedi_var.x`) in the previous exercise using a yaml configuration file (`hyb-3dvar_gfs.yaml`). A script to be qsub'ed (`run_fv3jedi_var.bash`) is provided. All the input files are under `Data/` directory.
+Here we will run an executable (`fv3jedi_var.x`) which was built in the previous exercise. You will also need a yaml configuration file (`hyb-3dvar_gfs.yaml`). A script to be qsub'ed (`run_fv3jedi_var.bash`) is provided. All the input files are under `Data/` directory.
 
 Prepare by running the following commands,
 
@@ -18,7 +18,7 @@ mkdir mytest                          # where we will set up our tests
 cd mytest
 cp ../../../bin/fv3jedi_var.x .       # copy one of the executables built
 cp ../testinput/hyb-3dvar_gfs.yaml .  # copy a config file
-cp -r --preserve=all ../Data .        # copy all the input data files
+cp -r --preserve=all ../Data .        # copy all the input data files - preserving timestamps
 cp /home/548/jtl548/academy/public/activity2/step1/scripts/run_fv3jedi_var.bash .  # copy script that runs fv3jedi_var.x
 ```
 
@@ -33,7 +33,8 @@ qsub run_fv3jedi_var.bash
 The outputs come out in CWD and subdirectories underneath. Browse through some of the output files,
 
 * `hyb-3dvar_gfs.run` and `hyb-3dvar_gfs.run.*` - log output
-* `Data/analysis` - analysis
+* `Data/analysis/` - analysis files
+* `Data/hofx/` - observations and model-equivalents at observation locations
 
 ### Steps 2
 
@@ -55,6 +56,9 @@ convergence.py -l hyb-3dvar_gfs.run     # produce convergence plot
 
 Use ImageMagick or your favourite graphics viewer to look at the plot. Try plotting other cost functions.
 
+### Steps 6
+
+### Steps 7
 
 
 ????
