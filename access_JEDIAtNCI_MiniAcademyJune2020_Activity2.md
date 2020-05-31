@@ -4,21 +4,21 @@ This covers "Monday B: Running an Application, Git Flow, and ZenHub"
 
 ### Steps 1
 
-In the original tutorial all the scripts, configurations and data files were installed on AWS instances. Unfortunately these are not available and so we will have to manually copy files to run the example applications.
+In the original tutorial all the scripts, configurations and data files were installed on AWS instances. Unfortunately these are not available. What we will do instead is to use some of the CTest tests which you built in "Interactive activity 1". To do this you will manually copy some files and then run the example applications.
 
-Here we will run an executable built during `Interactive activity 1` (fv3jedi_var.x) using a yaml configuration file (hyb-3dvar_gfs.yaml) that is used in one of the ctest tests. A script to be qsub'ed (run_fv3jedi_var.bash) is provided. All the input files are under `Data/` directory.
+Here we will run an executable built (`fv3jedi_var.x`) in the previous exercise using a yaml configuration file (`hyb-3dvar_gfs.yaml`). A script to be qsub'ed (`run_fv3jedi_var.bash`) is provided. All the input files are under `Data/` directory.
 
 Prepare by running the following commands,
 
 ```
-cd ${TOP_DIR}/academy/jedi/build  # go to the build directory
-cd fv3-jedi            # this is where fv3-jedi component was built
-cd test                # where ctest tests are
-mkdir mytest           # where we will set up our tests
-cd mytest              #
+cd ${TOP_DIR}/academy/jedi/build      # go to the build directory
+cd fv3-jedi                           # this is where fv3-jedi subproject was built
+cd test                               # where CTest tests are
+mkdir mytest                          # where we will set up our tests
+cd mytest
 cp ../../../bin/fv3jedi_var.x .       # copy one of the executables built
 cp ../testinput/hyb-3dvar_gfs.yaml .  # copy a config file
-cp -r ../Data .                       # copy all the input data files
+cp -r --preserve=all ../Data .        # copy all the input data files
 cp /home/548/jtl548/academy/public/activity2/step1/scripts/run_fv3jedi_var.bash .  # copy script that runs fv3jedi_var.x
 ```
 
