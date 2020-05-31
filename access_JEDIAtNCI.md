@@ -85,6 +85,8 @@ Marek Wlasak (UKMO) put together a rose-stem test suite for running LFRic in JED
 
 Most likely our involvement with JEDI will be through the UKMO's projects, NG-OPS and NG-DA. So we will need to become familiarised with `lfric-bundle`.
 
+On 29 May, 2020 BoM and MO held an online meeting. A summary of the discussion is [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/JEDIAtNCI/BoMMOJEDIIformalCatchup#).
+
 ## The JEDI core development team (JCSDA)
 
 | Name | role |
@@ -97,7 +99,9 @@ Most likely our involvement with JEDI will be through the UKMO's projects, NG-OP
 | Name | role |
 | --- | --- |
 | | |
-| Chiara Piccolo | NG-OPS project lead |
+| Chiara Piccolo | ???? |
+| Jonathan Flowerdew | head of DA Methods |
+| David Simonin | NG-OPS project lead |
 | Stefano Migliorini | NG-DA project lead |
 | Marek Wlasak | lfric-bundle, um-jedi |
 | Wojciech Smigaj | C++ expert |
