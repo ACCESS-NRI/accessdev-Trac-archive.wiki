@@ -30,13 +30,13 @@ Present: Chiara Piccolo, Stefano Migliorini, David Simonin, Peter Steinle, Fiona
 * [any other workpackages????]
   * led by ????
 * Timeline,
-  * By Apr 2022 have all the observations types in JEDI
+  * By Apr 2022 have all the observation types in JEDI
   * By 2023 ????
 * UKMO would be more than happy for BOM to take on one or more WP's
 * 1DVar (????)
 * General comments on learning C++ and code development within JEDI,
   * it takes about 2 months for a scientist to learn enough JEDI, C++, etc. to be able to participate in code development
-  * in UKMO they hold weekly or bi-weekly meetings where people can raise questions on C++ and JEDI code
+  * in UKMO they hold weekly or bi-weekly (????) meetings where people can raise questions on C++ and JEDI code
   * Initially an external provider was hired to provide web-based C++ training; face-to-face is a better option
   * recommended contacting JEDI core development team before start making code changes
     * JEDI uses specific code design and it's better to find out if your planned code change conforms with their design
@@ -47,7 +47,7 @@ Present: Chiara Piccolo, Stefano Migliorini, David Simonin, Peter Steinle, Fiona
 
 * NG-DA officially started in April
 * By the end of this financial year (or next????) Marek Wlasak is aiming to implement UKMO background error covariance model within SABER
-  * parameter, horizontal, vertical transforms
+  * parameter, horizontal and vertical transforms
   * use ECMWF's TRANS package for spectral transform as BUMP doesn't use spectral transform
 * By Sep, 2023 (????is this date right????) aim to implement 3DVar within JEDI
   * compare 3DVar-JEDI with 3DVar-UM
