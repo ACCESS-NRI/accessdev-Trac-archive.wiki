@@ -20,8 +20,25 @@ Present: Chiara Piccolo, Stefano Migliorini, David Simonin, Peter Steinle, Fiona
 ## NG-OPS - David
 
 * priority is the global
-* Workpackage 1 (WP1)
-  * 
+* Workpackage 1 (WP1) is for the general infrastructure
+* WP2 is for processing radiance observations
+  * led by Chawn Harlow
+* WP3 is for processing AMV's, scatterometer and GPS-RO
+  * led by Mary Forsythe
+* WP4 is for processing surface observations and products (e.g. GeoCloud ????)
+  * led by ????
+* [any other workpackages????]
+  * led by ????
+* Timeline,
+  * By Apr 2022 have all the observations types in JEDI
+  * By 2023 ????
+* 1DVar (????)
+* A general comment by David,
+  * it takes about 2 months for a scientist to learn enough JEDI, C++, etc. to be able to participating in code development
+  * in UKMO they hold weekly (bi-weekly) meetings where people can raise questions on C++ and JEDI code
+  * Initially an external provider of C++ was hired to provide web-based training; face-to-face is better option
+  * in the end learning C++ is like learning another language
+ 
 ## NG-DA - Stefano
 
 * NG-DA officially started in April
