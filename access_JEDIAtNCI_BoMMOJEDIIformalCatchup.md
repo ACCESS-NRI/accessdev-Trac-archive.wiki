@@ -4,13 +4,14 @@ Present: Chiara Piccolo, Stefano Migliorini, David Simonin, Peter Steinle, Fiona
 
 ## Broad outline of NG-OPS and NG-DA - Chiara
 
-* JPS (project), JBOPA (application)
+* NG-OPS is the name of the project; the actual software will be called JOPA (JEDI Observation Processing <something>)
 * After or with PS45 any further development of OPS will freeze
 * Timeline,
-  * first phase finishing in 2022
-    * ????
-  * second phase finishing in 2023
-    * aim for like-to-like: implemented within JEDI all the processing currently available in OPS
+  * first phase finishing in 2023
+    * Aim for like-to-like: implement within JEDI all the processing currently available in OPS (inc 1D-Var)
+    * Plan is to implement the software in operations in the first PS after the next HPC upgrade
+  * second phase
+    * New science will be added
 * There's a load of work to do
   * Partners are most welcome to take on part of the work
 * Workpackages in NG-DA require significant effort and often are big chunks of work whereas different workpackages in NG-OPS can progress more or less independently of others it's better for BOM to start work on NG-OPS
