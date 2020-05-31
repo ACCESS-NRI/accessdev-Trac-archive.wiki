@@ -21,7 +21,7 @@ ecbuild ../src/fv3-bundle                          # configure build - this is a
                                                    # this step clones repos that fv3-bundle requires, among other things
 ```
 
-`${TOP_DIR}` is where you would prefer to work in. Make sure the location has a plenty of disk space. An example might be `$TOP_DIR=/g/data/dp9/${USER}`.
+`${TOP_DIR}` is where you would prefer to work in. Make sure the location has plenty of disk space. An example might be `$TOP_DIR=/g/data/dp9/${USER}`.
 
 After the commands go to the `fv3-bundle` source directory and you should see various repositories that are cloned. Follow the rest of Step 3.
 
