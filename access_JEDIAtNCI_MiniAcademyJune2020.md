@@ -55,23 +55,7 @@ Since we use libraries that were built natively we don't have the need to use th
 
 ### Step 6
 
-You should be able to do this step as it is. One additional step you will have to do is to install the run-time libraries built by `make`. To do this run `ecbuild` with the following commandline option,
-
-```
-ecbuild --prefix=$WHERE_YOU_WANT_INSTALL_TO_BE ../src/fv3-bundle
-```
-
-where $WHERE_YOU_WANT_INSTALL_TO_BE is the location where you want the libraries to be installed. I suggest,
-
-```
-${TOP_DIR}/academy/jedi/install
-```
-
-To install the newly built libraries of fv3-bundle use the following command,
-
-```
-make install
-```
+You should be able to do this step as it is.
 
 \\\\
 
