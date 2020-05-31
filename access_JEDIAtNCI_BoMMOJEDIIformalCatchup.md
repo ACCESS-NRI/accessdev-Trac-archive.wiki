@@ -32,12 +32,16 @@ Present: Chiara Piccolo, Stefano Migliorini, David Simonin, Peter Steinle, Fiona
 * Timeline,
   * By Apr 2022 have all the observations types in JEDI
   * By 2023 ????
+* UKMO would be more than happy for BOM to take on one or more WP's
 * 1DVar (????)
-* A general comment by David,
+* A general comment on learning C++ by David,
   * it takes about 2 months for a scientist to learn enough JEDI, C++, etc. to be able to participating in code development
   * in UKMO they hold weekly (bi-weekly) meetings where people can raise questions on C++ and JEDI code
   * Initially an external provider of C++ was hired to provide web-based training; face-to-face is better option
-  * in the end learning C++ is like learning another language
+  * recommended contacting JEDI core development team before start making code changes
+    * JEDI uses specific code design and it's better to find out if your planned code change conforms with JEDI code design
+    * need to keep in mind that JEDI is JCSDA code and there are certain constraints
+    * however the people in JEDI core development team are C++ experts and so seek help
  
 ## NG-DA - Stefano
 
