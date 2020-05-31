@@ -19,7 +19,7 @@ cd mytest
 cp ../../../bin/fv3jedi_var.x .       # copy one of the executables built
 cp ../testinput/hyb-3dvar_gfs.yaml .  # copy a config file
 cp -r --preserve=all ../Data .        # copy all the input data files - preserving timestamps
-cp /home/548/jtl548/academy/public/activity2/step1/scripts/run_fv3jedi_var.bash .  # copy script that runs fv3jedi_var.x
+cp /home/548/jtl548/academy/public/scripts/shell/run_fv3jedi_var.bash .  # copy script that runs fv3jedi_var.x
 ```
 
 Have a look at the yaml configuration file (explanation on yaml is in Lecture Tuesday, Feb 25 - System Configuration) and identify various input files including observations. 
@@ -43,9 +43,8 @@ In the Monterey academy participants used AWS instances where all the software p
 All the Python scripts used in this step are available from the `feature/academy` branch of fv3-jedi. I have copied them so that participants can use them without checking them out. To use the Python scripts do,
 
 ```
-export PATH=/home/548/jtl548/academy/public/activity2/step2/scripts:${PATH}  # add location of tools to PATH
+export PATH=/home/548/jtl548/academy/public/scripts/python:${PATH}  # add location of tools to PATH
 ```
-**ToDo.** May need to change location by removing step?
 
 Now use `convergence.py` to plot how cost function changes during inner-loop iteration,
 
