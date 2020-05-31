@@ -55,7 +55,13 @@ convergence.py -l hyb-3dvar_gfs.run     # produce convergence plot
 
 Use ImageMagick or your favourite graphics viewer to look at the plot. Try plotting other cost functions.
 
+### Steps 5
+
+You should be able to do this step as it is.
+
 ### Steps 6
+
+git-flow is not installed on Gadi. So use git commands to do this exercise.
 
 ### Steps 7
 
