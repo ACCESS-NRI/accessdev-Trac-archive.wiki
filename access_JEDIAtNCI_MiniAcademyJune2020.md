@@ -20,7 +20,7 @@ Here're some guidelines on how we will use MS Teams,
 
 ## Interactive activities
 
-* [Interactive activity 1](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/MiniAcademyJune2020/Activity1#)
+* [Interactive activity 1A](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/MiniAcademyJune2020/Activity1A#)
 
 = [[span(style=color:#FF0000, **Under Construction From Here on!!!!)]]
 
