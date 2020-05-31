@@ -1,3 +1,5 @@
+# This page is discontinued!!!!
+
 ## Interactive activity 2
 
 This covers "Monday B: Running an Application, Git Flow, and ZenHub"
