@@ -18,11 +18,13 @@ Here're some guidelines on how we will use MS Teams,
   * During any training session if you have any question or want to discuss something which you think is of general interest please start an MS Teams meeting. This type of meeting could be started after writing a short summary of what you want to discuss so that people can decide whether to join the meeting based on the topic.
   * While reading the lecture slides or attempting tutorial exercises on your own outside of the tutorial sessions Jin will be available. Use `@Jin Lee` to draw my attention or other mini JEDI academy participant who you think will be able to answer your question.
 
-## [Interactive activity 1](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/MiniAcademyJune2020/Activity1#)
+## Interactive activities
 
-= [[span(style=color:#FF0000, **Under Construction!!!!)]]
+* [Interactive activity 1](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/MiniAcademyJune2020/Activity1#)
 
-## [Interactive activity 2](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/MiniAcademyJune2020/Activity2#)
+= [[span(style=color:#FF0000, **Under Construction From Here on!!!!)]]
+
+* [Interactive activity 2](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/MiniAcademyJune2020/Activity2#)
 
 ## Help
 
