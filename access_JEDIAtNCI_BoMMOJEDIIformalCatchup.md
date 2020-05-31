@@ -2,7 +2,7 @@
 
 Present: Chiara Piccolo, Stefano Migliorini, David Simonin, Peter Steinle, Fiona Smith, Andy Smith, Jin Lee
 
-## Broad outline of NG projects related to DA
+## Broad outline of NG-OPS and NG-DA - Chiara
 
 * JPS (project), JBOPA (application)
 * After or with PS45 any further development of OPS will freeze
@@ -16,10 +16,12 @@ Present: Chiara Piccolo, Stefano Migliorini, David Simonin, Peter Steinle, Fiona
 * Workpackages in NG-DA require significant effort and often are big chunks of work whereas different workpackages in NG-OPS can progress more or less independently of others it's better for BOM to start work on NG-OPS
 * Will require concentration of effort and time - e.g. learning JEDI system and C++; Chiara suggested it's more efficient for BOM to devote 1 FTE instead of 2 x 1/2 FTE for a workpackage
 
-## NG-OPS
-* priority is the global
+## NG-OPS - David
 
-## NG-DA
+* priority is the global
+* Workpackage 1 (WP1)
+  * 
+## NG-DA - Stefano
 
 * NG-DA officially started in April
 * by the end of this financial year (or next????)
