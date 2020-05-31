@@ -26,6 +26,8 @@ Here're some guidelines on how we will use MS Teams,
 
 * [Interactive activity 1B](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/MiniAcademyJune2020/Activity1B#)
 
+* [Interactive activity 2A](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/MiniAcademyJune2020/Activity2A#)
+
 ## Help
 
 I recommend that you read `Presentation Slides` given on each day and then attempt `Interactive Activities` listed under the same day. The course at the Academy was 4 days long but this will not be the case when you are doing self-paced learning. Please contact Jin LEE (`jin.lee@bom.gov.au`) when you get stuck. Good luck and may the force be with you!
