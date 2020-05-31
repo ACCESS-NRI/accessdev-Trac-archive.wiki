@@ -99,10 +99,10 @@ On 29 May, 2020 BoM and MO held an online meeting. A summary of the discussion i
 | Name | role |
 | --- | --- |
 | | |
-| Chiara Piccolo | ???? |
+| Chiara Piccolo | project executive |
 | Jonathan Flowerdew | head of DA Methods |
-| David Simonin | NG-OPS project lead |
-| Stefano Migliorini | NG-DA project lead |
+| David Simonin | NG-OPS project manager |
+| Stefano Migliorini | NG-DA project manager |
 | Marek Wlasak | lfric-bundle, um-jedi |
 | Wojciech Smigaj | C++ expert |
 | David Davies | maintains UKMO JEDI software stack to run lfric-bundle |
