@@ -60,14 +60,6 @@ Use ImageMagick or your favourite graphics viewer to look at the plot. Try plott
 
 ### Steps 7
 
+### Steps 8
 
-????
-
-And then add the location of the installed libraries to the run-time library search path environment variable,
-
-```
-export LD_LIBRARY_PATH=$WHERE_YOU_WANT_INSTALL_TO_BE/lib
-```
-????
-
-### Steps 4
+Q. How are we going to do this exercise?
