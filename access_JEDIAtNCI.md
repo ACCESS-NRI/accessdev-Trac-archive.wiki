@@ -26,7 +26,7 @@ Jin LEE and Wenming LU completed the initial build and installation of jedi-stac
 
 == Running JEDI subsystems and applications
 
-First obtain a github account. However, this will not allow you to access the private repositories used by common JEDI subsystems and applications. JEDI Academy has kindly provided a temporary github user account for us to use. Follow the steps below,
+To use JEDI subsystems and run applications on Gadi first obtain a github account. However, this will not allow you to access the private repositories used by common JEDI subsystems and applications. JEDI Academy has kindly provided a temporary github user account for us to use. Follow the steps below after logging onto a Gadi login node,
 
 1. Create a Git credentials file, `${HOME}/.git-credentials` and put details of JEDI Academy temporary account,
 
