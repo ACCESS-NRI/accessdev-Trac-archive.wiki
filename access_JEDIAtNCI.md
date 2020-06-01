@@ -34,10 +34,18 @@ To use JEDI subsystems and run applications on Gadi first obtain a github accoun
 https://jedi-ac06:UKxq243fKm4nwgs@github.com
 ```
 
-2. Follow [this link](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/building_and_testing/building_jedi.html#precursor-system-configuration) in the main JEDI user documentation to configure Git: follow the steps up to and including `git lfs install`
+2. Follow [this link](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/building_and_testing/building_jedi.html#precursor-system-configuration) in the main JEDI user documentation to configure Git: follow the steps up to but not including `git lfs install` (you need to run `git lfs install` within a cloned working copy). 
   a. To use Git LFS use git/2.24.1 or later
 
-3. Set up your user environment on Gadi,
+3. Run the following commands to see you can connect to github and to set up Git LFS,
+
+```
+git clone https://github.com/JCSDA/ufo-bundle.git
+cd ufo-bundle
+git lfs install
+```
+
+4. Set up your user environment on Gadi by starting jedi-stack,
 
 ```
 export OPT=/projects/access/da/jedi/jedi-stack
@@ -49,7 +57,7 @@ module load jedi/gcc-system_openmpi-3.1.4
 
   Note that jedi-stack has its own set of Python packages (exclusively Python3). Note also that the jedi-stack meta-module (`jedi/gcc-system_openmpi-3.1.4`) loads in turn a number of modulefiles that make available many software packages that JEDI relies on.
 
-4. Try building and running `ufo-bundle`: see [this link](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/building_and_testing/building_jedi.html) in the main JEDI user documentation
+5. Try building and running `ufo-bundle`: see [this link](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/building_and_testing/building_jedi.html) in the main JEDI user documentation
 
 == 2020 JEDI Academy tutorial
 
