@@ -23,6 +23,10 @@ ecbuild ../src/fv3-bundle                          # configure build - this is a
 
 `${TOP_DIR}` is where you would prefer to work in. Make sure the location has plenty of disk space. An example might be `$TOP_DIR=/g/data/dp9/${USER}`.
 
+Notice we are using the fv3-bundle repo from the github account, jedi-ac06 rather than from JCSDA (https://github.com/JCSDA/fv3-bundle.git). This is to allow us to push code changes to github repos, a part of an exercise in Interactive activity 1B.
+
+
+ 
 After the commands go to the `fv3-bundle` source directory and you should see various repositories that are cloned. Follow the rest of Step 3.
 
 ### Steps 4 and 5
