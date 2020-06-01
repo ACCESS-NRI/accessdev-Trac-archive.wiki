@@ -55,6 +55,19 @@ convergence.py -l hyb-3dvar_gfs.run     # produce convergence plot
 
 Use ImageMagick or your favourite graphics viewer to look at the plot. Try plotting other cost functions.
 
+### Steps 4
+
+We will need to produce an analysis increment from the full-field analysis produced from Step 1. To calculate analysis increment,
+
+```
+cp ../../../bin/fv3jedi_diffstates.x .  # copy the executable to run
+cp ../testinput/diffstates_gfs.yaml .   # copy a config file
+cp /home/548/jtl548/academy/public/scripts/shell/run_fv3jedi_diffstates.bash .  # copy script that runs fv3jedi_diffstates.x
+qsub run_fv3jedi_diffstates.bash        # submit job script
+```
+
+Follow the rest of Step 4.
+
 ### Steps 5
 
 You should be able to do this step as it is.
