@@ -13,7 +13,7 @@ We will have to make a slight change with this step as the tutorial assumes the 
 ```
 mkdir -p ${TOP_DIR}/academy/jedi/src               # preferably on /g/data
 cd ${TOP_DIR}/academy/jedi/src                     # underneath this directory fv3-bundle repo will be cloned
-git clone https://github.com/JCSDA/fv3-bundle.git  # clone a bundle
+git clone https://github.com/jedi-ac06/fv3-bundle.git  # clone a bundle
 cd ..                                              # we are now on academy/jedi
 mkdir build                                        # a build directory that is separate from the source
 cd build                                           # we are now in the build directory
