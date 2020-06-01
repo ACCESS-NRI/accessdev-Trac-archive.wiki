@@ -58,7 +58,7 @@ Present: Chiara Piccolo, Stefano Migliorini, David Simonin, Peter Steinle, Fiona
   * finish testing linearised LFRic within JEDI by Sep, 2023
   * 4D-Var will not be implemented with the UM interface.
   * STFC to develop automatic differentiator for the TL/Adj of the dynamical core of GungHo via Psyclone
-  * Interim plan is to use Local Ensemble Tangent Linear Model (LETLM; Craig Bishop and Tim Payne or Mike Cullen????) for physics
+  * Interim plan is to use Local Ensemble Tangent Linear Model (LETLM; Craig Bishop and Tim Payne or Mike Cullen????) for the physics part of the linear version of LFRic
 * By Dec 2024 have 4DVar with a linearised LFRic ready within JEDI 
   * Assumption here is that JEDI and LFRic will go operational at the same time - it could be possible to delay JEDI but it's not desirable
   * backup plan is En4DEnVar if 4DVar performance unsatisfactory
