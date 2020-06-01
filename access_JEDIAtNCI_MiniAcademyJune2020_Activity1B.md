@@ -66,6 +66,12 @@ cp /home/548/jtl548/academy/public/scripts/shell/run_fv3jedi_diffstates.bash .  
 qsub run_fv3jedi_diffstates.bash        # submit job script
 ```
 
+After the job finishes check under `Data/increment` to see the file containing the analysis increment is produced,
+
+```
+ls -ltr Data/increment
+```
+
 Follow the rest of Step 4.
 
 ### Steps 5
