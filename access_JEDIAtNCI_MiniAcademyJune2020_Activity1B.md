@@ -82,7 +82,7 @@ You should be able to do this step as it is.
 
 git-flow is not installed on Gadi. So use git commands to do this exercise.
 
-Navigate to `${TOP_DIR}/academy/jedi/src/fv3-bundle/fv3-jedi` and create a new feature branch. Give the feature branch a name that is meaningful and that is unique so that it doesn't conflict with anyone else's: e.g. `feature/aircraft_temp_only_jinlee`. At this stage you might like to read the [relevant section of the main JEDI user document](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/developer_tools/getting-started-with-gitflow.html) to review the git flow working practice.
+Navigate to `${TOP_DIR}/academy/jedi/src/fv3-bundle/fv3-jedi` and create a new feature branch. Give the feature branch a name that is meaningful and unique so that it doesn't conflict with anyone else's. I recommend that you use your name as a part of the branch name: e.g. `feature/aircraft_temp_only_jinlee`. At this stage you might like to read the [relevant section of the main JEDI user document](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/developer_tools/getting-started-with-gitflow.html) to review the git flow working practice.
 
 For the code change make the same change you made to one of the yaml files in Step 5 but this time the change goes into the source. So, from `${TOP_DIR}/academy/jedi/src/fv3-bundle/fv3-jedi/test/testinput` pick the yaml file you want to change. Make the same change that you did in Step 5. Commit the change and then push it to to github.
 
