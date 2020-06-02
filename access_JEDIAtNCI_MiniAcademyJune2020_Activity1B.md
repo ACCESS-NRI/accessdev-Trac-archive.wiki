@@ -18,7 +18,8 @@ mkdir mytest                          # where we will set up our tests
 cd mytest
 cp ../../../bin/fv3jedi_var.x .       # copy one of the executables built
 cp ../testinput/hyb-3dvar_gfs.yaml .  # copy a config file
-cp -r --preserve=all ../Data .        # copy all the input data files - preserving timestamps
+cp -r --preserve=all ../Data .        # copy all the data files used in CTest unit tests - preserving timestamps
+rm -fr Data/analysis Data/hofx Data/increment  # remove subdirectories to which fv3jedi_var.x writes output files - we don't want to get confused with CTest output with output from our own run
 cp /home/548/jtl548/academy/public/scripts/shell/run_fv3jedi_var.bash .  # copy script that runs fv3jedi_var.x
 ```
 
@@ -43,7 +44,9 @@ In the Monterey academy participants used AWS instances where all the software p
 All the Python scripts used in this step are available from the `feature/academy` branch of fv3-jedi. I have copied them so that participants can use them without checking them out. To use the Python scripts do,
 
 ```
-export PATH=/home/548/jtl548/academy/public/scripts/python:${PATH}  # add location of tools to PATH
+module use /g/data3/hh5/public/modules
+module load conda/analysis3                                         # for plotting we need cartopy
+export PATH=/home/548/jtl548/academy/public/scripts/python:${PATH}  # add location of Python tools used in JEDI academy to PATH
 ```
 
 Now use `convergence.py` to plot how cost function changes during inner-loop iteration,
@@ -55,11 +58,17 @@ convergence.py -l hyb-3dvar_gfs.run     # produce convergence plot
 
 Use ImageMagick or your favourite graphics viewer to look at the plot. Try plotting other cost functions.
 
+Next, do a scatter plot of observation values and the background in observation space,
+
+```
+ls -ltr Data/hofx  # see which files were newly created after `fv3jedi_var.x` ran
+
+
 ### Steps 4
 
 We will need to produce an analysis increment from the full-field analysis produced from Step 1. To calculate analysis increment,
 
-```
+[{
 cp ../../../bin/fv3jedi_diffstates.x .  # copy the executable to run
 cp ../testinput/diffstates_gfs.yaml .   # copy a config file
 cp /home/548/jtl548/academy/public/scripts/shell/run_fv3jedi_diffstates.bash .  # copy script that runs fv3jedi_diffstates.x
