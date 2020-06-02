@@ -88,6 +88,14 @@ For the code change make the same change you made to one of the yaml files in St
 
 ### Steps 7
 
+As suggested for this step in the Monterey tutorial open a web browser, log in to GitHub, and navigate to the `jedi-ac06/fv3-jedi` repository.
+
+Find your feature branch in the drop-down menu and issue a pull request.
+
+Let's keep it simple and not use ZenHub.
+
+Review one another's work. When you have finished reviewing try merging pull requests - either your own or someone else's.
+
 ### Steps 8
 
-Q. How are we going to do this exercise?
+We will skip this exercise. However, if you are using your own Windows or Linux box and using Chrome or Firefox then try installing the ZenHub extension. You can then do this step as described in the Monterey tutorial. Have fun!
