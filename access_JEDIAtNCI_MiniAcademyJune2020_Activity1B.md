@@ -45,7 +45,7 @@ In the Monterey academy participants used AWS instances where all the software p
 All the Python scripts used in this step are available from the `feature/academy` branch of fv3-jedi. I have copied them so that participants can use them without checking them out. To use the Python scripts do,
 
 ```
-module use /g/data3/hh5/public/modules
+module use /g/data3/hh5/public/modules                              # make sure you are a member of hh5 project
 module load conda/analysis3                                         # for plotting we need cartopy
 export PATH=/home/548/jtl548/academy/public/scripts/python:${PATH}  # add location of Python tools used in JEDI academy to PATH
 ```
