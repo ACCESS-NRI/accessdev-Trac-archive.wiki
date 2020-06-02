@@ -19,8 +19,8 @@ cd mytest
 cp ../../../bin/fv3jedi_var.x .       # copy one of the executables built
 cp ../testinput/hyb-3dvar_gfs.yaml .  # copy a config file
 cp -r --preserve=all ../Data .        # copy all the data files used in CTest unit tests - preserving timestamps
-rm -fr ../Data/analysis ../Data/hofx ../Data/increment  # remove subdirectories to which fv3jedi_var.x writes output files - we don't want to be
-                                                        # ..confused with CTest output with output from our own run
+rm -fr Data/analysis Data/hofx Data/increment  # remove subdirectories to which fv3jedi_var.x writes output files - we don't want to be
+                                               # ..confused with CTest output with output from our own run
 cp /home/548/jtl548/academy/public/scripts/shell/run_fv3jedi_var.bash .  # copy script that runs fv3jedi_var.x
 ```
 
