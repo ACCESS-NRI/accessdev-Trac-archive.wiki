@@ -59,11 +59,22 @@ convergence.py -l hyb-3dvar_gfs.run     # produce convergence plot
 
 Use ImageMagick or your favourite graphics viewer to look at the plot. Try plotting other cost functions.
 
-Next, do a scatter plot of observation values and the background in observation space,
+Next, produce some scatter plots of observation values and the background in observation space. E.g. for the brightness temperatures from channel 9 in AMSU-A/NOAA-19,
 
 ```
-ls -ltr Data/hofx  # see which files were newly created after `fv3jedi_var.x` ran
-????
+hofx.py -f Data/hofx/amsua_n19_hyb-3dvar-gfs_2018041500_m_NPROC.nc4 -v brightness_temperature_9@ObsValue
+```
+
+The model background,
+
+```
+hofx.py -f Data/hofx/amsua_n19_hyb-3dvar-gfs_2018041500_m_NPROC.nc4 -v brightness_temperature_9@hofx2
+```
+
+A plot of innovations,
+
+```
+innovation.py -f Data/hofx/amsua_n19_hyb-3dvar-gfs_2018041500_m_NPROC.nc4 -v brightness_temperature_9
 ```
 
 ### Steps 4
@@ -80,7 +91,8 @@ qsub run_fv3jedi_diffstates.bash        # submit job script
 After the job finishes check under `Data/increment` to see the file containing the analysis increment is produced,
 
 ```
-ls -ltr Data/increment
+ls -ltr Data/increment  # make sure the analysis increment is produced
+field_level_plot.py --input Data/increment/hyb-3dvar-gfs.20180415_000000z.nc4 --field T --field_lines DELP --field_barbs ua,va
 ```
 
 Follow the rest of Step 4.
