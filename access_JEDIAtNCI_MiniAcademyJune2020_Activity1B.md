@@ -50,7 +50,7 @@ module load conda/analysis3                                         # for plotti
 export PATH=/home/548/jtl548/academy/public/scripts/python:${PATH}  # add location of Python tools used in JEDI academy to PATH
 ```
 
-Now use `convergence.py` to plot how cost function changes during inner-loop iteration,
+Now use `convergence.py` to plot how cost function changes during the inner-loop iterations,
 
 ```
 convergence.py --help                   # help on commandline options
