@@ -36,7 +36,7 @@ Until JCSDA makes a public release of JEDI most of us will not be able to access
 module load git/2.24.1
 ```
 
-2. Follow [this link](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/building_and_testing/building_jedi.html#precursor-system-configuration) in the main JEDI user documentation to configure Git: follow the steps up to but not including `git lfs install` (you need to run `git lfs install` within a working copy). 
+2. Follow [this link](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/building_and_testing/building_jedi.html#precursor-system-configuration) in the main JEDI user documentation to configure Git: follow the steps up to but **not** including `git lfs install` (you need to run `git lfs install` within a working copy). 
 
 3. Run the following command to see you can connect to github,
 
