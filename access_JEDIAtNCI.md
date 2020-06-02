@@ -26,26 +26,36 @@ Jin LEE and Wenming LU completed the initial build and installation of jedi-stac
 
 == Running JEDI subsystems and applications
 
-To use JEDI subsystems and run applications on Gadi first obtain a github account. However, this will not allow you to access the private repositories used by common JEDI subsystems and applications. JEDI Academy has kindly provided a temporary github user account for us to use. Follow the steps below after logging onto a Gadi login node,
+Currently the software stack for running JEDI applications is installed only on Gadi.
 
-1. Create a Git credentials file, `${HOME}/.git-credentials` and put details of JEDI Academy temporary account,
+Until JCSDA makes a public release of JEDI most of us will not be able to access JCSDA's private github repositories where the JEDI source code is hosted. This applies even if you already have a github user account. However JCSDA has kindly provided a temporary github user account for us to use. Follow the steps below after logging onto a Gadi login node,
+
+1. Make sure you are using a recent version of Git,
 
 ```
-https://jedi-ac06:UKxq243fKm4nwgs@github.com
+module load git/2.24.1
 ```
 
-2. Follow [this link](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/building_and_testing/building_jedi.html#precursor-system-configuration) in the main JEDI user documentation to configure Git: follow the steps up to but not including `git lfs install` (you need to run `git lfs install` within a cloned working copy). 
-  a. To use Git LFS use git/2.24.1 or later
+2. Follow [this link](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/building_and_testing/building_jedi.html#precursor-system-configuration) in the main JEDI user documentation to configure Git: follow the steps up to but not including `git lfs install` (you need to run `git lfs install` within a working copy). 
 
-3. Run the following commands to see you can connect to github and to set up Git LFS,
+3. Run the following command to see you can connect to github,
 
 ```
 git clone https://github.com/JCSDA/ufo-bundle.git
-cd ufo-bundle
-git lfs install
+# Username: jedi-ac06
+# Password: UKxq243fKm4nwgs
 ```
 
-4. Set up your user environment on Gadi by starting jedi-stack,
+  In Step 2 you should have configured Git to cache your credential on disk. Try cloning the repository again (after deleting the working copy you cloned earlier) and make sure that Git doesn't ask for your user name and password again.
+
+4. Set up Git LFS,
+
+```
+cd ufo-bundle    # make sure you're at the top of the working copy
+git lfs install  # set up Git LFS
+```
+
+5. Set up your user environment on Gadi by starting jedi-stack,
 
 ```
 export OPT=/projects/access/da/jedi/jedi-stack
@@ -57,7 +67,7 @@ module load jedi/gcc-system_openmpi-3.1.4
 
   Note that jedi-stack has its own set of Python packages (exclusively Python3). Note also that the jedi-stack meta-module (`jedi/gcc-system_openmpi-3.1.4`) loads in turn a number of modulefiles that make available many software packages that JEDI relies on.
 
-5. Try building and running `ufo-bundle`: see [this link](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/building_and_testing/building_jedi.html) in the main JEDI user documentation
+6. Try building and running `ufo-bundle`: see [this link](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/building_and_testing/building_jedi.html) in the main JEDI user documentation
 
 == 2020 JEDI Academy tutorial
 
