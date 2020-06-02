@@ -88,13 +88,18 @@ For the code change make the same change you made to one of the yaml files in St
 
 ### Steps 7
 
-As suggested for this step in the Monterey tutorial open a web browser, log in to GitHub, and navigate to the `jedi-ac06/fv3-jedi` repository.
+As suggested for this step in the Monterey tutorial open a web browser, log in to github, and navigate to the `jedi-ac06/fv3-jedi` repository.
 
 Find your feature branch in the drop-down menu and issue a pull request.
 
-Let's keep it simple and not use ZenHub.
+Let's keep it simple. So for this mini academy we will not use ZenHub.
 
 Review one another's work. When you have finished reviewing try merging pull requests - either your own or someone else's.
+
+If you have not worked with github you may find the following github documentation helpful,
+
+* [https://guides.github.com/](https://guides.github.com/) - a set of short introduction to github
+* [https://help.github.com/en/github](https://help.github.com/en/github) - thorough and more detailed explanation of using github
 
 ### Steps 8
 
