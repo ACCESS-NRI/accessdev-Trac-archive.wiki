@@ -99,7 +99,15 @@ Follow the rest of Step 4.
 
 ### Steps 5
 
-You should be able to do this step as it is.
+Create a new directory where you will run 3DVar using changed yaml configuration,
+
+```
+cd ${TOP_DIR}/academy/jedi/build/fv3-jedi/test
+mkdir mytest_1b
+cd mytest_1b
+```
+
+Follow what you did in Step 1 by copying needed executable, yaml, data files, etc. You should be able to do this step as described in the Monterey tutorial.
 
 ### Steps 6
 
