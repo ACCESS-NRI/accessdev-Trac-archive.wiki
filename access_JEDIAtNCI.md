@@ -38,6 +38,15 @@ module load git/2.24.1
 
 2. Follow [this link](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/building_and_testing/building_jedi.html#precursor-system-configuration) in the main JEDI user documentation to configure Git: follow the steps up to but **not** including `git lfs install` (you need to run `git lfs install` within a working copy). 
 
+3. Delete cached credentials
+
+```
+cd                   # change to your home directory
+rm .git-credentials  # this will be regenerated next time when you connect to a repository
+```
+
+  If you already have a github account and want to access some of your favourite, non-JEDI repositories using your own account you will be prompted for your own github username and password.  
+
 3. Run the following command to see you can connect to github,
 
 ```
