@@ -63,13 +63,14 @@ Next, do a scatter plot of observation values and the background in observation 
 
 ```
 ls -ltr Data/hofx  # see which files were newly created after `fv3jedi_var.x` ran
-
+????
+```
 
 ### Steps 4
 
 We will need to produce an analysis increment from the full-field analysis produced from Step 1. To calculate analysis increment,
 
-[{
+```
 cp ../../../bin/fv3jedi_diffstates.x .  # copy the executable to run
 cp ../testinput/diffstates_gfs.yaml .   # copy a config file
 cp /home/548/jtl548/academy/public/scripts/shell/run_fv3jedi_diffstates.bash .  # copy script that runs fv3jedi_diffstates.x
