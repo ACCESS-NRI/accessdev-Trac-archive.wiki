@@ -24,6 +24,13 @@ Jin LEE and Wenming LU completed the initial build and installation of jedi-stac
 
 * We recommend scientific computing who will be maintaining jedi-stack to keep a close eye on the JEDI Teams page (https://github.com/orgs/JCSDA/teams/jedi) for any announcement related to jedi-stack. The official jedi-stack releases are in the github jedi-stack [releases](https://github.com/JCSDA/jedi-stack/releases). 
 
+**ToDo.**
+  * In the jedi-stack meta modulefile or another modulefile add,
+    ```
+    module use ~access/modules
+    ```
+    Most people have this in their startup script but not all. If the path is not present then `module load zlib`, etc. fail.
+
 == Running JEDI subsystems and applications
 
 Currently the software stack for running JEDI applications is installed only on Gadi.
