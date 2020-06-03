@@ -71,6 +71,7 @@ git lfs install  # set up Git LFS
 export OPT=/projects/access/da/jedi/jedi-stack
 unset PYTHONPATH
 module purge
+module use ~access/modules  # if you don't have this already in your startup script 
 module use ${OPT}/modulefiles/apps
 module load jedi/gcc-system_openmpi-3.1.4
 ```
