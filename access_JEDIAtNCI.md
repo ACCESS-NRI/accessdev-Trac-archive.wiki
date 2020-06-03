@@ -54,9 +54,10 @@ rm .git-credentials  # this will be regenerated next time when you connect to a 
 
   If you already have a github account and want to access some of your favourite, non-JEDI repositories using your own account you will be prompted for your own github username and password.  
 
-3. Run the following command to see you can connect to github,
+3. Run the following commands to see you can connect to github,
 
 ```
+cd <location where there is plenty of disk space>
 git clone https://github.com/JCSDA/ufo-bundle.git
 # Username: jedi-ac06
 # Password: UKxq243fKm4nwgs
