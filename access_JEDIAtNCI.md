@@ -53,6 +53,7 @@ rm .git-credentials  # this will be regenerated next time when you connect to a 
 git clone https://github.com/JCSDA/ufo-bundle.git
 # Username: jedi-ac06
 # Password: UKxq243fKm4nwgs
+chmod go-rwx .git-credentials  # protect this plaintext file - JCSDA may get annoyed if someone unauthorised uses the account
 ```
 
   In Step 2 you should have configured Git to cache your credential on disk. Try cloning the repository again (after deleting the working copy you cloned earlier) and make sure that Git doesn't ask for your user name and password again.
