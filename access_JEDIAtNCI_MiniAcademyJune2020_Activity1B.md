@@ -117,6 +117,10 @@ Navigate to `${TOP_DIR}/academy/jedi/src/fv3-bundle/fv3-jedi` and create a new f
 
 For the code change make the same change you made to one of the yaml files in Step 5 but this time the change goes into the source. So, from `${TOP_DIR}/academy/jedi/src/fv3-bundle/fv3-jedi/test/testinput` pick the yaml file you want to change. Make the same change that you did in Step 5. Commit the change and then push it to to github.
 
+\\\\
+
+= [[span(style=color:#FF0000, **To allow us to sign in to the jedi-ac06 github account from multiple, new devices JCSDA needs to approve it. I'm waiting on their approval. Until then you won't be able to do the following 2 steps!!!!)]]
+
 ### Steps 7
 
 As suggested for this step in the Monterey tutorial open a web browser, log in to github, and navigate to the `jedi-ac06/fv3-jedi` repository.
