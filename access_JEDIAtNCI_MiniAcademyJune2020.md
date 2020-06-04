@@ -32,3 +32,7 @@ Here're some guidelines on how we will use MS Teams,
 ## Help
 
 I recommend that you read `Presentation Slides` given on each day and then attempt `Interactive Activities` listed under the same day. The course at the Academy was 4 days long but this will not be the case when you are doing self-paced learning. Please contact Jin LEE using MS Teams or by email (`jin.lee@bom.gov.au`) when you get stuck. Good luck and may the force be with you!
+
+## Feedback
+
+If you have found errors or have suggestions for improving the training please write them [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/JEDIAtNCI/MiniAcademyJune2020/Suggestions#)
