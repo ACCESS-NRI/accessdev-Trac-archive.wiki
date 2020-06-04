@@ -54,7 +54,7 @@ rm .git-credentials  # this will be regenerated next time when you connect to a 
 
   If you already have a github account and want to access some of your favourite, non-JEDI repositories using your own account you will be prompted for your own github username and password.  
 
-3. Run the following commands to see you can connect to github,
+4. Run the following commands to see you can connect to github,
 
 ```
 cd <location where there is plenty of disk space>
@@ -66,14 +66,14 @@ chmod go-rwx ~/.git-credentials  # protect your plaintext Git credentials file -
 
   In Step 2 you should have configured Git to cache your credential on disk. Try cloning the repository again (after deleting the working copy you cloned earlier) and make sure that Git doesn't ask for your user name and password again.
 
-4. Set up Git LFS,
+5. Set up Git LFS,
 
 ```
 cd ufo-bundle    # make sure you're at the top of the working copy
 git lfs install  # set up Git LFS
 ```
 
-5. Set up your user environment on Gadi by starting jedi-stack,
+6. Set up your user environment on Gadi by starting jedi-stack,
 
 ```
 export OPT=/projects/access/da/jedi/jedi-stack
@@ -86,7 +86,31 @@ module load jedi/gcc-system_openmpi-3.1.4
 
   Note that jedi-stack has its own set of Python packages (exclusively Python3). Note also that the jedi-stack meta-module (`jedi/gcc-system_openmpi-3.1.4`) loads in turn a number of modulefiles that make available many software packages that JEDI relies on.
 
-6. Try building `ufo-bundle` and running unit tests in it: see [this link](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/building_and_testing/building_jedi.html) in the main JEDI user documentation
+7. Try building `ufo-bundle` and running unit tests in it. These are described in [this section](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/building_and_testing/building_jedi.html) of the main JEDI user document. However, we need to make some changes when using Gadi as running MPI jobs on Gadi login nodes is frowned upon by sysadmin. Here's a workaround
+  a. Run `ecbuild` on a login node,
+     ```
+     cd <src-directory>
+     git clone https://github.com/JCSDA/ufo-bundle.git
+     ```
+  b. Request an interactive session to allow the build to take place on a compute node,
+     ```
+     qsub -q normal -l walltime=01:00:00,mem=32G,ncpus=1 -l storage=scratch/access+scratch/dp9+gdata/access+gdata/dp9+gdata/hh5 -I
+     ```
+  c. Once you have an interactive session on a compute node start jedi-stack,
+     ```
+     export OPT=/projects/access/da/jedi/jedi-stack
+     unset PYTHONPATH
+     module purge
+     module use ~access/modules
+     module use ${OPT}/modulefiles/apps
+     module load jedi/gcc-system_openmpi-3.1.4
+     ```
+  d. Now run `make` and `ctest`
+     ```
+     cd <your build directory>
+     make -j4
+     ctest
+     ```
 
 == 2020 JEDI Academy tutorial
 
