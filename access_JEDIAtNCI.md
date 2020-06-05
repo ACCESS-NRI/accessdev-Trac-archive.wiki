@@ -115,10 +115,11 @@ module load jedi/gcc-system_openmpi-3.1.4
      cd <your build directory>
      make -j4
      ```
-  e. Run `ctest` but exclude some tests which rely on data files (which should be there but are not????)
+  e. Run `ctest` but exclude some tests which rely on data files that are missing
      ```
      ctest -E "(bump|ioda)"  # '-E' is used with a regular expression to exclude tests with names containing 'bump' or 'ioda'
      ```
+     You will find there are still some tests that fail. I'm investigating. But in the meantime you should be able to start on the tutorials.
 
 == 2020 JEDI Academy tutorial
 
