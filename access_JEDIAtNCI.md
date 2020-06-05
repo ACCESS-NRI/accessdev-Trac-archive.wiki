@@ -99,7 +99,7 @@ module load jedi/gcc-system_openmpi-3.1.4
      ```
   b. Request an interactive session to allow the build to take place on a compute node,
      ```
-     qsub -q normal -l walltime=01:30:00,mem=32G,ncpus=1 -l storage=scratch/access+scratch/dp9+gdata/access+gdata/dp9+gdata/hh5 -I
+     qsub -q normal -l walltime=01:30:00,mem=32G,ncpus=20 -l storage=scratch/access+scratch/dp9+gdata/access+gdata/dp9+gdata/hh5 -I -X
      ```
   c. Once you have an interactive session on a compute node start jedi-stack,
      ```
