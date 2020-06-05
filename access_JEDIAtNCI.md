@@ -87,7 +87,7 @@ module load jedi/gcc-system_openmpi-3.1.4
   Note that jedi-stack has its own set of Python packages (exclusively Python3). Note also that the jedi-stack meta-module (`jedi/gcc-system_openmpi-3.1.4`) loads in turn a number of modulefiles that make available many software packages that JEDI relies on.
 
 7. Try building `ufo-bundle` and running unit tests in it. These are described in [this section](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/building_and_testing/building_jedi.html) of the main JEDI user document. However, we need to make some changes when using Gadi as running MPI jobs on Gadi login nodes is frowned upon by sysadmin. Here's a workaround,
-  a. Clone `ufo-bundle` project,
+  a. Clone the `ufo-bundle` project,
      ```
      cd <src-directory>
      git clone https://github.com/JCSDA/ufo-bundle.git
