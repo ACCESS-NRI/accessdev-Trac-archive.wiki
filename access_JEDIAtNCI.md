@@ -86,11 +86,16 @@ module load jedi/gcc-system_openmpi-3.1.4
 
   Note that jedi-stack has its own set of Python packages (exclusively Python3). Note also that the jedi-stack meta-module (`jedi/gcc-system_openmpi-3.1.4`) loads in turn a number of modulefiles that make available many software packages that JEDI relies on.
 
-7. Try building `ufo-bundle` and running unit tests in it. These are described in [this section](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/building_and_testing/building_jedi.html) of the main JEDI user document. However, we need to make some changes when using Gadi as running MPI jobs on Gadi login nodes is frowned upon by sysadmin. Here's a workaround
-  a. Run `ecbuild` on a login node,
+7. Try building `ufo-bundle` and running unit tests in it. These are described in [this section](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/developer/building_and_testing/building_jedi.html) of the main JEDI user document. However, we need to make some changes when using Gadi as running MPI jobs on Gadi login nodes is frowned upon by sysadmin. Here's a workaround,
+  a. Clone `ufo-bundle` project,
      ```
      cd <src-directory>
      git clone https://github.com/JCSDA/ufo-bundle.git
+     ```
+  a. Run `ecbuild` on a login node (use local test data files),
+     ```
+     ecbuild -DLOCAL_PATH_TESTFILES_SABER=/home/548/jtl548/academy/public/data/ufo-bundle/test_data/saber \
+             -DLOCAL_PATH_TESTFILES_IODA=/home/548/jtl548/academy/public/data/ufo-bundle/test_data/ioda <src-directory>
      ```
   b. Request an interactive session to allow the build to take place on a compute node,
      ```
@@ -105,11 +110,14 @@ module load jedi/gcc-system_openmpi-3.1.4
      module use ${OPT}/modulefiles/apps
      module load jedi/gcc-system_openmpi-3.1.4
      ```
-  d. Now run `make` and `ctest`
+  d. Run `make`
      ```
      cd <your build directory>
      make -j4
-     ctest
+     ```
+  e. Run `ctest` but exclude some tests which rely on data files (which should be there but are not????)
+     ```
+     ctest -E "(bump|ioda)"  # '-E' is used with a regular expression to exclude tests with names containing 'bump' or 'ioda'
      ```
 
 == 2020 JEDI Academy tutorial
