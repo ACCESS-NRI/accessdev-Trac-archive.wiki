@@ -2,6 +2,8 @@
 
 All the lecture slides and tutorial instructions are in [http://academy.jcsda.org/2020-02/index.html](http://academy.jcsda.org/2020-02/index.html).
 
+There are articles published in a [special JEDI edition of JCSDA Quarterly Newletter](https://www.jcsda.org/s/JCSDA_Quarterly_Newsletter_Winter_2020.pdf). The articles are written by the lecturers at the Monterey academy and they supplement the lecture slides nicely. 
+
 
 ## Preparing for the tutorial
 
