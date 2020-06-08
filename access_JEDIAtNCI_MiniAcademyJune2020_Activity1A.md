@@ -23,7 +23,7 @@ ecbuild ../src/fv3-bundle                          # configure build - this is a
 
 `${TOP_DIR}` is where you would prefer to work in. Make sure the location has plenty of disk space. An example might be `$TOP_DIR=/g/data/dp9/${USER}`.
 
-Notice we are using the fv3-bundle repo from the github account, jedi-ac06 rather than from JCSDA (https://github.com/JCSDA/fv3-bundle.git). This is to allow us to push code changes to github repos, a part of an exercise in Interactive activity 1B.
+Notice we are using the fv3-bundle repo from the github account, jedi-ac06 (https://github.com/jedi-ac06/fv3-bundle.git) rather than from JCSDA (https://github.com/JCSDA/fv3-bundle.git). This is to allow us to push code changes to github repos, a part of an exercise in Interactive activity 1B.
 
 
  
