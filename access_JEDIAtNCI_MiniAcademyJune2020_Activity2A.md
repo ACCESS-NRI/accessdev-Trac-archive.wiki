@@ -16,7 +16,7 @@ mkdir mytest_2a
 cd mytest_2a
 ```
 
-Then do Step 1 of "Interactive activity 1B" of the mini academy. You should end up with the needed executable, yaml, data files, etc. to run 3DVar (note the yaml config file is `hyb-3dvar_gfs.yaml`).
+Then repeat Step 1 of "Interactive activity 1B" of the mini academy. You should end up with the needed executable, yaml, data files, etc. to run 3DVar (note the yaml config file is `hyb-3dvar_gfs.yaml`).
 
 You can follow the Monterey tutorial step now.
 
