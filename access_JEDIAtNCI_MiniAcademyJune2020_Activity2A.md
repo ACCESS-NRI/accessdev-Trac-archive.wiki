@@ -18,7 +18,7 @@ Next, do the suggested exercise in the Monterey tutorial, which looks at observa
  
 ### Steps 2
 
-Add AMSU-A from Aqua to your yaml configuration file by following the instruction in the Monterey tutorial so that the radiance observations from this instrument are assimilated in our hybrid 3DVar. Note that the file containing the observations of AMSU-A/Aqua in our case is,
+Add AMSU-A from Aqua to your yaml configuration file by following the instruction in the Monterey tutorial so that the radiance observations from this instrument are assimilated in our hybrid 3DVar. Note that the file that contains the observations of AMSU-A/Aqua in our case is,
 
 ```
 Data/obs/testinput_tier_1/airs_aqua_obs_2018041500_m.nc4
