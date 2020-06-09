@@ -4,8 +4,18 @@ This covers "Tuesday A: Adding new observations to be assimilated"
 
 ### Steps 1
 
-Follow the instructions in Monterey tutorial taking into account the differences in the file locations and names.
+Follow the instructions in Monterey tutorial taking into account the differences in the file locations and names. For example, to produce a plot of brightness temperature observations from channel 15 of AMSU-A onboard NOAA-19 (instead of AMSU-A/MetOp-A) you will use,
 
+```
+hofx.py -f Data/hofx/amsua_n19_hyb-3dvar-gfs_2018041500_m_NPROC.nc4 -v brightness_temperature_15@ObsValue
+```
+
+Make similar changes and produce plots of model background in observation space, cost function, innovation and analysis increments.
+
+Move the plots to the `Day2_Run1` directory as suggested in the Monterey tutorial.
+
+Next, do the suggested exercise in the Monterey tutorial, which looks at observation cost (Jo). Bear in mind that the log file that is written out from our hybrid 3DVar run is `hyb-3dvar_gfs.run`
+ 
 ### Steps 2
 
 Create a new directory to do today's exercise,
