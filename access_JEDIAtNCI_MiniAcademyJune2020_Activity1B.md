@@ -111,7 +111,7 @@ mkdir run-hyb-3dvar_step5                       # create a directory for this st
 cd run-hyb-3dvar_step5
 ```
 
-Repeat what you did in Step 1 by copying needed executable, yaml, data files, etc. Then follow the suggested changes described in the Monterey tutorial.
+Repeat what you did in Step 1 by copying needed executable, yaml, data files, etc. Then follow the suggested changes described in Step 5 of the Monterey tutorial.
 
 ### Steps 6
 
