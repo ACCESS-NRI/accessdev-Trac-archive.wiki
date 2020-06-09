@@ -4,7 +4,7 @@ This covers "Tuesday A: Adding new observations to be assimilated"
 
 ### Steps 1
 
-Follow the instructions in Monterey tutorial taking into account the differences in the file locations and names. For example, to produce a plot of brightness temperature observations from channel 15 of AMSU-A onboard NOAA-19 (instead of AMSU-A/MetOp-A) you will use,
+Follow the instructions in Monterey tutorial taking into account the differences in the file locations and names. For example, to produce a plot of brightness temperature observations from channel 15 of AMSU-A onboard NOAA-19 (instead of AMSU-A/MetOp-A as is the case in the Monterey tutorial) you will use,
 
 ```
 hofx.py -f Data/hofx/amsua_n19_hyb-3dvar-gfs_2018041500_m_NPROC.nc4 -v brightness_temperature_15@ObsValue
