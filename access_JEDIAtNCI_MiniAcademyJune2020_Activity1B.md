@@ -90,14 +90,19 @@ cp /home/548/jtl548/academy/public/scripts/shell/run_fv3jedi_diffstates.bash .  
 qsub run_fv3jedi_diffstates.bash        # submit job script
 ```
 
-After the job finishes check under `Data/increment` to see the file containing the analysis increment is produced,
+After the job finishes check under `Data/increment` to check the file containing the analysis increment is produced,
 
 ```
 ls -ltr Data/increment  # make sure the analysis increment is produced
+```
+
+Then plot the analysis increments of various fields. E.g.,
+
+```
 field_level_plot.py --input Data/increment/hyb-3dvar-gfs.20180415_000000z.nc4 --field T --field_lines DELP --field_barbs ua,va
 ```
 
-Follow the rest of Step 4.
+Follow the rest of Step 4 of the Monterey tutorial.
 
 ### Steps 5
 
