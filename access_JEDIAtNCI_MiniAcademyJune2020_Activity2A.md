@@ -18,17 +18,11 @@ Next, do the suggested exercise in the Monterey tutorial, which looks at observa
  
 ### Steps 2
 
-Create a new directory to do today's exercise,
+Add AMSU-A from Aqua to your yaml configuration file by following the instruction in the Monterey tutorial so that the radiance observations from this instrument are assimilated in our hybrid 3DVar. Note that the file containing the observations of AMSU-A/Aqua in our case is,
 
 ```
-cd ${TOP_DIR}/academy/jedi/build/fv3-jedi/test
-mkdir mytest_2a
-cd mytest_2a
+Data/obs/testinput_tier_1/airs_aqua_obs_2018041500_m.nc4
 ```
-
-Then repeat Step 1 of "Interactive activity 1B" of the mini academy. You should end up with the needed executable, yaml, data files, etc. to run 3DVar (note the yaml config file is `hyb-3dvar_gfs.yaml`).
-
-You can follow the Monterey tutorial step now.
 
 ### Steps 3
 
