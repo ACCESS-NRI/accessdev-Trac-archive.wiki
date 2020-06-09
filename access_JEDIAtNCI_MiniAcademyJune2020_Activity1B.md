@@ -101,7 +101,9 @@ Follow the rest of Step 4.
 
 ### Steps 5
 
-Create a new directory where you will run 3DVar using changed yaml configuration,
+As explained in the Monterey tutorial change your configuration file and see the effect on the analysis increment produced by the hybrid 3DVar.
+
+To prepare for this exercise create a new directory where you will run the hybrid 3DVar using changed yaml configuration,
 
 ```
 cd ${TOP_DIR}/academy/jedi/build/fv3-jedi/test  # change to the top-level fv3-jedi test directory
@@ -109,7 +111,7 @@ mkdir run-hyb-3dvar_step5                       # create a directory for this st
 cd run-hyb-3dvar_step5
 ```
 
-Repeat what you did in Step 1 by copying needed executable, yaml, data files, etc. You should be able to do this step as described in the Monterey tutorial.
+Repeat what you did in Step 1 by copying needed executable, yaml, data files, etc. Then follow the suggested changes described in the Monterey tutorial.
 
 ### Steps 6
 
