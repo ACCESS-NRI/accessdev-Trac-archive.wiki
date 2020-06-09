@@ -32,7 +32,7 @@ Instead of running `./run.bash hyb-3dvar` as suggested in the Monterey tutorial 
 qsub run_fv3jedi_var.bash
 ```
 
-The outputs come out in CWD and subdirectories underneath. Browse through some of the output files,
+The outputs come out in the directory where you submitted the `run_fv3jedi_var.bash` script and the subdirectories underneath. Browse through some of the output files,
 
 * `hyb-3dvar_gfs.run` and `hyb-3dvar_gfs.run.*` - log output
 * `Data/analysis/` - analysis files
