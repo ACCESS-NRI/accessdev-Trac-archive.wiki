@@ -14,8 +14,8 @@ Prepare by running the following commands,
 cd ${TOP_DIR}/academy/jedi/build      # go to the build directory
 cd fv3-jedi                           # this is where fv3-jedi subproject was built
 cd test                               # where CTest tests are
-mkdir mytest                          # where we will set up our tests
-cd mytest
+mkdir run-hyb-3dvar                   # where we will set up our tests
+cd run-hyb-3dvar
 cp ../../../bin/fv3jedi_var.x .       # copy one of the executables built
 cp ../testinput/hyb-3dvar_gfs.yaml .  # copy a config file
 cp -r --preserve=all ../Data .        # copy all the data files used in CTest unit tests - preserving timestamps
