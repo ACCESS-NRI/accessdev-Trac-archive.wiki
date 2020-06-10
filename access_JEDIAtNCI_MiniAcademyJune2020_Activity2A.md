@@ -31,3 +31,5 @@ Follow the instruction in the Monterey tutorial but note some changes,
 ### Steps 3
 
 Follow the Monterey tutorial instruction paying attention to the difference in the run script and file names, etc.
+
+Repeat Step 1 to generate various plots. Follow the rest of Monterey tutorial.
