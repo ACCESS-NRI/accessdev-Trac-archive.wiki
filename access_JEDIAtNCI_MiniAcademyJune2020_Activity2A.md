@@ -20,11 +20,13 @@ Next, do the suggested exercise in the Monterey tutorial, which looks at observa
 
 We will need to change this step slightly since adding AMSU-A/Aqua to the basic yaml configuration as suggested in the Monterey tutorial causes a problem with CRTM. Instead we will add AMSU-A from Metop-A to your yaml configuration file so that the radiance observations from this instrument are assimilated in our hybrid 3DVar.
 
-Follow the instruction in the Monterey tutorial noting that you are adding AMSU-A from Metop-A instead of AMSU-A from Aqua. Also note that the file that contains the observations of AMSU-A/Metop-A in our case is,
-
-```
-Data/obs/testinput_tier_1/amsua_metop-a_obs_2018041500_m.nc4
-```
+Follow the instruction in the Monterey tutorial but note some changes,
+  * you are adding AMSU-A from Metop-A instead of AMSU-A from Aqua
+  * the file that contains the observations of AMSU-A/Metop-A in our case is,
+    ```
+    Data/obs/testinput_tier_1/amsua_metop-a_obs_2018041500_m.nc4
+    ```
+  * assimilate channels, 4 through to 6 and 9 through to 14
 
 ### Steps 3
 
