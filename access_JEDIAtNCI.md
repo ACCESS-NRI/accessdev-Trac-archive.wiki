@@ -178,3 +178,5 @@ On 29 May, 2020 BoM and MO held an online meeting. A summary of the discussion i
 | Marek Wlasak | lfric-bundle, um-jedi |
 | Wojciech Smigaj | C++ expert |
 | David Davies | maintains UKMO JEDI software stack to run lfric-bundle |
+| Mike Cooks (?) | ? |
+| Neill Bowler | ? |
