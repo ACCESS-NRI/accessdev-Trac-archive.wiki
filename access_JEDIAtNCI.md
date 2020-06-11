@@ -31,6 +31,8 @@ Jin LEE and Wenming LU completed the initial build and installation of jedi-stac
     ```
     Most people have this in their startup script but not all. If the path is not present then `module load zlib`, etc. fail.
 
+  * The netcdf4 build may not be correct: see [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/JEDIAtNCI/NetCDF4BuildProblem#) for details.
+
 == Running JEDI subsystems and applications
 
 Currently the software stack for running JEDI applications is installed only on Gadi.
