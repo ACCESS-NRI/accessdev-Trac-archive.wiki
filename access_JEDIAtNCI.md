@@ -123,6 +123,8 @@ module load jedi/gcc-system_openmpi-3.1.4
      ```
      You will find there are still some tests that fail. I'm investigating. But in the meantime you should be able to start on the tutorials.
 
+     **N.B.** There are bugs in SABER, IODA and UFO which prevents the local test file functionality working fully. These bugs have been reported and fixed in bugfix branches. Pull requests are pending.
+
 == 2020 JEDI Academy tutorial
 
 Now, you are ready to get your hands dirty! Try the tutorial exercises from the JEDI Academy held in Monterey in 2020.
