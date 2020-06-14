@@ -33,3 +33,7 @@ Follow the instruction in the Monterey tutorial but note some changes,
 Follow the Monterey tutorial instruction paying attention to the difference in the run script and file names, etc.
 
 Repeat Step 1 to generate various plots. Follow the rest of Monterey tutorial.
+
+### Steps 4
+
+Noting that we are adding observation filtering for AMSU-A/MetOp-A follow the steps in the Monterey tutorial.
