@@ -13,7 +13,7 @@ There are articles published in a [special JEDI edition of JCSDA Quarterly Newle
 
 ## How the online training will run
 
-Most of the communication leading up to and on the day of the tutorial will be through the MS Teams channel, "JEDI" which is under the "Resarch Program" team. Check on MS Teams whether you can see the JEDI channel. If you can't then let me know so that we can add your name on its membership list.  
+Most of the communication leading up to and on the day of the tutorial will be through the MS Teams channel, "JEDI" which is under the "Resarch Program" team. Check on MS Teams whether you can see the JEDI channel. If you can't then let me know so that we can add your name on its membership list.
 
 Here're some guidelines on how we will use MS Teams,
   * On each day of training please leave MS Teams running. Training will be conducted as if every participant is in a same (physical) room. This means there will be some interruptions.
@@ -27,9 +27,9 @@ Here're some guidelines on how we will use MS Teams,
 
 * [Interactive activity 1B](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/MiniAcademyJune2020/Activity1B#)
 
-= [[span(style=color:#FF0000, **Under Construction From Here on!!!!)]]
-
 * [Interactive activity 2A](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/MiniAcademyJune2020/Activity2A#)
+
+= [[span(style=color:#FF0000, **Under Construction From Here on!!!!)]]
 
 * [Interactive activity 2B](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/MiniAcademyJune2020/Activity2B#)
 
