@@ -36,4 +36,4 @@ Repeat Step 1 to generate various plots. Follow the rest of Monterey tutorial.
 
 ### Steps 4
 
-Noting that we are adding observation filtering for AMSU-A/MetOp-A follow the steps in the Monterey tutorial.
+Noting that we are adding observation filtering for AMSU-A/MetOp-A follow the instructions in the Monterey tutorial.
