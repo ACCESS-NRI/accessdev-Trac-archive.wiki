@@ -182,3 +182,4 @@ On 29 May, 2020 BoM and MO held an online meeting. A summary of the discussion i
 | Neill Bowler | Works on GPSRO |
 | Steven Sandbach | ???? |
 | KrissyRayD242 (????) | lfric-bundle (?) |
+| Chris Thomas | Conventional observations (?) |
