@@ -17,6 +17,8 @@ There is no need to start a JEDI container
 
 Follow the instruction to configure the build. Then run `make` and `ctest`. If you think running parallel jobs on a Gadi login node will inconvenience others then follow the instructions in Step 7 under the heading, "Running JEDI subsystems and applications" in [JEDIAtNCI](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/JEDIAtNCI#) to use a compute node to run `make` and `ctest`.
 
+**WARNING** You may find some SABER tests failing. The failures are due to either the test results not matching references or in some cases references not being available. There is a PR open which may/may not be related to this problem. In any case we won't be running SABER so you can safely move on to the next step.
+
 ### 4)
 
 Read this step in Monterey tutorial
