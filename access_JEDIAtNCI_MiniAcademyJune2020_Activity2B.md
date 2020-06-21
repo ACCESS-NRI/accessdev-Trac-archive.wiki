@@ -25,3 +25,16 @@ Read this step in Monterey tutorial
 
 ### 5)
 
+Read this step in Monterey tutorial
+
+### 6)
+
+The source code for the DifferenceCheck filter is,
+
+```
+cd ${TOP_DIR}/academy/jedi/src/ufo-bundle/ufo  # go to the top of the ufo sub-project directory within ufo-bundle source directory
+ls src/ufo/filters/DifferenceCheck.h   # C++ header file
+ls src/ufo/filters/DifferenceCheck.cc  # C++ source file where implementation is
+```
+
+Read this step in Monterey tutorial.
