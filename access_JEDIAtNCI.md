@@ -145,7 +145,7 @@ There are various tools used in JEDI and many of them are third-party software. 
 
 To be able to browse the documents using your browser go to the URL,
 
-https://accessdev.nci.org.au/~access/doc/jedi
+https://accessdev.nci.org.au/jedidocs/
 
 and then look for the relevant JEDI tools and components.
 
