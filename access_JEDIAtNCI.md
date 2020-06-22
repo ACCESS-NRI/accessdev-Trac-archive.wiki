@@ -138,8 +138,7 @@ Now, you are ready to get your hands dirty! Try the tutorial exercises from the 
 There are various tools used in JEDI and many of them are third-party software. For most JEDI subsystems documentation can be built by supplying suitable variables to ecbuild and targets to make. Provisionally we will store those documents under the following directory on accessdev,
 
 ```
-
-/project/access/public_html/doc/jedi
+accessdev:/home/httpd_home/jedidocs
 ```
 
 
@@ -149,7 +148,7 @@ https://accessdev.nci.org.au/jedidocs/
 
 and then look for the relevant JEDI tools and components.
 
-**Note.** Anyone who needs a particular document which is not yet available on `/project/access/public_html/doc/jedi`, can you please build the document and copy it to the `~access/public_html` location. Afterwards, please update `/project/access/public_html/doc/jedi/index.html` by inserting a hyperlink linking it to the correct document.
+**Note.** If you need a particular document which is not yet available from the webpage above, I encourage you to build the missing document and copy it to the `/home/httpd_home/jedidocs` location. Afterwards, please update `/home/httpd_home/jedidocs/index.html` by inserting a hyperlink linking it to the correct document. If you need any assistance in building documents please come and see Jin LEE.
 
 == Next Step: lfric-bundle
 
