@@ -38,3 +38,7 @@ ls src/ufo/filters/DifferenceCheck.cc  # C++ source file where implementation is
 ```
 
 Read this step in Monterey tutorial.
+
+### 7a), 7b) and 7c)
+
+Follow the Monterey tutorial.
