@@ -3,7 +3,7 @@
 ## 1. Update on activities and issues relating to ACCESS= BOM
  * Bertrand Timbal commenced as the new General Manager of the Research Program and will attend these meetings
  * Rob Argent leads the new Research to Operations (R2O) Program which will come into effect 1 July
- * The Bureau is discussing their R&D plan with CSIRO and their R&D plan. Noted the approach is different - former is more integrated, and the latter a number of components more specific and fit-for-purpose. Further meeting in Aug/Sept
+ * The Bureau presented their R&D plan to CSIRO and CSIRO O&A presented some of their current/future directions. Noted the approach is different - former is more integrated, and the latter a number of components more specific and fit-for-purpose. Possible further meeting in Aug/Sept
  * Rob Argent will become the next UM Partner Board representative for the Bureau, succeeding Peter May, and will attend the next UM Board meeting in July 
 
 === CLEX
