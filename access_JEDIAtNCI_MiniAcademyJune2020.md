@@ -10,6 +10,31 @@ There are articles published in a [special JEDI edition of JCSDA Quarterly Newle
 * Go to the official page of the JEDI academy held at Monterey (http://academy.jcsda.org/2020-02/index.html). Follow the link, "Preparation and Resources" and read as much as you can.
 * Make sure your user environment on Gadi is set up properly to run JEDI applications. Go back and follow the instructions under the heading, "Running JEDI subsystems and applications" on the JEDIAtNCI wiki if you haven't done so already.
 * Read the lecture presentation slides for each day before starting on interactive activities. You will most likely go back and forth between the lecture slides and the interactive exercises. Don't feel discouraged if you don't understand the lecture slides fully. Understanding will come slowly over time as you learn more about various aspects of JEDI and the C++ language.
+* Here's our mini academy timetable which follows very closely the one used at Monterey,
+
+  | Monterey Academy Presentation Slides | Monterey Academy Interactive Activities | Mini Academy Interactive Activities |
+| --- | --- | --- |
+  | | | |
+  | Monday, Feb 24 | Monday A: Getting Started with AWS, Singularity, and JEDI 
+
+ Monday B: Running an Application, Git Flow, and ZenHub | Interactive activity 1A 
+
+ Interactive activity 1B |
+  | Tuesday, Feb 25 | Tuesday A: Adding new observations to be assimilated 
+
+ Tuesday - Session B | Interactive activity 2A 
+
+ Interactive activity 2B |
+  | Wednesday, Feb 26 | Wednesday A: FGAT and 4D-Var 
+
+ Wednesday B: Keep Going! | Interactive activity 3A 
+
+ Interactive activity 3B |
+  | Thursday, Feb 27 | Thursday A: Adding a filter test to JEDI 
+
+ Thursday B: wrap-up | Interactive activity 4A 
+
+ Interactive activity 4B |
 
 ## How the online training will run
 
