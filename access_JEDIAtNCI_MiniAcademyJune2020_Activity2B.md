@@ -32,7 +32,7 @@ Read this step in Monterey tutorial
 The source code for the DifferenceCheck filter is,
 
 ```
-cd ${TOP_DIR}/academy/jedi/src/ufo-bundle/ufo  # go to the top of the ufo sub-project directory within ufo-bundle source directory
+cd ${TOP_DIR}/academy/jedi/src/ufo-bundle/ufo  # go to the top of the ufo sub-project directory within the ufo-bundle source directory
 ls src/ufo/filters/DifferenceCheck.h           # C++ header file
 ls src/ufo/filters/DifferenceCheck.cc          # C++ source file where the DifferenceCheck filter is implemented
 ```
