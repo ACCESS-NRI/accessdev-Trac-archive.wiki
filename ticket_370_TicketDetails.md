@@ -262,6 +262,38 @@ The trial was evaluated using GES. [The GES outpput](https://accessdev.nci.org.a
 
 Refer to [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/G2Tracks#) for a summary of the track verification results.  (Apologies for the misnamed "G2Tracks" wikipage!  Is there a way to rename a trac wiki page?). In short there is very little difference in the TC tracks between the control and the test runs.
 
+### Comparison with similar data denial experiment conducted by Fiona Smith
+
+Fiona conducted a similar data-denial experiment using UKMO PS40 baseline global suite. The trial compared the control (u-at590) where only the obtypes that ACCESS-G used at the time of the trial with an experiment (u-ax755) where the full set of obtypes that UKMO was assimilating were used. The trial ran on UKMO's XC40.
+
+The following table compares obtypes used in the control and the experiment,
+
+| Obtype | Used in control (u-at590)? | Used in experiment (u-ax755)? |
+| --- | --- | --- |
+| | | |
+| aircraft | Yes | Yes |
+| ahiclear | **No** | Yes |
+| airs | Yes | Yes |
+| aod | **No** | Yes |
+| amsr | **No** | Yes |
+| atovs | Yes | Yes |
+| atms | Yes | Yes |
+| cris | Yes | Yes |
+| fy3b | **No** | Yes |
+| goesclear | **No** | Yes |
+| gpsro | Yes | Yes |
+| groundgps | **No** | Yes |
+| iasi | Yes | Yes |
+| mtsaphir | **No** | Yes |
+| mviriclear | **No** | Yes |
+| mwsfy3c | **No** | Yes |
+| satwind | Yes | Yes |
+| scatwind | Yes | Yes |
+| seviriclear | **No** | Yes |
+| sonde | Yes | Yes |
+| ssmis | **No** | Yes |
+| surface | Yes | Yes |
+
 ### Comparison with similar experiments conducted by UKMO
 
 The conclusion from the first set of results - that the added satellite observations do not produce better forecasts - is unexpected (and disappointing). To eliminate the possibility that this result is due to an error in the experimental set-up I asked Stuart Newman (SA, UKMO) to send comparable plots. He sent me 2 groups of trials results,
