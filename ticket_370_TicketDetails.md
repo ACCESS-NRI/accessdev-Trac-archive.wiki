@@ -241,8 +241,9 @@ My thoughts on thinning of satellite observations,
 
 ### Overall verification
 
-The trial was evaluated using GES. [The GES outpput](https://accessdev.nci.org.au/~jtl548/verification/ges_impact_tc_u-bl688_vs_u-bm460/html/imt/page.html) shows, 
+The trial was evaluated using GES. [The GES output](https://accessdev.nci.org.au/~jtl548/verification/ges_impact_tc_u-bl688_vs_u-bm460/html/imt/page.html) shows, 
   * Score cards for the deterministic runs show the experiment produced slightly degraded forecasts - blue dominates over green. However the percentage change is 0.0 %
+  * The degradation is slightly more pronounced in temperature at 250 HPa in the tropics and in geopotential height at 250 HPa in the Southern Hemisphere 
   * Reduced first-guess departures for the control,
     * IASI - more pronounced improvement around MetDB ch 120 which are mid- to lower tropospheric channels (weak, ozone channels), some window channels, around ch 270 (low-peaking, water vapour channels)
     * similar trend for other IR and MW instruments
@@ -294,7 +295,9 @@ The following table compares obtypes used in the control and the experiment,
 | ssmis | **No** | Yes |
 | surface | Yes | Yes |
 
-The results of the trial is [TicketDetails/FionaSmithDenialExptPS40](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketDetails/FionaSmithDenialExptPS40#).
+The results of the trial, [TicketDetails/FionaSmithDenialExptPS40](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketDetails/FionaSmithDenialExptPS40#) shows that,
+   * A slight improvement in the forecasts from the experiment run which assimilated more obstypes
+   * The improvement is clearer in geopotential height at 250 HPa in the Southern Hemisphere
 
 ### Comparison with similar experiments conducted by UKMO
 
