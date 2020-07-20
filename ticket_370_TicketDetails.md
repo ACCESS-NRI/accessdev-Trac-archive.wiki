@@ -294,6 +294,8 @@ The following table compares obtypes used in the control and the experiment,
 | ssmis | **No** | Yes |
 | surface | Yes | Yes |
 
+The results of the trial is [TicketDetails/FionaSmithDenialExptPS40](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketDetails/FionaSmithDenialExptPS40#).
+
 ### Comparison with similar experiments conducted by UKMO
 
 The conclusion from the first set of results - that the added satellite observations do not produce better forecasts - is unexpected (and disappointing). To eliminate the possibility that this result is due to an error in the experimental set-up I asked Stuart Newman (SA, UKMO) to send comparable plots. He sent me 2 groups of trials results,
