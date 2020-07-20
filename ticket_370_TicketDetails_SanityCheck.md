@@ -1,14 +1,7 @@
-# Impact of Hyperspectral Sounders (and AMSU-A)
+# Impact of Hyperspectral Sounders
 
 * u-bq615 - control
 * u-bq977 - experiment that excludes all hyperspectral IR sounders
-
-```
-# The follow suites were not used
-* u-bq978 - experiment that excludes all AMSU-A observations ???? if u-bq977 
-result is not what I expect then use this???
-* u-????? - experiment that excludes all hyperspectral IR sounders and AMSU-A
-```
 
 The [GES](https://accessdev.nci.org.au/~jtl548/verification/ges_impact_hyperspectral_u-bq615_vs_u-bq977/html/imt/page.html) output shows,
    *  A general degradation of forecasts when hyperspectral sounder observations were removed. However, there are some improvements for longer forecast ranges in the Northern Hemisphere and European verification regions
