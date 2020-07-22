@@ -94,10 +94,11 @@ When your code is reviewed and approved, the other partner(s) will also update t
 2. Create  a branch off the trunk.
 3. Compile and run the stem tests to see which ones fail rose-ana.
 4. At this point you might want to check why the tests are failing. 
- - If you go to <your_branch>/rose-stem/site/meto/<component>/suite-controls.rc you can see which controls have been updated since the last release.
- - You may need to flick back through previous revisions to find all relevant changes
- - The Met Office controls include the ticket number for which the controls were updated, and you can check the ticket to see why the controls changed.
- - Alternatively, if you click on 'blame' at the top of the page, you can see the revision when the control changed. If you click on the revision number (right columm) you will get the change set, which usually includes the ticket number as well.
+ - Most changes that affect the results are listed on the LoseBitComparison page, which is linked on the front wiki page of the relevant code component. From here, you can see which tickets affected which tests.
+ - Alternatively, if you go to <your_branch>/rose-stem/site/meto/<component>/suite-controls.rc you can see which controls have been updated since the last release.
+  - You may need to flick back through previous revisions to find all relevant changes
+  - The Met Office controls include the ticket number for which the controls were updated, and you can check the ticket to see why the controls changed.
+  - Alternatively, if you click on 'blame' at the top of the page, you can see the revision when the control changed. If you click on the revision number (right columm) you will get the change set, which usually includes the ticket number as well.
 5. Once you're satisfied which controls need to be updated, you need to copy the control files to the shared location. For OPS this is "/g/data/access/OPS/KGO/"
  - Create a new directory for the controls, which for example is named "control-t<ticket_number>", either the ticket number which altered the code, or your ticket to update the controls.
  - Into this directory copy the log and work directories, i.e. `cp $CYLC_SUITE_DIR/log <your_control_dir>; cp $CYLC_SUITE_DIR/work <your_control_dir>`
