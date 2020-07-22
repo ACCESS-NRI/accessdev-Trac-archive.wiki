@@ -37,7 +37,7 @@ This specifies the configuration to use (the platform, compiler and optimization
 ### Q: How do I run a rose-stem test?
 **A:** Like the rose-stem command used to do a build the command option, '--task' is used to specify the ID of the application to run and the FCM make config file to be used in the build.
 
-To run, the command is:
+To run (without building the code again, assuming it is already built), the command is:
  
 ```
 rose stem -vv --task=<task_name>:<config_version> --define-suite=DEP_TASKS_COMPILE=false
@@ -58,9 +58,11 @@ For UM testing, see [The UM rose-stem Suite for External Users](https://code.met
 For **OPS** stem testing, there are a range of apps to test ODB creation, and OPS processing of all the various observation types that are in use. These stem tests are run by the Met Office as well as by NCI, and include almost all stem tests with _bom_ in the name, as well as tasks with access_c in the name.
 You can run the full array of OPS stem tests by typing
 ` rose stem --task=bomall `
-This will compile the code using the default config `ops_x86_64_ifort_opt_mirror` and run all the stem tests, comparing against KGOs. N.B. the KGOs are not always updated in sync with the trunk, so it's a good idea to check if the tests fail before making any code changes.
+This will compile the code using the default config `ops_x86_64_ifort_opt_mirror` and run all the stem tests, comparing against KGOs. 
 
-For **SURF** and **VAR**, stem tests are not set up and controlled. However, it is probably possible to run some of the existing stem tests as the input files usually exist on jasmin (if not in the jasmin mirror at NCI). Some modification of the source code might be required to run the stem tests.
+For **SURF** and **VAR** you can run the full set of stem tests using  ` rose stem --task=R_ALL `. These cover the types of tasks typically run by us.
+
+N.B. the KGOs are not always updated in sync with the trunk, so it's a good idea to check if the tests fail before making any code changes.
 
 === Q: How do I make a new stem test to go with my source code changes?
 **A:** When you add to the source code, sometimes you need to create a stem test to exercise that new part of the code. In that case, there should be a stem test to go with your code changes, when you submit them for review. Here's how to create a stem test.
