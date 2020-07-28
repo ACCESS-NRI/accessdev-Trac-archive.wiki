@@ -21,3 +21,7 @@ BDT 20200504T12
 * Bufr files needed for 20200504T12 analysis
   * GroundGPS
 
+## Upgrade needed to operational ACCESS-G3
+
+* moisture incrementing operator is not used - gl?_var_anal* app config files need updating
+* RTTOV on model levels is not used - use newer SatRad and RTTOV coefficients
