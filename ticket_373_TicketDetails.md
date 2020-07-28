@@ -23,5 +23,8 @@ BDT 20200504T12
 
 ## Upgrade needed to operational ACCESS-G3
 
+### VAR
+
+Despite using var-2019.02.0 some of the configuration are old,
 * moisture incrementing operator is not used - gl?_var_anal* app config files need updating
 * RTTOV on model levels is not used - use newer SatRad and RTTOV coefficients
