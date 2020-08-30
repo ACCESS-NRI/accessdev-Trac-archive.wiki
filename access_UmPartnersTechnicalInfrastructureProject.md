@@ -97,9 +97,9 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * [MOSRS TIAN link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAN)
  * WP leads: Andy Clark
  * BoM contacts and contributors: Wenming Lu, Imtiaz Dharssi
- * BoM FTE's: 0.2 (CD: 0.1; LI: 0.1)
-   * CD: Wenming ANTS collaboration with Met Office. (0.1)
-   * LI: Implement and test ANTS software for Bureau applications. (0.1)
+ * BoM FTE's: 0.2 (CD: 0.0; LI: 0.2)
+   * CD: Wenming ANTS collaboration with Met Office to be resumed in 2021. (0.0)
+   * LI: Implement and test ANTS software for Bureau applications. (0.2)
  
 === TICT: UM model development and HPC performance
 
