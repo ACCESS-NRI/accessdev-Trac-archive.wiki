@@ -304,7 +304,8 @@ The results of the trial, [TicketDetails/FionaSmithDenialExptPS40](https://githu
 #### Results of evaluation computed at NCI
 
 The ARD produced from Fiona's trial was used as input to GES which was ported to Gadi. The [results](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketDetails/FionaSmithDenialExptPS40_UsePortedGES#) show that,
-   * 
+   * No discernible difference in the forecasts from the 2 runs
+   * Very modest improvement in the experimental run over the control for shorter lead times but worse at longer lead times: e.g. [this plot](https://accessdev.nci.org.au/~jtl548/verification/ges_u-at590_vs_u-ax755/html/imt/det/ver/simple.html)
 
 ### Comparison with similar experiments conducted by UKMO
 
