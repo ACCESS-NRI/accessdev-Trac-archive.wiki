@@ -295,9 +295,16 @@ The following table compares obtypes used in the control and the experiment,
 | ssmis | **No** | Yes |
 | surface | Yes | Yes |
 
+#### Results of evaluation computed on UKMO XC
+
 The results of the trial, [TicketDetails/FionaSmithDenialExptPS40](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketDetails/FionaSmithDenialExptPS40#) shows that,
    * A slight improvement in the forecasts from the experiment run which assimilated more obstypes
    * The improvement is clearer in geopotential height at 250 HPa in the Southern Hemisphere
+
+#### Results of evaluation computed at NCI
+
+The ARD produced from Fiona's trial was used as input to GES which was ported to Gadi. The [results](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketDetails/FionaSmithDenialExptPS40_UsePortedGES#) show that,
+   * 
 
 ### Comparison with similar experiments conducted by UKMO
 
