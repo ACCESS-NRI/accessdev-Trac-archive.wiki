@@ -308,7 +308,8 @@ The results of the trial, [TicketDetails/FionaSmithDenialExptPS40](https://githu
 
 The ARD produced from Fiona's trial was used as input to GES which was ported to Gadi. The [results](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketDetails/FionaSmithDenialExptPS40_UsePortedGES#) show that,
    * No discernible difference in the forecasts from the 2 runs
-   * Very modest improvement in the experimental run over the control for shorter lead times but worse at longer lead times: e.g. [this plot](https://accessdev.nci.org.au/~jtl548/verification/ges_u-at590_vs_u-ax755/html/imt/det/ver/simple.html)
+   * Very modest improvement in the experimental run over the control for shorter lead times but worse at longer lead times: e.g. [this plot](https://accessdev.nci.org.au/~jtl548/verification/ges_u-at590_vs_u-ax755/html/imt/det/ver/simple.html). Overall there is very small improvement in the percentage difference in RMSE
+   * The score card from this trial shows a similar pattern as that from the trial using the PS41 suite: compare [u-at590 vs u-ax755](https://accessdev.nci.org.au/~jtl548/verification/ges_u-at590_vs_u-ax755/html/imt/det/ver/simple.html) with [u-bl668 vs u-bm460](https://accessdev.nci.org.au/~jtl548/verification/ges_impact_tc_u-bl688_vs_u-bm460/html/imt/page.html?Dver). Note the reversal of signs (green and blue patterns) because of the way controls and tests are named.
 
 ### Comparison with similar experiments conducted by UKMO
 
