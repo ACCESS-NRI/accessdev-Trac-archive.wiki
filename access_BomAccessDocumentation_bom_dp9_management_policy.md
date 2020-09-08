@@ -58,7 +58,8 @@
 ==== Guest users
   * Maximum disk space of 500G on ***/g/data/dp9*** can be used by a guest user for collaboration work with *dp9* core users for up to 6 months.
   * Maximum disk space of 5000G on ***/scratch/dp9*** can be used by a guest user for collaboration work with *dp9* core users.
-  * Guest users should not use *dp9* group resources on ***mdss*** tape drive.
+  * Guest users may use up to 10T of *dp9* group resources on ***mdss*** tape drive for up to 1 year.
+  * Guest users may use up to 100KSU computing resource per quarter.
   * Guest users are reviewed annually in April/May each year for dp9 membership.
  
 
