@@ -242,14 +242,16 @@ My thoughts on thinning of satellite observations,
 ### Overall verification
 
 The trial was evaluated using GES. [The GES output](https://accessdev.nci.org.au/~jtl548/verification/ges_impact_tc_u-bl688_vs_u-bm460/html/imt/page.html) shows, 
-  * Score cards for the deterministic runs show the experiment produced slightly degraded forecasts - blue dominates over green. However the percentage change is 0.0 %
-  * The degradation is slightly more pronounced in temperature at 250 HPa in the tropics and in geopotential height at 250 HPa in the Southern Hemisphere 
+  * The score cards show the experiment produced slightly degraded forecasts over the control - blue dominates over green - for the first 84 hours of forecasts. But for longer forecast times for the southern hemisphere the opposite is the case. Overall the percentage difference is 0.0 %
+  * The degradation of the experiment (which used less observations) is slightly more pronounced in temperature at 250 HPa in the tropics and in geopotential height at 250 HPa in the Southern Hemisphere 
   * Reduced first-guess departures for the control,
     * IASI - more pronounced improvement around MetDB ch 120 which are mid- to lower tropospheric channels (weak, ozone channels), some window channels, around ch 270 (low-peaking, water vapour channels)
     * similar trend for other IR and MW instruments
   * unexplained result is the obs count - in some cases the obs count for the control dropped (Q. Is this what I think it is?)
 
-**Note.** Control (u-bl688) uses all the observations that UKMO use and the experiment (u-bm460) uses those observations that ACCESS-G3 uses
+**Note 1.** Control (u-bl688) uses all the observations that UKMO use and the experiment (u-bm460) uses those observations that ACCESS-G3 uses
+
+**Note 2.** In the score card plot what's calculated is 100 x (control RMSE - trial RMSE) / control RMSE. Green indicates trial RMSE is smaller than control RMSE. Blue indicates trial RMSE is larger than control RMSE.
 
 ### Verification of TC tracks
 
