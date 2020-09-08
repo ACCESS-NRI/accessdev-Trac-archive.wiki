@@ -302,6 +302,7 @@ The following table compares obtypes used in the control and the experiment,
 The results of the trial, [TicketDetails/FionaSmithDenialExptPS40](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketDetails/FionaSmithDenialExptPS40#) shows that,
    * A slight improvement in the forecasts from the experiment run which assimilated more obstypes
    * The improvement is clearer in geopotential height at 250 HPa in the Southern Hemisphere
+   * The forecasts from the experiment is poor for longer forecast times for some fields.
 
 #### Results of evaluation computed at NCI
 
