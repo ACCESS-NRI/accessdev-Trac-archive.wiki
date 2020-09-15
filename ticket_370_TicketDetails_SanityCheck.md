@@ -15,7 +15,7 @@ Stuart Newman (SA, UKMO) provided some results of a number of OSE's conducted in
 
 ![RMSE_Scorecard-u-ac111-GM_0-u-ac612-GM_1.png,60%](/ticket/370/TicketDetails/SanityCheck/RMSE_Scorecard-u-ac111-GM_0-u-ac612-GM_1.png,60%)
 
-Here the verifying truth was the ECMWF analyses and the overall score is -1.28%. However when the trial was verified against observations the overall score is -0.3%. Here is Stuart's email detailing the result of the trial,
+Here the verifying truth was the ECMWF analyses and the overall score is -1.28%. However when the trial was verified against observations the overall score is -0.3%. This number is comparable to my trial where all hyperspectral sounder data were removed (overall score of -0.26%). Here is Stuart's email detailing the result of the trial,
 
 ![Stuart_Newman_email-0.png, 80%](/ticket/370/TicketDetails/SanityCheck/Stuart_Newman_email-0.png, 80%)# Attachments
 
