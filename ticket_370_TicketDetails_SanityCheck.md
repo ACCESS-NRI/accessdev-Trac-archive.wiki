@@ -11,9 +11,13 @@ The [GES](https://accessdev.nci.org.au/~jtl548/verification/ges_impact_hyperspec
 
 ## Comparing with OSE's conducted in UKMO
 
-Stuart Newman (SA, UKMO) provided some results of a number of OSE's conducted in UKMO using PS37 baseline global suite. Here's a email,
+Stuart Newman (SA, UKMO) provided some results of a number of OSE's conducted in UKMO using PS37 baseline global suite. Here's a score card from one such trial where all IR radiances observations were removed (blue means the denial run was degraded),
 
- # Attachments
+![RMSE_Scorecard-u-ac111-GM_0-u-ac612-GM_1.png,100%](/ticket/370/TicketDetails/SanityCheck/RMSE_Scorecard-u-ac111-GM_0-u-ac612-GM_1.png,100%)
+
+Here the verifying truth was the ECMWF analyses and the overall score is -1.28%. However when the trial was verified against observations the overall score is %. Here is Stuart's email detailing the result of the trial,
+
+![Stuart_Newman_email-0.png, 100%](/ticket/370/TicketDetails/SanityCheck/Stuart_Newman_email-0.png, 100%)# Attachments
 
 - [RMSE_Scorecard-u-ac111-GM_0-u-ac612-GM_1.png](https://accessdev.nci.org.au/trac/attachment/ticket/370/TicketDetails/SanityCheck/RMSE_Scorecard-u-ac111-GM_0-u-ac612-GM_1.png)
 - [Stuart_Newman_email-0.png](https://accessdev.nci.org.au/trac/attachment/ticket/370/TicketDetails/SanityCheck/Stuart_Newman_email-0.png)
