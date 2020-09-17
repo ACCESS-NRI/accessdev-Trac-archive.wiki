@@ -235,16 +235,17 @@ My thoughts on thinning of satellite observations,
 ### Overall verification
 
 The trial was evaluated using GES. [The GES output](https://accessdev.nci.org.au/~jtl548/verification/ges_impact_tc_u-bl688_vs_u-bm460/html/imt/page.html) shows, 
-  * The score cards show the experiment produced slightly degraded forecasts over the control - blue dominates over green - for the first 84 hours of forecasts. But for longer forecast times for the southern hemisphere the opposite is the case. Overall the percentage difference is 0.0 %
+  * The score cards show the experiment (which used less obstypes and approximates the usage in operational ACCESS-G3) produced slightly degraded forecasts over the control - blue dominates over green - for the first 84 hours of forecasts. But for longer forecast times for the southern hemisphere the opposite is the case. Overall the percentage difference is 0.0 %
   * The degradation of the experiment (which used less observations) is slightly more pronounced in temperature at 250 HPa in the tropics and in geopotential height at 250 HPa in the Southern Hemisphere 
   * Reduced first-guess departures for the control,
-    * IASI - more pronounced improvement around MetDB ch 120 which are mid- to lower tropospheric channels (weak, ozone channels), some window channels, around ch 270 (low-peaking, water vapour channels)
+    * IASI - more pronounced improvement around MetDB ch 120 which are mid- to lower tropospheric channels (weak, ozone channels), some window channels, around ch 270 (low-peaking, water vapour channels) shows less number of observations used in the experimental run
     * similar trend for other IR and MW instruments
-  * unexplained result is the obs count - in some cases the obs count for the control dropped (Q. Is this what I think it is?)
+  * The obs count (e.g. [this plot](https://accessdev.nci.org.au/~jtl548/verification/ges_impact_tc_u-bl688_vs_u-bm460/html/imt/page.html?Dhealth) with `Plot Type=Fit Ratio`, `Field=Various` and `Stat=CountOmB`) decreased in the experiment
+  * The background fit to observations in the experiment worsened
 
 **Note 1.** Control (u-bl688) uses all the observations that UKMO use and the experiment (u-bm460) uses those observations that ACCESS-G3 uses
 
-**Note 2.** In the score card plot what's calculated is 100 x (control RMSE - trial RMSE) / control RMSE. Green indicates trial RMSE is smaller than control RMSE. Blue indicates trial RMSE is larger than control RMSE.
+**Note 2.** In the non-Boite Noire score card plot what's calculated is 100 x (control RMSE - trial RMSE) / control RMSE. Green indicates trial RMSE is smaller than control RMSE. Blue indicates trial RMSE is larger than control RMSE. However in the Boite Noire plots the order of control and trial is reversed: e.g. percentage change in RMS fit to background the calculation uses ( RMS(O-B)_Expt - RMS(O-B)_Ctrl ) / RMS(O-B)_Ctrl
 
 ### Verification of TC tracks
 
