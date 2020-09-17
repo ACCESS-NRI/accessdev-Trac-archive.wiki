@@ -104,16 +104,9 @@ For the trial period, 20190809T06-20190909T12 2 suites were set up:
 
 ### UM N??? on Gadi
 
-For the trial period, 20180224T06-20180501T12 2 suites were set up:
-   * u-bq615 - control
-   * u-????? - experiment that excludes all observations which are not used by ACCESS-G3
-
-For the trial period, 20190809T06-20190909T12 2 suites were set up:
-   * u-????? - control
-   * u-????? - experiment that excludes all observations which are not used by ACCESS-G3
+After migrating to Gadi I ran no new trials. However I prepared a suite, u-bq615 in case I needed to repeat the trial.
 
 #### ToDo for u-bq615
-
 * switch UKMO_MASS to /scratch
 * Change MPI launcher option `-np` back to `-n`; also all other suites that run on Gadi
 * Under the family suite-runtime-gl-A-nci.rc -> [VER_SHARED] `-l jobfs=1GB` may be needed
