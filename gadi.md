@@ -98,10 +98,10 @@ We should in time have a list of configurations pre-configured to run on Gadi
 
 1. Set up Rose to run jobs from /scratch/$PROJECT/$USER/cylc-run by default:
 
-   Add to **~/.metomi/rose.conf**:
+   Add to **~/.metomi/rose.conf** (Replace `a12/abc123` with your project / user id):
 ```
 [rose-suite-run]
-root-dir=gadi*=/scratch/a12/abc123 # Replace with your project / user id
+root-dir=gadi*=/scratch/a12/abc123
 root-dir{share/cycle}=gadi*=/scratch/a12/abc123
 root-dir{share}=gadi*=/scratch/a12/abc123
 root-dir{work}=gadi*=/scratch/a12/abc123
