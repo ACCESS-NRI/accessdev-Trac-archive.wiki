@@ -22,7 +22,7 @@ These procedures are managed by the *dp9* resource manager. Currently, Wenming L
 
 ### Users
 
- * As of **1 Sept 2020**, there are total of 44 users in *dp9*, of which 29 are core members.
+ * As of **23 Sept 2020**, there are total of 44 users in *dp9*, of which 29 are core members.
  * By Default, members from teams Atmospheric Modelling, Data Assimilation and Model Systems join *dp9* as core member.
  * By default, all other BOM users, external users and former ESM team members are guest users of *dp9* upon joining the project.
  * A Guest user can be promoted to core member when providing evidence of working in NWP projects which requires 
