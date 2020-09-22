@@ -15,14 +15,14 @@ These procedures are managed by the *dp9* resource manager. Currently, Wenming L
 
 ### Resources
  * The computing resource allocated to *dp9* sits at [[span(style=color: #FF0000, 9MSU )]], which is subject to updates each quarter and during a quarter.
- * ***/g/scratch/dp9*** on *gadi* has large amount of disk ([[span(style=color: #FF0000, 800T )]]) and inodes space, but it has limited lifetime, with a 3 months data deletion policy.
+ * ***/g/scratch/dp9*** on *gadi* has large amount of disk ([[span(style=color: #FF0000, 1200T )]]) and inodes space, but it has limited lifetime, with a 3 months data deletion policy.
  * ***/g/data/dp9*** has total disk space of [[span(style=color: #FF0000, 220T )]] and [[span(style=color: #FF0000, 45 Million inodes )]]; ***/g/data/dp9*** is accessible from *accessdev* as well as *gadi*.
  * *dp9* has on mdss tape drive total of [[span(style=color: #FF0000, 1700T )]] and [[span(style=color: #FF0000, 82.1 Million inodes )]].
  * Particular ACCESS NWP projects also make use of specific project storage, such as the RDS national research archive for nationally significant ACCESS NWP development and operational systems.  These resources are not covered in this document.
 
 ### Users
 
- * As of **1 Sept 2020**, there are total of 44 users in *dp9*, of which 30 are core members.
+ * As of **1 Sept 2020**, there are total of 44 users in *dp9*, of which 29 are core members.
  * By Default, members from teams Atmospheric Modelling, Data Assimilation and Model Systems join *dp9* as core member.
  * By default, all other BOM users, external users and former ESM team members are guest users of *dp9* upon joining the project.
  * A Guest user can be promoted to core member when providing evidence of working in NWP projects which requires 
