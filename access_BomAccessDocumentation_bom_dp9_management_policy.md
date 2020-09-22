@@ -5,7 +5,7 @@
 
 ==== General
   * There is no individual soft quota for core users of *dp9*.
-  * Maximum share of a core user on ***/scratch/dp9*** disk space is 30% of total *dp9* quota; users with higher usage will be notified daily by email to reduce their usage to under 30%.
+  * Maximum share of a core user on ***/scratch/dp9*** disk space is 20% of total *dp9* quota; users with higher usage will be notified daily by email to reduce their usage to under 30%.
   * Maximum share of a core user on ***/g/data/dp9*** disk space is 15% of total *dp9* quota; users with higher usage will be notified daily by email to reduce their usage to under 15%.
   * Maximum share of a core user on ***/g/data/dp9*** inodes is 15% of total *dp9* quota; users with excess number of inodes will be notified daily by email to reduce their usage to under 15%.
   * Maximum share of a core user on ***mdss*** disk space is 10%; users with higher usage will be notified daily by email to reduce their usage to under 10%.
