@@ -48,7 +48,7 @@
     * Step 2: Set the threshold to 160T, and reduce all users with usage more than 160T on ***mdss*** to 160T. 
     * Step 3: Apply the decrement of 10T to threshold, and reduce users with usage more than the threshold to the level; repeat the process until reaching the goal.
   * For ***/scratch/dp9*** disk space, the following steps will be taken sequentially until the goal is reached
-    * Step 1: Reduce all users with usage more than 30% of total ***/scratch/dp9*** quota (240T of 800T) to 30% of the total quota.  At this time, no set algorithm is specified for the order of files to be deleted for each user for disaster deletion; i.e. users should assume that any files may be deleted.
+    * Step 1: Reduce all users with usage more than 20% of total ***/scratch/dp9*** quota (240T of 1200T) to 20% of the total quota.  At this time, no set algorithm is specified for the order of files to be deleted for each user for disaster deletion; i.e. users should assume that any files may be deleted.
     * Step 2: Set the threshold to 200T, and reduce all users with usage more than 200T on ***/scratch/dp9*** to 200T.
     * Step 3: Apply the decrement of 50T to threshold, and reduce users with usage more than the threshold to the level; repeat the process until reaching the goal.
   * If a user is not available, files from the user will be randomly removed from disk and/or tape to meet the target.
