@@ -1,4 +1,4 @@
-**Getting Started with ACCESS-CM2 and ACCESS-ESM1.5 Webinar, Tuesday October 20th, 11:00-12:30**
+**Getting Started with ACCESS-CM2 and ACCESS-ESM1.5 Webinar, Tuesday October 20th, 2020, 11:00-12:30**
 
 This webinar presents getting started information for use of the ACCESS CMIP6 Models along with an overview of completed runs and published datasets. These are the model suites produced through the NESP ESCC Hub Projects 2.1 “Preparing ACCESS for CMIP6” and 5.1 “ACCESS Evaluation and Application”. Please feel free to distribute to interested parties. This session will be recorded and available on request.
 
