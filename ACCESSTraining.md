@@ -16,16 +16,10 @@ Agenda (approx. times flexible to accommodate questions throughout):
 
 
 ----------------
-Desktop or Mobile Devices: https://csiro.webex.com/csiro/j.php?MTID=mc45dc98ccd89cf2f762b05d902da9da7
 
-CSIRO VC Room: 1658221739# (hash required)
+The slides and a video of the webinar will be made available at the NESP ESCC Project 5.1 page shortly ...
 
-External VC Room: 1658221739@csiro.webex.com
-
-Meeting Number / Access Code  165 822 1739
-
-Password (if prompted) V2f8y2TwK39
-
+http://nespclimate.com.au/access-evaluation-and-application-5-1/
 
 **Contact**: Simon.Marsland@csiro.au
 
