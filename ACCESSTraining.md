@@ -21,6 +21,10 @@ The slides and a video of the webinar will be made available at the NESP ESCC Pr
 
 http://nespclimate.com.au/access-evaluation-and-application-5-1/
 
+**BREAKING NEWS - ACCESS wiki early release of the webinar slides**
+
+https://accessdev.nci.org.au/trac/attachment/wiki/ACCESSTraining/Getting%20Started%20with%20ACCESS-CM2%20and%20ACCESS-ESM1-5%20final.pdf
+
 **Contact**: Simon.Marsland@csiro.au
 
 
