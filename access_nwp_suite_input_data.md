@@ -14,9 +14,10 @@
 * /projects/access/umdir/vn10.8/ctldata (289M)
 * /g/data/dp9/reana/anc_data/ukmo/ (permission denied)
 * /scratch/dp9/ttl548/nas_data/2020 (4.7T)
-* 
+* /g/data/dp9/da/access-c/obs/radar/202002/ (131G)
+* /g/data/dp9/da/access-c/obs/rainfall/202002/ (300M)
 
-Total: ~19.7T
+Total: ~19.84T
 
 ### Global Trials
 
