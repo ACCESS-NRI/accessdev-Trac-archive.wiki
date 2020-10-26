@@ -19,6 +19,13 @@
 
 Total: ~19.84T
 
+### City Ensemble Suite
+#### External Inputs (per domain per cycle
+* C3 Analysis (start dump from C3): ~6.8 Gb 
+* GE3 Frames: ~2.5 Gb
+* GE3 Subareas: ~475 Mb
+* Total: ~9.7 Gb
+
 ### Global Trials
 
 The following is an estimate of input data needed for global suites (assuming 3 years' worth of data are stored on disk), 
