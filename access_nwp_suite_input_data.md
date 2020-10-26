@@ -36,7 +36,13 @@ Total: ~19.84T
 * CE3 suite uses the same UM as C3 and along with using similar control data.
  * CE3 has it's own ancillary files but are captured in the City Suite section above.
 
+#### ADEPT
+* For 3 ADEPT domains MCM / SCS / ADS 
 
+External Inputs (per domain per cycle)
+G3 start dump:	  40GB 	used by all 3 domains
+G3 Frames:	  ~6GB 	total for 3 domains
+Ancils:		  ~1TB 	total for 3 domains
 
 ### Global Trials
 
