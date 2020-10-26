@@ -23,6 +23,12 @@ Total: ~19.84T
 
 Total: ~2T
 
+### NAS
+
+200G/24 hours
+
+Total: ~
+
 ## Directory structure
 [{
 /g/data/<project>/cycle_year/cycle_month/region/
