@@ -3,6 +3,15 @@
 [[PageOutline]]
 # NWP Suites input data on NCI
 
+## Data inventory
+
+### City Suite (u-bn286)
+
+/g/data/access/VAR/data_64/CovStats/access-c (5.4G)
+/g/data/access/OPS/control/Elements/ATMOS/city/ (0.5M)
+
+
+
 ## Directory structure
 [{
 /g/data/<project>/cycle_year/cycle_month/region/
