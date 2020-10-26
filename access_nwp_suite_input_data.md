@@ -67,7 +67,7 @@ Including all in above table, 11TB per year for inputs, excluding cold start dum
 * CE3 suite uses the same UM as C3 and along with using similar control data.
  * CE3 has it's own ancillary files but are captured in the City Suite section above.
 
-#### ADEPT
+### ADEPT
 * For 3 ADEPT domains MCM / SCS / ADS 
 
 * External Inputs (per domain per cycle)
