@@ -14,6 +14,12 @@
 * /projects/access/umdir/vn10.8/ctldata (289M)
 * /g/data/dp9/reana/anc_data/ukmo/ (permission denied)
 
+Total: ~15T
+
+### Global Trials
+
+Total: ~2T
+
 ## Directory structure
 [{
 /g/data/<project>/cycle_year/cycle_month/region/
