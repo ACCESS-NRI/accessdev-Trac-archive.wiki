@@ -21,7 +21,8 @@ Total: ~19.84T
 
 ### Global Trials
 
-Total: ~2T
+* Bufr observational data: ~2T
+* SST and sea ice: ~1T
 
 ### NAS
 
