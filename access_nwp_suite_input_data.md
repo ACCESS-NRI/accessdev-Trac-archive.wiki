@@ -5,7 +5,7 @@
 
 ## Data inventory
 
-NWP data  (currently under nas_data)
+NWP input data  (currently under nas_data)
 |# Data|# From|# Size per day|# size per year|# C3|# CE3|# NAS|# G3|# ADEPT|# obsmon  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | bgerr | G3 | 5.7MB | 2GB | x |  | x |  |  |   |
@@ -30,7 +30,7 @@ NWP data  (currently under nas_data)
  - (/g/data/access/OPS/[control|Data]) 2.5GB
  - (/g/data/access/VAR/[data_64/CovStats|ext/VAR]) 6GB
 
-
+-------
 
 * /g/data/access/VAR/ (2.3T)
 * /g/data/access/OPS/ (330G)
@@ -45,6 +45,9 @@ NWP data  (currently under nas_data)
 Total: ~19.84T
 
 ### City Suite (u-bn286)
+
+Including all in above table, 11TB per year for inputs, excluding cold start dumps.
+
 
 ### City Ensemble Suite
 #### External Inputs (per domain per cycle)
