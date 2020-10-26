@@ -29,6 +29,11 @@ Total: ~19.84T
 #### Suite Outputs
 * When converted to netCDF, a one month trial for one domain is ~28 Tb.
 
+#### Common Data
+* CE3 suite uses the same UM as C3 and along with using similar control data.
+ * CE3 has it's own ancillary files but are captured in the City Suite section above.
+
+
 
 ### Global Trials
 
