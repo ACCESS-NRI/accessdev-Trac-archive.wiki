@@ -27,7 +27,7 @@ Total: ~2T
 
 200G/24 hours
 
-Total: ~220T
+Total: ~91.2T
 
 ## Directory structure
 [{
