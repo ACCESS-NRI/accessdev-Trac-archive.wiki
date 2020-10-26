@@ -21,8 +21,9 @@ Total: ~19.84T
 
 ### Global Trials
 
+The following is an estimate of input data needed for global suites (assuming 3 years' worth of data are stored on disk), 
 * Bufr observational data: ~2T
-* SST and sea ice: ~1T
+* OSTIA SST and sea ice files: ~1T
 
 ### NAS
 
