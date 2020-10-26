@@ -50,6 +50,12 @@ The following is an estimate of input data needed for global suites (assuming 3 
 
 Total: ~90T
 
+### Error modes for Global hybrid non-coupled trialling
+
+31G/cycle, 124G/day
+
+Total: ~136T
+
 ## Directory structure
 [{
 /g/data/<project>/cycle_year/cycle_month/region/
