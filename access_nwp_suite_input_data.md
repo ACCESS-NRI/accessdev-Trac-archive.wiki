@@ -26,7 +26,8 @@ Total: ~19.84T
 * GE3 Subareas: ~475 Mb
 * Total: ~9.7 Gb
 
-* For a one month trial, for one domain this is ~ 1.2 Tb or ~8.4 Tb for one month for all 7 domains.
+* For a one month trial, for one domain this is ~ 1.2 Tb.
+* For CE3 science trials, we ran 2 months per domain: ~17 Tb (7 domains, 2 months per domain).
 
 
 #### Suite Outputs (from trials - that is, on /scratch/)
