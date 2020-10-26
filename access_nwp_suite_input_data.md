@@ -20,11 +20,15 @@
 Total: ~19.84T
 
 ### City Ensemble Suite
-#### External Inputs (per domain per cycle
+#### External Inputs (per domain per cycle)
 * C3 Analysis (start dump from C3): ~6.8 Gb 
 * GE3 Frames: ~2.5 Gb
 * GE3 Subareas: ~475 Mb
 * Total: ~9.7 Gb
+
+#### Suite Outputs
+* When converted to netCDF, a one month trial for one domain is ~28 Tb.
+
 
 ### Global Trials
 
