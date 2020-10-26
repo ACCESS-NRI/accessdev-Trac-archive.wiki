@@ -21,7 +21,8 @@ Links to Bureau internal wiki page, i.e. Bureau-only access.
 == Up at NCI
 
 === New and current
- 
+
+ * [DavidLee 271020] [NWP Suites input data organisation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/nwp_suite_input_data#) 
  * [MichaelNaughton 26/05/2020] [ACCESS-GE home page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/access_ge#)
  * [WenmingLu, 27/04/2020] [User Guide: Managing dp9 resources](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-dp9-management#)
  * [VinodKumar,JinLee, 16/01/2020] [BOM conda package and environment manager](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda#)
