@@ -29,7 +29,7 @@ Total: ~19.84T
 * For a one month trial, for one domain this is ~ 1.2 Tb.
 
 
-#### Suite Outputs
+#### Suite Outputs (from trials)
 * When converted to netCDF, a one month trial for one domain is ~28 Tb.
 
 #### Common Data
