@@ -7,10 +7,12 @@
 
 ### City Suite (u-bn286)
 
-* /g/data/access/VAR/data_64/CovStats/access-c (5.4G)
-* /g/data/access/OPS/control/Elements/ATMOS/city/ (0.5M)
-
-
+* /g/data/access/VAR/ (2.3T)
+* /g/data/access/OPS/ (330G)
+* /g/data/access/ANCIL (12T)
+* /projects/access/umdir/ancil/data/ (48M)
+* /projects/access/umdir/vn10.8/ctldata (289M)
+* /g/data/dp9/reana/anc_data/ukmo/ (permission denied)
 
 ## Directory structure
 [{
