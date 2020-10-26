@@ -39,10 +39,10 @@ Total: ~19.84T
 #### ADEPT
 * For 3 ADEPT domains MCM / SCS / ADS 
 
-External Inputs (per domain per cycle)
-G3 start dump:	  40GB 	used by all 3 domains
-G3 Frames:	  ~6GB 	total for 3 domains
-Ancils:		  ~1TB 	total for 3 domains
+* External Inputs (per domain per cycle)
+* G3 start dump:	  40GB 	used by all 3 domains
+* G3 Frames:	  ~6GB 	total for 3 domains
+* Ancils:		  ~1TB 	total for 3 domains
 
 ### Global Trials
 
