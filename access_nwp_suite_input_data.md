@@ -26,10 +26,10 @@ Total: ~19.84T
 * GE3 Subareas: ~475 Mb
 * Total: ~9.7 Gb
 
-* For a one month trial, for one domain this is ~ 1.2 Tb.
+* For a one month trial, for one domain this is ~ 1.2 Tb or ~8.4 Tb for one month for all 7 domains.
 
 
-#### Suite Outputs (from trials)
+#### Suite Outputs (from trials - that is, on /scratch/)
 * When converted to netCDF, a one month trial for one domain is ~28 Tb.
 
 #### Common Data
