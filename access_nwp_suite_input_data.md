@@ -24,11 +24,15 @@ NWP input data  (currently under nas_data)
 * /g/data/dp9/da/access-c/obs/rainfall ~ 250MB per month
 - /g/data/dp9/da/access-c/surf/ascat ~ 250MB per month
 
+The radar data archived here is now static, since the C3 getobs (above) now includes radar data. It should be excluded from ongoing estimates and left where it is. The ascat data might need to be added to the estimates if we start to do soil moisture analysis for high-res systems (likely). Say 12G for 3 years.
+
 === Static data
 - Ancillaries (/g/data/access/ANCIL/APS3 or APS4) 12TB
 - Local control files 
  - (/g/data/access/OPS/[control|Data]) 2.5GB
  - (/g/data/access/VAR/[data_64/CovStats|ext/VAR]) 6GB
+
+This should be excluded from estimates as it is small and/or static. I.e. not part of a "3 year archive", but must be kept permanently.
 
 -------
 
