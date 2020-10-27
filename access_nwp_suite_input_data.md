@@ -78,6 +78,23 @@ Including all in above table, 15.7TB per year for inputs, excluding cold start d
 * CE3 suite uses the same UM as C3 and along with using similar control data.
  * CE3 has it's own ancillary files but are captured in the City Suite section above.
 
+
+#### Strategy for reducing holdings
+* To reduce the amount of data required for CE3, the following could be adopted:
+ * Keep the started dumps from C3 for 6 months before ageing them off.
+  * This would require the ability to cold (or warm) start C3 to generate CE3 start dumps - The proposal of keeping G3 start dumps once a day after 6 months means that C3 can be started on any day to produce start dumps for CE3.
+  * This would increase the computational cost of trials!
+ * The subarea and frames would need to be retained for the full period.
+
+##### Estimates for this proposal
+ * Start dumps for all domains for 6 months: 7 (domain) x 4 (cycles) x 183 (days) x 6.8 Gb (start dump) = ~35 Tb
+ * Frames (whole period): 7 (domains) x 4 (cycles) x 3 (years) x 365 (days) x 2.5 Gb = 77 Tb
+ * Subareas (whole period): 7 (domains) x 4 (cycles) x 3 (years) x 365 (days) x 475 Gb = 15 Tb
+
+ * Total: 127 Tb
+
+
+
 ### ADEPT
 * For 3 ADEPT domains MCM / SCS / ADS 
 
