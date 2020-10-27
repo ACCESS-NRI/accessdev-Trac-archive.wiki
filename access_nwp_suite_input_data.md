@@ -119,6 +119,8 @@ BARRA 12 km national reanalysis and 1.5km subdomains over Adelaide, Perth, Sydne
 * BARRA-R LBC dumps over 9h per cycle: 7Gb
 * BARRA-AD, BARRA-SY, BARRA-PH, BARRA-TA static ancillary: 284 Gb
 
+A year of data: 8.3 Tb (Only 1 analysis per day)
+
 ## Projections
 
 BARPA 12km projections over central+eastern Australia, and 2.2km over midlatitude Australia and 4.4km over tropical Australia:
@@ -133,6 +135,8 @@ BARPA 12km projections over central+eastern Australia, and 2.2km over midlatitud
 * BARPA-CT, BARPA-CM ozone ancillary for one-year period: 19Gb, 5 Gb
 * BARPA-CT, BARPA-CM aerosols ancillary for one-year period: 164 Gb, 45G
 * BARPA-CT and BARPA-CM static ancillary: 125Gb, 35Gb
+
+A year of data: 1.3 Tb (assume aerosols and ozone climatology, and thus excluding aerosols and ozone timevarying ancillaries)
 # Attachments
 
 - [C3 data flows.pptx](https://accessdev.nci.org.au/trac/attachment/access/nwp_suite_input_data/C3 data flows.pptx)
