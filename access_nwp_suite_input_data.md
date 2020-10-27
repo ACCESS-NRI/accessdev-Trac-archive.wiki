@@ -13,11 +13,18 @@ NWP input data  (currently under nas_data)
 | glu_varbc.gz | G3 | 1.5MB | 0.55GB | x |  | x | c |  |   |
 | obs (includes RAMMSA SST) | C3 getobs | 23GB | 8400GB | x |  | x |  |  |   |
 | obs15 | NAS getobs | 17GB | 6200GB |  |  | x |  |  |   |
-| gl t+3 dump | G3 | 160GB | 58400GB | c |  | c | c | x |   |
+| gl t+3 dump | G3 | 160GB | ~~~58400GB~~~ | c |  | c | c | x |   |
 | odb2s | C3 | 3.5G | 1300GB |  |  |  |  |  | x  |
 | Frames (C3, NAS, ADEPT) | G3 | 11G | 4000GB | x |  | x |  | x |   |
-| Total |  |  | 79TB |  |  |  |  |  |   |
+| Total |  |  | ~~~79TB~~~12TB |  |  |  |  |  |   |
 *x means used daily or each cycle. c means used for cold starting
+
+Alternate plan for G3 dumps:
+- 6 months of 4/day = 29TB
+- 30 months of 1/day = 36TB
+Total = 65 TB
+
+3 years is then 100TB
 
 === Alternate (non-GetObs) obs archive
 - /g/data/dp9/da/access-c/obs/radar ~130GB per month
