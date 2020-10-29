@@ -93,8 +93,8 @@ When your code is reviewed and approved, the other partner(s) will also update t
 **A:** Often, code changes are made without information us that they will alter the KGOs for some stem tests. If it is known that they are tests run by specific partners, ideally the person making the changes will notify the partners, and a new control can be organized to be added at the same time as the changes are committed to the trunk. However for OPS the stem tests were only recently introduced and VAR and SURF are not set up, so this hasn't been happening. The end result is that our KGOs become out of date, and need to be updated. This is a description of how to update the controls once they start to fail.
 
 1. Create a ticket and cc at least one code owner, plus appropriate ITO (if you aren't one).
-2. Create  a branch off the trunk.
-3. Compile and run the stem tests to see which ones fail rose-ana.
+2. Create  a branch off the trunk. (`fcm bc -k <ticket_number> <branch name, e.g. update_kgo> <URL to trunk, e.g. https://code.metoffice.gov.uk/svn/ops/main/trunk or fcm:ops.x/trunk>`)
+3. Compile and run the stem tests to see which ones fail rose-ana. (`rose stem --task=bomall` for OPS or `rose stem --task=R_ALL` for VAR/SURF)
 4. At this point you might want to check why the tests are failing. 
  - Most changes that affect the results are listed on the LoseBitComparison page, which is linked on the front wiki page of the relevant code component. From here, you can see which tickets affected which tests.
  - Alternatively, if you go to <your_branch>/rose-stem/site/meto/<component>/suite-controls.rc you can see which controls have been updated since the last release.
@@ -104,10 +104,10 @@ When your code is reviewed and approved, the other partner(s) will also update t
 5. Once you're satisfied which controls need to be updated, you need to copy the control files to the shared location. For OPS this is "/g/data/access/OPS/KGO/"
  - Create a new directory for the controls, which for example is named "control-t<ticket_number>", either the ticket number which altered the code, or your ticket to update the controls. If several tickets have contributed to changes, you should instead name the new controls for the revision number of the trunk for which your controls are valid, i.e. "control-r<revision_number>.
  - Into this directory copy the log and work directories, i.e. `cp $CYLC_SUITE_DIR/log <your_control_dir>; cp $CYLC_SUITE_DIR/work <your_control_dir>`
-6. Modify the <your_branch>/rose-stem/site/nci/<component>/suite-controls.rc to point to your control dir for the relevant tasks. There is a script to do this automatically, which is useful if many controls are being updated. It is held in one of the repositories.
+6. Modify the <your_branch>/rose-stem/site/nci/<component>/suite-controls.rc to point to your control dir for the relevant tasks. There is a script to do this automatically, which is useful if many controls are being updated. It is held in one of the repositories (var_trunk/rose-stem/bin/update_controls). 
 7. Rerun the stem tests and check that no rose-anas fail.
 8. If necessary, get an ITO to copy the new controls to the correct directory, then repeat the above two steps, with the correct path.
-9. Commit your changes to the repository
+9. Commit your changes to the repository (`fcm ci` or `fcm commit`)
 10. Update your ticket with changeset info and anything else
 11. Submit your ticket for review and assign to a code owner.
 
