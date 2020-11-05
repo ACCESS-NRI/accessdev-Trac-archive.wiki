@@ -72,18 +72,13 @@ Including all in above table, 15.7TB per year for inputs, excluding cold start d
 The following is an estimate of input data needed for global suites (assuming 3 years' worth of data are stored on disk), 
 * Bufr observational data: ~2T
 * OSTIA SST and sea ice files: ~1T
+* Error modes for global hybrid non-coupled trialling: 31G/cycle, 124G/day; total of ~136T
 
 ### NAS
 
 200G/24 hours
 
 Total: ~90T
-
-### Error modes for Global hybrid non-coupled trialling
-
-31G/cycle, 124G/day
-
-Total: ~136T
 
 ### Others
 
