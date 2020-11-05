@@ -89,6 +89,8 @@ Total: ~136T
 
 CE, BARRA and BARPA are outside the scope of this current work in data consolidation. But the data requirements for those are listed [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/nwp_suite_input_data/InventoryOthers#). 
 
+----
+
 ## Directory structure
 [{
 /g/data/<project>/cycle_year/cycle_month/region/
