@@ -121,6 +121,10 @@ Total: ~90T
 
 Total: ~136T
 
+### Others
+
+CE, BARRA and BARPA are outside the scope of this current work in data consolidation. But the data requirements for those are listed [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/nwp_suite_input_data/InventoryOthers#). 
+
 ## Directory structure
 [{
 /g/data/<project>/cycle_year/cycle_month/region/
@@ -161,6 +165,7 @@ BARPA 12km projections over central+eastern Australia, and 2.2km over midlatitud
 * BARPA-CT and BARPA-CM static ancillary: 125Gb, 35Gb
 
 A year of data: 1.3 Tb (assume aerosols and ozone climatology, and thus excluding aerosols and ozone timevarying ancillaries)
+
 # Attachments
 
 - [C3 data flows.pptx](https://accessdev.nci.org.au/trac/attachment/access/nwp_suite_input_data/C3 data flows.pptx)
