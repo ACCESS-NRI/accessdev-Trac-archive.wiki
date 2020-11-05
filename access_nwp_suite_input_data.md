@@ -3,6 +3,27 @@
 [[PageOutline]]
 # NWP Suites input data on NCI
 
+## Available projects at NCI and their data policy
+
+* lb4 and wr45
+  * Funded by NCI for data useful for others (CSIRO/universities)
+  * We provide the data as part of BoM contribution to NCI
+  * Not for a general use of running NWP experiments
+
+* ig2
+  * Data for Bureau's access only; it is not visible for others
+  * As of late 2020 it is used for archiving data from operational NWP models
+    * Newer data are copied and as of late 2020 there is no auto-purge
+  * Data holding,
+    * bufr/ - Bufr files from operational ACCESS-G2 and ACCESS-R
+    * cmcgem/, jmagsm/, ops_aps3/, ukgc/  usavm/ - copies of MARS
+    * ACCESS_prod/
+    * dev_aps4/
+    * ei/
+    * mnth/
+    * UKDAILY/, UKDAILY_PS/
+
+
 ## Data inventory
 
 NWP input data  (currently under nas_data)
