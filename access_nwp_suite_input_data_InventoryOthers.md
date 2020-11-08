@@ -1,3 +1,11 @@
+### NAS
+
+200G/24 hours
+
+Total: ~90T
+
+Note. There is a possibility of NAS running for a fixed trial period. However, currently NAS trial runs near-real-time using scratch/.
+
 ### City Ensemble Suite
 #### External Inputs (per domain per cycle)
 * C3 Analysis (start dump from C3): ~6.8 Gb 
