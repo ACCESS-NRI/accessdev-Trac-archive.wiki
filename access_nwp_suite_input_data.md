@@ -95,15 +95,9 @@ The following is an estimate of input data needed for global suites (assuming 3 
 * OSTIA SST and sea ice files: ~1T
 * Error modes for global hybrid non-coupled trialling: 31G/cycle, 124G/day; total of ~136T
 
-### NAS
-
-200G/24 hours
-
-Total: ~90T
-
 ### Others
 
-CE, BARRA and BARPA are outside the scope of this current work in data consolidation. But the data requirements for those are listed [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/nwp_suite_input_data/InventoryOthers#). 
+NAS, CE, BARRA and BARPA are outside the scope of this current work in data consolidation. But the data requirements for those are listed [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/nwp_suite_input_data/InventoryOthers#). 
 
 \\\\
 
