@@ -11,7 +11,8 @@
   * Not for a general use of running NWP experiments
 
 * ig2
-  * Data for Bureau's access only; it is not visible for others
+  * Data for Bureau's access only; it is not visible to others
+  * 50 TB in total storage space
   * As of late 2020 it is used for archiving data from operational NWP models
     * Newer data are copied and as of late 2020 there is no auto-purge
   * Data holding,
