@@ -24,6 +24,7 @@
     * mnth/
     * UKDAILY/, UKDAILY_PS/
 
+\\\\
 
 ## Data inventory
 
@@ -102,6 +103,24 @@ NAS, CE, BARRA and BARPA are outside the scope of this current work in data cons
 
 \\\\
 
+## Consolidated and final estimate of all input data required for NWP trials
+
+ig2 whose allocation is 50 TB currently is insufficient for long trial periods needed by various NWP models. Because of this constraint we decided to store only limited amount of input data under ig2. Here is a summary of how we will be managing ig2,
+
+* For each model we will store enough input data to allow the completion of 2 standard trial periods: one summer and one winter with each lasting 2 1/2 to 3 months
+* Any other data outside the standard trial periods will need to be stored elsewhere - e.g. MDSS
+* At any given development cycle (e.g. APS4) the standard trial periods will be fixed but can be changed by consensus. When the standard trial periods change the older input data will migrate to MDSS and the required newer data will be stored in ig2
+
+Here's the final estimate of data requirement for various trials,
+
+| Model | Trial period | Input data requirement (in TB)  | Comment |
+| --- | --- | --- | --- |
+| | | | |
+| Global | 20171201T06 - 20180228T00 and 20170620T06 - 20170930T12 | 0.5 | this estimate does not include error modes which are needed for uncoupled hybrid 4DVar |
+| ACCESS-C | 20200201T06 - 20200415T21 and ???? | | |
+
+\\\\
+ 
 ## Directory structure
 [{
 /g/data/<project>/cycle_year/cycle_month/region/
