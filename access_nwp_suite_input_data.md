@@ -117,8 +117,13 @@ Here's the final estimate of data requirement for various trials,
 | --- | --- | --- | --- | --- |
 | | | | |
 | Global | 20171201T06 - 20180228T00 and 20170620T06 - 20170930T12 |  | 0.5 | this estimate does not include error modes which are needed for uncoupled hybrid 4DVar |
+| Global | 1 year | glu_smc.gz | 0.058 | From Susan's table (above) |
+| Global | 1 year | glu_varbc.gz | 0.00055 | From Susan's table (above) |
+| ACCESS-C | 1 year | obs | 8.4 | From Susan's table (above). Includes RAMMSA SST. From C3 getobs |
+| ACCESS-C | 1 year |   |
 | ACCESS-C | 20200201T06 - 20200415T21 and 75 day winter period | frames | 0.9 | This estimate is for the frames files for two (2) city regions, for two (2) sets of 75 day periods (one summer, one winter) |
 | ADEPT | 14 day winter period in August | frames | 0.272 | Three regions, SCS, MCM, ADS, 4 times/day. This period should be within the Global model winter trial period so that the Global files can be used here too |
+| Total | | | | |
 
 \\\\
  
