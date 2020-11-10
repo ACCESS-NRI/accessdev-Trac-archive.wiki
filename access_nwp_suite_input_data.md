@@ -122,7 +122,8 @@ Here's the final estimate of data requirement for various trials,
 | ACCESS-C | 1 year | obs | 8.4 | From Susan's table (above). Includes RAMMSA SST. From C3 getobs |
 | ACCESS-C | 20200201T06 - 20200415T21 and 75 day winter period | frames | 0.9 | This estimate is for the frames files for two (2) city regions, for two (2) sets of 75 day periods (one summer, one winter) |
 | ADEPT | 14 day winter period in August | frames | 0.272 | Three regions, SCS, MCM, ADS, 4 times/day. This period should be within the Global model winter trial period so that the Global files can be used here too |
-| Total | | | 10.13 | |
+| ADEPT | 14 day winter period in August | t+3 | 0.56 | |
+| Total | | | 10.7 | |
 
 \\\\
  
