@@ -113,11 +113,12 @@ ig2 whose allocation is 50 TB currently is insufficient for long trial periods n
 
 Here's the final estimate of data requirement for various trials,
 
-| Model | Trial period | Input data requirement (in TB)  | Comment |
-| --- | --- | --- | --- |
+| Model | Trial period | File type | Input data requirement (in TB)  | Comment |
+| --- | --- | --- | --- | --- |
 | | | | |
-| Global | 20171201T06 - 20180228T00 and 20170620T06 - 20170930T12 | 0.5 | this estimate does not include error modes which are needed for uncoupled hybrid 4DVar |
-| ACCESS-C | 20200201T06 - 20200415T21 and 75 day winter period | 0.9Tb | This estimate is for the frames files for two (2) city regions, for two (2) sets of 75 day periods (one summer, one winter), and does NOT include additional date already detailed in table 1. |
+| Global | 20171201T06 - 20180228T00 and 20170620T06 - 20170930T12 |  | 0.5 | this estimate does not include error modes which are needed for uncoupled hybrid 4DVar |
+| ACCESS-C | 20200201T06 - 20200415T21 and 75 day winter period | frames | 0.9 | This estimate is for the frames files for two (2) city regions, for two (2) sets of 75 day periods (one summer, one winter) |
+| ADEPT | 14 day winter period in August | frames | 0.272 | Three regions, SCS, MCM, ADS, 4 times/day |
 
 \\\\
  
