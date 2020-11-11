@@ -54,7 +54,9 @@ user2@accessdev% cp ~user1/cylc-run/au-aa398/.service/passphrase $HOME/.cylc/aut
 ```
 ```
 
-Do the same for the `ssl.cert` file in `.service`.
+'''
+UPDATE. Now that cylc on accessdev uses https communications, do the same for the `ssl.cert` file in `.service`.
+'''
 
 Interacting with the suite also requires knowing the port number which can be obtained from the cylc scan command,  e.g.
 ```div style="color:darkred;"
