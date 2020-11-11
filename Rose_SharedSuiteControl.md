@@ -4,8 +4,7 @@ Note that this description only applies to cylc 7 and later versions. Earlier ve
 
 The description assumes a suite owner user1 who wishes to allow user2 suite control. user1 commands are in [[span(style=color:darkred, red)]] and user2 in [[span(style=color:darkblue, blue)]].
 
-The cylc documentation describes how the server authenticates connections in 
-http://cylc.github.io/cylc/html/multi/cug-htmlse13.html#13.6
+The cylc documentation describes how the server authenticates connections in https://cylc.github.io/doc/built-sphinx-single/index.html#remote-control
 
 The suite itself can define several levels of access,
 
@@ -54,6 +53,8 @@ user2@accessdev% cp ~user1/cylc-run/au-aa398/.service/passphrase $HOME/.cylc/aut
 
 ```
 ```
+
+Do the same for the `ssl.cert` file in `.service`.
 
 Interacting with the suite also requires knowing the port number which can be obtained from the cylc scan command,  e.g.
 ```div style="color:darkred;"
