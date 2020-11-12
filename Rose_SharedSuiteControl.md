@@ -147,6 +147,8 @@ user2@accessdev% setfacl -m u:user1:r ~/cylc-run/u-bz479/.service/db
 ```
 so that the original owner can also take control back.
 
+This can also be done as a modification to an already running suite. The rose-suite.conf file should be modified to explicitly use the paths to the share and work directories that are already being used. Then apply the setfacl commands to the cylc-run directory on gadi and continue as above.
+
 
 
 
