@@ -5,7 +5,7 @@
 |=COMPONENT=|=MODEL=|=VERSION=|
 | --- | --- | --- |
 |Atmosphere | Unified Model | 7.3 |
-|Ocean      | MOM           | 4   |
+|Ocean      | MOM           | 5   |
 |Sea Ice    | CICE          | 4.1 |
 |Coupler    | OASIS-MCT     |     |
 
