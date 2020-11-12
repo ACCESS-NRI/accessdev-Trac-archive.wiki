@@ -96,8 +96,8 @@ Before running anything, create these directories on gadi and set the ACLs
 ```div style="color:darkblue;"
 ```
 user1@gadi% mkdir -p /scratch/a99/user1/cylc-run/u-bz479
-user1@gadi% setfacl -m u:user2:rwx -m d:user2:rwx /scratch/a99/user1/cylc-run/u-bz479
-user1@gadi% setfacl -m u:user1:rwx -m d:user1:rwx /scratch/a99/user1/cylc-run/u-bz479
+user1@gadi% setfacl -R -m u:user2:rwx -m d:user2:rwx /scratch/a99/user1/cylc-run/u-bz479
+user1@gadi% setfacl -R -m u:user1:rwx -m d:user1:rwx /scratch/a99/user1/cylc-run/u-bz479
 
 ```
 ```
