@@ -5,6 +5,7 @@
 |=COMPONENT=|=MODEL=|=VERSION=|
 | --- | --- | --- |
 |Atmosphere | Unified Model | 7.3 |
+|Land Surface | CABLE | (integrated in UM) |
 |Ocean      | MOM           | 5   |
 |Sea Ice    | CICE          | 4.1 |
 |Coupler    | OASIS-MCT     | 3   |
