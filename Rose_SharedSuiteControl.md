@@ -1,7 +1,5 @@
 # Shared suite control
 
-Note that this description only applies to cylc 7 and later versions. Earlier versions used different directories for some of the critical files.
-
 The description assumes a suite owner user1 who wishes to allow user2 suite control. user1 commands are in [[span(style=color:darkred, red)]] and user2 in [[span(style=color:darkblue, blue)]].
 
 The cylc documentation describes how the server authenticates connections in https://cylc.github.io/doc/built-sphinx-single/index.html#remote-control
@@ -77,7 +75,7 @@ user2@accessdev% cylc stop --user=user1 --port=43051 au-aa398
 ```
 ```
 
-This just gives control access to the cylc server. Jobs are still submitted to raijin by the original owner, log files still go to the original directory etc.
+This just gives control access to the cylc server. Jobs are still submitted to gadi by the original owner, log files still go to the original directory etc.
 
 If the suite is stopped, the port is closed and only the original owner can restart it.
 
@@ -86,19 +84,21 @@ Note that the passphrase changes when the suite is reprocessed by rose (or rereg
 # Even more control
 For some long running suites it may be necessary to allow several users to be able to stop the suite, modify the configuration and restart.
 
-This is possible by making the suite's work and share directories shared. E.g. in suite au-aa585, rose.conf sets these as fixed directories rather than the default `/short/$PROJECT/$USER`
+This is possible by making the suite's work and share directories shared. E.g. in suite au-aa585, rose.conf sets these as fixed directories rather than the default `/scratch/$PROJECT/$USER`
 ```
-root-dir{share}=raijin*=/short/p66/user1
-root-dir{share/cycle}=raijin*=/short/p66/user1
-root-dir{work}=raijin*=/short/p66/user1
+root-dir{share}=gadi*=/scratch/p66/user1
+root-dir{share/cycle}=gadi*=/scratch/p66/user1
+root-dir{work}=gadi*=/scratch/p66/user1
 ```
 
-Before running anything, create these directories on raijin and set the ACLs
+Both user1 and user2 must be members of the selected project.
+
+Before running anything, create these directories on gadi and set the ACLs
 ```div style="color:darkblue;"
 ```
-user1@raijin% mkdir -p /short/p66/mrd599/cylc-run/au-aa585
-user1@raijin% setfacl -m u:user2:rwx -m d:user2:rwx /short/p66/mrd599/cylc-run/au-aa585
-user1@raijin% setfacl -m u:user1:rwx -m d:user1:rwx /short/p66/mrd599/cylc-run/au-aa585
+user1@gadi% mkdir -p /scratch/p66/mrd599/cylc-run/au-aa585
+user1@gadi% setfacl -m u:user2:rwx -m d:user2:rwx /scratch/p66/mrd599/cylc-run/au-aa585
+user1@gadi% setfacl -m u:user1:rwx -m d:user1:rwx /scratch/p66/mrd599/cylc-run/au-aa585
 
 ```
 ```
@@ -114,7 +114,7 @@ user1@accessdev% setfacl -m u:user2:r ~/cylc-run/au-aa398/.service/*
 
 Note that this is different to the command in the first section because user2 now needs access to both the passphrase and the private copy of the suite status database (which is only created at runtime).
 
-If the suite needs to be modified, user2 can copy the passphrase and stop the suite as in the first section.
+If the suite needs to be modified, user2 can copy the passphrase and ssl.cert files and stop the suite as in the first section.
 Then check out the suite and change it as required. After installing the suite and before running, copy the private db file so that the new run knows the current state.
 
 ```div style="color:darkred;"
