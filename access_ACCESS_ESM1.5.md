@@ -7,7 +7,7 @@
 |Atmosphere | Unified Model | 7.3 |
 |Ocean      | MOM           | 5   |
 |Sea Ice    | CICE          | 4.1 |
-|Coupler    | OASIS-MCT     |     |
+|Coupler    | OASIS-MCT     | 3   |
 
 ## Experiments
 
