@@ -13,6 +13,7 @@
 ## Experiments
 
 Below is a list of experiments performed. Originally, the models were driven by a KSH script, later payu was used for experiment control.
+The list is not yet complete, but especially for the PMIP4 runs, an empty row indicates that this experiment has not been performed with ACCESS-ESM (yet).
 
 ### Standard CMIP6 Scenarios
 
