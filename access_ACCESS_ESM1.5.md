@@ -10,32 +10,27 @@
 |Coupler    | OASIS-MCT     |     |
 
 ## Experiments
-The experiments are run by payu. 
-Since payu uses git to keep track of the changes of the experiments, we have used git as well to manage the download and place the experiments on github.
-We're using the github `README.md` file to describe how to run the experiments.
 
-### DECK
+Below is a list of experiments performed. Originally, the models were driven by a KSH script, later payu was used for experiment control.
+
+### Standard CMIP6 Scenarios
 
 |# Experiment|# Control|# Link|
 | --- | --- | --- |
 | PIcontrol | PAYU | https://github.com/coecms/esm-pre-industrial |
 | Abrupt4xCO2 | | |
+| 1pctCO2 | | |
 | Historical | PAYU | https://github.com/coecms/esm-historical |
+| AMIP | | |
 
-### Pre-Industrial
+### PMIP4
 
+|# Experiment|# Control|# Link|
+| --- | --- | --- |
+| Mid Holocene | PAYU | https://github.com/coecms/esm-mh |
+| Last Millenium | PAYU | https://github.com/coecms/esm-pmip-last-mil |
+| Last Glacial Maximum | | |
+| Last Interglacial | PAYU | https://github.com/coecms/esm-lig |
+| Mod Pliocene Warm Period | | |
 
-### Historical
-
-
-### Paleoclimate Runs
-
-#### Last Interglacial
-https://github.com/coecms/esm-lig
-
-#### Midholocene
-https://github.com/coecms/esm-mh
-
-#### Last Millenium
-https://github.com/coecms/esm-pmip-last-mil
 
