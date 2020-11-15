@@ -138,6 +138,19 @@ Here's the final estimate of data requirement for various trials,
   frames/
   obs/
   sst/
-```# Attachments
+```
+
+\\\\
+
+## ToDo
+
+### Scripts used in transferring NWP input data from Bureau to NCI
+
+Tan's scripts for transferring NWP input data to NCI are under `logan:/home/ttl/cron`,
+   * copies on gadi:/scratch/dp9/ttl548/DL
+   * nas_obs.sh and nas_frame.sh
+
+Milton's scripts are under `gadi:/scratch/dp9/ttl548/DL`
+   * `lftp.sh` and `mirror_nas.sh`# Attachments
 
 - [C3 data flows.pptx](https://accessdev.nci.org.au/trac/attachment/access/nwp_suite_input_data/C3 data flows.pptx)
