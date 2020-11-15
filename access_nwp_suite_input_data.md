@@ -1,4 +1,4 @@
-```
+[{
 #!div style="max-width: 1000px; margin: 0 auto;"
 [[PageOutline]]
 # NWP Suites input data on NCI
@@ -132,25 +132,21 @@ Here's the final estimate of data requirement for various trials,
 \\\\
  
 ## Directory structure
-[{
-/g/data/<project>/cycle_year/cycle_month/region/
-  ancils/
-  frames/
-  obs/
-  sst/
-```
+
+The directory tree structure used for ig2 is identical to that on sam. This will make locating of data files on ig2 easy.
 
 \\\\
 
-## ToDo
+## Scripts used in transferring NWP input data from Bureau to NCI
 
-### Scripts used in transferring NWP input data from Bureau to NCI
+Tan's scripts for transferring NWP input data to NCI are under `logan:/home/ttl/cron` (some are copied to `gadi:/scratch/dp9/ttl548/DL`),
+   * `nas_obs.sh` and `nas_frame.sh`
 
-Tan's scripts for transferring NWP input data to NCI are under `logan:/home/ttl/cron`,
-   * copies on gadi:/scratch/dp9/ttl548/DL
-   * nas_obs.sh and nas_frame.sh
+Some of Milton's scripts are under `gadi:/scratch/dp9/ttl548/DL`,
+   * `lftp.sh` and `mirror_nas.sh`
 
-Milton's scripts are under `gadi:/scratch/dp9/ttl548/DL`
-   * `lftp.sh` and `mirror_nas.sh`# Attachments
+\\\\
+
+## ToDo# Attachments
 
 - [C3 data flows.pptx](https://accessdev.nci.org.au/trac/attachment/access/nwp_suite_input_data/C3 data flows.pptx)
