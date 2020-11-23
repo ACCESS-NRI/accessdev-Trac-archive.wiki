@@ -83,7 +83,7 @@ Some programs (like Rose & Cylc) need to use ssh from the supercomputer compute 
 
 Setting this up is simple - on Accessdev just run the command
 ```
-$ remote-job-submission
+$ /g/data/hh5/public/apps/nci_scripts/accessdev-gadi-setup
 ```
 and all the neccessary config settings will be set up for you. You may need to enter your NCI password a couple times if you don't have a ssh-agent already running so that the remote computers can be set up.
 # Attachments
