@@ -142,8 +142,9 @@ The directory tree structure used for ig2 is identical to that on sam. This will
 Tan's scripts for transferring NWP input data to NCI are under `logan:/home/ttl/cron` (some are copied to `gadi:/scratch/dp9/ttl548/DL`),
    * `nas_obs.sh` and `nas_frame.sh`
 
-Some of Milton's scripts are under `gadi:/scratch/dp9/ttl548/DL`,
-   * `lftp.sh` and `mirror_nas.sh`
+Some of Milton's scripts are under `logan:/home/mwoods/australis-mirror` (some are copied to `gadi:/scratch/dp9/ttl548/DL`),
+   * `logan:/home/mwoods/australis-mirror/common/lftp.sh` - for start-up options to set up lftp; mainly used in transferring data from NCI to Bureau
+   * `mirror_nas.sh` - to transfer NAS data to Bureau machines
 
 \\\\
 
