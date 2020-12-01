@@ -102,9 +102,11 @@ For the trial period, 20190809T06-20190909T12 2 suites were set up:
    * u-bm976 - control
    * u-bn066 - experiment that excludes all observations which are not used by ACCESS-G3
 
-### UM N??? on Gadi
+### UM N320 on Gadi
 
-After migrating to Gadi I ran no new trials. However I prepared a suite, u-bq615 in case I needed to repeat the trial.
+After migrating to Gadi I ran no new trials. However I prepared two suites in case I needed to repeat the trial,
+   * u-bx821 - control
+   * u-bx961 - experiment that excludes all observations which are not used by ACCESS-G3
 
 #### ToDo for u-bq615
 * switch UKMO_MASS to /scratch
