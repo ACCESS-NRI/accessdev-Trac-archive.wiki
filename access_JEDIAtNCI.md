@@ -169,14 +169,18 @@ Marek Wlasak (UKMO) put together a rose-stem test suite for running LFRic in JED
 
 Most likely our involvement with JEDI will be through the UKMO's projects, NG-OPS and NG-DA. So we will need to become familiarised with `lfric-bundle`.
 
-On 29 May, 2020 BoM and MO held an online meeting. A summary of the discussion is [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/JEDIAtNCI/BoMMOJEDIIformalCatchup#).
-
 ### If research project plan is accepted and resources become available
 
 JEDI uses the Agile code development method and so the `develop` branches of various JEDI sub-projects change daily. This means anyone who is participating in the code development cannot afford to be distracted by issues other than the scientific code development. The following should be in place as a bare minimum before anyone can be considered to be an active participant of JEDI development,
 
-* Dedicated resources for updating and maintaining jedi-stack
+* Dedicated resources for updating and maintaining jedi-stack and JEDI Singularity container
 * Fully functioning regression test infrastructure at NCI - Travis CI, etc.
+
+## Meetings
+
+* On 29 May, 2020 BoM and MO held an online meeting. A summary of the discussion is [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/JEDIAtNCI/BoMMOJEDIIformalCatchup#)
+
+* On 9 Dec, 2020 BoM and MO held an online meeting to discuss possible contributions to UKMO's JEDI projects from BOM. A summary of the discussion is [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/JEDIAtNCI/BoMMOJEDIMeeting20201209#).
 
 ## The JEDI core development team (JCSDA)
 
