@@ -7,7 +7,7 @@ Connections to NCI machines must always be secured so that an unauthorised perso
 
 To set up Windows to use SSH, follow the [SSH setup instructions](https://docs.microsoft.com/en-us/windows-server/administration/openssh/openssh_keymanagement). Alternatives to the built-in SSH are [Putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/) and [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
 
-In addition to SSH you will need an X11 program, e.g. [VcXsrv](https://sourceforge.net/projects/vcxsrv/)
+In addition to SSH you will need an X11 program, e.g. [VcXsrv](https://sourceforge.net/projects/vcxsrv/). This will need to be running for windows on remote computers to show on your desktop.
 
 # Creating a SSH Key
 
