@@ -33,7 +33,7 @@ Error message
 error while loading shared libraries: libgrib_api_f90.so.0: cannot open shared object file: No such file or directory
 ```
 
-Make sure your model run loads the module 'grib-api'
+Make sure your model run loads the modules 'grib-api' and 'openjpeg'
 
 == Changes to specific models
 
