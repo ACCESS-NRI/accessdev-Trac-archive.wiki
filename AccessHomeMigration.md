@@ -22,7 +22,7 @@ FORT_GET_ENV: Value too long for Allocated Storage
 
 In some versions the length of variables within the model are too small for the full path. A workaround is to use a symbolic link to the working directory
 ```
-ln -s ~access accesshome
+ln -sn ~access accesshome
 export UMDIR=accesshome/umdir
 ```
 
@@ -57,7 +57,7 @@ Add to the end of the '$RUNID.init' script
 
 ```
 # Create symlinks so file paths aren't too long
-ln -s ~access accesshome
+ln -sn ~access accesshome
 
 export UMDIR=accesshome/umdir
 
