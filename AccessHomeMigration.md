@@ -1,4 +1,4 @@
-== ACCESS home (~access) migration
+= ACCESS home (~access) migration
 
 The ACCESS home directory ~access was migrated from Gadi's non-persistent /scratch filesystem to the persistent /g/data filesystem on 2020-12-14.
 
@@ -38,3 +38,15 @@ TODO
 === UMUI UM 7.3
 
 Add the hand edit '~access/gadi/handedits/accesshomemigration' to the bottom of the hand edit list in the UMUI (under Input/Output Control and Resources -> User hand edit files)
+
+
+
+
+
+
+
+
+
+
+
+
