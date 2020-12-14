@@ -26,4 +26,4 @@ TODO
 
 === UMUI UM 7.3
 
-TODO
+Add the hand edit '~access/gadi/handedits/accesshomemigration' to the bottom of the hand edit list in the UMUI (under Input/Output Control and Resources -> User hand edit files)
