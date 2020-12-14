@@ -57,14 +57,13 @@ Add to the end of the '$RUNID.init' script
 
 ```
 # Create symlinks so file paths aren't too long
-ln -s $UMDIR $atmrundir/umdir
-ln -s ~access/data $atmrundir/data
+ln -s ~access accesshome
 
-export UMDIR=umdir
+export UMDIR=accesshome/umdir
 
 # Rename /projects/access/data to data
 for file in $atmrundir/tmp*/*; do
-   sed 's:\(^\|\W\)\(/projects/access/data\):\1data:' -i $file
+   sed 's:\(^\|\W\)\(/projects/access\):\1accesshome:' -i $file
 done
 ```
 
