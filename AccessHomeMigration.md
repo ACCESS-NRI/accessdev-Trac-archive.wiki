@@ -53,7 +53,20 @@ TODO
 
 === Shell Script ACCESS-CM 1.x
 
-TODO
+Add to the end of the '$RUNID.init' script
+
+```
+# Create symlinks so file paths aren't too long
+ln -s $UMDIR $atmrundir/umdir
+ln -s ~access/data $atmrundir/data
+
+export UMDIR=umdir
+
+# Rename /projects/access/data to data
+for file in $atmrundir/tmp*/*; do
+   sed 's:\(^\|\W\)\(/projects/access/data\):\1data:' -i $file
+done
+```
 
 === UMUI UM 7.3
 
