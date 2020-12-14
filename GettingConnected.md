@@ -122,6 +122,7 @@ Your default project for cylc jobs is w35
     * You can change this in your '~/.rashrc' file on Accessdev
 ```
 
+<!--
 ## Running a test suite
 
 You are now ready to run your first test suite. A good first model to run is a low-resolution climate model such as [u-aa894: GA6 N96](https://code.metoffice.gov.uk/trac/GA/wiki/GAJobs/u-aa894). To run this model (you will need a Met Office account):
@@ -142,6 +143,10 @@ Set the site to 'NCI Raijin' in 'Suite Conf' => 'UM Hosts':
 You should then save the site change, which will allow you to press the 'play' button in the tool bar (or Tools->Run Suite in the menu) to start the model run.
 
 Model output will be placed on Raijin, output for each time period appears under `~/cylc-run/u-aa894/work`, and log files appear under `~/cylc-run/u-aa894/logs`
+
+-->
+
+=== More Info
 
 For information on how to use Rose with the UM see the **[UM Training Website](https://code.metoffice.gov.uk/doc/um/vn10.3/um-training/index.html)**
 # Attachments
