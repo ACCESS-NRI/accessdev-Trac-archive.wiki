@@ -13,6 +13,12 @@ You can check what needs to be changed in a configuration directory with the com
 grep 'projects/access' . -r --exclude-dir .svn
 ```
 
+In some versions the length of variables within the model are too small for the full path. A workaround is to use a symbolic link to the working directory
+```
+ln -s ~access/umdir umdir
+export UMDIR=umdir
+```
+
 === Rose/Cylc UM 10+
 
 TODO
