@@ -1,0 +1,29 @@
+== ACCESS home (~access) migration
+
+The ACCESS home directory ~access was migrated from Gadi's non-persistent /scratch filesystem to the persistent /g/data filesystem on 2020-12-14.
+
+The new location of ~access is /g/data/access/projects/access. Any references to ~access will work normally, references to the old location /projects/access will need to be updated.
+
+== Changes to specific models
+
+See below for changes needed to specific models
+
+=== Rose/Cylc UM 10+
+
+TODO
+
+=== Rose/Cylc ACCESS-CM 2
+
+TODO
+
+=== Payu ACCESS-ESM 1.5
+
+TODO
+
+=== Shell Script ACCESS-CM 1.x
+
+TODO
+
+=== UMUI UM 7.3
+
+TODO
