@@ -4,9 +4,7 @@ The ACCESS home directory ~access was migrated from Gadi's non-persistent /scrat
 
 The new location of ~access is /g/data/access/projects/access. Any references to ~access will work normally, references to the old location /projects/access will need to be updated.
 
-== Changes to specific models
-
-See below for changes needed to specific models
+== Generic fixes
 
 You can check what needs to be changed in a configuration directory with the command
 ```
@@ -18,6 +16,16 @@ In some versions the length of variables within the model are too small for the 
 ln -s ~access/umdir umdir
 export UMDIR=umdir
 ```
+
+If you get an error
+```
+error while loading shared libraries: libgrib_api_f90.so.0: cannot open shared object file: No such file or directory
+```
+make sure your model run loads the module grib-api/1.13.1
+
+== Changes to specific models
+
+See below for changes needed to specific models
 
 === Rose/Cylc UM 10+
 
