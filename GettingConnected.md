@@ -9,7 +9,7 @@ The ACCESS research model is exclusively run at [NCI](http://nci.org.au/), the N
 
 Through the account management system you can also request to join project groups, which is how compute and storage grants are managed. This is where you can connect to your group's compute project. For details on how to create a new project please see NCI's information pages.
 
-For information on how to use NCI's facilities, including how to log in, the different storage systems and how to submit jobs to the supercomputer queue see NCI's [supercomputer user's guide](https://opus.nci.org.au/display/Help/Raijin+User+Guide).
+For information on how to use NCI's facilities, including how to log in, the different storage systems and how to submit jobs to the supercomputer queue see NCI's [supercomputer user's guide](https://opus.nci.org.au/display/Help/Gadi+User+Guide).
 
 NCI provide support to users via an email helpdesk to assist with general issues at `help@nf.nci.org.au`. The ACCESS community also has a specialist helpdesk at `access_help@nf.nci.org.au` for issues specific to the ACCESS model.
 
@@ -19,7 +19,7 @@ NCI provide support to users via an email helpdesk to assist with general issues
 
 As the ACCESS model contains licensed software we require users to register before using the model. To register [request to join the ACCESS group](https://my.nci.org.au/mancini/project/access/join) on NCI's account system. We may contact you to verify your use of the model is covered by the licence.
 
-Joining the ACCESS group provides access to the Accessdev server, used to configure and run models, and to the model input and ancillary data which is stored on Gadi. The ACCESS group also has a variety of [climate-science related software](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Raijin Apps#) available, beyond Gadi's default modules.
+Joining the ACCESS group provides access to the Accessdev server, used to configure and run models, and to the model input and ancillary data which is stored on Gadi.
 
  * **[Request to join the ACCESS group](https://my.nci.org.au/mancini/project/access/join)**
 
