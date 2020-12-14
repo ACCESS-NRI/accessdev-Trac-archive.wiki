@@ -19,7 +19,7 @@ NCI provide support to users via an email helpdesk to assist with general issues
 
 As the ACCESS model contains licensed software we require users to register before using the model. To register [request to join the ACCESS group](https://my.nci.org.au/mancini/project/access/join) on NCI's account system. We may contact you to verify your use of the model is covered by the licence.
 
-Joining the ACCESS group provides access to the Accessdev server, used to configure and run models, and to the model input and ancillary data which is stored on Raijin. The ACCESS group also has a variety of [climate-science related software](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Raijin Apps#) available, beyond Raijin's default modules.
+Joining the ACCESS group provides access to the Accessdev server, used to configure and run models, and to the model input and ancillary data which is stored on Gadi. The ACCESS group also has a variety of [climate-science related software](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Raijin Apps#) available, beyond Gadi's default modules.
 
  * **[Request to join the ACCESS group](https://my.nci.org.au/mancini/project/access/join)**
 
@@ -33,7 +33,7 @@ You are welcome to create new code branches in the shared environment once you h
 
 ### CABLE Account
 
-To access the source code for CABLE, the land surface model used in ACCESS, you will need to [register](https://trac.nci.org.au/trac/cable/wiki/CableRegistration) with the CABLE group at NCI. For routine use you won't need to do this, there are pre-compiled versions of the model available in the ACCESS area on Raijin. You can find more information about CABLE at https://trac.nci.org.au/trac/cable.
+To access the source code for CABLE, the land surface model used in ACCESS, you will need to [register](https://trac.nci.org.au/trac/cable/wiki/CableRegistration) with the CABLE group at NCI. For routine use you won't need to do this, there are pre-compiled versions of the model available in the ACCESS area on Gadi. You can find more information about CABLE at https://trac.nci.org.au/trac/cable.
 
 ### MOM
 
@@ -47,7 +47,7 @@ While Rose has a command-line interface available the best way to use it is via 
 
 You can check if X11 is working by running:
 [{
-ssh -X abc123@raijin.nci.org.au xclock
+ssh -X abc123@gadi.nci.org.au xclock
 ```
 replacing `abc123` with your NCI username. If X11 is working you will get a window with a little clock in it, if it isn't you'll get `Error: Can't open display`.
 
@@ -62,7 +62,7 @@ If you are on a high latency connection, for instance when connecting from overs
 
 ### SSH & SSH Agent
 
-In order to create secure connections between Accessdev and Raijin you'll need to have a SSH agent running on your workstation. See our [SSH guide](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Guides/SSH#) for details on how to set this up.
+In order to create secure connections between Accessdev and Gadi you'll need to have a SSH agent running on your workstation. See our [SSH guide](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Guides/SSH#) for details on how to set this up.
 
   * **[SSH guide](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Guides/SSH#)**
 
@@ -99,7 +99,7 @@ to save your Met Office password for 12 hours.
 
 ## Checking your Configuration
 
-To check your configuration is working correctly, and that Rose will be able to submit model runs to the Raijin supercomputer, you can run the command:
+To check your configuration is working correctly, and that Rose will be able to submit model runs to the Gadi supercomputer, you can run the command:
 ```
 check-access-setup
 ```
