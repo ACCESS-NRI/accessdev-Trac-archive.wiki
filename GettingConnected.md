@@ -83,6 +83,7 @@ To setup Cylc communication between Gadi and Accessdev run
 ```
 accessdev-gadi-setup
 ```
+This allows jobs running on Gadi to tell the Cylc server when they have completed or run into an error.
 
 ### GPG Agent
 
