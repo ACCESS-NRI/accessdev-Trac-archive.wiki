@@ -21,7 +21,7 @@ If you get an error
 ```
 error while loading shared libraries: libgrib_api_f90.so.0: cannot open shared object file: No such file or directory
 ```
-make sure your model run loads the module grib-api/1.13.1
+make sure your model run loads the module 'grib-api'
 
 == Changes to specific models
 
