@@ -8,6 +8,11 @@ The new location of ~access is /g/data/access/projects/access. Any references to
 
 See below for changes needed to specific models
 
+You can check what needs to be changed in a configuration directory with the command
+```
+grep 'projects/access' . -r --exclude-dir .svn
+```
+
 === Rose/Cylc UM 10+
 
 TODO
