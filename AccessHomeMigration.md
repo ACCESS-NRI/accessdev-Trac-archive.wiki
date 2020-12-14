@@ -11,17 +11,29 @@ You can check what needs to be changed in a configuration directory with the com
 grep 'projects/access' . -r --exclude-dir .svn
 ```
 
+=== Error reading STASETS_DIR
+
+Error Message
+```
+FORT_GET_ENV: Environment Variable STASETS_DIR
+FORT_GET_ENV: Value /g/data/access/projects/access/umdir/vn7.3/ctldata/stasets
+FORT_GET_ENV: Value too long for Allocated Storage
+```
+
 In some versions the length of variables within the model are too small for the full path. A workaround is to use a symbolic link to the working directory
 ```
 ln -s ~access/umdir umdir
 export UMDIR=umdir
 ```
 
-If you get an error
+=== Missing libgrib_api
+
+Error message
 ```
 error while loading shared libraries: libgrib_api_f90.so.0: cannot open shared object file: No such file or directory
 ```
-make sure your model run loads the module 'grib-api'
+
+Make sure your model run loads the module 'grib-api'
 
 == Changes to specific models
 
