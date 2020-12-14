@@ -79,6 +79,11 @@ ssh -oForwardAgent=true -oForwardX11=true abc123@accessdev.nci.org.au
 ```
 replacing `abc123` with your NCI username.
 
+To setup Cylc communication between Gadi and Accessdev run
+```
+accessdev-gadi-setup
+```
+
 ### GPG Agent
 
 To securely store your Met Office password for the UM code and configuration browsers you need to set up a GPG agent on Accessdev. To set up your account to see the Rose database and UM source code run
@@ -104,15 +109,17 @@ This will perform a variety of checks, with suggestions on how to best fix any i
 [pass] X11 display connected
 [pass] SSH Agent is running on your workstation
 [pass] Cylc can connect to Accessdev in batch mode
-[pass] Cylc can connect to Raijin in batch mode
-[pass] Cylc can see Accessdev from Raijin
+[pass] Cylc can connect to Gadi in batch mode
+[pass] Cylc can see Accessdev from Gadi
 [pass] Rose can access local suites
 [pass] FCM can access local code repository
 [----] Rose cannot access shared suites (not required)
+    * Follow instructions at https://code.metoffice.gov.uk/trac/home/wiki/AuthenticationCaching#ACCESSNCI
     * Use 'rosie go --prefix=au' to see only the local suite directory
 [----] FCM cannot access shared code repository (not required)
-Your default project on raijin is w35
-    * You can change this in your '~/.rashrc' file on Raijin
+[pass] FCM can access shared code mirror
+Your default project for cylc jobs is w35
+    * You can change this in your '~/.rashrc' file on Accessdev
 ```
 
 ## Running a test suite
