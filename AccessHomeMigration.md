@@ -22,8 +22,8 @@ FORT_GET_ENV: Value too long for Allocated Storage
 
 In some versions the length of variables within the model are too small for the full path. A workaround is to use a symbolic link to the working directory
 ```
-ln -s ~access/umdir umdir
-export UMDIR=umdir
+ln -s ~access accesshome
+export UMDIR=accesshome/umdir
 ```
 
 === Missing libgrib_api
