@@ -11,6 +11,12 @@ You can check what needs to be changed in a configuration directory with the com
 grep 'projects/access' . -r --exclude-dir .svn
 ```
 
+A sed command that will fix a script is
+```
+sed -e 's:\(^\|\W\)/projects/access:\1~access:' FILE
+```
+This will match either the start of a line or a non-word character (\W, e.g. a quote mark or a space) followed by /projects/access, and then replace that with the starting character followed by '~access'. Note you should use the full path /g/data/access/projects/access for source code, since Fortran/C/Python won't understand '~' by default.
+
 === Error reading STASETS_DIR
 
 Error Message
