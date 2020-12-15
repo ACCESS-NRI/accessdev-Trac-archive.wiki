@@ -70,6 +70,8 @@ No changes required
 
 === Shell Script ACCESS-CM 1.x
 
+Replace occurrences of /projects/access with ~access in the $RUNID and $RUNID.init scripts
+
 Add to the end of the '$RUNID.init' script
 
 ```
