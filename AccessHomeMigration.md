@@ -41,11 +41,22 @@ See below for changes needed to specific models
 
 === Rose/Cylc UM 10+
 
-TODO
+In the storage directive in your suite replace scratch/access with gdata/access, otherwise the job won't be able to find cylc on gadi.
 
 === Rose/Cylc ACCESS-CM 2
+For an example of changes required for a suite, see [180955] of historical suite u-bx616, https://code.metoffice.gov.uk/trac/roses-u/changeset/180955/b/x/6/1/6/trunk
 
-TODO
+Restarting an existing suite is a little more complicated because some files with the old paths were created at start-up. The install_ancil task creates `cylc-run/SUITE/share/data/etc/um_ancils_gl`. This has a line
+```
+export UM_ANCIL_N96EO1DIR_CM2=/projects/access/data/ancil/access_cm2_n96e/O1
+```
+which must be changed.
+
+If the suite includes the ozone redistribution, `share/ozone_redistribution/qrparm.orog` will be a link to the old location and must be replaced.
+```
+rm qrparm.orog
+ln -s ~access/data/ancil/access_cm2_n96e/O1/qrparm.orog .
+```
 
 === Payu ACCESS-ESM 1.5
 
