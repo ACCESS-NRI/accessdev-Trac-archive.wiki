@@ -80,7 +80,7 @@ ln -sn ~access accesshome
 
 export UMDIR=accesshome/umdir
 
-# Rename /projects/access/data to data
+# Use the symlink when loading files
 for file in $atmrundir/tmp*/*; do
    sed 's:\(^\|\W\)\(/projects/access\):\1accesshome:' -i $file
 done
