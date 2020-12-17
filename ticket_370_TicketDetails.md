@@ -319,6 +319,12 @@ The conclusion from the first set of results - that the added satellite observat
     * SAPHIR alone produced 1-2 % improvement in mid to upper tropospheric temperature and humidity and a smaller improvement in winds. That result is for the tropics.
     * If this result translates directly to my denial trial where not only SAPHIR but a bunch of obstypes were removed then I should be seeing an impact at least that magnitude. But we have zero impact. Why?
 
+### Difference in spatial and spectral observation coverage
+
+The null result raises a question: is the assimilation not able to extract the extra information contained in the observing network? Or does the supposedly improved observing network contain no extra information?
+
+To answer this question the spatial observation coverage of the control and the test for a typical cycle is plotted below.
+
 ## Resources
 
 * [Jim Fraser's List](http://logan:8011/nwp-wg/wiki/TC3ListOfTcs) of TCs in West Pacific & Eastern Indian Ocean from G3 trial periods
