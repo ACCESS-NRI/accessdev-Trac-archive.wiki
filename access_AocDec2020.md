@@ -32,8 +32,8 @@ Andy H has followed up with the ANU DVCR.  Waiting on Departmental direction.  N
 === NCI
  * Greg Ayers now chair of NCI Board
  * ERA5 from 1979-present is available at NCI. Has all data links etc https://opus.nci.org.au/display/ERA5/ERA5+Community+Home
- * Long awaited and latest Australian Gridded Climate Data (AGCD) set almost ready with BOM. Lots of careful work here, but expect to release before the end of the year. This will replace out-of-date predecessor datasets (early AGCD and older AWAP)
- * Licensing policy with Bureau is under advanced discussion, and just waiting for  BoM to finalise this early in the new year. Move to a “default position” of CC-BY4.0, though each dataset will be resolved within BoM.  Will be gauging interest from climate community in the use of BARRA dataset once licensing is clarified, noting that ERA5 is already now released on NCI. 
+ * Long awaited and latest Australian Gridded Climate Data (AGCD) set almost ready with Bureau. Lots of careful work here, but expect to release before the end of the year. This will replace out-of-date predecessor datasets (early AGCD and older AWAP)
+ * Licensing policy with Bureau is under advanced discussion, expecting to finalise with the Bureau early in the new year. Move to a “default position” of Creative Commons license CC-BY4.0, though each dataset will be resolved within the Bureau.  Will be gauging interest from climate community in the use of BARRA dataset once licensing is clarified. 
  * ACCESS models tested on the ARM processors of a machine in Japan.  While is good to see that the model runs, and the ARM processor has excellent memory bandwidth, overall the Intel Cascade processor on Gadi remains the most powerful processor for running the ACCESS model.
  * Continue to profile and tune 
  * Keeping in sync with Justin Freeman and Joerg on PSyclone activity.
