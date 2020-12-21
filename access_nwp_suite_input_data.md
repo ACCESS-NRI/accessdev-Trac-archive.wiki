@@ -12,7 +12,7 @@
 
 * ig2
   * Data for Bureau's access only; it is not visible to others
-  * 50 TB in total storage space (39 TB are used as of 13 Nov, 2020)
+  * 50 TB in total storage space (45 TB are used as of 21 Dec, 2020)
   * As of late 2020 it is used for archiving data from operational NWP models
     * Newer data are copied and as of late 2020 there is no auto-purge
   * Data holding,
