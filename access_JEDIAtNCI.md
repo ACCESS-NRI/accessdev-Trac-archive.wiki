@@ -140,10 +140,21 @@ module load jedi/gcc-system_openmpi-3.1.4
 
 Maintaining jedi-stack up-to-date requires considerable IT resources. An alternative is to run JEDI applications inside a container. The container used is JEDI Singularity container.
 
-To start a JEDI Singularity container use the following command,
+To start a JEDI Singularity container use the following commands,
 ```
 export SINGULARITYENV_PREPEND_PATH=<a list of useful paths to be added to the Singularity container's PATH environment variable>
 singularity shell --cleanenv /g/data/access/projects/access/da/jedi/jedi_singularity_image/jedi-gnu-openmpi-dev_latest.sif
+# once inside a container you might like to source a start-up script which provides a convenient environment for you to work within a container
+```
+
+An example script I used to start a JEDI Singularity container is,
+```
+gadi:/home/548/jtl548/scripts/jedi/start-jedi-container
+```
+
+An example start-up script that sets up an environment inside a container is,
+```
+gadi:/home/548/jtl548/scripts/jedi/bash_profile_jedi
 ```
 
 Once you're inside a container you can build and run JEDI applications as shown above.
