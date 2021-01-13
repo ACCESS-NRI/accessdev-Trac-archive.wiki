@@ -136,7 +136,7 @@ module load jedi/gcc-system_openmpi-3.1.4
 
      **N.B.** There are bugs in SABER, IODA and UFO which prevents the local test file functionality working fully. These bugs have been reported and fixed in bugfix branches. Pull requests are pending.
 
-== Running JEDI subsystems and applications under JEDI Singularity container
+== Running JEDI subsystems and applications inside a JEDI Singularity container
 
 Maintaining jedi-stack up-to-date requires considerable IT resources. An alternative is to run JEDI applications inside a container. The container used is JEDI Singularity container.
 
