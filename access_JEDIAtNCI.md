@@ -44,7 +44,7 @@ Jin LEE and Wenming LU completed the initial build and installation of jedi-stac
     * For individual developers a Linux desktop would be an ideal environment but this is not feasible for people in the Bureau
     * Once a container is built an update to the container should be relatively straightforward (?)
 
-== Running JEDI subsystems and applications
+== Running JEDI subsystems and applications under jedi-stack
 
 Currently the software stack for running JEDI applications is installed only on Gadi.
 
@@ -135,6 +135,18 @@ module load jedi/gcc-system_openmpi-3.1.4
      You will find there are still some tests that fail. I'm investigating. But in the meantime you should be able to start on the tutorials.
 
      **N.B.** There are bugs in SABER, IODA and UFO which prevents the local test file functionality working fully. These bugs have been reported and fixed in bugfix branches. Pull requests are pending.
+
+== Running JEDI subsystems and applications under JEDI Singularity container
+
+Maintaining jedi-stack up-to-date requires considerable IT resources. An alternative is to run JEDI applications inside a container. The container used is JEDI Singularity container.
+
+To start a JEDI Singularity container use the following command,
+```
+export SINGULARITYENV_PREPEND_PATH=<a list of useful paths to be added to the Singularity container's PATH environment variable>
+singularity shell --cleanenv /g/data/access/projects/access/da/jedi/jedi_singularity_image/jedi-gnu-openmpi-dev_latest.sif
+```
+
+Once you're inside a container you can build and run JEDI applications as shown above.
 
 == 2020 JEDI Academy tutorial
 
