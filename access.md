@@ -27,7 +27,7 @@ This is the main landing page for all general users and developers of the Austra
 
 = Training
 
- * [ACCESS Training main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserTraining#)
+ * [ACCESS Training](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESSTraining#)
   
 = Accessdev and Met Office Shared Repository
 
