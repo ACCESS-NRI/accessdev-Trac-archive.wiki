@@ -105,3 +105,31 @@ authorized to connect to this X server.
 ```
 
 A workaround is to shut down the suite and restart it. This seems to fix the problem.
+
+-------------------
+= Using Totalview on gadi
+
+== Job configuration
+
+In your suite, or job, you could avoid using rose mpi-run, and instead use an explicit launcher. Most calling scripts (in UM, OPS, VAR, SURF) have a variable called e.g. RECON_LAUNCHER, or OPS_LAUNCHER, which is the alternative to using rose mpi-launch.
+
+Make sure that any variables that are used by rose-mpi-launch to do something, are instead defined otherwise, e.g. setting ulimits.
+
+For intel-mpi set the launcher variable to e.g. [tvconnect $(which mpiexec.hydra) --tv --debug -n $NPROC] or whichever are your $ROSE_LAUNCHER_PREOPTS normally.
+[tvconnect] creates a way for a reverse connection to act to connect to totalview once the job begins.
+
+Note for intel-mpi, the mpirun wrapper may not pass [--tv] properly, so explicit specification of mpiexec.hydra is needed.
+
+For openmpi, [--tv] is not needed, and the mpirun wrapper should work.
+
+Ensure the totalview module is loaded in your PBS job also. And give your job a longer walltime.
+
+== Running Totalview
+On gadi, load the totalview module, and launch totalview. Check under the file menu that it is looking for reverse connections.
+
+Once your job begins on gadi, totalview should give you a prompt to connect to the job. Once you have done so, hit "go" (green play button). It should then ask you what you want to do about starting a parallel job.
+
+Useful pages
+- https://wikis.uni-paderborn.de/pc2doc/Noctua-Software-TotalView (someone else's wiki on using Totalview)
+- [Totalview help on reverse connections](https://help.totalview.io/current/HTML/index.html#page/TotalView/totalviewlhug-reverse-connect.16.01.html#)
+- https://opus.nci.org.au/display/Help/Totalview (NCI help on Totalview)
