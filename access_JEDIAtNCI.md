@@ -46,7 +46,7 @@ Jin LEE and Wenming LU completed the initial build and installation of jedi-stac
 
 == Running JEDI subsystems and applications under jedi-stack
 
-Currently the software stack for running JEDI applications is installed only on Gadi.
+Currently the software stack for running JEDI applications is installed only on Gadi. **JEDI software stack becomes out-of-date quickly as the JEDI code evolves so we recommend the developers and users to use JEDI Singularity container. See the next section on JEDI Singularity container**
 
 Until JCSDA makes a public release of JEDI most of us will not be able to access JCSDA's private github repositories where the JEDI source code is hosted. This applies even if you already have a github user account. However JCSDA has kindly provided a temporary github user account for us to use. Follow the steps below after logging onto a Gadi login node,
 
