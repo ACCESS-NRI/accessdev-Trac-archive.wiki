@@ -42,7 +42,7 @@
 
 
 === COSIMA
- * MIA in progress. Eddy resolving BGC simulation (historical + future) is being planned for Q2.
+ * Multi-institutional Agreement in progress for COSIMA2 funding. Eddy resolving BGC simulation (historical + future) is being planned for Q2.
 
 
 === NESP
