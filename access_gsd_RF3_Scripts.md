@@ -8,10 +8,11 @@ The methodology/principles behind the processing of Rainfields3 data is describe
 === Regridding the precip file
 You can either use a file template to define the grid, or use an xml template (for regular grids only). Mark isn't sure if the regridder will work with a file template with a variable grid. Try and see.
 
-On embery,
+This can only be completed on Embery,
+
+Must load the rainfields module first.
 ```
-source /g/ns/rd/rdshare/modules/enable
-module load rainfields
+
 anc_regrid -v precipitation 71_....nc   31....nc   output.nc
 
                ^ variable to regrid
@@ -34,9 +35,8 @@ For a regular grid, the xml file is as follows:
     units="degrees" />
 </domain>
 ```
-The output file is used as input to the r2acobs program.
 
-See also [Gary's page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ISAgsd_Rainfields3#) on regridding rainfall data for verification]
+The output file is used as input to the r2acobs program.
 
 ## Update Log
 
