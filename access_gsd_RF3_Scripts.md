@@ -298,7 +298,7 @@ Because I'd made a number of changes around masking and use of pre-generated int
 
 ## Further testing
 
-Spinning this off to a [separate page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/gsd_RF3_Scripts_Testing#) to avoid clutter.
+Spinning this off to a [separate page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/gsd_RF3_Scripts_Testing#) to avoid clutter.
 
 ## Links
 [Back to Rainfields3 Data on Gadi](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/Rainfields3_NCI_data_archive#)# Attachments
