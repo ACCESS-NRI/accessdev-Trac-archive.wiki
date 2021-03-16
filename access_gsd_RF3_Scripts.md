@@ -5,6 +5,39 @@
 
 The methodology/principles behind the processing of Rainfields3 data is described [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ISAgsd_Rainfields3#). This page deals with the associated scripts and their running only.
 
+=== Regridding the precip file
+You can either use a file template to define the grid, or use an xml template (for regular grids only). Mark isn't sure if the regridder will work with a file template with a variable grid. Try and see.
+
+On embery,
+```
+source /g/ns/rd/rdshare/modules/enable
+module load rainfields
+anc_regrid -v precipitation 71_....nc   31....nc   output.nc
+
+               ^ variable to regrid
+                             ^ file that looks like output
+                                         ^ input file
+                                                    ^ otuput file
+
+anc_regrid -v precipitation grid.xml   31....nc   output.nc
+```
+For a regular grid, the xml file is as follows:
+```
+<domain
+    source="RAD:AU2,PLC:Melb"
+    rows="916" cols="848"
+    row0_coord="-25.66" col0_coord="142.05"
+    row_delta="-0.1" col_delta="0.1">
+  <projection
+    type="latitude_longitude"
+    spheroid="grs80"
+    units="degrees" />
+</domain>
+```
+The output file is used as input to the r2acobs program.
+
+See also [Gary's page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ISAgsd_Rainfields3#) on regridding rainfall data for verification]
+
 ## Update Log
 
  * (201706XX) Added option to unpack fields.
