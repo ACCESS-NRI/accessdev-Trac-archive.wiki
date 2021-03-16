@@ -2,7 +2,7 @@
 
 # Further testing of Rainfields-3 Processing Scripts
 
-Scripts as described [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ISAgsd_RF3_Scripts#).
+Scripts as described [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/gsd_RF3_Scripts#).
 
 Want to get to the point that this is a robust and trusted tool-chain. To do that, will try to test after major changes, or even just after major "pulls" of data for significant development activity (such as the ACCESS C3 physics trials). Keep in mind that I'm comparing RF2 to RF3 products, and 10 minute (RF2) versus 30 minute (RF3) accumulations - ie., expect "smiliar", not "the same".
 
