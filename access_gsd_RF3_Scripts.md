@@ -54,9 +54,7 @@ https://gitlab.bom.gov.au/gsd/Rainfields3_Post_Processing
 
 On-disk locations:
 ```
-terra:   /home/gdietachmayer/python/testing/Rainfields3
-embery:  /home/gsd/gsd_gns/python/testing/Rainfields3
-raijin:  /home/548/gsd548/python/testing/Rainfields3
+Gadi:  /g/data/dp9/slc548/Rainfields3_scripts/
 ```
 
 
@@ -80,7 +78,7 @@ This script copies raw RF3 datafiles from the RF3 server to a location on disk. 
 
 Running and invoking help yields:
 ```
-/home/gsd/gsd_gns/python/testing/Rainfields3> python RF3_getRawData.py -h
+python RF3_getRawData.py -h
 usage: RF3_getRawData.py [-h] [-t TYPE] [-d DOMAIN] [-s START] [-e END]
                          [-i INCR] [-v {on,off}]
 
@@ -105,34 +103,11 @@ A simple invocation to grab some data:
 ```
 python RF3_getRawData.py -s 201609272300 -e 201609280700 -v on
 ```
-produces terminal-log output
+
+and creates files such as:
+
 ```
-/home/gsd/gsd_gns/RF3_Data/Raw/310/2016/09/27/310_20160927_230000.prcp-c60.nc 
-http://sdc-srep-dev01.bom.gov.au/rainfields/archive/data_2/prcp-c60/310/2016/09/27/310_20160927_230000.prcp-c60.nc 
-
-
-/home/gsd/gsd_gns/RF3_Data/Raw/310/2016/09/28/310_20160928_000000.prcp-c60.nc 
-http://sdc-srep-dev01.bom.gov.au/rainfields/archive/data_2/prcp-c60/310/2016/09/28/310_20160928_000000.prcp-c60.nc 
-
-
-/home/gsd/gsd_gns/RF3_Data/Raw/310/2016/09/28/310_20160928_010000.prcp-c60.nc 
-http://sdc-srep-dev01.bom.gov.au/rainfields/archive/data_2/prcp-c60/310/2016/09/28/310_20160928_010000.prcp-c60.nc 
-
-
-......
-
-
-/home/gsd/gsd_gns/RF3_Data/Raw/310/2016/09/28/310_20160928_060000.prcp-c60.nc 
-http://sdc-srep-dev01.bom.gov.au/rainfields/archive/data_2/prcp-c60/310/2016/09/28/310_20160928_060000.prcp-c60.nc 
-
-
-/home/gsd/gsd_gns/RF3_Data/Raw/310/2016/09/28/310_20160928_070000.prcp-c60.nc 
-http://sdc-srep-dev01.bom.gov.au/rainfields/archive/data_2/prcp-c60/310/2016/09/28/310_20160928_070000.prcp-c60.nc 
-```
-
-and creates directories and retrieves files such as:
-```
-/home/gsd/gsd_gns/RF3_Data/Raw/310/2016/09/28> ls
+> ls
 310_20160928_000000.prcp-c60.nc  310_20160928_040000.prcp-c60.nc
 310_20160928_010000.prcp-c60.nc  310_20160928_050000.prcp-c60.nc
 310_20160928_020000.prcp-c60.nc  310_20160928_060000.prcp-c60.nc
@@ -142,7 +117,7 @@ and creates directories and retrieves files such as:
 
 Search the log-output for "ERROR" to spot any retrievals that have failed.
 
-The "/home/gsd/gsd_gns/RF3_Data" top-level directory is controllable by the TOPDIR variable discussed earlier. The "Raw" refers to the fact that all we have done is retrieve the data with absolutely no post-processing. "310" is the radar-domain-code, and the rest of the path is the usual date-tree-structure.
+The top-level directory output directory is controllable by the TOPDIR variable discussed earlier. The "Raw" refers to the fact that all we have done is retrieve the data with absolutely no post-processing. "310" is the radar-domain-code, and the rest of the path is the usual date-tree-structure.
 
 ## Run-able script two: *RF3_toCurvLatLon.py*
 
@@ -180,26 +155,11 @@ We process the raw data we generated previously, by running:
 ```
 python RF3_toCurvLatLon.py -s 201609272300 -e 201609280700 -v on
 ```
-which produces terminal-log output:
+
+and creates files such as:
+
 ```
-Copying (from/to):  /home/gsd/gsd_gns/RF3_Data/Raw/310/2016/09/27/310_20160927_230000.prcp-c60.nc
-         /home/gsd/gsd_gns/RF3_Data/Curv/310/2016/09/27/310_20160927_230000.prcp-c60_curv.nc
-
-
-In /home/gsd/gsd_gns/RF3_Data/Curv/310/2016/09/27, applying command: 
-   anc_grid_add_geodetic_coords   310_20160927_230000.prcp-c60_curv.nc   precipitation
-
-.........
-
-Copying (from/to):  /home/gsd/gsd_gns/RF3_Data/Raw/310/2016/09/28/310_20160928_070000.prcp-c60.nc
-         /home/gsd/gsd_gns/RF3_Data/Curv/310/2016/09/28/310_20160928_070000.prcp-c60_curv.nc
-
-In /home/gsd/gsd_gns/RF3_Data/Curv/310/2016/09/28, applying command: 
-   anc_grid_add_geodetic_coords   310_20160928_070000.prcp-c60_curv.nc   precipitation
-```
-and creates directories and retrieves files such as:
-```
-/home/gsd/gsd_gns/RF3_Data/Curv/310/2016/09/28> ls
+> ls
 310_20160928_000000.prcp-c60_curv.nc  310_20160928_040000.prcp-c60_curv.nc
 310_20160928_010000.prcp-c60_curv.nc  310_20160928_050000.prcp-c60_curv.nc
 310_20160928_020000.prcp-c60_curv.nc  310_20160928_060000.prcp-c60_curv.nc
@@ -254,26 +214,10 @@ python RF3_toRegLatLon.py -s 201609272300 -e 201609280700 -r Test_Buckland -v on
 ```
 
 which produces terminal log output of
+
+An example of the generated files is:
 ```
-cdo remapbil,/home/gsd/gsd_gns/RF3_Data/Reg_LatLon/310/Test_Buckland/grid_desc.txt  
-   /home/gsd/gsd_gns/RF3_Data/Curv/310/2016/09/27/310_20160927_230000.prcp-c60_curv.nc  
-   /home/gsd/gsd_gns/RF3_Data/Reg_LatLon/310/Test_Buckland/2016/09/27/310_20160927_230000.prcp-c60_Test_Buckland.nc 
-
-cdo remapbil: Processed 5022500 values from 1 variable over 1 timestep ( 7.13s )
-
-.........
-
-cdo remapbil,/home/gsd/gsd_gns/RF3_Data/Reg_LatLon/310/Test_Buckland/grid_desc.txt  
-   /home/gsd/gsd_gns/RF3_Data/Curv/310/2016/09/28/310_20160928_070000.prcp-c60_curv.nc  
-   /home/gsd/gsd_gns/RF3_Data/Reg_LatLon/310/Test_Buckland/2016/09/28/310_20160928_070000.prcp-c60_Test_Buckland.nc 
-
-cdo remapbil: Processed 5022500 values from 1 variable over 1 timestep ( 7.55s )
-
-```
-
-An example of the resultant directory-structure and generated files is:
-```
-/home/gsd/gsd_gns/RF3_Data/Reg_LatLon/310/Test_Buckland/2016/09/28> ls
+> ls
 310_20160928_000000.prcp-c60_Test_Buckland.nc
 310_20160928_010000.prcp-c60_Test_Buckland.nc
 310_20160928_020000.prcp-c60_Test_Buckland.nc
