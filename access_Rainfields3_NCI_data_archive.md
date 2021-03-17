@@ -10,7 +10,7 @@ Gary used to collect and archive Rainfields3 data on NCI to be used for things s
 
  - I update these data once per month, usually at the start of the month.​
 
- - These data are located here on Gadi:​ [ /g/data/dp9/slc548/Rainfields3_Data​ ]
+ - These data are located here on Gadi:​ ` /g/data/dp9/slc548/Rainfields3_Data​ `
 
  - Currently 1.1Tb on my /data allocation!​
 
