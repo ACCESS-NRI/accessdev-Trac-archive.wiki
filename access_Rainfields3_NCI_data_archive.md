@@ -5,7 +5,7 @@
 ```
 ----
 [[PageOutline]]
-
+ = Rainfields3 Archive
 Gary used to collect and archive Rainfields3 data on NCI to be used for things such as verification. I (Shaun) have taken this over. There are currently rainfields3 data sitting on disk at NCI from 2016 through to (approximately) present. 
  - I update these data once per month, usually at the start of the month.​
  - These data are located here on Gadi:​ ` /g/data/dp9/slc548/Rainfields3_Data​ `
@@ -19,4 +19,5 @@ Proposed archival policy for these observations:​
   - Move them to `slc548/Rainfields3_Data` on MDSS.​
   - Remove the data from the dp9 data disk.
 
-[Copy](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/gsd_RF3_Scripts#) of Gary's wiki from Logan
+= Scripts to process the Rainfields3 data
+[Copy](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/gsd_RF3_Scripts#) of Gary's wiki from Logan describing his scripts to process the rainfields data.
