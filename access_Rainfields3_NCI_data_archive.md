@@ -14,4 +14,12 @@ Gary used to collect and archive Rainfields3 data on NCI to be used for things s
 
  - Currently 1.1Tb on my /data allocation!​
 
+Proposed archival policy for these observations:​
+ - Retain the last ~12 months on disk​
+ - Move all older data onto MDSS​
+ - I have written some scripts to zip up the data and move to MDSS​
+  - Zip up all observations for a given day.​
+  - Move them to `slc548/Rainfields3_Data` on MDSS.​
+  - Remove the data from the dp9 data disk.
+
 [Copy](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/gsd_RF3_Scripts#) of Gary's wiki from Logan
