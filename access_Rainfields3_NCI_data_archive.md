@@ -6,4 +6,12 @@
 ----
 [[PageOutline]]
 
+Gary used to collect and archive Rainfields3 data on NCI to be used for things such as verification. I (Shaun) have taken this over. There are currently rainfields3 data sitting on disk at NCI from 2016 through to (approximately) present. 
+
+ - I update these data once per month, usually at the start of the month.​
+
+ - These data are located here on Gadi:​ [ /g/data/dp9/slc548/Rainfields3_Data​ ]
+
+ - Currently 1.1Tb on my /data allocation!​
+
 [Copy](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/gsd_RF3_Scripts#) of Gary's wiki from Logan
