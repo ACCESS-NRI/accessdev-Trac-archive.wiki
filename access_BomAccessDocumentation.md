@@ -27,6 +27,8 @@ Links to Bureau internal wiki page, i.e. Bureau-only access.
  * [WenmingLu, 27/04/2020] [User Guide: Managing dp9 resources](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-dp9-management#)
  * [VinodKumar,JinLee, 16/01/2020] [BOM conda package and environment manager](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-conda#)
  * [TanLe 17/09/2019] [BOM Operational ACCESS NWP RDS data archive documentation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/opdata_on_nci_2019#)
+ * [TanLe 16/04/2021] [BOM Operational ACCESS-G3/GE3](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/g3_on_nci#)
+ * [TanLe 16/04/2021] [BOM Operational ACCESS-C3/CE3](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/c3_on_nci#)
  * [MichaelNaughton 23/03/2018] [ACCESS GE2 RDS archive documentation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access_ge2_archive_info#)
  * [TanLe 03/02/2015] [MARS at NCI](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/mars_on_nci#) 
 
