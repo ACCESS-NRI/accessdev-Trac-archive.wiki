@@ -12,7 +12,9 @@ https://my.nci.org.au/mancini/project/wr45/join
 
 */g/data/wr45/ops_aps3/access-g/1/yyyymmdd/hh00/* (operational 23/7/2019 - present)
 
-an/
+hh = 00, 06, 12, 18Z
+
+an/ (analysis, valid at time of model run 00/06/12/18Z)
 
  ml/ 70 model levels
 
@@ -135,9 +137,9 @@ vwnd_strs
 wndgust10m
 ```
 
-fc/
+fc/ (forecasts)
 
- ml/ all 70 levels, hourly to 240, subject to storage capacity
+ ml/ all 70 levels, hourly to 240, selected fields can be made available upon request
 
 ```
 air_temp
@@ -157,7 +159,7 @@ wnd_ucmp
 wnd_vcmp
 ```
 
- pl/ same pressure levels as analysis, hourly to 84, then 3 hourly to 240
+ pl/ same pressure levels as analysis, hourly to 84, then 3 hourly to 240, to be made available upon request
 
 ```
 air_temp
@@ -212,7 +214,7 @@ wndgust10m
 
 00/12Z with pf # 001-017, 06/18Z with pf 018-034
 
-ml/ all 70 model levels, hourly to 246, subject to storage capacity
+ml/ all 70 model levels, hourly to 246, selected fields to be made available upon request
 
 ```
 air_temp
