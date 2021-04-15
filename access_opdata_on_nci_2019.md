@@ -186,9 +186,9 @@ wndgust10m
 
  00/12Z with pf # 001-017, 06/18Z with pf 018-034
 
-* /g/data/ja4/dev_aps3/access-ge/3001/yyyymmdd/hh00 (pre-operational period 01112018 - 22072019)
+* /g/data/ja4/dev_aps3/access-ge/3001/yyyymmdd/hh00 (pre-operational period 20181101 - 20190722)
 
-* /g/data/wr45/ops_aps3/access-ge/1/yyyymmdd/hh00 (operational data 23072019 - present)
+* /g/data/wr45/ops_aps3/access-ge/1/yyyymmdd/hh00 (operational data 20190723 - present)
 
 pl/ 3-hourly data with same set of fields and pressure levels as ACCESS-G
 
@@ -200,7 +200,7 @@ sfc/ 3-hourly data except accum_prcp (hourly) with same set of fields as ACCESS-
 
  ** ACCESS-G **
 
-* /g/data/lb4/ops_aps2/access-g/1/yyyymmdd/hh00/ (20160316 - present, cessation to be advised)
+* /g/data/lb4/ops_aps2/access-g/1/yyyymmdd/hh00/ (20160316 - 20190722, cessation to be advised)
 
 an/
 
@@ -336,7 +336,7 @@ iau-start-dump.yyyymmddhh00
 
  ** ACCESS-R **
 
-* /g/data/lb4/ops_aps2/access-r/1/yyyymmdd/hh00 (20160607 - present, not to continue in APS3 with cessation to be advised)
+* /g/data/lb4/ops_aps2/access-r/1/yyyymmdd/hh00 (20160607 - 20200925)
 
  NWP data as per ACCESS-G but with hourly forecast to 75hr
 
@@ -354,7 +354,7 @@ pi_20190901hh/
 
 * /g/data/lb4/ops_aps2/access-xx/3001/yyyymmdd/hh00 (pre-operational data 20170723 - 20180319)
 
-* /g/data/lb4/ops_aps2/access-xx/1/yyyymmdd/hh00 (operational data 20180320 - present)
+* /g/data/lb4/ops_aps2/access-xx/1/yyyymmdd/hh00 (operational data 20180320 - 20200924)
 
  same set of fields and levels as per ACCESS-G but with hourly forecast to 36hr, plus
 
