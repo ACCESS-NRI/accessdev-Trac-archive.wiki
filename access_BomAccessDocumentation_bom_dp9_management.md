@@ -14,7 +14,7 @@ These procedures are managed by the *dp9* resource manager. Currently, Wenming L
 *dp9* has been allocated storage space on ***/scratch***, ***/g/data***, and ***mdss*** (tape drive), as well as computing resources.
 
 ### Resources
- * The computing resource allocated to *dp9* sits at [[span(style=color: #FF0000, 9MSU )]], which is subject to updates each quarter and during a quarter.
+ * The computing resource allocated to *dp9* sits at [[span(style=color: #FF0000, 18MSU )]], which is subject to updates each quarter and during a quarter.
  * ***/g/scratch/dp9*** on *gadi* has large amount of disk ([[span(style=color: #FF0000, 1200T )]]) and inodes space, but it has limited lifetime, with a 3 months data deletion policy.
  * ***/g/data/dp9*** has total disk space of [[span(style=color: #FF0000, 220T )]] and [[span(style=color: #FF0000, 45 Million inodes )]]; ***/g/data/dp9*** is accessible from *accessdev* as well as *gadi*.
  * *dp9* has on mdss tape drive total of [[span(style=color: #FF0000, 1700T )]] and [[span(style=color: #FF0000, 82.1 Million inodes )]].
@@ -46,6 +46,7 @@ These procedures are managed by the *dp9* resource manager. Currently, Wenming L
 [Policy: dp9 Resource Management](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-dp9-management/policy#)
 
 [MDSS migration](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-dp9-management/MDSS;#)
+[dp9 tools](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation/bom-dp9-management/user_guide#)
 
 
 
