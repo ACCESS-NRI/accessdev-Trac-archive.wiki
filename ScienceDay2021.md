@@ -1,23 +1,17 @@
-# DRAFT
 
-= ACCESS Science Day(s)  - Thursday 10th and/or Friday 11th June 2021= 
+= ACCESS Science Days  - Thursday 10th and Friday 11th June 2021= 
 
-An ACCESS science day is being planned for 10th and/or 11th June, 2021 (times to be confirmed), open to anyone who works with or is interested in the Australian Community Climate and Earth System Simulator (ACCESS). The aim is to share current work with ACCESS and both science and technical presentations are welcome. 
+## Invitation to present
+ACCESS science days are being planned for 10th and 11th June 2021, open to anyone who works with or is interested in the Australian Community Climate and Earth System Simulator (ACCESS). The aim is to share recent work with ACCESS including both science and technical presentations. We anticipate grouping presentations into themed sessions such as high-resolution modelling, CMIP6 and ocean modelling but all topics are welcome.
 
+Most presentations will be short (10 minutes, maximum 5 slides) with the option of some slightly longer invited or key-note presentations. 
 
- 
-The meeting will be held by video conference across a number of sites (TBC):
+Subject to COVID restrictions, we strongly encourage you to attend in person at your nearest location (CSIRO Hobart, CSIRO Aspendale, BoM Docklands, ANU, UNSW). Registration will be required to meet COVID requirements and for catering, depending on venue.
 
- 
- 
-Subject to COVID restrictions, we strongly encourage you to attend in person at your nearest location (lunch provided). 
+If you would like to present, please email chloe.mackallah at csiro.au or charmaine.franklin at bom.gov.au  by Monday 10th May with your name, institution and the title of your presentation.
 
+If you are interested in attending, please mark the date in your diary. A second notice will be distributed once the program has been prepared with registration information. 
 
-
-If you would like to present, please email TBC by  with your name, institution and the title of your presentation.
-
-
-A second notice will be distributed once the program has been prepared and to provide any venue specific information.
 
 ----
 Back to [ACCESS Wiki main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
