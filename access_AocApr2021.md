@@ -1,4 +1,3 @@
-# DRAFT - to be completed
 
 = ACCESS Oversight Committee - Notes from the 22nd April 2021
 
@@ -6,7 +5,7 @@
 
  * Agreed on ACCESS Science Day for June 10-11 (avoiding full days) with groups meeting, where COVID safe, in key centres (Monash not available, Aspendale and BoM possible, UNSW and ANU happy to host, Hobart could be CSIRO and/or UTas)
  * Sessions to include high-res modelling, CMIP6, ocean modelling etc.
- * Suggested invited/keynote presentations so not just all short talks. Talks could include international/national future directions of modelling, CMIP and update on ACCESS-NRI, NESP Climate Systems Hub
+ * Suggested invited/keynote presentations in addition to short talks. Talks could include international/national future directions of modelling, CMIP and update on ACCESS-NRI, NESP Climate Systems Hub
  * R Law, C Franklin, A Kiss, C Mackallah to start organising. First notice ready for distribution by 26 April.
 
 ## 2. National modelling strategy discussion
@@ -30,7 +29,7 @@
 === Universities
  * Hiring next round of post-docs including some for modelling. Expect delays in getting people started (COVID etc)
  * CMIP6 analysis work ongoing
- * New CO2 bid being prepared including ACCESS. Ambition of climate modelling at ~1 km scale as a science tool for understanding mechanisms.
+ * New COE bid being prepared including ACCESS. Ambition of climate modelling at ~1 km scale as a science tool for understanding mechanisms.
 
 === CSIRO
  * Nothing to report
@@ -59,12 +58,13 @@
 == 3. ACCESS-NRI
 
 
- * 
+ * Work continues on the collaboration agreement, governance, partner input and appointing an interim director
+ * A face-to-face planning meeting would be valuable once the interim director is in place.
 
  == 4. Other business
- * 
+ * AOC keen for a briefing on CaRSA and implications for modelling once any information about further funding
 
- == 5. Next meeting 
+ == 5. Next meeting 27 May 2021
 
 
 
