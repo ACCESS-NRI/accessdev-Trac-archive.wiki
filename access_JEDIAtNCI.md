@@ -211,6 +211,9 @@ JEDI uses the Agile code development method and so the `develop` branches of var
 | --- | --- |
 | | |
 | Yannick Tremolet | JEDI project lead |
+| Mark Miesch | ???? |
+| ???? | ???? |
+| Steve Vahl | UKMO liaison in the JEDI - Model interfaces team |
 
 ## People in UKMO working on NG-OPS and NG-DA
 
