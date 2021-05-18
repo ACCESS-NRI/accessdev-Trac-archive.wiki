@@ -20,7 +20,7 @@ This is the main landing page for all general users and developers of the Austra
 
 = Events
 
-  * [ACCESS Science Day(s), June 10-11 2021](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ScienceDay2021#)
+  * [ACCESS Science Days, June 10-11 2021](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ScienceDay2021#)
   
 
   * [Previous events](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/PreviousEvents#)
