@@ -12,6 +12,10 @@ If you would like to present, please email chloe.mackallah at csiro.au or charma
 
 If you are interested in attending, please mark the date in your diary. A second notice will be distributed once the program has been prepared with registration information. 
 
+## Draft Program
+ * [Thursday 10th June](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ThursProg#)
+ * [Friday 11th June](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/FriProg#)
+
 
 ----
 Back to [ACCESS Wiki main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
