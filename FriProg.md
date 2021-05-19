@@ -5,6 +5,8 @@
 | **Time** | **Name** | **Title** |
 | --- | --- | --- |
 |10:15||**Coffee** |
+||||
+|||**Session 4:** Numerical Weather Prediction |
 |10:30||**Welcome** |
 |10:35|Stuart Moore  |**Keynote:** NIWA updates |
 |10:50|Monika Krysta |Australia's National Analysis System (NAS) |
@@ -15,6 +17,8 @@
 |11:30|Nandun Thellamurege |Using METPlus for verification of ACCESS-C3 forecasts |
 |11:50|Belinda Roux |Preliminary evaluation of the new UM high-resolution configuration RAL3 |
 |12:00||**Lunch** |
+||||
+|||**Session 5:** Chemistry, Regional, and Next Generation Modelling|
 |13:00||**Gather/messages** |
 |13:05|Michael Grose |**Keynote:** CMIP6 climate sensitivities and implications for projections |
 |13:20|Ashok Luhar |Improved parameterisations of lightning-produced NOx and their impact on tropospheric composition in ACCESS-UKCA |
@@ -25,6 +29,8 @@
 |14:10|Dave Lee |Structure preserving methods in non-hydrostatic atmospheric modelling using mixed finite elements |
 |14:20|Joerg Henrichs |Using PSyclone in Nex Gen Model Development |
 |14:30||**Afternoon break** |
+||||
+|||**Session 6:** Land Modelling|
 |15:00|Huqiang Zhang |River routing in ACCESS-G: preliminary results and future opportunities |
 |15:10|Chiara Holgate |Land-atmosphere coupling in BARPA |
 |15:20|Ian Harman |CABLE in ACCESS-CM2: a closer look |
