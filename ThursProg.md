@@ -18,7 +18,7 @@
 |11:50|Hongyan Zhu |SST sensitivities in ACCESS climate model |
 |12:00||**Lunch** |
 ||||
-|||**Session 2:** Sub-km, Seasonal, Ocean 1|
+|||**Session 2:** Sub-km Modelling, Seasonal Forecasting, and Ocean Modelling 1|
 |13:00||**Gather/messages** |
 |13:05|Christian Jakob |**Keynote:** The Digital Earths initiative in WCRP |
 |13:20|Tim Raupach |Evaluation of hail proxies in Aus400 |
@@ -30,7 +30,7 @@
 |14:20|Andrew Kiss |Sea ice in ACCESS-OM2 |
 |14:30||**Afternoon break** |
 ||||
-|||**Session 3:** Ocean 2|
+|||**Session 3:** Ocean Modelling 2|
 |15:00|Adele Morrison |Remote control of ocean temperature on the West Antarctic Peninsula by Weddell Sea dense water formation |
 |15:10|Matt England |CMIP6-forced high resolution ocean/sea-ice projections using the ACCESS-OM-01 model |
 |15:20|Dipayan Choudhury |Sensitivity of carbon cycle feedbacks to a warming Southern Ocean |
