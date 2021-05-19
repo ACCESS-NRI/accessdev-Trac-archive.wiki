@@ -5,6 +5,8 @@
 | **Time** | **Name** | **Title** |
 | --- | --- | --- |
 |10:15||**Coffee**  |
+||||
+|||**Session 1:** CMIP6|
 |10:30||**Welcome** |
 |10:35|Simon Marsland |**Keynote:** NESP Climate Systems Hub and ACCESS |
 |10:50|Harun Rashid |Climate variability and change in ACCESS and other CMIP6 models |
@@ -15,6 +17,8 @@
 |11:30|Ariaan Purich |Historical and future projected warming of Antarctic Shelf Bottom Water in CMIP6 models |
 |11:50|Hongyan Zhu |SST sensitivities in ACCESS climate model |
 |12:00||**Lunch** |
+||||
+|||**Session 2:** Sub-km, Seasonal, Ocean 1|
 |13:00||**Gather/messages** |
 |13:05|Christian Jakob |**Keynote:** The Digital Earths initiative in WCRP |
 |13:20|Tim Raupach |Evaluation of hail proxies in Aus400 |
@@ -25,6 +29,8 @@
 |14:10|Andy Hogg |COSIMA Mark 2: Towards an ACCESS-OM3 |
 |14:20|Andrew Kiss |Sea ice in ACCESS-OM2 |
 |14:30||**Afternoon break** |
+||||
+|||**Session 3:** Ocean 2|
 |15:00|Adele Morrison |Remote control of ocean temperature on the West Antarctic Peninsula by Weddell Sea dense water formation |
 |15:10|Matt England |CMIP6-forced high resolution ocean/sea-ice projections using the ACCESS-OM-01 model |
 |15:20|Dipayan Choudhury |Sensitivity of carbon cycle feedbacks to a warming Southern Ocean |
