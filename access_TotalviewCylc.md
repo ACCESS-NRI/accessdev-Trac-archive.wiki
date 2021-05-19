@@ -107,7 +107,7 @@ authorized to connect to this X server.
 A workaround is to shut down the suite and restart it. This seems to fix the problem.
 
 -------------------
-= Using Totalview on gadi
+= Using Totalview on gadi (using reverse connections)
 
 == Job configuration
 
@@ -115,19 +115,19 @@ In your suite, or job, you could avoid using rose mpi-run, and instead use an ex
 
 Make sure that any variables that are used by rose-mpi-launch to do something, are instead defined otherwise, e.g. setting ulimits.
 
-For intel-mpi set the launcher variable to e.g. `tvconnect $(which mpiexec.hydra) --tv --debug -n $NPROC` or whichever are your $ROSE_LAUNCHER_PREOPTS normally.
+For intel-mpi set the launcher variable to e.g. `tvconnect $(which mpiexec.hydra) --tv --debug -n $NPROC` or whichever are your $ROSE_LAUNCHER_PREOPTS normally. __the --debug may not be necessary?__
 `tvconnect` creates a way for a reverse connection to act to connect to totalview once the job begins.
 
 Note for intel-mpi, the mpirun wrapper may not pass `--tv` properly, so explicit specification of mpiexec.hydra is needed.
 
-For openmpi, `--tv` is not needed, and the mpirun wrapper should work.
+For openmpi, `--tv` or `--debug` is not needed (they are synonyms in openmpi), and the mpirun wrapper should work. So just `tvconnect $(which mpirun) -n $NPROC`
 
 Ensure the totalview module is loaded in your PBS job also. And give your job a longer walltime.
 
 == Running Totalview
 On gadi, load the totalview module, and launch totalview. Check under the file menu that it is looking for reverse connections.
 
-Once your job begins on gadi, totalview should give you a prompt to connect to the job. Once you have done so, hit "go" (green play button). It should then ask you what you want to do about starting a parallel job.
+Once your job begins on gadi, totalview should give you a prompt to connect to the job. Once you have done so, hit "go" (green play button). It should then ask you what you want to do about starting a parallel job. Say No, and it will stop. Then you can search for source files and put in break points, then hit play again. Or just let it run until it fails.
 
 Useful pages
 - https://wikis.uni-paderborn.de/pc2doc/Noctua-Software-TotalView (someone else's wiki on using Totalview)
