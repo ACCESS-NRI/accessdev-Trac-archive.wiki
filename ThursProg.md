@@ -10,7 +10,7 @@
 |10:30||**Welcome** |
 |10:35|Simon Marsland |**Keynote:** NESP Climate Systems Hub and ACCESS |
 |10:50|Harun Rashid |Climate variability and change in ACCESS and other CMIP6 models |
-|11:00|Martin Dix |DAMIP simulations with ACCESS-CM2 |
+|11:00|Martin Dix |SSP extension simulations with ACCESS CM2 |
 |11:10|Siobhan O'Farrell |Antarctic sea-ice in CMIP6 |
 |11:20|Josephine Brown |ACCESS-ESM1.5 mid-Holocene simulation |
 |11:40|Nicholas Yeung |ACCESS-ESM1.5: Land–sea temperature contrasts at the Last Interglacial |
