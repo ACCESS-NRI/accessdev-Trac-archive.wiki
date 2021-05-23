@@ -22,7 +22,7 @@
 |13:00||**Gather/messages** |
 |13:05|Michael Grose |**Keynote:** CMIP6 climate sensitivities and implications for projections |
 |13:20|Ashok Luhar |Improved parameterisations of lightning-produced NOx and their impact on tropospheric composition in ACCESS-UKCA |
-|13:30|Sonya Fiddes |Southern Ocean cloud, radiation and aerosol in ACCESS-AM2 |
+|13:30|Sonya Fiddes |Aerosol & cloud modelling over the Southern Ocean in ACCESS-AM2 |
 |13:40|Terry O'Kane |On the Semiannual Formation of Large Scale Three-Dimensional Vortices at the Stratopause |
 |13:50|Harvey Ye |BARPA for climate projections in Australia |
 |14:00|Christian Stassen |Development and assessment of regional atmospheric nudging in ACCESS |
