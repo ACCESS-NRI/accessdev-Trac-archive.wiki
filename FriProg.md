@@ -27,7 +27,7 @@
 |13:50|Harvey Ye |BARPA for climate projections in Australia |
 |14:00|Christian Stassen |Development and assessment of regional atmospheric nudging in ACCESS |
 |14:10|Dave Lee |Structure preserving methods in non-hydrostatic atmospheric modelling using mixed finite elements |
-|14:20|Joerg Henrichs |Using PSyclone in Nex Gen Model Development |
+|14:20|Joerg Henrichs |Using PSyclone in Next Gen Model Development |
 |14:30||**Afternoon break** |
 ||||
 |||**Session 6:** Land Modelling|
