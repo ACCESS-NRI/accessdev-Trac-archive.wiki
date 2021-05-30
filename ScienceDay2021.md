@@ -10,7 +10,11 @@ Feel free to forward the registration link to anyone in your institution or prof
 
 Registration form: https://forms.office.com/r/uVDM9XvrjM
 
-A draft program is available. Presentations will also be available for download after the event.
+*** UPDATE 31/5/2021 ***
+Due to the current COVID-19 situation in Victoria, we will no longer be offering in-person options at the BoM Docklands, or CSIRO Aspendale. If you have registered for either of these locations, you will now need to attend virtually. 
+Fortunately, the program has not changed, and we will continue to offer in-person gatherings at all other locations (CSIRO Hobart, UNSW, and ANU).
+
+A draft program is available.
 ## Draft Program
  * [Thursday 10th June](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ThursProg#)
  * [Friday 11th June](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/FriProg#)
