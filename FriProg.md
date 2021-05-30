@@ -31,14 +31,14 @@
 |14:30||**Afternoon break** |
 ||||
 |||**Session 6:** Land Modelling|
-|15:00|Richard Coleman |ACCESS-NRI Overview |
-|15:10|Huqiang Zhang |River routing in ACCESS-G: preliminary results and future opportunities |
-|15:20|Chiara Holgate |Land-atmosphere coupling in BARPA |
-|15:30|Ian Harman |CABLE in ACCESS-CM2: a closer look |
-|15:40|Tilo Ziehn |Land Use in ACCESS-ESM1.5 for CMIP6 |
-|15:50|Mengyuan Mu |Exploring how groundwater buffers the influence of heatwaves on vegetation function during multi-year droughts |
-|16:00|Jatin Kala |Crop albedo enhancement reduces the intensity of heatwaves under future climate |
-|16:10||**Finish** |
+|14:50|Richard Coleman |ACCESS-NRI Overview |
+|15:00|Huqiang Zhang |River routing in ACCESS-G: preliminary results and future opportunities |
+|15:10|Chiara Holgate |Land-atmosphere coupling in BARPA |
+|15:20|Ian Harman |CABLE in ACCESS-CM2: a closer look |
+|15:30|Tilo Ziehn |Land Use in ACCESS-ESM1.5 for CMIP6 |
+|15:40|Mengyuan Mu |Exploring how groundwater buffers the influence of heatwaves on vegetation function during multi-year droughts |
+|15:50|Jatin Kala |Crop albedo enhancement reduces the intensity of heatwaves under future climate |
+|16:00||**Finish** |
 # Attachments
 
 - [0.5.Michael_Grose_ACCESS2021.pptx](https://accessdev.nci.org.au/trac/attachment/FriProg/0.5.Michael_Grose_ACCESS2021.pptx)
