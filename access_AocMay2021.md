@@ -12,7 +12,7 @@
 a. Acknowledgement of Country
 b. Confirmation of agenda
 
-++ 2. ACCESS-NRI 
+== 2. ACCESS-NRI 
 * a. Update (Dale Holland) 
 
 Dale Holland introduced Richard Coleman as proposed Interim Director ACCESS-NRI. RC has been introduced to ANU DVC, which went well. RC will be in Canberra in following weeks for further discussions. On-going identification of space at ANU, preferably at Research School of Earth Sciences. 
