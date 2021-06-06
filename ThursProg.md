@@ -1,4 +1,4 @@
-### Draft Program - Thursday 10th June
+### Program - Thursday 10th June
 
 [attachment:"TBC.pdf" Program for download/printing]
 
@@ -12,7 +12,7 @@
 |10:50|Harun Rashid |Climate variability and change in ACCESS and other CMIP6 models |
 |11:00|Martin Dix |SSP extension simulations with ACCESS CM2 |
 |11:10|Siobhan O'Farrell |Antarctic sea-ice in CMIP6 |
-|11:20|Josephine Brown |ACCESS-ESM1.5 mid-Holocene simulation |
+|11:20|Tilo Ziehn |Land carbon-cycle feedbacks in ACCESS-ESM1.5 |
 |11:30|Nicholas Yeung |ACCESS-ESM1.5: Land–sea temperature contrasts at the Last Interglacial |
 |11:40|Ariaan Purich |Historical and future projected warming of Antarctic Shelf Bottom Water in CMIP6 models |
 |11:50|Hongyan Zhu |SST sensitivities in ACCESS climate model |
