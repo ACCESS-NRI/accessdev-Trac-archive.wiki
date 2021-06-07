@@ -1,4 +1,4 @@
-### Draft Program - Friday 11th June
+### Program - Friday 11th June
 
 [attachment:"TBC.pdf" Program for download/printing]
 
