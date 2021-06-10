@@ -13,8 +13,8 @@
 |11:00|Jin Lee |A testbed for convective-scale NWP and its application in moisture analysis |
 |11:10|Chun-Hsu Su |Towards enhanced ACCESS-based regional atmospheric reanalysis for Australia |
 |11:20|Stefan Zieger |Verification of ACCESS surface winds for wave modelling |
-|11:40|Chris Bridge |A first look at solar irradiance forecasts from the Bureau's ACCESS NWP model suite |
-|11:30|Nandun Thellamurege |Using METPlus for verification of ACCESS-C3 forecasts |
+|11:30|Chris Bridge |A first look at solar irradiance forecasts from the Bureau's ACCESS NWP model suite |
+|11:40|Nandun Thellamurege |Using METPlus for verification of ACCESS-C3 forecasts |
 |11:50|Belinda Roux |Preliminary evaluation of the new UM high-resolution configuration RAL3 |
 |12:00||**Lunch** |
 ||||
