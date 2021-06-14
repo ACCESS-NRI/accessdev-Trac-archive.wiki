@@ -19,23 +19,23 @@
 |||**Session 2:** Sub-km Modelling, Seasonal Forecasting, and Ocean Modelling 1|
 |13:00||**Gather/messages** |
 |13:05|Christian Jakob |**Keynote:** [[attachment:0.2.Christian_Jakob_WCRP_LHA_DigitalEarths_for_ACCESS.pdf|The Digital Earths initiative in WCRP]] |
-|13:20|Tim Raupach |[[attachment:8.Tim_Raupach_ACCESS_science_days_hail.ppt​x|Evaluation of hail proxies in Aus400]] |
-|13:30|Jesse Greenslade |[[attachment:9.Jesse_Greenslade_ACCESS_Science_Day ACCESS-Fire.pdf​|Preliminary ACCESS-Fire case study outputs]] |
-|13:40|Vinod Kumar |[[attachment:10.Vinod_Kumar_access_science_day_10Jun2020_final.pdf​|Urban modelling for the Paris 2024 Olympics Research Demonstration Project]] |
-|13:50|Debbie Hudson |[[attachment:11.Debbie_Hudson_ACCESS-S2_ACCESSScienceDay_June2021.pptx​|An upgraded seasonal prediction system: ACCESS-S2]] |
-|14:00|Oscar Alves |[[attachment:12.Oscar_Alves_seamless modelling.pptx​|BoM plans for seamless coupled modelling]] |
-|14:10|Andy Hogg |[[attachment:13.Andy_Hogg_ACCESSSciday2021_COSIMA-Mark2.pdf​|COSIMA Mark 2: Towards an ACCESS-OM3]] |
-|14:20|Andrew Kiss |[[attachment:14.Andrew_Kiss_ACCESS_science_days_2021.pdf​|Sea ice in ACCESS-OM2]] |
+|13:20|Tim Raupach |[attachment:8.Tim_Raupach_ACCESS_science_days_hail.pptx​ Evaluation of hail proxies in Aus400] |
+|13:30|Jesse Greenslade |[[attachment:9.Jesse_Greenslade_ACCESS_Science_Day ACCESS-Fire.pdf|Preliminary ACCESS-Fire case study outputs]] |
+|13:40|Vinod Kumar |[attachment:10.Vinod_Kumar_access_science_day_10Jun2020_final.pdf​ Urban modelling for the Paris 2024 Olympics Research Demonstration Project] |
+|13:50|Debbie Hudson |[attachment:11.Debbie_Hudson_ACCESS-S2_ACCESSScienceDay_June2021.pptx​ An upgraded seasonal prediction system: ACCESS-S2] |
+|14:00|Oscar Alves |[attachment:12.Oscar_Alves_seamless_modelling.pptx BoM plans for seamless coupled modelling] |
+|14:10|Andy Hogg |[attachment:13.Andy_Hogg_ACCESSSciday2021_COSIMA-Mark2.pdf​ COSIMA Mark 2: Towards an ACCESS-OM3] |
+|14:20|Andrew Kiss |[attachment:14.Andrew_Kiss_ACCESS_science_days_2021.pdf​ Sea ice in ACCESS-OM2] |
 |14:30||**Afternoon break** |
 ||||
 |||**Session 3:** Ocean Modelling 2|
-|15:00|Adele Morrison |[[attachment:15.Adele_Morrison_weddell_connectivity.pptx​|Remote control of ocean temperature on the West Antarctic Peninsula by Weddell Sea dense water formation]] |
-|15:10|Matt England |[[attachment:16.Matt_England_ACCESS_Science_Day_FINAL.pptx​|CMIP6-forced high resolution ocean/sea-ice projections using the ACCESS-OM-01 model]] |
-|15:20|Dipayan Choudhury |[[attachment:17.Dipayan_Choudhury_20210610.pptx​|Sensitivity of carbon cycle feedbacks to a warming Southern Ocean]] |
-|15:30|David Hutchinson |[[attachment:18.David_Hutchinson_ACCESSSciday2021_paleo.pptx​|Did ocean circulation changes build the Antarctic ice sheet?] |
-|15:40|Kewei Lyu |[[attachment:19.Kewei_Lyu_access_science_day.pptx​|Separating Southern Ocean responses to the surface heat/freshwater/wind forcing]] |
-|15:50|Hakase Hayashida |[[attachment:20.Hakase_Hayashida_access2021.pptx​|Ocean and sea-ice biogeochemistry of ACCESS-OM2]] |
-|16:00|Vassili Kitsios |[[attachment:21.Vassili_Kitsios_ACCESS_science_day.pdf​|Ensemble Kalman Filter Parameter Estimation of Ocean Optical Properties for Reduced Biases in a Coupled General Circulation Model]] |
+|15:00|Adele Morrison |[attachment:15.Adele_Morrison_weddell_connectivity.pptx​ Remote control of ocean temperature on the West Antarctic Peninsula by Weddell Sea dense water formation] |
+|15:10|Matt England |[attachment:16.Matt_England_ACCESS_Science_Day_FINAL.pptx​ CMIP6-forced high resolution ocean/sea-ice projections using the ACCESS-OM-01 model] |
+|15:20|Dipayan Choudhury |[attachment:17.Dipayan_Choudhury_20210610.pptx​ Sensitivity of carbon cycle feedbacks to a warming Southern Ocean] |
+|15:30|David Hutchinson |[attachment:18.David_Hutchinson_ACCESSSciday2021_paleo.pptx​ Did ocean circulation changes build the Antarctic ice sheet?] |
+|15:40|Kewei Lyu |[attachment:19.Kewei_Lyu_access_science_day.pptx​ Separating Southern Ocean responses to the surface heat/freshwater/wind forcing] |
+|15:50|Hakase Hayashida |[attachment:20.Hakase_Hayashida_access2021.pptx​ Ocean and sea-ice biogeochemistry of ACCESS-OM2] |
+|16:00|Vassili Kitsios |[attachment:21.Vassili_Kitsios_ACCESS_science_day.pdf​ Ensemble Kalman Filter Parameter Estimation of Ocean Optical Properties for Reduced Biases in a Coupled General Circulation Model] |
 |16:10||**Finish** |
 # Attachments
 
