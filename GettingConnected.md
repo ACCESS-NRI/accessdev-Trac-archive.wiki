@@ -11,7 +11,7 @@ Through the account management system you can also request to join project group
 
 For information on how to use NCI's facilities, including how to log in, the different storage systems and how to submit jobs to the supercomputer queue see NCI's [supercomputer user's guide](https://opus.nci.org.au/display/Help/Gadi+User+Guide).
 
-NCI provide support to users via an email helpdesk to assist with general issues at `help@nf.nci.org.au`. The ACCESS community also has a specialist helpdesk at `cws_help@nf.nci.org.au` for issues specific to the ACCESS model.
+NCI provide support to users via an email helpdesk to assist with general issues at `help@nci.org.au`. The ACCESS community also has a specialist helpdesk at `cws_help@nci.org.au` for issues specific to the ACCESS model.
 
  * **[Register at NCI](https://my.nci.org.au/mancini)**
 
@@ -25,11 +25,11 @@ Joining the ACCESS group provides access to the Accessdev server, used to config
 
 ### Met Office Account
 
-To access the source code for the atmospheric component of ACCESS, the UK Met Office's Unified Model, as well as the database of model configurations, please ask `cws_help@nf.nci.org.au` for an account on https://code.metoffice.gov.uk. This site is a shared development platform for all groups using the Unified Model, and provides access to ticketing systems where you can track [science](https://code.metoffice.gov.uk/trac/gmed/wiki) and [model code](https://code.metoffice.gov.uk/trac/um/wiki) changes.
+To access the source code for the atmospheric component of ACCESS, the UK Met Office's Unified Model, as well as the database of model configurations, please ask `cws_help@nci.org.au` for an account on https://code.metoffice.gov.uk. This site is a shared development platform for all groups using the Unified Model, and provides access to ticketing systems where you can track [science](https://code.metoffice.gov.uk/trac/gmed/wiki) and [model code](https://code.metoffice.gov.uk/trac/um/wiki) changes.
 
 You are welcome to create new code branches in the shared environment once you have an account, however please read and follow the [working practices](https://code.metoffice.gov.uk/trac/um/wiki/working_practices) of the model when you do so.
 
- * **Request a Met Office Account from `cws_help@nf.nci.org.au`**
+ * **Request a Met Office Account from `cws_help@nci.org.au`**
 
 ### CABLE Account
 
