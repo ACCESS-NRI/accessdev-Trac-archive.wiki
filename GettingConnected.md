@@ -98,6 +98,12 @@ mosrs-auth
 ```
 to save your Met Office password for 12 hours. 
 
+Check that this has worked by running
+```
+svn info https://code.metoffice.gov.uk/svn/um
+```
+It may ask for a password the first time you run 'svn info', as it hasn't seen the server before, but after that a password should no longer be required.
+
 ## Checking your Configuration
 
 To check your configuration is working correctly, and that Rose will be able to submit model runs to the Gadi supercomputer, you can run the command:
