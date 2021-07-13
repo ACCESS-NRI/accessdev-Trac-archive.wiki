@@ -123,6 +123,8 @@ Your default project for cylc jobs is w35
     * You can change this in your '~/.rashrc' file on Accessdev
 ```
 
+If you get errors with the SSH connections, make sure you can manually SSH from Gadi to Accessdev and back - you may need to approve the server's host key manually.
+
 <!--
 ## Running a test suite
 
