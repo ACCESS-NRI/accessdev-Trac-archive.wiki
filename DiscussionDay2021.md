@@ -35,5 +35,12 @@ What do you need to do now?
    * Land use and land management, NETs, Geoengineering, carbon sequestration, disturbances, thresholds / tipping points, …
  * New or updated components / configurations required, for example:
    * Dynamic vegetation, fire model, improved representation of ocean and land bgc cycles, non-CO2 greenhouse gases, …
+
+### Enhancing ACCESS' research capability (Christian Jakob)
+
+Many modelling centres maintain modelling capabilities that allow the model to be used for fundamental research. Examples are Aquaplanet or Radiative-Convective Equilibrium versions of the atmosphere; The ability to nudge the model towards observations; … We don’t do such capabilities but rather focus on application-ready models. Hence, research using such model versions is either not done or done with overseas models. In this group we should discuss if that is ok, and if it is not, what capabilities we should have and what would be required to build them.
+
+### Palaeoclimate (Laurie Menviel, Jo Brown)
+
 ----
 Back to [ACCESS Wiki main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
