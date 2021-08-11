@@ -19,5 +19,18 @@ What do you need to do now?
  * If you would like to lead one of the research area discussion groups, please email rachel.law at csiro.au by 5pm, 13th August with your proposed research area. We will also be approaching people to make sure we have a good spread of topics and to keep each group small enough to allow everyone to be part of the conversation, given the virtual format.
  * Look out for another email next week with a registration form. This will allow you to choose which discussion groups you would like to be participate in. If you did not receive this email directly as an ACCESS Science Day participant, please send your email address to chloe.mackallah at csiro.au to make sure you are sent the registration form.
 
+## Research Area discussion groups and contacts
+
+### Composition-climate ACCESS modelling (Matt Woodhouse)
+ * tropospheric aerosol (particularly marine aerosol and clouds)
+ * connecting aerosol and clouds / improving the cloud scheme
+ * need to model stratospheric aerosol (geo-engineering; next Pinatubo)
+ * whole atmosphere chemistry (including stratospheric ozone; hydrogen)
+ * connections to other parts of the earth system
+ * ease of collaboration with other UM users (in particular staying up to date with UM releases)
+
+### Managing carbon / Earth System Modelling (Tilo Ziehn)
+
+
 ----
 Back to [ACCESS Wiki main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
