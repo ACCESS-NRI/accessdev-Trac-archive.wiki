@@ -30,7 +30,10 @@ What do you need to do now?
  * ease of collaboration with other UM users (in particular staying up to date with UM releases)
 
 ### Managing carbon / Earth System Modelling (Tilo Ziehn)
-
-
+ * Research questions / opportunities, for example:
+   * Role of Australian land and oceans in mitigation / adaptation and contribution to net-zero emissions
+   * Land use and land management, NETs, Geoengineering, carbon sequestration, disturbances, thresholds / tipping points, …
+ * New or updated components / configurations required, for example:
+   * Dynamic vegetation, fire model, improved representation of ocean and land bgc cycles, non-CO2 greenhouse gases, …
 ----
 Back to [ACCESS Wiki main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
