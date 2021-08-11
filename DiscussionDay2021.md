@@ -1,0 +1,23 @@
+= ACCESS Discussion Day  - Friday 27th August 2021= 
+
+## Information distributed 11/8/21 to ACCESS Science Day participants
+We would like to invite you to be part of an ACCESS Discussion Day on Friday August 27th. The aim is to bring together people from across the ACCESS community in an online forum, to talk about the research areas where ACCESS is used (or could be used) and ACCESS developments, both planned and needed. Everyone is welcome, including both ACCESS developers and users, including users of ACCESS model output, and those at all career stages. 
+
+Please pass this invitation on to anyone who might be interested.
+
+
+The likely format for the day will be:
+
+ * 10.00-10.30: Introductory plenary session with short talks on program/institutional ACCESS needs/priorities.
+ * 10:45-12:15: Small-group, parallel sessions themed by research area, or spatial/temporal scale. Each group will be asked to complete a template to provide input to the afternoon session, but otherwise the session time is free to be used as needed.
+ * 12:30-13:00: Plenary session to report back on the discussion groups.
+ * 14:00-15:45: Parallel sessions focused on ACCESS-NRI planning, in groups focused on each anticipated ACCESS-NRI team.
+ * 15:45-16:00: Plenary session. 
+ 
+What do you need to do now?
+ * Mark the date in your calendar if you’d like to participate.
+ * If you would like to lead one of the research area discussion groups, please email rachel.law at csiro.au by 5pm, 13th August with your proposed research area. We will also be approaching people to make sure we have a good spread of topics and to keep each group small enough to allow everyone to be part of the conversation, given the virtual format.
+ * Look out for another email next week with a registration form. This will allow you to choose which discussion groups you would like to be participate in. If you did not receive this email directly as an ACCESS Science Day participant, please send your email address to chloe.mackallah at csiro.au to make sure you are sent the registration form.
+
+----
+Back to [ACCESS Wiki main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
