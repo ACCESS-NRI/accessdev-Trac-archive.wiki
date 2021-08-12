@@ -42,5 +42,19 @@ Many modelling centres maintain modelling capabilities that allow the model to b
 
 ### Palaeoclimate (Laurie Menviel, Jo Brown)
 
+### From CMIP6 to CMIP7 (Julie Arblaster, Michael Grose)
+ * CMIP for projections - climate sensitivity, large ensembles, spatial resolution
+ * Weighting of models, implications for ACCESS(-CM2) as a 'low likelihood, high warming category' model
+ * CMIP panel discussion of CMIP7 and input from Australian community
+ * Australian ambitions for CMIP7
+
+
+### Coupled Earth System modelling of high latitude regions in the Southern Hemisphere (Petra Heil)
+ * Required development of full(er) BGC processes with view to link into atmosphere numerical modules.
+ * Coupled ocean-sea ice-BGC-atmosphere modelling: The Marginal-Ice-Zone [MIZ] case study of the DMS pathway from the ocean and sea ice to aerosols and clouds.
+ * Metrics for model assessment.
+ * The challenge of forecasting versus a balanced system.
+
+
 ----
 Back to [ACCESS Wiki main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
