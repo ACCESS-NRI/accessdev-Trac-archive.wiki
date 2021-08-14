@@ -41,6 +41,10 @@ What do you need to do now?
 Many modelling centres maintain modelling capabilities that allow the model to be used for fundamental research. Examples are Aquaplanet or Radiative-Convective Equilibrium versions of the atmosphere; The ability to nudge the model towards observations; … We don’t do such capabilities but rather focus on application-ready models. Hence, research using such model versions is either not done or done with overseas models. In this group we should discuss if that is ok, and if it is not, what capabilities we should have and what would be required to build them.
 
 ### Palaeoclimate (Laurie Menviel, Jo Brown)
+ * Existing and planned paleo-experiments
+ * Strategies and/or requirements to upscale capabilities
+ * Desirable additional/updated components (e.g. dynamic vegetation, Si in oceanic bgc, non-CO2 greenhouse gases…)
+
 
 ### From CMIP6 to CMIP7 (Julie Arblaster, Michael Grose)
  * CMIP for projections - climate sensitivity, large ensembles, spatial resolution
