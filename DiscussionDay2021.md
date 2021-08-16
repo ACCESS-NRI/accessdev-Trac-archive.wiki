@@ -67,7 +67,7 @@ Many modelling centres maintain modelling capabilities that allow the model to b
 
 ### Convective processes, clouds and rainfall (Todd Lane, Chun-Hsu Su)
 
-### Urban, fire, smoke and air-quality (Charmaine Franklin)
+### Urban, fire, smoke, dust and air-quality (Charmaine Franklin)
 
 
 ----
