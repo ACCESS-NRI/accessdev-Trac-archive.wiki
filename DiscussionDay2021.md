@@ -74,6 +74,11 @@ Many modelling centres maintain modelling capabilities that allow the model to b
 ### Convective processes, clouds and rainfall (Todd Lane, Chun-Hsu Su)
 
 ### Urban, fire, smoke, dust and air-quality (Charmaine Franklin)
+ * What research questions are we trying to answer with these models?
+ * What could a 100m-scale urban air quality and fire model look like? What are the important feedbacks to include?
+ * How do the limits of predictability impact on the above?
+ * How do we evaluate these models?
+ * Developments and model configurations required to advance  our urban, fire and air-quality modelling research 
 
 ### ACCESS output and data (Chloe Mackallah)
  * Assess the needs of the wider community of ACCESS model output users. 
