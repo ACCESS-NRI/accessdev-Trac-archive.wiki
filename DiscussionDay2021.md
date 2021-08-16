@@ -70,6 +70,9 @@ Many modelling centres maintain modelling capabilities that allow the model to b
 ### Urban, fire, smoke, dust and air-quality (Charmaine Franklin)
 
 ### ACCESS output and data (Chloe Mackallah)
+ * Assess the needs of the wider community of ACCESS model output users. 
+ * Discuss the largest barriers preventing researchers (especially those who do not do modelling) from using ACCESS data (both on the ESGF and raw model output).
+ * Determine the balance of interest between the use of CMORised data (CMIP6) and raw model output, and scope any unexpected needs for ACCESS data.
 
 
 ----
