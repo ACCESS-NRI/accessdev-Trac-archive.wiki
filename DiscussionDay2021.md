@@ -61,6 +61,14 @@ Many modelling centres maintain modelling capabilities that allow the model to b
 
 ### Ice sheets and sea ice (Ben Galton-Fenzi)
 
+### Indo-Pacific (Debbie Hudson, Harun Rashid)
+
+### Near-surface and land-surface (Pete Steinle)
+
+### Convective processes, clouds and rainfall (Todd Lane, Chun-Hsu Su)
+
+### Urban, fire, smoke and air-quality (Charmaine Franklin)
+
 
 ----
 Back to [ACCESS Wiki main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
