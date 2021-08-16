@@ -46,7 +46,7 @@ Many modelling centres maintain modelling capabilities that allow the model to b
  * Desirable additional/updated components (e.g. dynamic vegetation, Si in oceanic bgc, non-CO2 greenhouse gases…)
 
 
-### From CMIP6 to CMIP7 (Julie Arblaster, Michael Grose)
+### From CMIP6 to CMIP7 (Julie Arblaster, Michael Grose, Dave Bi)
  * CMIP for projections - climate sensitivity, large ensembles, spatial resolution
  * Weighting of models, implications for ACCESS(-CM2) as a 'low likelihood, high warming category' model
  * CMIP panel discussion of CMIP7 and input from Australian community
