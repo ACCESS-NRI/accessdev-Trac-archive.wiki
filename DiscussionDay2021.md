@@ -62,12 +62,12 @@ Many modelling centres maintain modelling capabilities that allow the model to b
 ### Ice sheets and sea ice (Ben Galton-Fenzi)
 
 ### Simulation and Prediction for the Indo-Pacific (Debbie Hudson, Harun Rashid)
- * Key model biases and simulation and prediction of key drivers (e.g., ENSO, IOD, MJO, monsoon)
+ * Addressing key model biases (atmosphere and ocean)
  * Sensitivity to convection schemes (e.g.,Comorph) and other parameterisations
  * Indonesian Throughflow
  * Teleconnections between Indian and Pacific (ocean and atmos) and to Australian climate
- * Sub-seasonal, seasonal and decadal forecasting
- * Types of modelling experiments (e.g., AMIP, transpose AMIP, prediction, coupled model, nudging, different resolutions) and error diagnostics
+ * Types of modelling experiments (e.g., nudging)
+ * Evaluation approaches, error diagnostics and data
 
 ### Near-surface and land-surface (Pete Steinle)
 
