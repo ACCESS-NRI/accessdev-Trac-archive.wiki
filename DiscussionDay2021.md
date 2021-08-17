@@ -64,8 +64,8 @@ Many modelling centres maintain modelling capabilities that allow the model to b
 ### Simulation and Prediction for the Indo-Pacific (Debbie Hudson, Harun Rashid)
  * Addressing key model biases (atmosphere and ocean)
  * Sensitivity to convection schemes (e.g.,Comorph) and other parameterisations
- * Indonesian Throughflow
- * Teleconnections between Indian and Pacific (ocean and atmos) and to Australian climate
+ * Modelling the Indonesian Throughflow and Maritime continent regions
+ * Teleconnections between the Indian and Pacific (ocean and atmosphere) and to Australian climate
  * Types of modelling experiments (e.g., nudging)
  * Evaluation approaches, error diagnostics and data
 
