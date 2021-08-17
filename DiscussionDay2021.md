@@ -56,7 +56,10 @@ Many modelling centres maintain modelling capabilities that allow the model to b
  * Metrics for model assessment.
  * The challenge of forecasting versus a balanced system.
 
-### Ice sheets and sea ice (Ben Galton-Fenzi)
+### Ice sheets and sea level (Ben Galton-Fenzi)
+ * Present analysis and techniques for sea level estimates from ACCESS
+ * ISMIP6, climate downscaling for ice sheet and sea level
+ * Future direction of coupled ice sheet-climate modelling
 
 ### Simulation and Prediction for the Indo-Pacific (Debbie Hudson, Harun Rashid)
  * Addressing key model biases (atmosphere and ocean)
