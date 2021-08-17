@@ -71,7 +71,12 @@ Many modelling centres maintain modelling capabilities that allow the model to b
 
 ### Near-surface and land-surface (Pete Steinle)
 
-### Convective processes, clouds and rainfall (Todd Lane, Chun-Hsu Su)
+### High-resolution (km-scale) atmosphere (Todd Lane, Chun-Hsu Su)
+* Regional and global atmospheric modelling at km scale for research 
+* Challenges and biases associated with convection-permitting models
+* Evaluation methods and data
+* Common configurations and community model experiments
+* Idealized configurations to isolate processes
 
 ### Urban, fire, smoke, dust and air-quality (Charmaine Franklin)
  * What research questions are we trying to answer with these models?
