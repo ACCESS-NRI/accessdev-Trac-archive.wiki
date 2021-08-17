@@ -14,10 +14,7 @@ The likely format for the day will be:
  * 14:00-15:45: Parallel sessions focused on ACCESS-NRI planning, in groups focused on each anticipated ACCESS-NRI team.
  * 15:45-16:00: Plenary session. 
  
-What do you need to do now?
- * Mark the date in your calendar if you’d like to participate.
- * If you would like to lead one of the research area discussion groups, please email rachel.law at csiro.au by 5pm, 13th August with your proposed research area. We will also be approaching people to make sure we have a good spread of topics and to keep each group small enough to allow everyone to be part of the conversation, given the virtual format.
- * Look out for another email next week with a registration form. This will allow you to choose which discussion groups you would like to be participate in. If you did not receive this email directly as an ACCESS Science Day participant, please send your email address to chloe.mackallah at csiro.au to make sure you are sent the registration form.
+To register, and indicate the discussion groups in which you are most interested in participating, please complete the [Registration Form](https://forms.office.com/Pages/ResponsePage.aspx?id=k1XgD6wZmE-tvwN1_OfxYAd3dVjtDHhEthT0-npLfN5UMTAyR0dOSlVRMEFJU1RYSjJPTjJTUUNKUC4u)
 
 ## Research Area discussion groups and contacts
 
