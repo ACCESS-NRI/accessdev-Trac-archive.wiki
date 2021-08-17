@@ -73,7 +73,7 @@ Many modelling centres maintain modelling capabilities that allow the model to b
 
 ### High-resolution (km-scale) atmosphere (Todd Lane, Chun-Hsu Su)
 * Regional and global atmospheric modelling at km scale for research 
-* Challenges and biases associated with convection-permitting models
+* Challenges and biases (e.g., cloud, rainfall, convection) associated with convection-permitting models
 * Evaluation methods and data
 * Common configurations and community model experiments
 * Idealized configurations to isolate processes
