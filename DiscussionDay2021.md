@@ -70,6 +70,12 @@ Many modelling centres maintain modelling capabilities that allow the model to b
  * Evaluation approaches, error diagnostics and data
 
 ### Near-surface and land-surface (Pete Steinle)
+ * Main research questions within near-surface and land-surface models
+ * Common research interests across CABLE and JULES
+ * Requirements for high resolution modelling
+ * Coupled initialization
+ * Future modelling and testing frameworks
+
 
 ### High-resolution (km-scale) atmosphere (Todd Lane, Chun-Hsu Su)
 * Regional and global atmospheric modelling at km scale for research 
