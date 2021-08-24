@@ -1,22 +1,20 @@
 = ACCESS Discussion Day  - Friday 27th August 2021= 
 
-## Information distributed 11/8/21 to ACCESS Science Day participants
-We would like to invite you to be part of an ACCESS Discussion Day on Friday August 27th. The aim is to bring together people from across the ACCESS community in an online forum, to talk about the research areas where ACCESS is used (or could be used) and ACCESS developments, both planned and needed. Everyone is welcome, including both ACCESS developers and users, including users of ACCESS model output, and those at all career stages. 
 
-Please pass this invitation on to anyone who might be interested.
+An ACCESS Discussion Day will be held on Friday August 27th. The aim is to bring together people from across the ACCESS community in an online forum, to talk about the research areas where ACCESS is used (or could be used) and ACCESS developments, both planned and needed, with a particular focus on where the ACCESS-NRI can support ACCESS use and uptake. Everyone is welcome, including both ACCESS developers and users, including users of ACCESS model output, and those at all career stages. 
 
 
-The likely format for the day will be:
+The format for the day will be:
 
  * 10.00-10.30: Introductory plenary session with short talks on program/institutional ACCESS needs/priorities.
- * 10:45-12:15: Small-group, parallel sessions themed by research area, or spatial/temporal scale. Each group will be asked to complete a template to provide input to the afternoon session, but otherwise the session time is free to be used as needed.
- * 12:30-13:00: Plenary session to report back on the discussion groups.
- * 14:00-15:45: Parallel sessions focused on ACCESS-NRI planning, in groups focused on each anticipated ACCESS-NRI team.
- * 15:45-16:00: Plenary session. 
+ * 10:45-12:15: Small-group, parallel sessions themed by research area. Each group will be asked to complete a template to provide input to the afternoon session, but otherwise the session time is free to be used as needed.
+ * 12:30-13:00: Plenary session to report back on the discussion groups. Notes from morning sessions are available [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/MorningNotes#).
+ * 14:00-15:00: Parallel sessions focused on ACCESS-NRI planning, in groups focused on each anticipated ACCESS-NRI team.
+ * 15:15-16:00: Plenary session. 
  
 To register, and indicate the discussion groups in which you are most interested in participating, please complete the [Registration Form](https://forms.office.com/Pages/ResponsePage.aspx?id=k1XgD6wZmE-tvwN1_OfxYAd3dVjtDHhEthT0-npLfN5UMTAyR0dOSlVRMEFJU1RYSjJPTjJTUUNKUC4u)
 
-## Research Area discussion groups and contacts
+## Morning Research Area discussion groups and contacts
 
 ### Composition-climate ACCESS modelling (Matt Woodhouse)
  * tropospheric aerosol (particularly marine aerosol and clouds)
@@ -38,6 +36,7 @@ To register, and indicate the discussion groups in which you are most interested
 Many modelling centres maintain modelling capabilities that allow the model to be used for fundamental research. Examples are Aquaplanet or Radiative-Convective Equilibrium versions of the atmosphere; The ability to nudge the model towards observations; … We don’t do such capabilities but rather focus on application-ready models. Hence, research using such model versions is either not done or done with overseas models. In this group we should discuss if that is ok, and if it is not, what capabilities we should have and what would be required to build them.
 
 ### Palaeoclimate (Laurie Menviel, Jo Brown)
+*No longer running as a separate group. May be covered in the ESM session*
  * Existing and planned paleo-experiments
  * Strategies and/or requirements to upscale capabilities
  * Desirable additional/updated components (e.g. dynamic vegetation, Si in oceanic bgc, non-CO2 greenhouse gases…)
