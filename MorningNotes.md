@@ -1,0 +1,13 @@
+## Notes from morning group# Attachments
+
+- [ACCESS-AM-CMIP7.pdf](https://accessdev.nci.org.au/trac/attachment/MorningNotes/ACCESS-AM-CMIP7.pdf)
+- [ACCESS-AM-Composition.pdf](https://accessdev.nci.org.au/trac/attachment/MorningNotes/ACCESS-AM-Composition.pdf)
+- [ACCESS-AM-Indo-Pacific.pdf](https://accessdev.nci.org.au/trac/attachment/MorningNotes/ACCESS-AM-Indo-Pacific.pdf)
+- [ACCESS-AM-carbon.pdf](https://accessdev.nci.org.au/trac/attachment/MorningNotes/ACCESS-AM-carbon.pdf)
+- [ACCESS-AM-highres-atmosphere-notes.pdf](https://accessdev.nci.org.au/trac/attachment/MorningNotes/ACCESS-AM-highres-atmosphere-notes.pdf)
+- [ACCESS-AM-icesheet.pdf](https://accessdev.nci.org.au/trac/attachment/MorningNotes/ACCESS-AM-icesheet.pdf)
+- [ACCESS-AM-research_capabilities_jakob.pdf](https://accessdev.nci.org.au/trac/attachment/MorningNotes/ACCESS-AM-research_capabilities_jakob.pdf)
+- [ACCESS-AM-surface.pdf](https://accessdev.nci.org.au/trac/attachment/MorningNotes/ACCESS-AM-surface.pdf)
+- [ACCESS-AM-urban.pdf](https://accessdev.nci.org.au/trac/attachment/MorningNotes/ACCESS-AM-urban.pdf)
+- [ACCESS-Data_discussion.pdf](https://accessdev.nci.org.au/trac/attachment/MorningNotes/ACCESS-Data_discussion.pdf)
+- [ACCESS_Ocean_SeaIceBGC_highlatitudeSO.pdf](https://accessdev.nci.org.au/trac/attachment/MorningNotes/ACCESS_Ocean_SeaIceBGC_highlatitudeSO.pdf)
