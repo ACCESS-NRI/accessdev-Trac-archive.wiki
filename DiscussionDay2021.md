@@ -114,7 +114,7 @@ Many modelling centres maintain modelling capabilities that allow the model to b
 
         https://csiro.webex.com/csiro/j.php?MTID=me2d4523a912317c5c62852b7ba36c832
 
-    Managing carbon/Earth System Modelling/Paleoclimate (Tilo Ziehn) 
+    Managing carbon/Earth System Modelling & Paleoclimate (Tilo Ziehn) 
 
         https://csiro.webex.com/csiro/j.php?MTID=m4233c775d8648e5cfd06eef0d9de2eaa
 
