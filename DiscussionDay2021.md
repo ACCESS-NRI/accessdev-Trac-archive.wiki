@@ -96,5 +96,114 @@ Many modelling centres maintain modelling capabilities that allow the model to b
  * Determine the balance of interest between the use of CMORised data (CMIP6) and raw model output, and scope any unexpected needs for ACCESS data.
 
 
+
+
+# Final schedule and meeting links
+
+#### 10:00-10:30 Introductory Plenary
+
+        https://csiro.webex.com/csiro/j.php?MTID=ma361130af9ab6052358e9fe2c4dba082
+
+#### 10:30-10:45 Break 
+
+
+#### 10:45-12:15 Parallel sessions – Research area discussions 
+
+
+    Composition-climate ACCESS modelling (Matt Woodhouse)
+
+        https://csiro.webex.com/csiro/j.php?MTID=me2d4523a912317c5c62852b7ba36c832
+
+    Managing carbon/Earth System Modelling/Paleoclimate (Tilo Ziehn) 
+
+        https://csiro.webex.com/csiro/j.php?MTID=m4233c775d8648e5cfd06eef0d9de2eaa
+
+    Enhancing ACCESS’ research capability (Christian Jakob) 
+
+        https://csiro.webex.com/csiro/j.php?MTID=maf5014611b7253efaf4b13f1cbbc7af2
+
+    From CMIP6 to CMIP7 (Julie Arblaster, Michael Grose, Dave Bi) 
+
+        https://csiro.webex.com/csiro/j.php?MTID=mba9f10d0b568df17a1e7936b3773b447
+
+    Coupled Earth System modelling of high latitude regions in the Southern Hemisphere (Petra Heil) 
+
+        https://csiro.webex.com/csiro/j.php?MTID=m85972e73fdbd4c406a323d7bcb74bbaa
+
+    Ice sheets and sea level (Ben Galton-Fenzi) 
+
+        https://csiro.webex.com/csiro/j.php?MTID=m1bbb86809eba9d93f2f4ae6f4f6256a6
+
+    Simulation and Prediction for the Indo-Pacific (Debbie Hudson, Harun Rashid) 
+
+        https://csiro.webex.com/csiro/j.php?MTID=mc1cfe38c847dff103a20c111b8e983cb
+
+    Near-surface and land-surface (Pete Steinle) 
+
+        https://csiro.webex.com/csiro/j.php?MTID=m7fde39fe49ee16fdb583f454255f66c7
+
+    High-resolution (km-scale) atmosphere (Todd Lane, Chun-Hsu Su) 
+
+        https://csiro.webex.com/csiro/j.php?MTID=m3835c7a1b371ae86b386a62cec38955a
+
+    Urban, fire, smoke, dust and air-quality (Charmaine Franklin) 
+
+        https://csiro.webex.com/csiro/j.php?MTID=m4ca0b0793ee7ffd79f59beed221c7294
+
+    ACCESS output and data (Chloe Mackallah) 
+
+        https://csiro.webex.com/csiro/j.php?MTID=med580a25dd0f5cbd4e2b2ce6d0655367
+
+#### 12:30-13:00 Plenary – quick (2-minute) reports from each group 
+
+        https://csiro.webex.com/csiro/j.php?MTID=ma361130af9ab6052358e9fe2c4dba082
+
+#### 13:00-14:00 Break 
+
+
+#### 14:00-15:00 Parallel sessions – themed by anticipated ACCESS-NRI teams 
+
+
+    Atmosphere, including chemistry (Christian Jakob, Charmaine Franklin) 
+
+        https://csiro.webex.com/csiro/j.php?MTID=mb01321902f79343e91b7cd66c698bc32
+
+    Ocean, including biogeochemistry (Andy Hogg) 
+
+        https://csiro.webex.com/csiro/j.php?MTID=ma04e8a011f79466b81377ecb572cd509
+
+    Land-surface, including biogeochemistry (Andy Pitman) 
+
+        https://csiro.webex.com/csiro/j.php?MTID=me287b3dc7dd5d2f0d3e29f6afb1997d5
+
+    Data Assimilation (Craig Bishop, Peter Oke) 
+
+        https://csiro.webex.com/csiro/j.php?MTID=m97a8603a990e0e2e61025901c4a77ae2
+
+    Software Transformation and new techniques, including NGMS (Joerg Henrichs) 
+
+        https://csiro.webex.com/csiro/j.php?MTID=m71f35e7fef603e1e0473a3107513200b
+
+    Coupled model and configurations (Richard Matear) 
+
+        https://csiro.webex.com/csiro/j.php?MTID=m5b8e527653cd9f62541c1432ff5671ff
+
+    User engagement (previously release management, data management and user training) (Mark Collier) 
+
+        https://csiro.webex.com/csiro/j.php?MTID=m6d1dd9b20f259db738ec27553374fc7f
+
+#### 15:00-15:15 Break 
+
+
+#### 15:15-16:00 Plenary – reporting back and next steps 
+
+        https://csiro.webex.com/csiro/j.php?MTID=ma361130af9ab6052358e9fe2c4dba082
+
+
+#### 16:30 Aspendale Social Club 
+    This Friday coincides with the CSIRO Aspendale Social Club monthly afternoon drinks. Unfortunately, it is currently online only and you need to BYO drink, but David Karoly has offered to host the session if anyone would like to join at 16:30. 
+
+        https://csiro.webex.com/csiro/j.php?MTID=m1691a66df53905a0be52d62a88926058
+
 ----
 Back to [ACCESS Wiki main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
