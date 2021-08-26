@@ -178,7 +178,7 @@ Many modelling centres maintain modelling capabilities that allow the model to b
 
     Data Assimilation (Craig Bishop, Peter Oke) 
 
-        https://csiro.webex.com/csiro/j.php?MTID=m97a8603a990e0e2e61025901c4a77ae2
+        https://csiro.webex.com/csiro/j.php?MTID=me5630a9ba82f323423f4c0e2869a44ec
 
     Software Transformation and new techniques, including NGMS (Joerg Henrichs) 
 
@@ -190,7 +190,7 @@ Many modelling centres maintain modelling capabilities that allow the model to b
 
     User engagement (previously release management, data management and user training) (Mark Collier) 
 
-        https://csiro.webex.com/csiro/j.php?MTID=m6d1dd9b20f259db738ec27553374fc7f
+        https://csiro.webex.com/csiro/j.php?MTID=ma6885bad04e147742f2aa011d0137dbf
 
 #### 15:00-15:15 Break 
 
