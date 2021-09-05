@@ -1,6 +1,10 @@
 ## Notes from morning group
 
- * [attachment:ACCESS-AM-Composition.pdf Atmosphere-composition]
+ * [attachment:ACCESS-AM-Composition.pdf Composition-climate ACCESS modelling]
+ * [attachment:ACCESS-AM-carbon.pdf Managing carbon, Earth System Modelling and Palaeoclimate]
+ * [attachment:ACCESS-AM-research_capabilities_jakob.pdf Enhancing ACCESS' research capability]
+ * [attachment:ACCESS-AM-CMIP7.pdf From CMIP6 to CMIP7]
+ 
 
 ----
 Back to [ACCESS Discussion Day page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/DiscussionDay2021#)# Attachments
