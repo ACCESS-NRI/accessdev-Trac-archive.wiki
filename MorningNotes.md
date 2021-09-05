@@ -4,6 +4,13 @@
  * [attachment:ACCESS-AM-carbon.pdf Managing carbon, Earth System Modelling and Palaeoclimate]
  * [attachment:ACCESS-AM-research_capabilities_jakob.pdf Enhancing ACCESS' research capability]
  * [attachment:ACCESS-AM-CMIP7.pdf From CMIP6 to CMIP7]
+ * [attachment:ACCESS_Ocean_SeaIceBGC_highlatitudeSO.pdf Coupled Earth System modelling of high latitude regions in the Southern Hemisphere]
+ * [attachment:ACCESS-AM-icesheet.pdf Ice sheets and sea level]
+ * [attachment:ACCESS-AM-Indo-Pacific.pdf Simulation and Prediction for the Indo-Pacific]
+ * [attachment:ACCESS-AM-surface.pdf Near-surface and land-surface]
+ * [attachment:ACCESS-AM-highres-atmosphere-notes.pdf High-resolution (km-scale) atmosphere]
+ * [attachment:ACCESS-AM-urban.pdf Urban, fire, smoke, dust and air-quality]
+ * [attachment:ACCESS-Data_discussion.pdf ACCESS output and data]
  
 
 ----
