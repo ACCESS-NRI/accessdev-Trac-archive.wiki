@@ -227,7 +227,7 @@ JEDI uses the Agile code development method and so the `develop` branches of var
 | Marek Wlasak | lfric-bundle, um-jedi |
 | Wojciech Smigaj | C++ expert |
 | David Davies | maintains UKMO JEDI software stack to run lfric-bundle |
-| Mike Cooks (?) | ? |
+| Mike Cook | 1DVar for radiances in UFO |
 | Neill Bowler | Works on GPSRO |
 | Steven Sandbach | ???? |
 | KrissyRayD242 (????) | lfric-bundle (?) |
