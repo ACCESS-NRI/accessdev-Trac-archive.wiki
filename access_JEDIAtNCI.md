@@ -222,15 +222,15 @@ JEDI uses the Agile code development method and so the `develop` branches of var
 | | |
 | Chiara Piccolo | project executive |
 | Jonathan Flowerdew | head of DA Methods |
-| David Simonin | NG-OPS project manager |
+| David Simonin (`DavidSimonin`) | NG-OPS project manager |
 | Stefano Migliorini | NG-DA project manager |
 | Marek Wlasak | lfric-bundle, um-jedi |
 | Wojciech Smigaj | C++ expert |
 | David Davies | maintains UKMO JEDI software stack to run lfric-bundle |
-| Mike Cook | 1DVar for radiances in UFO |
-| Neill Bowler | Works on GPSRO |
+| Mike Cooke (`mikecooke77`) | 1DVar for radiances in UFO |
+| Neill Bowler (`neill-b`) | Works on GPSRO |
 | Steven Sandbach | ???? |
-| KrissyRayD242 (????) | lfric-bundle (?) |
+| KrissyRayD242 (`KrissyRayD242`) | lfric-bundle (?) |
 | Chris Thomas | Conventional profile observations - radiosondes, profilers, ???? |
 | August Weinbren | Scientific Software Engineer |
 | Owen Lewis | Works on GNSS-ZTD |
