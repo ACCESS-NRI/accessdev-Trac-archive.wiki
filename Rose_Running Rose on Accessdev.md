@@ -75,9 +75,6 @@ Output of suites are located in the share and work directories on the computes n
 
 Log files from running a suite are located on accessdev.nci.org.au under $HOME/cylc-run/*suitename*/log/. Alternatively, you can type `rose suite-log-view --name=$ID` to launch your browser and view the output of your suite without having to navigate the directories.
 
-
-
-
 ## Enabling log files for the Web
 
 Rose includes the functionality that allows suite information and log files be viewable from web. You can enable this feature by typing:
@@ -85,13 +82,14 @@ Rose includes the functionality that allows suite information and log files be v
 ```
 mkdir ~/public_html
 ln -s  ~/cylc-run ~/public_html/cylc-run
+chmod a+rx $HOME $HOME/public_html $HOME/cylc-run
 ```
 
 Log files should be `http://accessdev.nci.org.au/~<USERID>/cylc-run/<SUITENAME>/log/` where `USERID` is your NCI login id and `SUITENAME` is the name of the suite.
 
 Alternatively, log files can be viewed on the web through Rose Bush by entering your user id. See https://accessdev.nci.org.au/rose-bush/
 
-With rose 2016.03.0 and cylc 6.9.1 log files are automatically returned to accessdev and permissions are set so that they are viewable with rose-bush. It's no longer necessary to use the special local event handler `rose task-hook2`. Currently there's a size limit so log files (`job.err` and `job.out`) are only automatically returned if they are less than 2 MB but this can be overridden if necessary.
+Currently there's a size limit so log files (`job.err` and `job.out`) are only automatically returned if they are less than 2 MB but this can be overridden if necessary.
 
 You can reset this limit for all your suites in `$HOME/.cylc/global.rc` with for example
 
