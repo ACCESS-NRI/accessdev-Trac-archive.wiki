@@ -15,7 +15,7 @@
 
 [MichaelNaughton and MartinDix]
 
-This is the web page for the ACCESS Model Experiment Library of standard supported ACCESS experiments for various model configurations. These can be used as is or used as a starting point for setting up more specialised cases.  Experiments are set up to run on *raijin* at NCI, using rose/cylc from the ACCESS control server machine *accessdev* or the UMUI user interface on *accesscollab* or *accessdev*, depending on the experiment.  
+This is the web page for the ACCESS Model Experiment Library of standard supported ACCESS experiments for various model configurations. These can be used as is or used as a starting point for setting up more specialised cases.  Experiments are set up to run on *gadi* at NCI, using rose/cylc from the ACCESS control server machine *accessdev* or the UMUI user interface on *accesscollab* or *accessdev*, depending on the experiment.  
 
 Information on the *accessdev* control server is available at the link: [accessdev](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/accessdev#).  General UM and ACCESS introductory information is also available from the ARCCSS CMS wiki [http://climate-cms.unsw.wikispaces.net/Unified+Model](http://climate-cms.unsw.wikispaces.net/Unified+Model).  Further information on Work Package 1 of the NECTAR CWSL, including links to NECTAR websites, is available at [AccessNectarCwsl](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessNectarCwsl#).
 
