@@ -10,9 +10,9 @@
  * The Director position closes at the end of November with interviews in mid-December. The Associate director positions will be advertised shortly with assessment early next year.
  * Team leader and software engineer position descriptions are being developed ready for advertising in January. There will be around 20 roles, for 2 years with the possibility to extend contingent on funding.
 
-== 3. Call to host a WRCP Project Office - Earth System Modelling and Observations or Regional Information for Society 
+== 3. Call to host a WCRP Project Office - Earth System Modelling and Observations or Regional Information for Society 
  * Helen Cleugh, in her role as vice-chair of WCRP Joint Scientific Committee, provided an update on WCRP activities including implementation of their strategic plan and the launch of two new core projects, Earth System Modelling and Observations (ESMO) [includes CMIP] and Regional Information for Society (RIFS) [includes CORDEX].  WCRP role is coordination and facilitation and is consequently calling for hosts for ESMO and RIFS project offices. Helen was wanting to make sure Australia (and NZ) were aware of the call and to discuss any interest in either project office. Benefits would be a strong Southern Hemisphere presence and Australia has a strong track record in both domains. There is potential alignment with ACCESS-NRI for ESMO or with ACS for RIFS.
- * Committee discussion noted that an institutional rather than consortium bid was required and resource needed would be ~$500K per year given 3 staff. Suggestion that new space agency could be approached if an earth observation aspect was included.
+ * Committee discussion noted that an institutional rather than consortium bid was required and resource needed would be ~$500K per year given 3 staff. Suggestion that new space agency could be approached if an Earth observation aspect was included.
 
 
 ## 4. Round-table - update on activities and issues relating to ACCESS a. NCI
@@ -32,7 +32,7 @@
  * Training materials for LFRic being developed for both developer level and user level. Internal testing at BoM, February. Extend to other researchers interested in LFric in March. 
 
 == d. Universities
- * C. Jakob showed animation (hourly) from Australia 400 m run and 1 minute vorticity from 10m winds focussed on eye of cyclone.  Paper to be prepared. Need to make more use of the simulation. Noted importance of good-quality ancillary files. O. Alves noted development of an urban model for Sydney with 300 m resolution and the potential for a regional modelling workshop.
+ * C. Jakob showed animation (hourly) from Australia 400 m run and 1 minute vorticity from 10m winds focussed on eye of cyclone.  Paper to be prepared. Need to make more use of the simulation. Noted importance of good-quality ancillary files. O. Alves noted development of an urban model for Sydney with 300 m resolution and the potential for a regional modelling workshop. The data for Aus400 is published here: https://dx.doi.org/10.25914/5f1e4e3e3de2e. The direct access on NCI systems is included in the “Register for access” link on that landing page, as well as data for external downloads.
  * R. Schofield noted the recent Aus/NZ aerosol symposium and queried the role of smoke forecasting etc in the ACCESS-NRI. Suggested an opportunity to streamline – chemical weather forecasting at regional scale including input to predicting health impacts. R. Matear noted earth system applications e.g. input of ash to ocean and impact on carbon cycle. May 2022 – IGAC meeting (Manchester) with potential to host 2024 quadrennial ozone assembly for first time in SH.
 
 
