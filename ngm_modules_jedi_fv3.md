@@ -1,0 +1,12 @@
+== jedi-stack
+
+[User Documentation](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/)
+
+[Install Scripts](https://git.nci.org.au/bom/ngm/install-jedi-fv3)
+
+[Jenkins status](https://accessdev.nci.org.au/jenkins/job/BOM/job/ngm/job/install-jedi-fv3/)
+
+=== Usage notes
+
+To compile your own version of jedi-fv3 load prerequisites using the [jedi-stack](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/jedi-stack#) module then follow the instructions in the documentation
+
