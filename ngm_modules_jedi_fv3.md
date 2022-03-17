@@ -10,5 +10,5 @@
 
 === Usage notes
 
-To compile your own version of jedi-fv3 load prerequisites using the [jedi-stack](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/jedi-stack#) module then follow the instructions in the documentation
+To compile your own version of jedi-fv3 load prerequisites using the [jedi-stack](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/jedi-stack#) module then follow the instructions in the documentation from 'Step 2: Build fv3-bundle'
 
