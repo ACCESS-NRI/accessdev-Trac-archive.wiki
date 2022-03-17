@@ -1,0 +1,26 @@
+== jedi-stack
+
+[Source Code](https://github.com/JCSDA/jedi-stack)
+
+[Install Scripts](https://https://git.nci.org.au/bom/ngm/install-jedi-stack)
+
+[Jenkins status](https://accessdev.nci.org.au/jenkins/job/BOM/job/ngm/job/install-jedi-stack/)
+
+=== Usage notes
+
+Jedi stack is a special module environment specifically for installing JEDI applications. It has its own versions of libraries like netcdf, lapack and atlas.
+
+To use jedi-stack you must first enable [lmod](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/lmod#) and then set MODULEPATH:
+
+```
+module use /g/data/access/ngm/modules
+module load lmod
+module load jedi-stack
+
+source $LMOD_ROOT/activate.bash
+export MODULEPATH=$JEDI_STACK_ROOT/modulefiles
+
+module load jedi-stack
+```
+
+Now all of the dependencies required to build JEDI applications will be loaded.
