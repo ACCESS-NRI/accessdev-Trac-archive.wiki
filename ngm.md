@@ -2,7 +2,7 @@
 
 Software environment maintained by BoM NGM team
 
-NGM modules are available on /g/data/access, and can be enabled with
+On Gadi, NGM modules are available on /g/data/access, and can be enabled with
 
 ```
 module use /g/data/access/ngm/modules
