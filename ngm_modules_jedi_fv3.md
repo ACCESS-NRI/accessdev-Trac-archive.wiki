@@ -1,4 +1,6 @@
-== jedi-stack
+== jedi-fv3
+
+[Homepage](https://www.jcsda.org/jedi-fv3)
 
 [User Documentation](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/)
 
