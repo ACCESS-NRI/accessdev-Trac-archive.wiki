@@ -2,7 +2,7 @@
 
 [Source Code](https://github.com/JCSDA/jedi-stack)
 
-[Install Scripts](https://https://git.nci.org.au/bom/ngm/install-jedi-stack)
+[Install Scripts](https://git.nci.org.au/bom/ngm/install-jedi-stack)
 
 [Jenkins status](https://accessdev.nci.org.au/jenkins/job/BOM/job/ngm/job/install-jedi-stack/)
 
