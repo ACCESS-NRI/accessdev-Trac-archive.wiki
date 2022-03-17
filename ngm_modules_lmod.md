@@ -1,5 +1,7 @@
 == lmod
 
+Lua-based environment modules
+
 [User Documentation](https://lmod.readthedocs.io/en/latest/)
 
 [Install Scripts](https://https://git.nci.org.au/bom/ngm/install-lmod)
