@@ -1,5 +1,7 @@
 == jedi-fv3
 
+JEDI DA tools for fv3-based models
+
 [Homepage](https://www.jcsda.org/jedi-fv3)
 
 [User Documentation](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/)
