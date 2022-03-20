@@ -25,7 +25,7 @@ Ensure the totalview module is loaded in your PBS job also. And give your job a 
 == Running Totalview
 On gadi, load the totalview module, and launch totalview. Check under the file menu that it is looking for reverse connections.
 
-Once your job begins on gadi, totalview should give you a prompt to connect to the job. Once you have done so, hit "go" (green play button). It should then ask you what you want to do about starting a parallel job. Say No, and it will stop. Then you can search for source files and put in break points, then hit play again. Or just let it run until it fails.
+Once your job begins on gadi, totalview should give you a prompt to connect to the job. Once you have done so, hit "go" (green play button). It should then ask you what you want to do about starting a parallel job. Say Yes, and it will stop, (or No for it to continue running). Then you can search for source files and put in break points, then hit play again. Or just let it run until it fails.
 
 Useful pages
 - https://wikis.uni-paderborn.de/pc2doc/Noctua-Software-TotalView (someone else's wiki on using Totalview)
