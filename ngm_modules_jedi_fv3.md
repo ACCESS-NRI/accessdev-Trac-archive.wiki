@@ -25,6 +25,6 @@ Following the [tutorial](https://jointcenterforsatellitedataassimilation-jedi-do
 ```
 for file in $(find tutorials -type f); do
     # Replace $PWD/build with the path to your own build directory
-    sed -i "s:/opt/jedi/build:$PWD/build" $file
+    sed -i "s:/opt/jedi/build:$PWD/build:" $file
 done
 ```
