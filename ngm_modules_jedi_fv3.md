@@ -18,7 +18,7 @@ To compile your own version of jedi-fv3 load prerequisites using the [jedi-stack
 
 When using OpenMPI you must add an additional flag to ecbuild indicating where to find Fortran modules:
 ```
-ecbuild --build=Release -DMPI_Fortran_ADDITIONAL_INCLUDE_DIRS=$OPENMPI_ROOT/include/$COMPILER_TYPE ../fv3-bundle
+ecbuild --build=Release -DMPI_Fortran_ADDITIONAL_INCLUDE_DIRS=$OPENMPI_ROOT/include/$NCI_COMPILER_TYPE ../fv3-bundle
 ```
 
 Following the [tutorial](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/learning/tutorials/level1/run-jedi.html#step-3-run-a-jedi-application) requires building the bundle yourself, as that will download the required sample data. You will need to edit the paths in the tutorial files (under the 'tutorials' directory of fv3-bundle), changing `/opt/jedi/build` to the directory where you built fv3-bundle
