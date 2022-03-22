@@ -13,6 +13,8 @@ Jedi stack is a special module environment specifically for installing JEDI appl
 To use jedi-stack you must first enable [lmod](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/lmod#) and then set MODULEPATH:
 
 ```
+module load intel-compiler/2021.5.0 openmpi/4.1.2
+
 module use /g/data/access/ngm/modules
 module load lmod
 module load jedi-stack
