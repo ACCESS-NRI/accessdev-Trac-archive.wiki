@@ -27,6 +27,7 @@ export MODULEPATH=$JEDI_STACK_ROOT/modulefiles/core
 
 # Load the lmod modules
 module load jedi-stack
+module list
 ```
 
 Now all of the dependencies required to build JEDI applications will be loaded.
