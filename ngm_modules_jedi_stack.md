@@ -13,15 +13,19 @@ Jedi stack is a special module environment specifically for installing JEDI appl
 To use jedi-stack you must first enable [lmod](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/lmod#) and then set MODULEPATH:
 
 ```
+# Set the compiler and mpi version to use
 module load intel-compiler/2021.5.0 openmpi/4.1.2
 
+# Load the standard TCL modules (these just set the *_ROOT variables)
 module use /g/data/access/ngm/modules
 module load lmod
 module load jedi-stack
 
+# Activate lmod
 source $LMOD_ROOT/activate.bash
 export MODULEPATH=$JEDI_STACK_ROOT/modulefiles
 
+# Load the lmod modules
 module load jedi-stack
 ```
 
