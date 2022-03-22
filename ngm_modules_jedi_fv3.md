@@ -16,4 +16,4 @@ JEDI DA tools for fv3-based models
 
 To compile your own version of jedi-fv3 load prerequisites using the [jedi-stack](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/jedi-stack#) module then follow the instructions in the documentation from ['Step 2: Build fv3-bundle'](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/learning/tutorials/level2/dev-container.html#step-2-build-fv3-bundle)
 
-Following the tutorial requires building the bundle yourself, as that will download the required sample data. You will need to edit the paths in the tutorial files, changing `/opt/jedi/build` to the directory where you built fv3-bundle
+Following the [tutorial](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/learning/tutorials/level1/run-jedi.html#step-3-run-a-jedi-application) requires building the bundle yourself, as that will download the required sample data. You will need to edit the paths in the tutorial files, changing `/opt/jedi/build` to the directory where you built fv3-bundle
