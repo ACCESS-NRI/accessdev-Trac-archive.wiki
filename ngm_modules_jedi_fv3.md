@@ -8,7 +8,7 @@ JEDI DA tools for fv3-based models
 
 [Install Scripts](https://git.nci.org.au/bom/ngm/install-jedi-fv3)
 
-![https://accessdev.nci.org.au/jenkins/buildStatus/icon?job=BOM%2Fngm%2Finstall-jedi-fv3, link=https://accessdev.nci.org.au/jenkins/job/BOM/job/ngm/job/install-jedi-fv3](https://accessdev.nci.org.au/jenkins/buildStatus/icon?job=BOM%2Fngm%2Finstall-jedi-fv3, link=https://accessdev.nci.org.au/jenkins/job/BOM/job/ngm/job/install-jedi-fv3)
+![https://accessdev.nci.org.au/jenkins/buildStatus/icon?job=BOM%2Fngm%2Finstall-jedi-fv3%2Fmaster, link=https://accessdev.nci.org.au/jenkins/job/BOM/job/ngm/job/install-jedi-fv3](https://accessdev.nci.org.au/jenkins/buildStatus/icon?job=BOM%2Fngm%2Finstall-jedi-fv3%2Fmaster, link=https://accessdev.nci.org.au/jenkins/job/BOM/job/ngm/job/install-jedi-fv3)
 
 === Usage notes
 
