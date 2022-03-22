@@ -23,7 +23,7 @@ module load jedi-stack
 
 # Activate lmod
 source $LMOD_ROOT/activate.bash
-export MODULEPATH=$JEDI_STACK_ROOT/modulefiles
+export MODULEPATH=$JEDI_STACK_ROOT/modulefiles/core
 
 # Load the lmod modules
 module load jedi-stack
