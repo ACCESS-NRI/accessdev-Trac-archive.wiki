@@ -14,7 +14,7 @@ JEDI DA tools for fv3-based models
 
 === Usage notes
 
-To compile your own version of jedi-fv3 load prerequisites using the [jedi-stack](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/jedi-stack#) module then follow the instructions in the documentation from ['Step 2: Build fv3-bundle'](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/learning/tutorials/level2/dev-container.html#step-2-build-fv3-bundle) (make sure the 'git' module is loaded and 'git lfs' has been set up).
+To compile your own version of jedi-fv3 load prerequisites using the [jedi-stack](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/jedi-stack#) module then follow the instructions in the documentation from ['Step 2: Build fv3-bundle'](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/learning/tutorials/level2/dev-container.html#step-2-build-fv3-bundle) (make sure that you set up 'git lfs').
 
 When using OpenMPI you must add an additional flag to ecbuild indicating where to find Fortran modules:
 ```
