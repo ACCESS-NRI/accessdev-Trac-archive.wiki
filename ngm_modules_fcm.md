@@ -12,6 +12,12 @@ https://github.com/metomi/fcm
 
 Keywords have been set up to use the /g/data/ki32 mirror
 
+Use this mirror in a Rose suite by adding
+```
+module use /g/data/access/ngm/modules
+```
+after 'module use ~access/modules'
+
 === Admin notes
 
 Keywords can be updated in the install repository https://git.nci.org.au/bom/ngm/install-fcm/, trigger a jenkins build to install the update
