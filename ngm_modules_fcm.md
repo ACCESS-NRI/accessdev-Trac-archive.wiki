@@ -11,3 +11,7 @@ https://github.com/metomi/fcm
 === Usage notes
 
 Keywords have been set up to use the /g/data/ki32 mirror
+
+=== Admin notes
+
+Keywords can be updated in the install repository https://git.nci.org.au/bom/ngm/install-fcm/, trigger a jenkins build to install the update
