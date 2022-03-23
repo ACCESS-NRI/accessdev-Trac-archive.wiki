@@ -10,7 +10,7 @@ https://github.com/metomi/fcm
 
 === Usage notes
 
-Keywords have been set up to use the /g/data/ki32 mirror
+Keywords have been set up to use the /g/data/ki32 mirror. Request access to the mirror using my.nci.org.au - [ki32](https://my.nci.org.au/mancini/project/ki32/join), [ki32_mosrs](https://my.nci.org.au/mancini/project/ki32_mosrs/join), [ki32_nemo](https://my.nci.org.au/mancini/project/ki32_nemo/join)
 
 Use this mirror in a Rose suite by adding
 ```
