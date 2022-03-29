@@ -12,3 +12,4 @@
 
 === Usage notes
 
+Helper scripts are available under $OASIS3_MCT_ROOT/bin for converting between ESMF, XIOS and Oasis regridding formats and visualizing message timings
