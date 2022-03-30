@@ -22,7 +22,7 @@ The NGM modules will load an appropriate version based on the currently loaded c
 
 === NGM Suites
 
-Rose suites maintained by the BoM NGM team
+Rose suites supported by the BoM NGM team
 
  * [GC - Global Coupled](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/suites/GC#) 
  * [GA - Global Atmosphere](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/suites/GA#) 
