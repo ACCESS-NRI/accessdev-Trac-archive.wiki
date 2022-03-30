@@ -31,5 +31,6 @@ Rose suites supported by the BoM NGM team
  * [GO - Global Ocean](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/suites/GO#)
  * [RMED - Regional Models](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/suites/RMED#)
  * [NWP - Numerical Weather Prediction](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/suites/NWP#)
+ * [Evaluation Suites](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/suites/Evaluation#)
 
 
