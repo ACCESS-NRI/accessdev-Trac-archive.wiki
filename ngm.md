@@ -24,6 +24,8 @@ The NGM modules will load an appropriate version based on the currently loaded c
 
 Rose suites supported by the BoM NGM team
 
+==== Experiment Types
+
  * [GC - Global Coupled](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/suites/GC#) 
  * [GA - Global Atmosphere](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/suites/GA#) 
  * [GO - Global Ocean](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/suites/GO#)
