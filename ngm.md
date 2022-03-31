@@ -19,6 +19,7 @@ The NGM modules will load an appropriate version based on the currently loaded c
  * [jedi-fv3](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/jedi-fv3#): JEDI DA tools for fv3-based models
  * [fcm](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/fcm#): UM Build tool
  * [oasis3-mct](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/oasis3-mct#) Coupling library
+ * [cylc 8](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/cylc#) Workflow Scheduler
 
 === NGM Suites
 
