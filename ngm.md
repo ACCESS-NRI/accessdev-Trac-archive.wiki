@@ -21,7 +21,7 @@ The NGM modules will load an appropriate version based on the currently loaded c
  * [oasis3-mct](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/oasis3-mct#) Coupling library
  * [cylc 8](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/cylc#) Workflow Scheduler
 
-==== Meta-Modules
+=== Meta-Modules
 
 Meta-modules load the full environment needed to build a model. Load the module version matching the version of the model you're trying to build, e.g. for UM 12.2
 ```
@@ -30,9 +30,12 @@ module purge
 module load build-um/12.2
 ```
 
-Available meta-modules include:
+==== Installed Modules
+
  * build-nemo
  * build-um
+
+<!--
 
 === NGM Suites
 
@@ -48,3 +51,6 @@ Rose suites supported by the BoM NGM team
  * [Evaluation Suites](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/suites/Evaluation#)
 
 
+
+
+-->
