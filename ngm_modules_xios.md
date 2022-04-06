@@ -1,4 +1,4 @@
-## XIOS
+== XIOS IO Server
 
 [Home Page](https://forge.ipsl.jussieu.fr/ioserver/wiki)
 
