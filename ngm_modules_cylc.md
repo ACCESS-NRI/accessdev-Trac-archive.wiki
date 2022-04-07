@@ -9,3 +9,5 @@
 === Usage Notes
 
 The [remote-cylc](https://git.nci.org.au/bom/ngm/remote-cylc) script can be used to display a suite running on a remote computer in your local web browser
+
+There is no need to load the 'cylc' or 'rose' module within a suite using Cylc 8
