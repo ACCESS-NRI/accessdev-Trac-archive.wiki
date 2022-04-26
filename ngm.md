@@ -21,6 +21,8 @@ The NGM modules will load an appropriate version based on the currently loaded c
  * [oasis3-mct](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/oasis3-mct#) Coupling library
  * [cylc 8](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/cylc#) Workflow Scheduler
  * [XIOS](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/xios#) IO Server
+ * [ANTS](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/ants#) Unified Model Ancillary Tools
+
 
 === Meta-Modules
 
