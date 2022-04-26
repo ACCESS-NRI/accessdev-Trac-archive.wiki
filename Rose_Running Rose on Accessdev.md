@@ -30,7 +30,7 @@ Rosie is client that allows users to view suites in a repository. Currently, the
 rosie go
 ```
 
-A detail guide on the layout of rosie go, locating and managing suites can be found at http://metomi.github.io/rose/doc/rose-rug-rosie-go.html
+A detail guide on the layout of rosie go, locating and managing suites can be found at https://metomi.github.io/rose/2018.02.0/html/rose-rug-rosie-go.html
 
 
 
