@@ -6,7 +6,7 @@ Useful links:
 
 == GOSI9p8.0
 
-In development
+Local Port In development
 
 == General Notes
 
