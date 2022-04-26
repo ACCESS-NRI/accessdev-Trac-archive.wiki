@@ -38,8 +38,6 @@ module load build-um/12.2
  * build-nemo
  * build-um
 
-<!--
-
 === NGM Suites
 
 Rose suites supported by the BoM NGM team
@@ -52,8 +50,3 @@ Rose suites supported by the BoM NGM team
  * [RMED - Regional Models](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/suites/RMED#)
  * [NWP - Numerical Weather Prediction](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/suites/NWP#)
  * [Evaluation Suites](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/suites/Evaluation#)
-
-
-
-
--->
