@@ -41,7 +41,7 @@ module load build-um/12.2
 
 === NGM Suites
 
-Rose suites made available at NCI by the BoM NGM team.
+Met Office Rose suites made available at NCI by the BoM NGM team.
 
 ==== Experiment Types
 
