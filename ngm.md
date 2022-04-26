@@ -19,9 +19,9 @@ The NGM modules will load an appropriate version based on the currently loaded c
  * [jedi-fv3](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/jedi-fv3#): JEDI DA tools for fv3-based models
  * [fcm](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/fcm#): UM Build tool
  * [oasis3-mct](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/oasis3-mct#) Coupling library
- * [cylc 8](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/cylc#) Workflow Scheduler
- * [XIOS](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/xios#) IO Server
- * [ANTS](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/ants#) Unified Model Ancillary Tools
+ * [cylc](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/cylc#) Workflow Scheduler
+ * [xios](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/xios#) IO Server
+ * [ants](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/ants#) Unified Model Ancillary Tools
  * [nemo-utils](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/nemo-utils#) NEMO Utilities
 
 
