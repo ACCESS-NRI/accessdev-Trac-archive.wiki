@@ -22,6 +22,7 @@ The NGM modules will load an appropriate version based on the currently loaded c
  * [cylc 8](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/cylc#) Workflow Scheduler
  * [XIOS](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/xios#) IO Server
  * [ANTS](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/ants#) Unified Model Ancillary Tools
+ * [nemo-utils](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/nemo-utils#) NEMO Utilities
 
 
 === Meta-Modules
