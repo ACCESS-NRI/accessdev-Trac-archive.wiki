@@ -12,11 +12,11 @@ Passwordless access to the supercomputer is only available using a passphrase-pr
 
 # Usage
 
-A full user-guide for Cylc is available on the [Cylc homepage](http://cylc.github.com/cylc). Only site-specific details are listed here.
+A full user-guide for Cylc is available on the [Cylc homepage](https://cylc.github.io). Only site-specific details are listed here.
 
 ## suite.rc
 
-Cylc jobs running on the supercomputer need to load the Cylc module before they run. NCI uses the PBS queing system - note that Cylc only supports one instance of each flag, so for things like `-l` which have multiple uses these all have to be specified in a single line.
+Cylc jobs running on the supercomputer need to load the Cylc module before they run. NCI uses the PBS queuing system - note that Cylc only supports one instance of each flag, so for things like `-l` which have multiple uses these all have to be specified in a single line.
 
 The following root definition is recommended for jobs running on `raijin`:
 ```
