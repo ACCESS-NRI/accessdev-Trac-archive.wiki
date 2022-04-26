@@ -67,7 +67,7 @@ Other useful commands when a suite is running:
   * ` rose suite-shutdown ` Shutdown the suite in current directory at the next opportunity.
   * ` rose suite-clean ` Remove items from previous runs for the suite in $PWD including share/, work/ and runtime directories on remote job hosts.
 
-See http://metomi.github.io/rose/doc/rose-command.html for further commands.
+See https://metomi.github.io/rose/2018.02.0/html/rose-command.html for further commands.
 
 ## Output of Suites
 
