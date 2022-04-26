@@ -42,7 +42,7 @@ To edit a Rose suite either run the following command or double click on one of 
 rose edit [-C /dir/to/my.suite]
 ```
 
-A detail guide on configuring applications through Rose can be found at http://metomi.github.io/rose/doc/rose-rug-config-edit.html
+A detail guide on configuring applications through Rose can be found at https://metomi.github.io/rose/2018.02.0/html/rose-rug-config-edit.html
 
 ## Running Rose
 
