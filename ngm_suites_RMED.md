@@ -21,6 +21,10 @@ Set `SITE = 'nci-gadi'` in suite conf -> Nesting Suite -> General run options
 
  Files from NCI's ERA5 archive will be converted to GRIB format and stored under `dm_ec_ic_lbc_dir` when `NCI_ERA5GRIB` is true. If multiple runs are being performed over the same domain and time period these GRIB files may be reused in subsequent runs by setting `NCI_ERA5GRIB` to false and `dm_ec_ic_lbc_dir` to the first run's directory.
 
+If running near the pole or prime meridian, set POLAR to true in nci_era5grib -> env
+
+The driving ancillaries cannot use a rotated pole
+
 == u-bu503 Regional Ancillary Suite
 
 https://code.metoffice.gov.uk/trac/rmed/wiki/suites/RAS
