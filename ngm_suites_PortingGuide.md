@@ -54,7 +54,7 @@ Use the macro like
 
 === Modules
 
-Environment modules should be set in the task's `init-script`. For model builds consider using the meta-modules in `/g/data/access/ngm/modules`, these will load all the required modules to build that specific model and version.
+Environment modules should be set in the task's `init-script`. For model builds consider using the [meta-modules](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm#meta-modules) in `/g/data/access/ngm/modules`, these will load all the required modules to build that specific model and version.
 
 It's good practice to do a `module purge` before loading any modules, to disable anything added by the user's `~/.bashrc`.
 
