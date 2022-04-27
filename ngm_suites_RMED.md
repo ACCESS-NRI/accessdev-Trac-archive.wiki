@@ -23,7 +23,7 @@ Set `SITE = 'nci-gadi'` in suite conf -> Nesting Suite -> General run options
 
 If running near the pole or prime meridian, set POLAR to true in nci_era5grib -> env
 
-The driving ancillaries cannot use a rotated pole
+The driving ancillaries cannot use a rotated pole, and should include the 'extra SST and SMC ancillaries' option
 
 == u-bu503 Regional Ancillary Suite
 
