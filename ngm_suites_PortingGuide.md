@@ -52,6 +52,15 @@ Use the macro like
             [queue_resources(ncpus=16, queue='normal')]
 ```
 
+=== Storage Flags
+
+```
+[runtime]
+    [[HOST_HPC]]
+        [[[directives]]]
+            -l storage = [ (["gdata/access"] + [NCI_STORAGE]) | join("+") ]
+```
+
 === Modules
 
 Environment modules should be set in the task's `init-script`. For model builds consider using the [meta-modules](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm#meta-modules) in `/g/data/access/ngm/modules`, these will load all the required modules to build that specific model and version.
