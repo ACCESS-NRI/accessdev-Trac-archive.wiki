@@ -51,3 +51,6 @@ Met Office Rose suites made available at NCI by the BoM NGM team.
  * [RMED - Regional Models](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/suites/RMED#)
  * [NWP - Numerical Weather Prediction](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/suites/NWP#)
  * [Evaluation Suites](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/suites/Evaluation#)
+
+
+[Suite Porting Guide](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/suites/PortingGuide#)
