@@ -32,3 +32,5 @@ https://code.metoffice.gov.uk/trac/rmed/wiki/suites/RAS
 === Local Usage Notes
 
 Set `SITE = 'nci-gadi'` in suite conf -> Nesting Suite -> General run options
+
+For small domains using the login node (setting NCI_QUEUE="background") works fine, try switching this to the "normal" queue if tasks time out
