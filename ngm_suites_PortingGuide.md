@@ -6,9 +6,10 @@ These tips are for porting existing suites to run on NCI. You should also check 
 
 To run on Gadi, suites should contain either a file `sites/nci-gadi.rc` or directory `sites/nci-gadi` that contain Cylc settings appropriate for Gadi. Settings in this file will overwrite those in the main `suite.rc` file, which will normally have at the end of the file `{% include "sites/"~SITE~".rc" %}` or similar to include the site information.
 
-In genearal:
+In general:
  - Be consistent with other site setups in the same suite
  - Prefer simplicity as much as possible over Jinja use
+ - The NCI site has the standard name 'nci-gadi'
 
 === Standard Variables
 
