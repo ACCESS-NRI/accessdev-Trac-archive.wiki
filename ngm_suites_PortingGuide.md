@@ -2,9 +2,13 @@
 
 == Suite Porting Guide
 
-[Rose & Cylc Workflow Design Guidelines](https://cylc.github.io/cylc-doc/latest/html/workflow-design-guide/index.html)
+These tips are for porting existing suites to run on NCI. You should also check the [Rose & Cylc Workflow Design Guidelines](https://cylc.github.io/cylc-doc/latest/html/workflow-design-guide/index.html)
 
 To run on Gadi, suites should contain either a file `sites/nci-gadi.rc` or directory `sites/nci-gadi` that contain Cylc settings appropriate for Gadi. Settings in this file will overwrite those in the main `suite.rc` file, which will normally have at the end of the file `{% include "sites/"~SITE~".rc" %}` or similar to include the site information.
+
+In genearal:
+ - Be consistent with other site setups in the same suite
+ - Prefer simplicity as much as possible over Jinja use
 
 === Standard Variables
 
@@ -69,9 +73,7 @@ If values in a rose-app.conf file need to be changed to run at NCI and will not 
 
 Overrides done this way should be minimal, as they're hard to notice in the GUI and can be confusing when a user tries to adjust them, as the override will reset.
 
-Opt files are stored in the `opt` directory, either of the suite as a whole or of a specific app. In either case, when enabled they will replace the settings in `rose-suite.conf` or that app's `rose-app.conf` respectively with the values set in the file.
-
-Opt files are enabled in a Rose app by setting the environment variable `ROSE_APP_OPT_CONF_KEYS` to a space-separated list of options to enable, or by adding the flag `--opt-conf-key=KEY` to `rose task-run`. When running an app Rose will read the opt file from `app/APP/opt/rose-app-KEY.conf`
+Opt files are enabled in a Rose app by setting the environment variable `ROSE_APP_OPT_CONF_KEYS` to a space-separated list of options to enable, or by adding the flag `--opt-conf-key=KEY` to `rose task-run`. When running an app Rose will read the opt file from any selected `app/APP/opt/rose-app-KEY.conf`, and use the values set there instead of those set in rose-app.conf or the GUI.
 
 Suite opt files similarly use environment variable `ROSE_SUITE_OPT_CONF_KEYS` or flag `--opt-conf-key=KEY`.
 
