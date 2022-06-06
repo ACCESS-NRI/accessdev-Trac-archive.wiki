@@ -35,9 +35,6 @@ At NCI
   ACCESS issues - access_help@nf.nci.org.au
 ```
 
-== Fixing ACCESS UM jobs affected by Oct 2014 bash shell update
-
- * [FixToUMParexeWithUpdatedBash](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/FixToUMParexeWithUpdatedBash#) -- AsriSulaiman, WenmingLu
 
 == Links
 
