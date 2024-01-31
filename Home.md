@@ -1,5 +1,3 @@
-
-```
 #!div style="max-width: 800px; margin: 0 auto;"
 [[PageOutline]]
 # *accessdev:* The ACCESS model control server 
@@ -60,7 +58,7 @@ There is also a Met Office collaboration mailing list for external users of the 
 <a href="http://nci.org.au"><img src="http://nci.org.au/wp-content/themes/nci/img/img-logo-large.png" alt="NCI Logo" height=50></a>
 </center>
 </div>
-```
+
 
 # Developer Home
 
