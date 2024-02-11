@@ -1,6 +1,6 @@
 # Accessdev Storage
 
-![storage.png](/Admin~Guides/Accessdev~Mountpoints/storage.png)
+![storage.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/Admin~Guides/Accessdev~Mountpoints/storage.png)
 
 There are three storage types used on Accessdev
 
