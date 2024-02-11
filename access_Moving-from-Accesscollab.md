@@ -21,7 +21,7 @@ Any existing files that rsync overwrites will be moved to `~/homebackup`.
 
 You can view Accesscollab's UMUI catalogue from `umuix` by clicking on the 'Collab' button at the top left. You can create and edit jobs in either the Accesscollab or Accessdev catalogues (Once Accesscollab is shut down these two catalogues may be unified)
 
-![umui_catalogue.png](/access/Moving from Accesscollab/umui_catalogue.png)
+![umui_catalogue.png](/access/Moving~from~Accesscollab/umui_catalogue.png)
 
 ## Possible Issues
 

@@ -1,6 +1,6 @@
 # Accessdev Storage
 
-![storage.png](/Admin Guides/Accessdev Mountpoints/storage.png)
+![storage.png](/Admin~Guides/Accessdev~Mountpoints/storage.png)
 
 There are three storage types used on Accessdev
 
