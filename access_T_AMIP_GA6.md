@@ -185,11 +185,11 @@ This run job can then be run from the UMUI or we can use a *raijin* script (*run
 
 Plots of TOA (top of atmosphere) OLR (outgoing longwave radiation) and outgoing shortwave radiation plots at day 5.25 of the forecast run by GA6 T-AMIP for starting date 0600 UTC on 2009-01-16 (as described above) are:
 
-![OLRtoad5.25.png](/access/T-AMIP_GA6/OLRtoad5.25.png)  ![OSWtoad5.25.png](/access/T-AMIP_GA6/OSWtoad5.25.png)
+![OLRtoad5.25.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/T-AMIP_GA6/OLRtoad5.25.png)  ![OSWtoad5.25.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/T-AMIP_GA6/OSWtoad5.25.png)
 
 As in the ACCESS 1.3 Transpose-AMIP II procedure" module https://trac.nci.org.au/trac/access/wiki/T-AMIP_ACCESS_1.3 we can calculate the surface air temperature (SAT) bias, relative to ERA-Interim reanalysis 1979-2008 data for GA6 (a) AMIP and (b) T-AMIP runs and these are displayed in the plot below.
 
-![paper2_SAT.png](/access/T-AMIP_GA6/paper2_SAT.png)
+![paper2_SAT.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/T-AMIP_GA6/paper2_SAT.png)
 
 The GA6 T-AMIP and AMIP land mass biases are very similar.
 

@@ -21,13 +21,13 @@ Rose consists of three main programs Rosa, Rosie and Rose. Rosa is the web serve
 
 Rosa and Rosie are currently configured under Puppet (Automation Software for System Administrators) on the NCI virtual machine Accessdev (Completed but waiting for a puppet update). Experiment information is stored in subversion repositories. Basic information about each suite/experiment eg owner, project, title are stored in a sqlite database on accessdev. Jobs are submitted from accessdev to the compute nodes via Cylc. This can be done from the command prompt by typing "rose suite-run" or via one of the rose GUI's. An overview of Rose on accessdev can be seen in the following image.
 
-![SystemOverview.png](/access/CoupledModelUI/SystemOverview.png)
+![SystemOverview.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/CoupledModelUI/SystemOverview.png)
 
 **ACCESS prototype**
 
 A prototype suite of the fully couple access model has been completed. This prototype uses UMUI outputs, an "astart" file from running UM reconfiguration and  executables of UM, MOM, CICE and OASIS. The prototype allows the users to select these items as well as editing namelists of the CICE and MOM model. The prototype replaces the AUSCOM scripts and simplifies the process for updating time variables. Original scripts used a rather unstable mixture of shell commands, external programs and sed trickery to do things like resetting dates in program namelists for successive runs. This is now done with python scripts that calculate time parameters based on the current run cycle and passes them into the namelists via the ROSE_TASK_OPTIONS variable.  The next step of this prototype will allow users to edit the namelists of the UM model. Users will be able to run the prototype once Accessdev is updated with the latest puppet configurations.
 
-![RosemetadataScreen.png](/access/CoupledModelUI/RosemetadataScreen.png)
+![RosemetadataScreen.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/CoupledModelUI/RosemetadataScreen.png)
 
 **Related Work**
 

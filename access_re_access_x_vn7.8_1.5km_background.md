@@ -32,7 +32,7 @@ scientists should specify any sub-domains within this region to do weather forec
 
 One of the ACCESS-R relative humidity plot is displayed below to illustrate the area ACCESS-R covers.
 
-| ![ACCESS-R.gif, 100%](/access/re_access_x_vn7.8_1.5km_background/ACCESS-R.gif, 100%) |
+| ![ACCESS-R.gif, 100%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/re_access_x_vn7.8_1.5km_background/ACCESS-R.gif, 100%) |
 | --- |
 
 # Attachments

@@ -22,7 +22,7 @@ UMUI experiment **uahg** contains original Met Office basis files and local buil
 
 The job uses ancillary files from raijin:~access/data/ancil/HG3A31/. The ancillary files and directories are set using environment variables rather than explicit paths. These environment variables are set in the files ancil_dirs and ancil_filenames from the directory ~access/AccessModelExperimentLibrary/GA4.0/ancil (set in the "in file related options" section of the UMUI)
 
-![umui_GA4.0_ancil.png,60%](/access/GA4.0_testcases/umui_GA4.0_ancil.png,60%)
+![umui_GA4.0_ancil.png,60%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/GA4.0_testcases/umui_GA4.0_ancil.png,60%)
 
 The sample job uses an L85 initial condition created by Greg Roff from ERA data, ~access/AccessModelExperimentLibrary/GA4.0/data/emoses1982010100mlL85.
 

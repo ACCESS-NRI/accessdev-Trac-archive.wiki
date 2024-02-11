@@ -74,13 +74,13 @@ With basemap it's necessary to fiddle with the map function and half grid box of
 
 This map shows the Sydney region with the SRTM 90m resolution orography, the GA coastline (black) and the GSHHS fine coastline in red.
 
-![sydney_coast.png](/access/IrisExamples/sydney_coast.png)
+![sydney_coast.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/IrisExamples/sydney_coast.png)
 
 ### Variable grid files
 
 With version 1.5.0 iris can properly read variable grid fieldsfiles. For this example the input is a Sydney region file from Xiao.
 
-![sydv.png](/access/IrisExamples/sydv.png)
+![sydv.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/IrisExamples/sydv.png)
 
 ```
 import matplotlib.pyplot as plt

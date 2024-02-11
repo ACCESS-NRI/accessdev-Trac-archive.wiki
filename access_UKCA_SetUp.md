@@ -51,7 +51,7 @@ Base directory: ~access/data/ukca/vn8.2/N96L85
 
 ### Diagnostics needed by UKCA
 
-![upukca.png](/access/UKCA/SetUp/upukca.png)
+![upukca.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/UKCA/SetUp/upukca.png)
 
 Where usage Profile UPUKCA uses a secondary store with tag 98. 
 
@@ -102,7 +102,7 @@ Next go to the menu: "MODE":
 
 Options are as below. 
 
-![mode-config.png](/access/UKCA/SetUp/mode-config.png)
+![mode-config.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/UKCA/SetUp/mode-config.png)
 
 In addition to this, the following items need to be added to the stash diagnostic outputs: 38,401->38,407 (dry particle diameters). 
 

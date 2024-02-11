@@ -31,7 +31,7 @@ $ umui
 On accessdev this gives the enhanced version (use `umuix` on other machines).
 The first thing that `umui` displays is the experiment database. At the top are a number of ACCESS standard runs, tested configurations designed to be run without needing extra configuration. Experiments are organised into folders, you can expand a folder by clicking on the icon to the left.
 
-![dev-umui-database.png, 60%](/access/umuiUserGuide/dev-umui-database.png, 60%)
+![dev-umui-database.png, 60%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/umuiUserGuide/dev-umui-database.png, 60%)
 
 You can create your own folders using the **New Folder...** button at the top right. Each folder has a 4 letter ID code (e.g. *saaq*) and can contain 26 runs, labelled a to z. This way each run can be identified with a unique 5 letter run id, such as *saaqb* for the ACCESS 1.3 AMIP run.
 

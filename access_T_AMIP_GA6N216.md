@@ -149,7 +149,7 @@ This run job can then be run from the UMUI or we can use a *raijin* script (*run
 
 Plots of U and V zonal mean logP at day 5.6875 5.25 of the forecast run by GA6 T-AMIP for starting date 0600 UTC on 2009-01-16 (as described above) are:
 
-![zmlogP_u_5.6875.png](/access/T-AMIP_GA6N216/zmlogP_u_5.6875.png)  ![zmlogP_v_5.6875.png](/access/T-AMIP_GA6N216/zmlogP_v_5.6875.png)
+![zmlogP_u_5.6875.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/T-AMIP_GA6N216/zmlogP_u_5.6875.png)  ![zmlogP_v_5.6875.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/T-AMIP_GA6N216/zmlogP_v_5.6875.png)
 
 #### GA6 N216L85 T-AMIP scripts, datasets, sample outputs and documentation
 

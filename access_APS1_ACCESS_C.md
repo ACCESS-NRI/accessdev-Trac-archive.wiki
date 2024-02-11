@@ -156,17 +156,17 @@ where `aps1_access_c` is the name of the suite in CYLC, `$HOME/cylc/aps1_access_
 
 You should be able to see the following window
 
-| ![cylc1.GIF, 70%](/access/APS1_ACCESS_C/cylc1.GIF, 70%) |
+| ![cylc1.GIF, 70%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/APS1_ACCESS_C/cylc1.GIF, 70%) |
 | --- |
 
 Please click the `run` button and type the required dates as in the following box (for this example run, input data is supplied for the 20130204 00Z case)
 
-| ![cylc2.GIF, 70%](/access/APS1_ACCESS_C/cylc2.GIF, 70%) |
+| ![cylc2.GIF, 70%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/APS1_ACCESS_C/cylc2.GIF, 70%) |
 | --- |
 
 Finally the GUI control of the ACCESS-C system pops up as follows
 
-| ![cylc3.GIF, 70%](/access/APS1_ACCESS_C/cylc3.GIF, 70%) |
+| ![cylc3.GIF, 70%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/APS1_ACCESS_C/cylc3.GIF, 70%) |
 | --- |
 
 The following section describes the steps in the full ACCESS-C CYLC sample suite.
@@ -215,22 +215,22 @@ running order, which is not the case in the (current) CYLC displays which use al
  
  * Note: For all plots please click the image for display in the full size.
 
-| ![mslp-precip~sfc~ACCESS_Cr~20130204T000000~20130204T020000~BN.gif, 75%](/access/APS1_ACCESS_C/mslp-precip~sfc~ACCESS_Cr~20130204T000000~20130204T020000~BN.gif, 75%) | ![TScreen~sfc~ACCESS_Cr~20130204T000000~20130204T010000~BN.gif, 75%](/access/APS1_ACCESS_C/TScreen~sfc~ACCESS_Cr~20130204T000000~20130204T010000~BN.gif, 75%)  |
+| ![mslp-precip~sfc~ACCESS_Cr~20130204T000000~20130204T020000~BN.gif, 75%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/APS1_ACCESS_C/mslp-precip~sfc~ACCESS_Cr~20130204T000000~20130204T020000~BN.gif, 75%) | ![TScreen~sfc~ACCESS_Cr~20130204T000000~20130204T010000~BN.gif, 75%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/APS1_ACCESS_C/TScreen~sfc~ACCESS_Cr~20130204T000000~20130204T010000~BN.gif, 75%)  |
 | --- | --- |
-| ![TdScreen~sfc~ACCESS_Cr~20130204T000000~20130204T010000~BN.gif, 75%](/access/APS1_ACCESS_C/TdScreen~sfc~ACCESS_Cr~20130204T000000~20130204T010000~BN.gif, 75%)    | ![windbarb~10m~ACCESS_Cr~20130204T000000~20130204T010000~BN.gif, 75%](/access/APS1_ACCESS_C/windbarb~10m~ACCESS_Cr~20130204T000000~20130204T010000~BN.gif, 75%) |
+| ![TdScreen~sfc~ACCESS_Cr~20130204T000000~20130204T010000~BN.gif, 75%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/APS1_ACCESS_C/TdScreen~sfc~ACCESS_Cr~20130204T000000~20130204T010000~BN.gif, 75%)    | ![windbarb~10m~ACCESS_Cr~20130204T000000~20130204T010000~BN.gif, 75%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/APS1_ACCESS_C/windbarb~10m~ACCESS_Cr~20130204T000000~20130204T010000~BN.gif, 75%) |
 
 
 
 ### Sample Plots For Extreme Weather Cases
 #### VT 20130321 00Z time+1 to time+6 Forecast: `Mslp_Precip(1 Hour)`
-| ![mslp-precip1.gif, 73%](/access/APS1_ACCESS_C/mslp-precip1.gif, 73%) | ![mslp-precip2.gif, 73%](/access/APS1_ACCESS_C/mslp-precip2.gif, 73%) | ![mslp-precip3.gif, 73%](/access/APS1_ACCESS_C/mslp-precip3.gif, 73%) |  |
+| ![mslp-precip1.gif, 73%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/APS1_ACCESS_C/mslp-precip1.gif, 73%) | ![mslp-precip2.gif, 73%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/APS1_ACCESS_C/mslp-precip2.gif, 73%) | ![mslp-precip3.gif, 73%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/APS1_ACCESS_C/mslp-precip3.gif, 73%) |  |
 | --- | --- | --- | --- |
-| ![mslp-precip4.gif, 73%](/access/APS1_ACCESS_C/mslp-precip4.gif, 73%) | ![mslp-precip5.gif, 73%](/access/APS1_ACCESS_C/mslp-precip5.gif, 73%) | ![mslp-precip6.gif, 73%](/access/APS1_ACCESS_C/mslp-precip6.gif, 73%) |  |
+| ![mslp-precip4.gif, 73%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/APS1_ACCESS_C/mslp-precip4.gif, 73%) | ![mslp-precip5.gif, 73%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/APS1_ACCESS_C/mslp-precip5.gif, 73%) | ![mslp-precip6.gif, 73%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/APS1_ACCESS_C/mslp-precip6.gif, 73%) |  |
 
 #### *Oswald* BN 20130125 00Z time+2 Forecast: `Mslp_Precip(1 Hour)`; time+1 Forecast: `Sfc Real. Humidity`, `850hPa Wind`, `Geopotential Height Wind` 
-| ![mslp-precip~sfc~ACCESS_Cr~20130125T000000~20130125T020000~BN.gif, 75%](/access/APS1_ACCESS_C/mslp-precip~sfc~ACCESS_Cr~20130125T000000~20130125T020000~BN.gif, 75%) | ![RHScreen~sfc~ACCESS_Cr~20130125T000000~20130125T010000~BN.gif, 75%](/access/APS1_ACCESS_C/RHScreen~sfc~ACCESS_Cr~20130125T000000~20130125T010000~BN.gif, 75%)  |
+| ![mslp-precip~sfc~ACCESS_Cr~20130125T000000~20130125T020000~BN.gif, 75%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/APS1_ACCESS_C/mslp-precip~sfc~ACCESS_Cr~20130125T000000~20130125T020000~BN.gif, 75%) | ![RHScreen~sfc~ACCESS_Cr~20130125T000000~20130125T010000~BN.gif, 75%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/APS1_ACCESS_C/RHScreen~sfc~ACCESS_Cr~20130125T000000~20130125T010000~BN.gif, 75%)  |
 | --- | --- |
-| ![windbarb~850hPa~ACCESS_Cr~20130125T000000~20130125T010000~BN.gif, 75%](/access/APS1_ACCESS_C/windbarb~850hPa~ACCESS_Cr~20130125T000000~20130125T010000~BN.gif, 75%)    | ![HtWind~850hPa~ACCESS_Cr~20130125T000000~20130125T010000~BN.gif, 75%](/access/APS1_ACCESS_C/HtWind~850hPa~ACCESS_Cr~20130125T000000~20130125T010000~BN.gif, 75%) |
+| ![windbarb~850hPa~ACCESS_Cr~20130125T000000~20130125T010000~BN.gif, 75%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/APS1_ACCESS_C/windbarb~850hPa~ACCESS_Cr~20130125T000000~20130125T010000~BN.gif, 75%)    | ![HtWind~850hPa~ACCESS_Cr~20130125T000000~20130125T010000~BN.gif, 75%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/APS1_ACCESS_C/HtWind~850hPa~ACCESS_Cr~20130125T000000~20130125T010000~BN.gif, 75%) |
 # Attachments
 
 - [HtWind%7E850hPa%7EACCESS_Cr%7E20130125T000000%7E20130125T010000%7EBN.gif](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/APS1_ACCESS_C/HtWind%7E850hPa%7EACCESS_Cr%7E20130125T000000%7E20130125T010000%7EBN.gif)

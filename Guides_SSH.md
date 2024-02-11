@@ -49,7 +49,7 @@ $ ssh USER@accessdev.nci.org.au
 
 Most popular Linux distributions as well as OS X come with a built in ssh-agent system that takes care of passphrases. When you first try to log onto one of the NCI systems a window will come up asking for the key's passphrase. Once you've entered it the key will be remembered until you log out of your local computer.
 
-![agent.png](/Guides/SSH/agent.png)
+![agent.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/Guides/SSH/agent.png)
 
 If this isn't handled by your operating system you can manually start up a program called `ssh-agent` to handle your key by running (on your local computer):
 

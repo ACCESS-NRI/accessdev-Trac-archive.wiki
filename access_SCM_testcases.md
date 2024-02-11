@@ -43,7 +43,7 @@ scm2nc cable_test.dat out.nc
 
 As an example, this graph shows the 1.5m, surface and top soil temperatures from the test simulation ([iris code for plot](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/IrisExamples#graphfrom-scmnet-cdffile))
 
-![scm_temp.png](/access/SCM_testcases/scm_temp.png)
+![scm_temp.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/SCM_testcases/scm_temp.png)
 
 ## Validation
 
@@ -100,7 +100,7 @@ A 10 day run takes about 20 s CPU time with direct netCDF output and 40 s with t
 
 Area cloud fraction from the example simulation, ([example code](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/IrisExamples#a2-dplotfrom-scmnet-cdffile))
 
-![scm_cloud.png](/access/SCM_testcases/scm_cloud.png)
+![scm_cloud.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/SCM_testcases/scm_cloud.png)
 
 ## Standalone SCM
 

@@ -85,6 +85,6 @@ We have the N96 files sice_amip2_7803_n96_v6.0 and sst_amip2_7803_n96_v6.0 with 
 
 From 1982-2001 the RMS differences between the new data and the Met Office version are very small, particularly away from the sea-ice edge. The differences are larger before 1982, perhaps because the earlier part of the PCMDI data was revised after the AMIP II experiments had been done.
 
-![amipsst_rmsd.png](/access/GeneratingAMIPSSTs/amipsst_rmsd.png)# Attachments
+![amipsst_rmsd.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/GeneratingAMIPSSTs/amipsst_rmsd.png)# Attachments
 
 - [amipsst_rmsd.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/GeneratingAMIPSSTs/amipsst_rmsd.png)

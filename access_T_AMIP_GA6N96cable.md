@@ -351,7 +351,7 @@ Typical hindcast plots can be seen via eg:
 xconv /projects/access/AMEL/TransposeAMIPII/ga6cable/ic/scripts/example_run/vakei/2009011500/vakema.pj20090806
 ```
 and we can create plots of the 5d fcast Boundary Layer Height and 1.5m Temperature fields and these are displayed below
-![tamip_ga6n96cable_bld.png](/access/T-AMIP_GA6N96cable/tamip_ga6n96cable_bld.png)  ![tamip_ga6n96cable_t1p5m.png](/access/T-AMIP_GA6N96cable/tamip_ga6n96cable_t1p5m.png)
+![tamip_ga6n96cable_bld.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/T-AMIP_GA6N96cable/tamip_ga6n96cable_bld.png)  ![tamip_ga6n96cable_t1p5m.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/T-AMIP_GA6N96cable/tamip_ga6n96cable_t1p5m.png)
 
 ----
 

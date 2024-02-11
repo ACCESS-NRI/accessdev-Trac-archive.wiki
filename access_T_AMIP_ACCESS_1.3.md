@@ -168,13 +168,13 @@ This run job can then be run from the UMUI or we can use a raijin script (run_ta
 
 Plots of the U10m and Q1.5m produced after 3 hours by ACCESS 1.3 T-AMIP for starting date 0600 UTC on 2009-01-16 (as described above) are:
 
-![a_u10a.png](/access/T-AMIP_ACCESS_1.3/a_u10a.png)  ![a_q2ma.png](/access/T-AMIP_ACCESS_1.3/a_q2ma.png)
+![a_u10a.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/T-AMIP_ACCESS_1.3/a_u10a.png)  ![a_q2ma.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/T-AMIP_ACCESS_1.3/a_q2ma.png)
 
 Bi et al. (2013), referred to as B13 below, described the ACCESS 1.0 and 1.3 Coupled Models (CM) and presented results from their CMIP5 simulations, including some from the ‘present climate’ which is the 30-year average over 1976-2005 from their 20th century historical simulations. Using the above procedure we have calculated corresponding figures for the ACCESS 1.3 T-AMIP runs (over all 64 dates), as well as for a full ACCESS 1.3 AMIP run, for comparison.
 
 The figure below shows the (a) AMIP and (b) T-AMIP surface air temperature (SAT) bias, relative to ERA-Interim reanalysis 1979-2008 data. If compared to the ACCESS 1.3 CM results in B13 Fig. 3(b) then the T-AMIP and AMIP land mass biases are very similar.
 
-![paper1_na1.3_gfigure03.png](/access/T-AMIP_ACCESS_1.3/paper1_na1.3_gfigure03.png)
+![paper1_na1.3_gfigure03.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/T-AMIP_ACCESS_1.3/paper1_na1.3_gfigure03.png)
 
 The SAT biases indicate that the ACCESS T-AMIP experimental procedure is able to simulate the climate biases seen in the ACCESS AMIP and CM runs. This suggests that ACCESS T-AMIP could be a valuable tool in examining the development of these systematic biases in the ACCESS model.
 

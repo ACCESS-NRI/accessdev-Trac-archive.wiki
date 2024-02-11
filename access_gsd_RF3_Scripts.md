@@ -262,16 +262,16 @@ An example of the generated files is:
 ```
 and, being (finally!) on a regular lat/lon grid, this data can be visualised in any number of ways, eg., using *UMexplore*:
 
-![RF3_regular_two.png](/access/gsd_RF3_Scripts/RF3_regular_two.png)
+![RF3_regular_two.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/gsd_RF3_Scripts/RF3_regular_two.png)
 
 
 ## Further testing, June 2017
 
 Because I'd made a number of changes around masking and use of pre-generated interpolating weights, thought it best to test the chain again. Following is a series of comparisons of RF3 merged hourly-precip against archive of BoM Radar images from the WeatherChaser site.
 
-![RF3_processing_test_20170329_13Z.png](/access/gsd_RF3_Scripts/RF3_processing_test_20170329_13Z.png)
-![RF3_processing_test_20170329_16Z.png](/access/gsd_RF3_Scripts/RF3_processing_test_20170329_16Z.png)
-![RF3_processing_test_20170329_18Z.png](/access/gsd_RF3_Scripts/RF3_processing_test_20170329_18Z.png)
+![RF3_processing_test_20170329_13Z.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/gsd_RF3_Scripts/RF3_processing_test_20170329_13Z.png)
+![RF3_processing_test_20170329_16Z.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/gsd_RF3_Scripts/RF3_processing_test_20170329_16Z.png)
+![RF3_processing_test_20170329_18Z.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/gsd_RF3_Scripts/RF3_processing_test_20170329_18Z.png)
 
 ## Further testing
 

@@ -79,11 +79,11 @@ Normally, you may use `xconv` to view the Land-Sea-Mask. However, this does not 
 ```
 Once the Land-Sea-Mask is loaded as in the following figure
 
-![manual_edit1.PNG, 35%](/access/APS2_ANCIL_LSM/manual_edit1.PNG, 35%)
+![manual_edit1.PNG, 35%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/APS2_ANCIL_LSM/manual_edit1.PNG, 35%)
 
 you can zoom in to certain locations for details as shown in the next figure,
 
-![manual_edit2.PNG, 35%](/access/APS2_ANCIL_LSM/manual_edit2.PNG, 35%)
+![manual_edit2.PNG, 35%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/APS2_ANCIL_LSM/manual_edit2.PNG, 35%)
 
 
 === Manual Eidt Land-Sea-Mask
@@ -99,11 +99,11 @@ The instruction is simplified in here,
 
 You can further zoom in as shown in this figure
 
-![manual_edit3.PNG, 35%](/access/APS2_ANCIL_LSM/manual_edit3.PNG, 35%)
+![manual_edit3.PNG, 35%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/APS2_ANCIL_LSM/manual_edit3.PNG, 35%)
 
 Click the zoom button again, you are able to update the points, green for existing land points, dark green for updated land points and blue for updated sea points as shown,
 
-![manual_edit4.PNG, 35%](/access/APS2_ANCIL_LSM/manual_edit4.PNG, 35%)
+![manual_edit4.PNG, 35%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/APS2_ANCIL_LSM/manual_edit4.PNG, 35%)
 
 The app will output on terminal when it is closed
 ```

@@ -36,7 +36,7 @@ For very high resolution Australian grids you should use the -m a option which u
 Note that this also works with rotated and variable grids.
 
 Example view showing several points altered at Kangaroo Island in the APS2 AD domain. Boxes changed from land to ocean are dark blue and boxes changed from ocean to land are dark green.
-![mask_edit.png](/access/AncillaryFileModification/mask_edit.png)
+![mask_edit.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/AncillaryFileModification/mask_edit.png)
 
 Output in this case is
 ```

@@ -38,12 +38,12 @@ standard experiment is named as `access_g_vn8.2_25km`.
 ## Sample Plots
 
 
-![N512_silh_orog_roughness.png](/access/access_g_vn8.2_25km_background/N512_silh_orog_roughness.png)
+![N512_silh_orog_roughness.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/access_g_vn8.2_25km_background/N512_silh_orog_roughness.png)
 
 
 
 
-![accessglobaltemperature.png](/access/access_g_vn8.2_25km_background/accessglobaltemperature.png)
+![accessglobaltemperature.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/access_g_vn8.2_25km_background/accessglobaltemperature.png)
 
 
 

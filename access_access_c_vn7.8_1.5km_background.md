@@ -64,15 +64,15 @@ Note: The aspect ratio is not in line with the actual one.
 
 
 
-| ![BN1.5.png, 90%](/access/access_c_vn7.8_1.5km_background/BN1.5.png, 90%) | ![SY1.5.png, 90%](/access/access_c_vn7.8_1.5km_background/SY1.5.png, 90%)   |
+| ![BN1.5.png, 90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/access_c_vn7.8_1.5km_background/BN1.5.png, 90%) | ![SY1.5.png, 90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/access_c_vn7.8_1.5km_background/SY1.5.png, 90%)   |
 | --- | --- |
 
 
-| ![VT1.5.png, 90%](/access/access_c_vn7.8_1.5km_background/VT1.5.png, 90%) | ![AD1.5.png, 90%](/access/access_c_vn7.8_1.5km_background/AD1.5.png, 90%)  |
+| ![VT1.5.png, 90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/access_c_vn7.8_1.5km_background/VT1.5.png, 90%) | ![AD1.5.png, 90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/access_c_vn7.8_1.5km_background/AD1.5.png, 90%)  |
 | --- | --- |
 
  
-| ![PH1.5.png, 90%](/access/access_c_vn7.8_1.5km_background/PH1.5.png, 90%) | ![DN1.5.png, 90%](/access/access_c_vn7.8_1.5km_background/DN1.5.png, 90%)   |
+| ![PH1.5.png, 90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/access_c_vn7.8_1.5km_background/PH1.5.png, 90%) | ![DN1.5.png, 90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/access_c_vn7.8_1.5km_background/DN1.5.png, 90%)   |
 | --- | --- |
 # Attachments
 

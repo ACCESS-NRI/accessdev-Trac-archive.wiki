@@ -19,15 +19,15 @@ To estimate the significance of these differences a set of runs with various per
 
 The control run here was identical to the original CMIP5 run (data archived on dcc).
 
-![rms_coupled60.png, 60%](/access/ACCESS1.0_reproducibility/rms_coupled60.png, 60%)
+![rms_coupled60.png, 60%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/ACCESS1.0_reproducibility/rms_coupled60.png, 60%)
 
 RMS SST difference over the first two months using daily data
 
-![rms_coupled.png, 60%](/access/ACCESS1.0_reproducibility/rms_coupled.png, 60%)
+![rms_coupled.png, 60%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/ACCESS1.0_reproducibility/rms_coupled.png, 60%)
 
 RMS SST difference over the first year using monthly mean data
 
-![sst.png, 60%](/access/ACCESS1.0_reproducibility/sst.png, 60%)
+![sst.png, 60%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/ACCESS1.0_reproducibility/sst.png, 60%)
 
 Global mean SST
 

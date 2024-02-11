@@ -8,10 +8,10 @@ vayu:~dhb599/SCRIP/um96_landseamask_fraction_20101208.cdf. Points with a land fr
 
 Compared to the earlier change from the HadGEM3 mask to the ACCESS v1 mask, differences here are quite small. There are small decreases in land fraction around many coastlines. The major change is an increase in land fraction in far northern Canada where changes were made to improve the sea-ice dynamics. Global land fraction has decreased from 29.6% to 29.2%. There are 7 new land points created.
 
-![land_frac_access_v2.png, 75%](/access/LandMask/land_frac_access_v2.png, 75%)
+![land_frac_access_v2.png, 75%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/LandMask/land_frac_access_v2.png, 75%)
 
-![delta_land_mask.png, width=48%](/access/LandMask/delta_land_mask.png, width=48%)
-![delta_land_frac.png, width=48%](/access/LandMask/delta_land_frac.png, width=48%)
+![delta_land_mask.png, width=48%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/LandMask/delta_land_mask.png, width=48%)
+![delta_land_frac.png, width=48%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/LandMask/delta_land_frac.png, width=48%)
 
 The script cherax:~dix043/src/python/um/access_landmask.py reads the netcdf file, applies the 1% truncation and writes the data into preexisting UM ancillary files qrparm.landmask and qrparm.landfrac. (It's much easier to overwrite the data in existing files than to get all the header fields correct from scratch.)
 
@@ -36,8 +36,8 @@ Using the standard HadGEM2 grid as a test gives a height field that differs by a
 
 The GLOBE data has some very odd values over Australia compared to the AUSDEM 9s dataset from GA (see HighResolutionAustralianOrography). Surprisingly substantial differences show up even at N96 resolution. Note that the orography is filtered to remove wavelengths shorted than 4 grid lengths, so the Great Dividing Range is lower than it would be in a simple grid box average. The final file here uses the AUSDEM data over Australia.
 
-![aus_orog_diff.png, width=48%](/access/LandMask/aus_orog_diff.png, width=48%)
-![aus_orog.png, width=48%](/access/LandMask/aus_orog.png, width=48%)
+![aus_orog_diff.png, width=48%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/LandMask/aus_orog_diff.png, width=48%)
+![aus_orog.png, width=48%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/LandMask/aus_orog.png, width=48%)
 
 ### Generating soil and vegetation
 
@@ -71,8 +71,8 @@ Files produced are qrparm.veg_frac, qrparm.veg_func, qrparm.soil.dust_igbp, qrpa
 
 The soil field that's most different between the schemes and so best used for checking which version is which is the saturated soil water suction. This is typically 0.15 with the CH parameters and 0.30 with VG.
 
-![soil_ch.png, width=48%](/access/LandMask/soil_ch.png, width=48%)
-![soil_vg.png, width=48%](/access/LandMask/soil_vg.png, width=48%)
+![soil_ch.png, width=48%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/LandMask/soil_ch.png, width=48%)
+![soil_vg.png, width=48%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/LandMask/soil_vg.png, width=48%)
 
 The UM format ancillary files are in raijin:~/access/data/ancil/access_v2 and cherax:~dix043/access_mask_v2.# Attachments
 

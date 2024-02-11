@@ -123,7 +123,7 @@ This can also be set in the suite.rc file for individual suites, e.g.
 Rose Bush displays the logs of your running or completed suites and the logs of their task jobs via a web interface. This service can be found at https://accessdev.nci.org.au/rose-bush/. Users can enter their NCI username to view all suites or can enter the name of the suite to view log files from that particular suite.
 
 
-![rosebush.png,800](/Rose/Running Rose~on~Accessdev/rosebush.png,800)
+![rosebush.png,800](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/Rose/Running Rose~on~Accessdev/rosebush.png,800)
 
 ## Monitoring suites by other users
 
@@ -140,7 +140,7 @@ rosie go
 
 Change the Data source to "test" by clicking on the menu item Edit>Data Source>test and doing a search for suites test-aa000 or test-aa001. If you do a search on the string "test" you should see all the suites in the test repository.
 
-![menudatasource.png](/Rose/Running Rose~on~Accessdev/menudatasource.png)
+![menudatasource.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/Rose/Running Rose~on~Accessdev/menudatasource.png)
 
 You will need to checkout a suite before you can run it.
 
@@ -153,7 +153,7 @@ rose suite-run -C ~/roses/test-aa000
 
 Running the suite will cause the cylc scheduler to start up. A window should appear which shows the various tasks in the suite and their respective states.
 
-![cylcwindow.png, 600](/Rose/Running Rose~on~Accessdev/cylcwindow.png, 600)
+![cylcwindow.png, 600](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/Rose/Running Rose~on~Accessdev/cylcwindow.png, 600)
 
 
 

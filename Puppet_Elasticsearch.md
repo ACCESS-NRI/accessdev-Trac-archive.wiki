@@ -56,6 +56,6 @@ Apache acts as a gateway to Elasticsearch, since Elasticsearch itself doesn't ha
 
 The Puppet repository used for the server is available at https://github.com/coecms/analytics-server
 
-![elasticdev.png](/Puppet/Elasticsearch/elasticdev.png)# Attachments
+![elasticdev.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/Puppet/Elasticsearch/elasticdev.png)# Attachments
 
 - [elasticdev.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/Puppet/Elasticsearch/elasticdev.png)

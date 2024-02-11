@@ -11,7 +11,7 @@ This graph shows an example of this effect with runs of an APS-0 city configurat
 The gray lines show the effect of perturbing the potential temperature in the initial dump.
 The initial dump here uses fields packed to 32 bits and a perturbation of 1e-4 K was about the smallest that changed values at all. The perturbations are random values in range -1e-4 to 1e-4 K at every grid point, same change at every level.
 
-![APS0_C_rms.png](/access/Reproducibility/APS0_C_rms.png)
+![APS0_C_rms.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/Reproducibility/APS0_C_rms.png)
 
 See also [APS1G_rmsdifferences](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/APS1G_rmsdifferences#) for experiments with APS1 G reproducibility and [ACCESS1.0_reproducibility](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESS1.0_reproducibility#) for experiments with the ACCESS 1.0 coupled model.
 

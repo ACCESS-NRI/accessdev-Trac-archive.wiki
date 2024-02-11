@@ -105,15 +105,15 @@ Note: The aspect ratio is not in line with the actual one.
 
 
 
-| ![BN1.5km.PNG, 80%](/access/aps2_access_c_background/BN1.5km.PNG, 80%) | ![SY1.5km.PNG, 80%](/access/aps2_access_c_background/SY1.5km.PNG, 80%)   |
+| ![BN1.5km.PNG, 80%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/aps2_access_c_background/BN1.5km.PNG, 80%) | ![SY1.5km.PNG, 80%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/aps2_access_c_background/SY1.5km.PNG, 80%)   |
 | --- | --- |
 
 
-| ![VT1.5km.PNG, 80%](/access/aps2_access_c_background/VT1.5km.PNG, 80%) | ![AD1.5km.PNG, 80%](/access/aps2_access_c_background/AD1.5km.PNG, 80%)  |
+| ![VT1.5km.PNG, 80%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/aps2_access_c_background/VT1.5km.PNG, 80%) | ![AD1.5km.PNG, 80%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/aps2_access_c_background/AD1.5km.PNG, 80%)  |
 | --- | --- |
 
  
-| ![PH1.5km.PNG, 80%](/access/aps2_access_c_background/PH1.5km.PNG, 80%) | ![DN1.5km.PNG, 80%](/access/aps2_access_c_background/DN1.5km.PNG, 80%)   |
+| ![PH1.5km.PNG, 80%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/aps2_access_c_background/PH1.5km.PNG, 80%) | ![DN1.5km.PNG, 80%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/aps2_access_c_background/DN1.5km.PNG, 80%)   |
 | --- | --- |
 
 # Attachments

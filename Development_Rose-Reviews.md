@@ -24,26 +24,26 @@ https://accessdev.nci.org.au/review/r/234/
 
 Once the review has been uploaded you should go to the review URL and give potential reviewers an idea of what they should review.
 
-![new-review.png](/Development/Rose~Reviews/new-review.png)
+![new-review.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/Development/Rose~Reviews/new-review.png)
 
 The page has quite a few fields, however only two are mandatory: the request summary and description. By default the request summary will be set to your Rose suite's ID and title, but you can change this if there's a specific part you'd like reviewed.
 
 Once you've got a good summary fill in the full description to give reviewers a good idea of what they're looking at. You can also use the 'Testing Done' field to show what happens when you try running the suite if it's currently giving errors. Once you've filled in the description you can submit the review for others to look at using the 'Publish' button at the top of the screen.
 
-![filled-review.png](/Development/Rose~Reviews/filled-review.png)
+![filled-review.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/Development/Rose~Reviews/filled-review.png)
 
 ## Your Suite is Reviewed
 
 Your suite's files are available to view using the 'View Diffs' button in the top right (the button swaps between viewing the diff and the list of reviews)
 
-![review-progress.png](/Development/Rose~Reviews/review-progress.png)
+![review-progress.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/Development/Rose~Reviews/review-progress.png)
 
 
 ## Updating the Review
 
 Once reviewers have had a look at your suite you'll see a list of all the changes they've recommended. 
 
-![review-list.png](/Development/Rose~Reviews/review-list.png)
+![review-list.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/Development/Rose~Reviews/review-list.png)
 
 With this list in hand you can go back to your suite and make any necessary changes. 'rose review' can then be used to update the review request with these new changes:
 ```
@@ -56,7 +56,7 @@ https://accessdev.nci.org.au/review/r/234/
 
 The changes will then show up in the Diff viewer, you can use the slider on that page to view code differences between different versions
 
-![review-changes.png](/Development/Rose~Reviews/review-changes.png)
+![review-changes.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/Development/Rose~Reviews/review-changes.png)
 
 
 ## Ship it!

@@ -88,12 +88,12 @@ released yet and `sms_start.sh` can not attach SMS server to the default port nu
 
 to start `xcdp`. Once started, you will see a window as below and go to the menu `Edit->Preferences...`,
 
-|![xcdp0.JPG, 100%](/access/wml548sms20120926/xcdp0.JPG, 100%)|![xcdp1.JPG, 100%](/access/wml548sms20120926/xcdp1.JPG, 100%)|
+|![xcdp0.JPG, 100%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/wml548sms20120926/xcdp0.JPG, 100%)|![xcdp1.JPG, 100%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/wml548sms20120926/xcdp1.JPG, 100%)|
 | --- | --- |
 
 On the pop-up window, select the tab `Servers`, to edit your SMS server details in here,
 
-|![xcdp2.JPG, 90%](/access/wml548sms20120926/xcdp2.JPG, 90%)|![xcdp3.JPG, 90%](/access/wml548sms20120926/xcdp3.JPG, 90%)|
+|![xcdp2.JPG, 90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/wml548sms20120926/xcdp2.JPG, 90%)|![xcdp3.JPG, 90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/wml548sms20120926/xcdp3.JPG, 90%)|
 | --- | --- |
 
 Here are details of how to set up those items,
@@ -110,7 +110,7 @@ Here are details of how to set up those items,
 Close the pop-up window and go back to main window menu `Servers`, and you are able to see all SMS servers defined in the previous step; 
 click on the server you specified and in the `xcdp` main body the server will appear,
 
-|![xcdp4.JPG, 100%](/access/wml548sms20120926/xcdp4.JPG, 100%)|![xcdp5.JPG,100%](/access/wml548sms20120926/xcdp5.JPG,100%)|
+|![xcdp4.JPG, 100%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/wml548sms20120926/xcdp4.JPG, 100%)|![xcdp5.JPG,100%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/wml548sms20120926/xcdp5.JPG,100%)|
 | --- | --- |
 
 

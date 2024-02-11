@@ -15,18 +15,18 @@ when first declared | Category | Comments |
 | | | | | | |
 
 === Comparative error plots
-| ![terr_comparison.tcvitals.alldates.bl688_bm460.all.png,400px](/ticket/370/G2Tracks/terr_comparison.tcvitals.alldates.bl688_bm460.all.png,400px)  |  ![terr.tcvitals.alldates.bl688_bm460.all.png,600px](/ticket/370/G2Tracks/terr.tcvitals.alldates.bl688_bm460.all.png,600px)  |
+| ![terr_comparison.tcvitals.alldates.bl688_bm460.all.png,400px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/terr_comparison.tcvitals.alldates.bl688_bm460.all.png,400px)  |  ![terr.tcvitals.alldates.bl688_bm460.all.png,600px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/terr.tcvitals.alldates.bl688_bm460.all.png,600px)  |
 | --- | --- |
-| ![cpabs_comparison.tcvitals.alldates.bl688_bm460.all.png,400px](/ticket/370/G2Tracks/cpabs_comparison.tcvitals.alldates.bl688_bm460.all.png,400px)  |  ![abscp.tcvitals.alldates.bl688_bm460.all.png,600px](/ticket/370/G2Tracks/abscp.tcvitals.alldates.bl688_bm460.all.png,600px)  |
-| ![cpbias_comparison.tcvitals.alldates.bl688_bm460.all.png,400px](/ticket/370/G2Tracks/cpbias_comparison.tcvitals.alldates.bl688_bm460.all.png,400px)  |  ![cperr.tcvitals.alldates.bl688_bm460.all.png,600px](/ticket/370/G2Tracks/cperr.tcvitals.alldates.bl688_bm460.all.png,600px)  |
+| ![cpabs_comparison.tcvitals.alldates.bl688_bm460.all.png,400px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/cpabs_comparison.tcvitals.alldates.bl688_bm460.all.png,400px)  |  ![abscp.tcvitals.alldates.bl688_bm460.all.png,600px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/abscp.tcvitals.alldates.bl688_bm460.all.png,600px)  |
+| ![cpbias_comparison.tcvitals.alldates.bl688_bm460.all.png,400px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/cpbias_comparison.tcvitals.alldates.bl688_bm460.all.png,400px)  |  ![cperr.tcvitals.alldates.bl688_bm460.all.png,600px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/cperr.tcvitals.alldates.bl688_bm460.all.png,600px)  |
 
 NOTE: Longer outlook period averages are dominated by forecasts for the long-lived TC Iris which was quite weak (mincp=987) for which ACCESS-G could simulate the intensity reasonably well.
 
 |  bm976_control  |  bm460_denial  |
 | --- | --- |
-| ![IRIS.veritrk.tcvitals.alldates.glm_bl688_control.IRIS.multi_intensity_1.png,600px](/ticket/370/G2Tracks/IRIS.veritrk.tcvitals.alldates.glm_bl688_control.IRIS.multi_intensity_1.png,600px) |![IRIS.veritrk.tcvitals.alldates.glm_bm460_denial.IRIS.multi_intensity_1.png,600px](/ticket/370/G2Tracks/IRIS.veritrk.tcvitals.alldates.glm_bm460_denial.IRIS.multi_intensity_1.png,600px) |
-| ![IRIS.veritrk.tcvitals.alldates.glm_bl688_control.IRIS.multi_track.png,600px](/ticket/370/G2Tracks/IRIS.veritrk.tcvitals.alldates.glm_bl688_control.IRIS.multi_track.png,600px) | 
-![IRIS.veritrk.tcvitals.alldates.glm_bm460_denial.IRIS.multi_track.png,600px](/ticket/370/G2Tracks/IRIS.veritrk.tcvitals.alldates.glm_bm460_denial.IRIS.multi_track.png,600px) |
+| ![IRIS.veritrk.tcvitals.alldates.glm_bl688_control.IRIS.multi_intensity_1.png,600px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/IRIS.veritrk.tcvitals.alldates.glm_bl688_control.IRIS.multi_intensity_1.png,600px) |![IRIS.veritrk.tcvitals.alldates.glm_bm460_denial.IRIS.multi_intensity_1.png,600px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/IRIS.veritrk.tcvitals.alldates.glm_bm460_denial.IRIS.multi_intensity_1.png,600px) |
+| ![IRIS.veritrk.tcvitals.alldates.glm_bl688_control.IRIS.multi_track.png,600px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/IRIS.veritrk.tcvitals.alldates.glm_bl688_control.IRIS.multi_track.png,600px) | 
+![IRIS.veritrk.tcvitals.alldates.glm_bm460_denial.IRIS.multi_track.png,600px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/IRIS.veritrk.tcvitals.alldates.glm_bm460_denial.IRIS.multi_track.png,600px) |
 
 == Second trial period 20190809T06-20190909T12 (control=bm976, denial=bn066)
 
@@ -43,10 +43,10 @@ when first declared | Category | Comments |
 | | | | | | |
 
 
-| ![terr_comparison.tcvitals.alldates.bm976_bn066.all.png,400px](/ticket/370/G2Tracks/terr_comparison.tcvitals.alldates.bm976_bn066.all.png,400px)  |  ![terr.tcvitals.alldates.bm976_bn066.all.png,600px](/ticket/370/G2Tracks/terr.tcvitals.alldates.bm976_bn066.all.png,600px)  |
+| ![terr_comparison.tcvitals.alldates.bm976_bn066.all.png,400px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/terr_comparison.tcvitals.alldates.bm976_bn066.all.png,400px)  |  ![terr.tcvitals.alldates.bm976_bn066.all.png,600px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/terr.tcvitals.alldates.bm976_bn066.all.png,600px)  |
 | --- | --- |
-| ![cpabs_comparison.tcvitals.alldates.bm976_bn066.all.png,400px](/ticket/370/G2Tracks/cpabs_comparison.tcvitals.alldates.bm976_bn066.all.png,400px)  |  ![abscp.tcvitals.alldates.bm976_bn066.all.png,600px](/ticket/370/G2Tracks/abscp.tcvitals.alldates.bm976_bn066.all.png,600px)  |
-| ![cpbias_comparison.tcvitals.alldates.bm976_bn066.all.png,400px](/ticket/370/G2Tracks/cpbias_comparison.tcvitals.alldates.bm976_bn066.all.png,400px)  |  ![cperr.tcvitals.alldates.bm976_bn066.all.png,600px](/ticket/370/G2Tracks/cperr.tcvitals.alldates.bm976_bn066.all.png,600px)  |
+| ![cpabs_comparison.tcvitals.alldates.bm976_bn066.all.png,400px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/cpabs_comparison.tcvitals.alldates.bm976_bn066.all.png,400px)  |  ![abscp.tcvitals.alldates.bm976_bn066.all.png,600px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/abscp.tcvitals.alldates.bm976_bn066.all.png,600px)  |
+| ![cpbias_comparison.tcvitals.alldates.bm976_bn066.all.png,400px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/cpbias_comparison.tcvitals.alldates.bm976_bn066.all.png,400px)  |  ![cperr.tcvitals.alldates.bm976_bn066.all.png,600px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/cperr.tcvitals.alldates.bm976_bn066.all.png,600px)  |
 
 NOTE: Longer outlook period averages are dominated by forecasts for the long-lived Hurricane Dorian which was quite deep (mincp=915) for which ACCESS-G did NOT simulate the intensity at all well.
 
@@ -54,8 +54,8 @@ NOTE: Longer outlook period averages are dominated by forecasts for the long-liv
 
 |  bm976_control  |  bn066_denial  |
 | --- | --- |
-| ![DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_1.png,600px](/ticket/370/G2Tracks/DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_1.png,600px) |![DORIAN.veritrk.tcvitals.alldates.glm_bn066_denial.DORIAN.multi_intensity_1.png,600px](/ticket/370/G2Tracks/DORIAN.veritrk.tcvitals.alldates.glm_bn066_denial.DORIAN.multi_intensity_1.png,600px) |
-| ![DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_track.png,600px](/ticket/370/G2Tracks/DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_track.png,600px) | ![DORIAN.veritrk.tcvitals.alldates.glm_bn066_denial.DORIAN.multi_track.png,600px](/ticket/370/G2Tracks/DORIAN.veritrk.tcvitals.alldates.glm_bn066_denial.DORIAN.multi_track.png,600px) |
+| ![DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_1.png,600px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_1.png,600px) |![DORIAN.veritrk.tcvitals.alldates.glm_bn066_denial.DORIAN.multi_intensity_1.png,600px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/DORIAN.veritrk.tcvitals.alldates.glm_bn066_denial.DORIAN.multi_intensity_1.png,600px) |
+| ![DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_track.png,600px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_track.png,600px) | ![DORIAN.veritrk.tcvitals.alldates.glm_bn066_denial.DORIAN.multi_track.png,600px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/DORIAN.veritrk.tcvitals.alldates.glm_bn066_denial.DORIAN.multi_track.png,600px) |
 # Attachments
 
 - [DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_1.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ticket/370/G2Tracks/DORIAN.veritrk.tcvitals.alldates.glm_bm976_control.DORIAN.multi_intensity_1.png)

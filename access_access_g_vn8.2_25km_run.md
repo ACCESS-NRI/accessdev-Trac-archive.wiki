@@ -94,7 +94,7 @@ Note: While it is common for users to connect to accessdev using a graphic capab
 
 
 
-![aa087_graph.png](/access/access_g_vn8.2_25km_run/aa087_graph.png)
+![aa087_graph.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/access_g_vn8.2_25km_run/aa087_graph.png)
 
 
 ----

@@ -14,13 +14,13 @@ The AUSLIG spot height database could not be used in the open access version of 
 
 There are a large number of odd features in the GLOBE30 data. E.g. the highest value over Australia is 2431 m, c.f. 2228 in the 9 sec data (matching the actual spot height). There are also some bizarrely deep valleys in this region.
 
-![globe30_kosciusko.png](/access/HighResolutionAustralianOrography/globe30_kosciusko.png)
-![ausdem_kosciusko.png](/access/HighResolutionAustralianOrography/ausdem_kosciusko.png)
+![globe30_kosciusko.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/HighResolutionAustralianOrography/globe30_kosciusko.png)
+![ausdem_kosciusko.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/HighResolutionAustralianOrography/ausdem_kosciusko.png)
 
 Over the Melbourne region, most of the Mornington Peninsula has near zero height. The problem here is over a large enough region to affect even a 5 km model. There is also a point glitch in the Dandenongs.
 
-![globe30_melb.png](/access/HighResolutionAustralianOrography/globe30_melb.png) 
-![ausdem_melb.png](/access/HighResolutionAustralianOrography/ausdem_melb.png)
+![globe30_melb.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/HighResolutionAustralianOrography/globe30_melb.png) 
+![ausdem_melb.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/HighResolutionAustralianOrography/ausdem_melb.png)
 # Attachments
 
 - [ausdem_kosciusko.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/HighResolutionAustralianOrography/ausdem_kosciusko.png)
