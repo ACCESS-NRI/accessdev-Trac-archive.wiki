@@ -40,11 +40,11 @@
 # Attachments
 
 - [0.2.Christian_Jakob_WCRP_LHA_DigitalEarths_for_ACCESS.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ThursProg/0.2.Christian_Jakob_WCRP_LHA_DigitalEarths_for_ACCESS.pdf)
-- [0.Simon_Marsland_ACCESS Science Day 20210610.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ThursProg/0.Simon_Marsland_ACCESS Science Day 20210610.pdf)
+- [0.Simon_Marsland_ACCESS Science Day 20210610.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ThursProg/0.Simon_Marsland_ACCESS~Science~Day~20210610.pdf)
 - [1.Harun_Rashid_ClimVarChange_ACCESS-ScienceDay21.pptx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ThursProg/1.Harun_Rashid_ClimVarChange_ACCESS-ScienceDay21.pptx)
 - [10.Vinod_Kumar_access_science_day_10Jun2020_final.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ThursProg/10.Vinod_Kumar_access_science_day_10Jun2020_final.pdf)
 - [11.Debbie_Hudson_ACCESS-S2_ACCESSScienceDay_June2021.pptx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ThursProg/11.Debbie_Hudson_ACCESS-S2_ACCESSScienceDay_June2021.pptx)
-- [12.Oscar_Alves_seamless modelling.pptx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ThursProg/12.Oscar_Alves_seamless modelling.pptx)
+- [12.Oscar_Alves_seamless modelling.pptx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ThursProg/12.Oscar_Alves_seamless~modelling.pptx)
 - [12.Oscar_Alves_seamless_modelling.pptx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ThursProg/12.Oscar_Alves_seamless_modelling.pptx)
 - [13.Andy_Hogg_ACCESSSciday2021_COSIMA-Mark2.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ThursProg/13.Andy_Hogg_ACCESSSciday2021_COSIMA-Mark2.pdf)
 - [14.Andrew_Kiss_ACCESS_science_days_2021.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ThursProg/14.Andrew_Kiss_ACCESS_science_days_2021.pdf)
@@ -62,4 +62,4 @@
 - [6.Ariaan_Purich_ACCESS2021.pptx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ThursProg/6.Ariaan_Purich_ACCESS2021.pptx)
 - [7.Hongyan_Zhu_Science-Day-Thursday.pptx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ThursProg/7.Hongyan_Zhu_Science-Day-Thursday.pptx)
 - [8.Tim_Raupach_ACCESS_science_days_hail.pptx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ThursProg/8.Tim_Raupach_ACCESS_science_days_hail.pptx)
-- [9.Jesse_Greenslade_ACCESS_Science_Day ACCESS-Fire.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ThursProg/9.Jesse_Greenslade_ACCESS_Science_Day ACCESS-Fire.pdf)
+- [9.Jesse_Greenslade_ACCESS_Science_Day ACCESS-Fire.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ThursProg/9.Jesse_Greenslade_ACCESS_Science_Day~ACCESS-Fire.pdf)

@@ -49,4 +49,4 @@ If you have any trouble moving jobs across to Accessdev please let the help team
 ```
 # Attachments
 
-- [umui_catalogue.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/Moving from Accesscollab/umui_catalogue.png)
+- [umui_catalogue.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/Moving~from~Accesscollab/umui_catalogue.png)

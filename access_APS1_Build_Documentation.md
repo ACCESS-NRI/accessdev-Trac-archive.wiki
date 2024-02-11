@@ -394,4 +394,4 @@ With thanks to Xiao on some advices during my work on the task.
 
 # Attachments
 
-- [Building APS1 ACCESS-C Executable.docx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/APS1_Build_Documentation/Building APS1 ACCESS-C Executable.docx)
+- [Building APS1 ACCESS-C Executable.docx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/APS1_Build_Documentation/Building~APS1~ACCESS-C~Executable.docx)

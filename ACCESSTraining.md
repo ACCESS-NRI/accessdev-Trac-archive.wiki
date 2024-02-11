@@ -26,5 +26,5 @@ http://nespclimate.com.au/access-evaluation-and-application-5-1/
 
 # Attachments
 
-- [Getting Started with ACCESS-CM2 and ACCESS-ESM1-5 final.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ACCESSTraining/Getting Started with ACCESS-CM2 and ACCESS-ESM1-5 final.pdf)
+- [Getting Started with ACCESS-CM2 and ACCESS-ESM1-5 final.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ACCESSTraining/Getting~Started~with~ACCESS-CM2~and~ACCESS-ESM1-5~final.pdf)
 - [Getting_started_with_ACCESS-CM2_rev20201015.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ACCESSTraining/Getting_started_with_ACCESS-CM2_rev20201015.pdf)

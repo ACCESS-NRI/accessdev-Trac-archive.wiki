@@ -160,6 +160,6 @@ Running the suite will cause the cylc scheduler to start up. A window should app
 
 (To be completed)# Attachments
 
-- [cylcwindow.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/Rose/Running Rose on Accessdev/cylcwindow.png)
-- [menudatasource.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/Rose/Running Rose on Accessdev/menudatasource.png)
-- [rosebush.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/Rose/Running Rose on Accessdev/rosebush.png)
+- [cylcwindow.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/Rose/Running~Rose~on~Accessdev/cylcwindow.png)
+- [menudatasource.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/Rose/Running~Rose~on~Accessdev/menudatasource.png)
+- [rosebush.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/Rose/Running~Rose~on~Accessdev/rosebush.png)

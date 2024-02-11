@@ -114,7 +114,7 @@ Things to mention
 - [Dix_ACCESS_User_Facilities.ppt](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/Dix_ACCESS_User_Facilities.ppt)
 - [ECL_access_user_training_workshop.pptx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/ECL_access_user_training_workshop.pptx)
 - [GC3Intro.pptx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/GC3Intro.pptx)
-- [Hirst - ACCESS User Training - final.pptx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/Hirst - ACCESS User Training - final.pptx)
+- [Hirst - ACCESS User Training - final.pptx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/Hirst~-~ACCESS~User~Training~-~final.pptx)
 - [Hirst_ACCESS_User_Training_final.pptx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/Hirst_ACCESS_User_Training_final.pptx)
 - [Hudson_ACCESS_Training_Workshop.pptx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/Hudson_ACCESS_Training_Workshop.pptx)
 - [IntroGA.2.pptx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/IntroGA.2.pptx)

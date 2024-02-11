@@ -124,7 +124,7 @@ For support please consult your internal Video Conferencing Helpdesk with the ab
  
 # Attachments
 
-- [ACCESS Science Day 13 Sep Program.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay3/ACCESS Science Day 13 Sep Program.pdf)
+- [ACCESS Science Day 13 Sep Program.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay3/ACCESS~Science~Day~13~Sep~Program.pdf)
 - [ACCESS_20190913_GaltonFenzi.pptx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay3/ACCESS_20190913_GaltonFenzi.pptx)
 - [ACCESS_ScienceDay_talk_130919.pptx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay3/ACCESS_ScienceDay_talk_130919.pptx)
 - [ACCESS_drift_talk.pptx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay3/ACCESS_drift_talk.pptx)
@@ -139,7 +139,7 @@ For support please consult your internal Video Conferencing Helpdesk with the ab
 - [francois.mp4](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay3/francois.mp4)
 - [martin.mp4](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay3/martin.mp4)
 - [roger.mp4](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay3/roger.mp4)
-- [science day presentation.pptx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay3/science day presentation.pptx)
+- [science day presentation.pptx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay3/science~day~presentation.pptx)
 - [scott.mp4](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay3/scott.mp4)
 - [simon.mp4](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay3/simon.mp4)
 - [siobhan.mp4](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay3/siobhan.mp4)

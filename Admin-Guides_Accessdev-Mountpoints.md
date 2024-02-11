@@ -51,4 +51,4 @@ sunrpc on /var/lib/nfs/rpc_pipefs type rpc_pipefs (rw)
 ```
 # Attachments
 
-- [storage.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/Admin Guides/Accessdev Mountpoints/storage.png)
+- [storage.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/Admin~Guides/Accessdev~Mountpoints/storage.png)

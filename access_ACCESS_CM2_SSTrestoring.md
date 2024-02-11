@@ -52,4 +52,4 @@ temp(salt)_sponge(_coeff).nc will be something like:
 [https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/wiki/access/ACCESS-CM2/SSTrestoring/Screenshot%20at%202018-07-24%2010-01-00.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/wiki/access/ACCESS-CM2/SSTrestoring/Screenshot%20at%202018-07-24%2010-01-00.png)
 # Attachments
 
-- [Screenshot at 2018-07-24 10-01-00.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/ACCESS-CM2/SSTrestoring/Screenshot at 2018-07-24 10-01-00.png)
+- [Screenshot at 2018-07-24 10-01-00.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/ACCESS-CM2/SSTrestoring/Screenshot~at~2018-07-24~10-01-00.png)

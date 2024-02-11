@@ -215,4 +215,4 @@ The corresponding testing job is /access/nwpdir/share/APS/scripts/run_jobs/R_aps
 
 # Attachments
 
-- [Intel_software (3).docx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/APS2_Build_Documentation/Intel_software (3).docx)
+- [Intel_software (3).docx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/APS2_Build_Documentation/Intel_software~(3).docx)
