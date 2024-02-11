@@ -116,4 +116,4 @@ A key part of using the power of svn is to be able to exchange updates.  *>>> Th
 
    # Attachments
 
-- [SVN_trunks.pdf](https://accessdev.nci.org.au/trac/attachment/access/SourceAndDataManagementIssues/SVN_trunks.pdf)
+- [SVN_trunks.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/SourceAndDataManagementIssues/SVN_trunks.pdf)

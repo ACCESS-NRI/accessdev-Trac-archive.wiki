@@ -58,4 +58,4 @@ The Puppet repository used for the server is available at https://github.com/coe
 
 ![elasticdev.png](/Puppet/Elasticsearch/elasticdev.png)# Attachments
 
-- [elasticdev.png](https://accessdev.nci.org.au/trac/attachment/Puppet/Elasticsearch/elasticdev.png)
+- [elasticdev.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/Puppet/Elasticsearch/elasticdev.png)

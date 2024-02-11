@@ -172,7 +172,7 @@ Job u-ar989 (owned by scottwales) optionally builds and then runs one or more SC
 
 Job u-ax544 (owned by raw565) optionally builds and then runs a parallel suite of SCM simulations in radiative-convective equilibrium (RCE) or radiative-convective-dynamical equilibrium (RCDE). The basic set-up of the RCE experiments follows the design of the radiative-convective equilibrium model intercomparison project (RCEMIP; [Wing et al. 2018](https://www.geosci-model-dev.net/11/793/2018/)). The RCDE experiments differ only in the inclusion of a time-invariant large-scale vertical velocity profile which acts on the prognostic temperature and humidity fields. By default, the suite includes 18 experiments corresponding to three different fixed SSTs (295, 300, 305 K) and six different values for the maximum large-scale vertical velocity (0, 1, 2, 3, 4, 5 cm/s). Results from these runs are analysed and compared with corresponding cloud-resolving model (CRM) simulations in a paper which is currently under review for JAMES. Please contact rob.warren@monash.edu for further details.
 
-The Python script [make_rcde_nml.py](https://accessdev.nci.org.au/trac/attachment/wiki/access/SCM_testcases/make_rcde_nml.py) can be used to create SCM namelists for running these experiments.
+The Python script [make_rcde_nml.py](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/wiki/access/SCM_testcases/make_rcde_nml.py) can be used to create SCM namelists for running these experiments.
 
 **Stochastic Multicloud Model**
 
@@ -180,6 +180,6 @@ A version of the Stochastic Multicloud Model (SMCM; [Kouider et al. 2010](https:
 
 Job u-aw129 (owned by raw565) optionally builds and then runs one or more SCM simulations which include the SMCM. The default run is for the TWP-ICE experiment ([May et al. 2008](https://journals.ametsoc.org/doi/abs/10.1175/BAMS-89-5-629)).# Attachments
 
-- [make_rcde_nml.py](https://accessdev.nci.org.au/trac/attachment/access/SCM_testcases/make_rcde_nml.py)
-- [scm_cloud.png](https://accessdev.nci.org.au/trac/attachment/access/SCM_testcases/scm_cloud.png)
-- [scm_temp.png](https://accessdev.nci.org.au/trac/attachment/access/SCM_testcases/scm_temp.png)
+- [make_rcde_nml.py](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/SCM_testcases/make_rcde_nml.py)
+- [scm_cloud.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/SCM_testcases/scm_cloud.png)
+- [scm_temp.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/SCM_testcases/scm_temp.png)

@@ -13,7 +13,7 @@ Absent: Oscar Alves (BoM), Ben Evans (NCI)
 
 Photo: Grace Hsu
 
-![IMG_3978_Organising_Committee.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3978_Organising_Committee.jpg,90%),90%)]]
+![IMG_3978_Organising_Committee.jpg,90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016PhotosAll/IMG_3978_Organising_Committee.jpg,90%),90%)]]
 
 ## Links
 

@@ -14,6 +14,6 @@ For further information on this tool contact mark.collier@csiro.au and/or refer 
 
 https://github.com/PCMDI/pcmdi_metrics# Attachments
 
-- [PMs.pdf](https://accessdev.nci.org.au/trac/attachment/access/PCMDIMetrics/PMs.pdf)
-- [vars_global_abs.pdf](https://accessdev.nci.org.au/trac/attachment/access/PCMDIMetrics/vars_global_abs.pdf)
-- [vars_global_norm.pdf](https://accessdev.nci.org.au/trac/attachment/access/PCMDIMetrics/vars_global_norm.pdf)
+- [PMs.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/PCMDIMetrics/PMs.pdf)
+- [vars_global_abs.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/PCMDIMetrics/vars_global_abs.pdf)
+- [vars_global_norm.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/PCMDIMetrics/vars_global_norm.pdf)

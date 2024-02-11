@@ -40,10 +40,10 @@ Link to draft terms of reference. ([ARLG_ToR wiki](https://github.com/ACCESS-NRI
 ```
 # Attachments
 
-- [CABLE_version_control.pdf](https://accessdev.nci.org.au/trac/attachment/AccessResearchLeadersGroup/CABLE_version_control.pdf)
-- [Dix_climate_release_strategy.ppt](https://accessdev.nci.org.au/trac/attachment/AccessResearchLeadersGroup/Dix_climate_release_strategy.ppt)
-- [Hirst RLG Agenda - 1 May 2015.doc](https://accessdev.nci.org.au/trac/attachment/AccessResearchLeadersGroup/Hirst RLG Agenda - 1 May 2015.doc)
-- [Hirst RLG ToR.DOCX](https://accessdev.nci.org.au/trac/attachment/AccessResearchLeadersGroup/Hirst RLG ToR.DOCX)
-- [Naughton_AccResLdrGrp_May2015_NWP_Versions.pptx](https://accessdev.nci.org.au/trac/attachment/AccessResearchLeadersGroup/Naughton_AccResLdrGrp_May2015_NWP_Versions.pptx)
-- [RLG Meeting - 1 May 2015 - Draft notes actions.doc](https://accessdev.nci.org.au/trac/attachment/AccessResearchLeadersGroup/RLG Meeting - 1 May 2015 - Draft notes actions.doc)
-- [Wales Release Management.pdf](https://accessdev.nci.org.au/trac/attachment/AccessResearchLeadersGroup/Wales Release Management.pdf)
+- [CABLE_version_control.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/AccessResearchLeadersGroup/CABLE_version_control.pdf)
+- [Dix_climate_release_strategy.ppt](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/AccessResearchLeadersGroup/Dix_climate_release_strategy.ppt)
+- [Hirst RLG Agenda - 1 May 2015.doc](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/AccessResearchLeadersGroup/Hirst RLG Agenda - 1 May 2015.doc)
+- [Hirst RLG ToR.DOCX](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/AccessResearchLeadersGroup/Hirst RLG ToR.DOCX)
+- [Naughton_AccResLdrGrp_May2015_NWP_Versions.pptx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/AccessResearchLeadersGroup/Naughton_AccResLdrGrp_May2015_NWP_Versions.pptx)
+- [RLG Meeting - 1 May 2015 - Draft notes actions.doc](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/AccessResearchLeadersGroup/RLG Meeting - 1 May 2015 - Draft notes actions.doc)
+- [Wales Release Management.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/AccessResearchLeadersGroup/Wales Release Management.pdf)

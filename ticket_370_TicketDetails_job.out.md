@@ -1,4 +1,4 @@
 # Attachments
 
-- [job.err](https://accessdev.nci.org.au/trac/attachment/ticket/370/TicketDetails/job.out/job.err)
-- [job.out](https://accessdev.nci.org.au/trac/attachment/ticket/370/TicketDetails/job.out/job.out)
+- [job.err](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ticket/370/TicketDetails/job.out/job.err)
+- [job.out](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ticket/370/TicketDetails/job.out/job.out)

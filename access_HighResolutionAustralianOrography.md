@@ -23,7 +23,7 @@ Over the Melbourne region, most of the Mornington Peninsula has near zero height
 ![ausdem_melb.png](/access/HighResolutionAustralianOrography/ausdem_melb.png)
 # Attachments
 
-- [ausdem_kosciusko.png](https://accessdev.nci.org.au/trac/attachment/access/HighResolutionAustralianOrography/ausdem_kosciusko.png)
-- [ausdem_melb.png](https://accessdev.nci.org.au/trac/attachment/access/HighResolutionAustralianOrography/ausdem_melb.png)
-- [globe30_kosciusko.png](https://accessdev.nci.org.au/trac/attachment/access/HighResolutionAustralianOrography/globe30_kosciusko.png)
-- [globe30_melb.png](https://accessdev.nci.org.au/trac/attachment/access/HighResolutionAustralianOrography/globe30_melb.png)
+- [ausdem_kosciusko.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/HighResolutionAustralianOrography/ausdem_kosciusko.png)
+- [ausdem_melb.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/HighResolutionAustralianOrography/ausdem_melb.png)
+- [globe30_kosciusko.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/HighResolutionAustralianOrography/globe30_kosciusko.png)
+- [globe30_melb.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/HighResolutionAustralianOrography/globe30_melb.png)

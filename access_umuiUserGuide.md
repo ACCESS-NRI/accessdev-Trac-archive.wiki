@@ -63,4 +63,4 @@ The ~access directory on accessdev is very similar to accesscollab, so standard 
 To ask for assistance with running UMUI jobs please email the helpdesk [mailto:access_help@nf.nci.org.au access_help@nf.nci.org.au], making sure to note the experiment ID and any error messages.
 # Attachments
 
-- [dev-umui-database.png](https://accessdev.nci.org.au/trac/attachment/access/umuiUserGuide/dev-umui-database.png)
+- [dev-umui-database.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/umuiUserGuide/dev-umui-database.png)

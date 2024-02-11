@@ -80,4 +80,4 @@ Michael Naughton, Martin Dix, Scott Wales, Joao Teixeira, Robin Bowen, Val Jemme
 
  * [ACCESS wiki home page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)# Attachments
 
-- [Joao_Mike_MCG_Richmond_Carlton_24Mar2016.jpg](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016/Joao_Mike_MCG_Richmond_Carlton_24Mar2016.jpg)
+- [Joao_Mike_MCG_Richmond_Carlton_24Mar2016.jpg](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016/Joao_Mike_MCG_Richmond_Carlton_24Mar2016.jpg)

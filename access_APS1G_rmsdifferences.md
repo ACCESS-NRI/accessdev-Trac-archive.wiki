@@ -34,7 +34,7 @@ After 1 day the difference in all cases (including the missing aerosol) is aroun
 
 The first step differences on ngamai are larger than expected. Need runs with the v12 compiler on solar to be sure what's causing this. # Attachments
 
-- [RosinskiWilliamson_Fig4.png](https://accessdev.nci.org.au/trac/attachment/access/APS1G_rmsdifferences/RosinskiWilliamson_Fig4.png)
-- [globalT_diff.png](https://accessdev.nci.org.au/trac/attachment/access/APS1G_rmsdifferences/globalT_diff.png)
-- [global_diff.png](https://accessdev.nci.org.au/trac/attachment/access/APS1G_rmsdifferences/global_diff.png)
-- [global_err.png](https://accessdev.nci.org.au/trac/attachment/access/APS1G_rmsdifferences/global_err.png)
+- [RosinskiWilliamson_Fig4.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/APS1G_rmsdifferences/RosinskiWilliamson_Fig4.png)
+- [globalT_diff.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/APS1G_rmsdifferences/globalT_diff.png)
+- [global_diff.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/APS1G_rmsdifferences/global_diff.png)
+- [global_err.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/APS1G_rmsdifferences/global_err.png)

@@ -57,9 +57,9 @@ Note: The aspect ratio is not in line with the actual one.
 
 # Attachments
 
-- [AD.png](https://accessdev.nci.org.au/trac/attachment/access/aps1_access_c_background/AD.png)
-- [BN.png](https://accessdev.nci.org.au/trac/attachment/access/aps1_access_c_background/BN.png)
-- [DN.png](https://accessdev.nci.org.au/trac/attachment/access/aps1_access_c_background/DN.png)
-- [PH.png](https://accessdev.nci.org.au/trac/attachment/access/aps1_access_c_background/PH.png)
-- [SY.png](https://accessdev.nci.org.au/trac/attachment/access/aps1_access_c_background/SY.png)
-- [VT.png](https://accessdev.nci.org.au/trac/attachment/access/aps1_access_c_background/VT.png)
+- [AD.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/aps1_access_c_background/AD.png)
+- [BN.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/aps1_access_c_background/BN.png)
+- [DN.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/aps1_access_c_background/DN.png)
+- [PH.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/aps1_access_c_background/PH.png)
+- [SY.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/aps1_access_c_background/SY.png)
+- [VT.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/aps1_access_c_background/VT.png)

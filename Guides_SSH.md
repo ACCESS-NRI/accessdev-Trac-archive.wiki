@@ -89,4 +89,4 @@ $ accessdev-gadi-setup
 and all the necessary config settings will be set up for you. You may need to enter your NCI password a couple times if you don't have a ssh-agent already running so that the remote computers can be set up.
 # Attachments
 
-- [agent.png](https://accessdev.nci.org.au/trac/attachment/Guides/SSH/agent.png)
+- [agent.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/Guides/SSH/agent.png)

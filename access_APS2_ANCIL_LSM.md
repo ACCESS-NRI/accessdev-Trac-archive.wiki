@@ -199,9 +199,9 @@ We have explained that how the manual and auto edit are done in previous section
 
 # Attachments
 
-- [APS2_ACCESS_C_LSM_20161118.docx](https://accessdev.nci.org.au/trac/attachment/access/APS2_ANCIL_LSM/APS2_ACCESS_C_LSM_20161118.docx)
-- [land_sea_mask_sydney_tasmania.docx](https://accessdev.nci.org.au/trac/attachment/access/APS2_ANCIL_LSM/land_sea_mask_sydney_tasmania.docx)
-- [manual_edit1.PNG](https://accessdev.nci.org.au/trac/attachment/access/APS2_ANCIL_LSM/manual_edit1.PNG)
-- [manual_edit2.PNG](https://accessdev.nci.org.au/trac/attachment/access/APS2_ANCIL_LSM/manual_edit2.PNG)
-- [manual_edit3.PNG](https://accessdev.nci.org.au/trac/attachment/access/APS2_ANCIL_LSM/manual_edit3.PNG)
-- [manual_edit4.PNG](https://accessdev.nci.org.au/trac/attachment/access/APS2_ANCIL_LSM/manual_edit4.PNG)
+- [APS2_ACCESS_C_LSM_20161118.docx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/APS2_ANCIL_LSM/APS2_ACCESS_C_LSM_20161118.docx)
+- [land_sea_mask_sydney_tasmania.docx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/APS2_ANCIL_LSM/land_sea_mask_sydney_tasmania.docx)
+- [manual_edit1.PNG](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/APS2_ANCIL_LSM/manual_edit1.PNG)
+- [manual_edit2.PNG](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/APS2_ANCIL_LSM/manual_edit2.PNG)
+- [manual_edit3.PNG](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/APS2_ANCIL_LSM/manual_edit3.PNG)
+- [manual_edit4.PNG](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/APS2_ANCIL_LSM/manual_edit4.PNG)

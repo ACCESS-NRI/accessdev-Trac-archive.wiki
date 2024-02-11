@@ -26,7 +26,7 @@ so the 1850 CO2 value is 1% greater than control. Added diagnostic print of CO2 
 
 ### How to run ACCESS-CM2 with [[../UserGuides|Rose/Cylc]]
 
-https://accessdev.nci.org.au/trac/attachment/wiki/access/ACCESS_coupled/Getting_started_with_ACCESS_rev031017c.pdf
+https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/wiki/access/ACCESS_coupled/Getting_started_with_ACCESS_rev031017c.pdf
 
 ## Earlier experiments
 
@@ -38,4 +38,4 @@ For notes in earlier experiments with UM8.5/GA6 with both JULES and CABLE and UM
 
 # Attachments
 
-- [Getting_started_with_ACCESS_rev031017c.pdf](https://accessdev.nci.org.au/trac/attachment/access/ACCESS_coupled/Getting_started_with_ACCESS_rev031017c.pdf)
+- [Getting_started_with_ACCESS_rev031017c.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/ACCESS_coupled/Getting_started_with_ACCESS_rev031017c.pdf)

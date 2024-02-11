@@ -8,27 +8,27 @@ Photos: Grace Hsu
 
 === Joao teaching
 
-![IMG_3963.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3963.jpg,90%)
+![IMG_3963.jpg,90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016PhotosAll/IMG_3963.jpg,90%)
 
 === Hands up who thinks Joao's a good teacher
 
-![IMG_3935.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3935.jpg,90%)
+![IMG_3935.jpg,90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016PhotosAll/IMG_3935.jpg,90%)
 
 === Joao the tutor -- standing
 
-![IMG_3927.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3927.jpg,90%)
+![IMG_3927.jpg,90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016PhotosAll/IMG_3927.jpg,90%)
 
 === Joao the tutor -- getting down to students' level
 
-![IMG_3933.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3933.jpg,90%)
+![IMG_3933.jpg,90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016PhotosAll/IMG_3933.jpg,90%)
 
 === Joao teaching with Wenming and Mike
 
-![IMG_3917.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3917.jpg,90%)
+![IMG_3917.jpg,90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016PhotosAll/IMG_3917.jpg,90%)
 
 === Joao teaching
 
-![IMG_3922.jpg,90%](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTrainingMar2016PhotosAll/IMG_3922.jpg,90%)
+![IMG_3922.jpg,90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016PhotosAll/IMG_3922.jpg,90%)
 
 ## Links
 

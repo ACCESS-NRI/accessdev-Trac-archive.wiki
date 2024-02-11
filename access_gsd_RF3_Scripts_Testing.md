@@ -37,10 +37,10 @@ Processed  significant chunks of June/July 2016.
 
 [Back to Rainfields3 Data on Gadi](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/Rainfields3_NCI_data_archive#)# Attachments
 
-- [RF3_processing_test_20160624_02Z.png](https://accessdev.nci.org.au/trac/attachment/access/gsd_RF3_Scripts_Testing/RF3_processing_test_20160624_02Z.png)
-- [RF3_processing_test_20160624_0430Z.png](https://accessdev.nci.org.au/trac/attachment/access/gsd_RF3_Scripts_Testing/RF3_processing_test_20160624_0430Z.png)
-- [RF3_processing_test_20170118_06Z.png](https://accessdev.nci.org.au/trac/attachment/access/gsd_RF3_Scripts_Testing/RF3_processing_test_20170118_06Z.png)
-- [RF3_processing_test_20170118_15Z.png](https://accessdev.nci.org.au/trac/attachment/access/gsd_RF3_Scripts_Testing/RF3_processing_test_20170118_15Z.png)
-- [RF3_processing_test_20170723_0430Z.png](https://accessdev.nci.org.au/trac/attachment/access/gsd_RF3_Scripts_Testing/RF3_processing_test_20170723_0430Z.png)
-- [RF3_processing_test_20170723_0730Z.png](https://accessdev.nci.org.au/trac/attachment/access/gsd_RF3_Scripts_Testing/RF3_processing_test_20170723_0730Z.png)
-- [RF3_processing_test_Panop_20170118_06Z.png](https://accessdev.nci.org.au/trac/attachment/access/gsd_RF3_Scripts_Testing/RF3_processing_test_Panop_20170118_06Z.png)
+- [RF3_processing_test_20160624_02Z.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/gsd_RF3_Scripts_Testing/RF3_processing_test_20160624_02Z.png)
+- [RF3_processing_test_20160624_0430Z.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/gsd_RF3_Scripts_Testing/RF3_processing_test_20160624_0430Z.png)
+- [RF3_processing_test_20170118_06Z.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/gsd_RF3_Scripts_Testing/RF3_processing_test_20170118_06Z.png)
+- [RF3_processing_test_20170118_15Z.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/gsd_RF3_Scripts_Testing/RF3_processing_test_20170118_15Z.png)
+- [RF3_processing_test_20170723_0430Z.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/gsd_RF3_Scripts_Testing/RF3_processing_test_20170723_0430Z.png)
+- [RF3_processing_test_20170723_0730Z.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/gsd_RF3_Scripts_Testing/RF3_processing_test_20170723_0730Z.png)
+- [RF3_processing_test_Panop_20170118_06Z.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/gsd_RF3_Scripts_Testing/RF3_processing_test_Panop_20170118_06Z.png)

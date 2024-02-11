@@ -33,12 +33,12 @@ Global mean SST
 
 These results show that the differences between vayu and raijin are of the same order as those caused by the smallest possible perturbation to the initial conditions.# Attachments
 
-- [hailin_diffs.2.png](https://accessdev.nci.org.au/trac/attachment/access/ACCESS1.0_reproducibility/hailin_diffs.2.png)
-- [hailin_diffs.3.png](https://accessdev.nci.org.au/trac/attachment/access/ACCESS1.0_reproducibility/hailin_diffs.3.png)
-- [hailin_diffs.png](https://accessdev.nci.org.au/trac/attachment/access/ACCESS1.0_reproducibility/hailin_diffs.png)
-- [rms_coupled.2.png](https://accessdev.nci.org.au/trac/attachment/access/ACCESS1.0_reproducibility/rms_coupled.2.png)
-- [rms_coupled.png](https://accessdev.nci.org.au/trac/attachment/access/ACCESS1.0_reproducibility/rms_coupled.png)
-- [rms_coupled60.2.png](https://accessdev.nci.org.au/trac/attachment/access/ACCESS1.0_reproducibility/rms_coupled60.2.png)
-- [rms_coupled60.png](https://accessdev.nci.org.au/trac/attachment/access/ACCESS1.0_reproducibility/rms_coupled60.png)
-- [sst.2.png](https://accessdev.nci.org.au/trac/attachment/access/ACCESS1.0_reproducibility/sst.2.png)
-- [sst.png](https://accessdev.nci.org.au/trac/attachment/access/ACCESS1.0_reproducibility/sst.png)
+- [hailin_diffs.2.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/ACCESS1.0_reproducibility/hailin_diffs.2.png)
+- [hailin_diffs.3.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/ACCESS1.0_reproducibility/hailin_diffs.3.png)
+- [hailin_diffs.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/ACCESS1.0_reproducibility/hailin_diffs.png)
+- [rms_coupled.2.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/ACCESS1.0_reproducibility/rms_coupled.2.png)
+- [rms_coupled.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/ACCESS1.0_reproducibility/rms_coupled.png)
+- [rms_coupled60.2.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/ACCESS1.0_reproducibility/rms_coupled60.2.png)
+- [rms_coupled60.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/ACCESS1.0_reproducibility/rms_coupled60.png)
+- [sst.2.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/ACCESS1.0_reproducibility/sst.2.png)
+- [sst.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/ACCESS1.0_reproducibility/sst.png)

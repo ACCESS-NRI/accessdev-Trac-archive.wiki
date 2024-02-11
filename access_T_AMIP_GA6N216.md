@@ -199,5 +199,5 @@ This directory holds the ga6N216ancdirnames and ga6N216ancfilnames files as well
 For further support on this suite, please contact g.roff@bom.gov.au
 # Attachments
 
-- [zmlogP_u_5.6875.png](https://accessdev.nci.org.au/trac/attachment/access/T-AMIP_GA6N216/zmlogP_u_5.6875.png)
-- [zmlogP_v_5.6875.png](https://accessdev.nci.org.au/trac/attachment/access/T-AMIP_GA6N216/zmlogP_v_5.6875.png)
+- [zmlogP_u_5.6875.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/T-AMIP_GA6N216/zmlogP_u_5.6875.png)
+- [zmlogP_v_5.6875.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/T-AMIP_GA6N216/zmlogP_v_5.6875.png)

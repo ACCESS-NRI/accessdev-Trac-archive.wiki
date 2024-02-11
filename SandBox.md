@@ -5,4 +5,4 @@ This is just a page to practice and learn [WikiFormatting](https://github.com/AC
 Go ahead, edit it freely.
 # Attachments
 
-- [foo.txt](https://accessdev.nci.org.au/trac/attachment/SandBox/foo.txt)
+- [foo.txt](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/SandBox/foo.txt)

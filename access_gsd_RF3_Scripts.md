@@ -280,7 +280,7 @@ Spinning this off to a [separate page](https://github.com/ACCESS-NRI/accessdev-T
 ## Links
 [Back to Rainfields3 Data on Gadi](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/Rainfields3_NCI_data_archive#)# Attachments
 
-- [RF3_processing_test_20170329_13Z.png](https://accessdev.nci.org.au/trac/attachment/access/gsd_RF3_Scripts/RF3_processing_test_20170329_13Z.png)
-- [RF3_processing_test_20170329_16Z.png](https://accessdev.nci.org.au/trac/attachment/access/gsd_RF3_Scripts/RF3_processing_test_20170329_16Z.png)
-- [RF3_processing_test_20170329_18Z.png](https://accessdev.nci.org.au/trac/attachment/access/gsd_RF3_Scripts/RF3_processing_test_20170329_18Z.png)
-- [RF3_regular_two.png](https://accessdev.nci.org.au/trac/attachment/access/gsd_RF3_Scripts/RF3_regular_two.png)
+- [RF3_processing_test_20170329_13Z.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/gsd_RF3_Scripts/RF3_processing_test_20170329_13Z.png)
+- [RF3_processing_test_20170329_16Z.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/gsd_RF3_Scripts/RF3_processing_test_20170329_16Z.png)
+- [RF3_processing_test_20170329_18Z.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/gsd_RF3_Scripts/RF3_processing_test_20170329_18Z.png)
+- [RF3_regular_two.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/gsd_RF3_Scripts/RF3_regular_two.png)

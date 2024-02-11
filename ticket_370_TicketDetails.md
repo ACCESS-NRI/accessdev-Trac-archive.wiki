@@ -430,4 +430,4 @@ To answer this question the spatial observation coverage of the control and the 
 [hosts] -> [[HOST]] -> retrieve job logs retry delays
 ```# Attachments
 
-- [QJRMS_SAPHIR_MO_Pub.pdf](https://accessdev.nci.org.au/trac/attachment/ticket/370/TicketDetails/QJRMS_SAPHIR_MO_Pub.pdf)
+- [QJRMS_SAPHIR_MO_Pub.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ticket/370/TicketDetails/QJRMS_SAPHIR_MO_Pub.pdf)

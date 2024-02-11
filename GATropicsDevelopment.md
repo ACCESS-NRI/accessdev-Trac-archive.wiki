@@ -32,48 +32,48 @@ The following dataset are used to evaluate the performance of the model and to i
 
 1) __Seasonal Mean Precipitation__
 
-[DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/Precip.Mean.Obs.Model.Bias.DJF.png)
-[JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/Precip.Mean.Obs.Model.Bias.JJA.png)
+[DJF](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/wiki/GATropicsDevelopment/Precip.Mean.Obs.Model.Bias.DJF.png)
+[JJA](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/wiki/GATropicsDevelopment/Precip.Mean.Obs.Model.Bias.JJA.png)
 
 2) __Seasonal Mean Outgoing Longwave Radiation at TOA__
 
-[DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.DJF.png)
-[JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.JJA.png)
+[DJF](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/wiki/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.DJF.png)
+[JJA](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/wiki/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.JJA.png)
 
 3) __Seasonal Mean Zonal Wind at 850 hPa __
 
-[DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/U850.Mean.Obs.Model.Bias.DJF.png)
-[JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/U850.Mean.Obs.Model.Bias.JJA.png)
+[DJF](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/wiki/GATropicsDevelopment/U850.Mean.Obs.Model.Bias.DJF.png)
+[JJA](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/wiki/GATropicsDevelopment/U850.Mean.Obs.Model.Bias.JJA.png)
 
 4) __Seasonal Mean Zonal Wind at 200 hPa __
 
-[DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/U200.Mean.Obs.Model.Bias.DJF.png)
-[JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/U200.Mean.Obs.Model.Bias.JJA.png)
+[DJF](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/wiki/GATropicsDevelopment/U200.Mean.Obs.Model.Bias.DJF.png)
+[JJA](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/wiki/GATropicsDevelopment/U200.Mean.Obs.Model.Bias.JJA.png)
 
 5) __Seasonal Mean Velocity Potential and Divergent Wind at 200 hPa __
 
-[DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/VeloPot.Divwind200.Mean.Obs.Model.Bias.DJF.png)
-[JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/VeloPot.Divwind200.Mean.Obs.Model.Bias.JJA.png)
+[DJF](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/wiki/GATropicsDevelopment/VeloPot.Divwind200.Mean.Obs.Model.Bias.DJF.png)
+[JJA](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/wiki/GATropicsDevelopment/VeloPot.Divwind200.Mean.Obs.Model.Bias.JJA.png)
 
 6) __Seasonal Mean Zonal Wind Profile __
 
-[DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/Uwind.Mean.Obs.Model.Bias.DJF.png)
-[JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/Uwind.Mean.Obs.Model.Bias.JJA.png)
+[DJF](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/wiki/GATropicsDevelopment/Uwind.Mean.Obs.Model.Bias.DJF.png)
+[JJA](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/wiki/GATropicsDevelopment/Uwind.Mean.Obs.Model.Bias.JJA.png)
 
 7) __Seasonal Mean Temperature Profile __
 
-[DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/TK.Mean.Obs.Models.Bias.DJF.png)
-[JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/TK.Mean.Obs.Models.Bias.JJA.png)
+[DJF](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/wiki/GATropicsDevelopment/TK.Mean.Obs.Models.Bias.DJF.png)
+[JJA](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/wiki/GATropicsDevelopment/TK.Mean.Obs.Models.Bias.JJA.png)
 
 8) __Seasonal Mean Specific Humidity Profile __
 
-[DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/SpHum.Mean.Obs.Model.Bias.DJF.png)
-[JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/SpHum.Mean.Obs.Model.Bias.JJA.png)
+[DJF](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/wiki/GATropicsDevelopment/SpHum.Mean.Obs.Model.Bias.DJF.png)
+[JJA](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/wiki/GATropicsDevelopment/SpHum.Mean.Obs.Model.Bias.JJA.png)
 
 9) __Seasonal Mean Relative Humidity Profile __
 
-[DJF](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/RelHum.Mean.Obs.Model.Bias.DJF.png)
-[JJA](https://accessdev.nci.org.au/trac/attachment/wiki/GATropicsDevelopment/RelHum.Mean.Obs.Model.Bias.JJA.png)
+[DJF](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/wiki/GATropicsDevelopment/RelHum.Mean.Obs.Model.Bias.DJF.png)
+[JJA](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/wiki/GATropicsDevelopment/RelHum.Mean.Obs.Model.Bias.JJA.png)
 
 **Single Column Model (SCM) Experiments**
 
@@ -98,21 +98,21 @@ Please write your comments
 </div>
 ```# Attachments
 
-- [OLR.Mean.Obs.Model.Bias.DJF.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.DJF.png)
-- [OLR.Mean.Obs.Model.Bias.JJA.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.JJA.png)
-- [Precip.Mean.Obs.Model.Bias.DJF.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/Precip.Mean.Obs.Model.Bias.DJF.png)
-- [Precip.Mean.Obs.Model.Bias.JJA.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/Precip.Mean.Obs.Model.Bias.JJA.png)
-- [RelHum.Mean.Obs.Model.Bias.DJF.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/RelHum.Mean.Obs.Model.Bias.DJF.png)
-- [RelHum.Mean.Obs.Model.Bias.JJA.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/RelHum.Mean.Obs.Model.Bias.JJA.png)
-- [SpHum.Mean.Obs.Model.Bias.DJF.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/SpHum.Mean.Obs.Model.Bias.DJF.png)
-- [SpHum.Mean.Obs.Model.Bias.JJA.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/SpHum.Mean.Obs.Model.Bias.JJA.png)
-- [TK.Mean.Obs.Models.Bias.DJF.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/TK.Mean.Obs.Models.Bias.DJF.png)
-- [TK.Mean.Obs.Models.Bias.JJA.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/TK.Mean.Obs.Models.Bias.JJA.png)
-- [U200.Mean.Obs.Model.Bias.DJF.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/U200.Mean.Obs.Model.Bias.DJF.png)
-- [U200.Mean.Obs.Model.Bias.JJA.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/U200.Mean.Obs.Model.Bias.JJA.png)
-- [U850.Mean.Obs.Model.Bias.DJF.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/U850.Mean.Obs.Model.Bias.DJF.png)
-- [U850.Mean.Obs.Model.Bias.JJA.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/U850.Mean.Obs.Model.Bias.JJA.png)
-- [Uwind.Mean.Obs.Model.Bias.DJF.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/Uwind.Mean.Obs.Model.Bias.DJF.png)
-- [Uwind.Mean.Obs.Model.Bias.JJA.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/Uwind.Mean.Obs.Model.Bias.JJA.png)
-- [VeloPot.Divwind200.Mean.Obs.Model.Bias.DJF.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/VeloPot.Divwind200.Mean.Obs.Model.Bias.DJF.png)
-- [VeloPot.Divwind200.Mean.Obs.Model.Bias.JJA.png](https://accessdev.nci.org.au/trac/attachment/GATropicsDevelopment/VeloPot.Divwind200.Mean.Obs.Model.Bias.JJA.png)
+- [OLR.Mean.Obs.Model.Bias.DJF.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.DJF.png)
+- [OLR.Mean.Obs.Model.Bias.JJA.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/GATropicsDevelopment/OLR.Mean.Obs.Model.Bias.JJA.png)
+- [Precip.Mean.Obs.Model.Bias.DJF.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/GATropicsDevelopment/Precip.Mean.Obs.Model.Bias.DJF.png)
+- [Precip.Mean.Obs.Model.Bias.JJA.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/GATropicsDevelopment/Precip.Mean.Obs.Model.Bias.JJA.png)
+- [RelHum.Mean.Obs.Model.Bias.DJF.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/GATropicsDevelopment/RelHum.Mean.Obs.Model.Bias.DJF.png)
+- [RelHum.Mean.Obs.Model.Bias.JJA.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/GATropicsDevelopment/RelHum.Mean.Obs.Model.Bias.JJA.png)
+- [SpHum.Mean.Obs.Model.Bias.DJF.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/GATropicsDevelopment/SpHum.Mean.Obs.Model.Bias.DJF.png)
+- [SpHum.Mean.Obs.Model.Bias.JJA.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/GATropicsDevelopment/SpHum.Mean.Obs.Model.Bias.JJA.png)
+- [TK.Mean.Obs.Models.Bias.DJF.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/GATropicsDevelopment/TK.Mean.Obs.Models.Bias.DJF.png)
+- [TK.Mean.Obs.Models.Bias.JJA.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/GATropicsDevelopment/TK.Mean.Obs.Models.Bias.JJA.png)
+- [U200.Mean.Obs.Model.Bias.DJF.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/GATropicsDevelopment/U200.Mean.Obs.Model.Bias.DJF.png)
+- [U200.Mean.Obs.Model.Bias.JJA.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/GATropicsDevelopment/U200.Mean.Obs.Model.Bias.JJA.png)
+- [U850.Mean.Obs.Model.Bias.DJF.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/GATropicsDevelopment/U850.Mean.Obs.Model.Bias.DJF.png)
+- [U850.Mean.Obs.Model.Bias.JJA.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/GATropicsDevelopment/U850.Mean.Obs.Model.Bias.JJA.png)
+- [Uwind.Mean.Obs.Model.Bias.DJF.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/GATropicsDevelopment/Uwind.Mean.Obs.Model.Bias.DJF.png)
+- [Uwind.Mean.Obs.Model.Bias.JJA.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/GATropicsDevelopment/Uwind.Mean.Obs.Model.Bias.JJA.png)
+- [VeloPot.Divwind200.Mean.Obs.Model.Bias.DJF.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/GATropicsDevelopment/VeloPot.Divwind200.Mean.Obs.Model.Bias.DJF.png)
+- [VeloPot.Divwind200.Mean.Obs.Model.Bias.JJA.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/GATropicsDevelopment/VeloPot.Divwind200.Mean.Obs.Model.Bias.JJA.png)

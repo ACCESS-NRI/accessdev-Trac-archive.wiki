@@ -87,4 +87,4 @@ From 1982-2001 the RMS differences between the new data and the Met Office versi
 
 ![amipsst_rmsd.png](/access/GeneratingAMIPSSTs/amipsst_rmsd.png)# Attachments
 
-- [amipsst_rmsd.png](https://accessdev.nci.org.au/trac/attachment/access/GeneratingAMIPSSTs/amipsst_rmsd.png)
+- [amipsst_rmsd.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/GeneratingAMIPSSTs/amipsst_rmsd.png)

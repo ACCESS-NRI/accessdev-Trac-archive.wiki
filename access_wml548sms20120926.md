@@ -175,9 +175,9 @@ All tasks in `mytest` have been tested successfully if SMS is set up  properly,
 
 # Attachments
 
-- [xcdp0.JPG](https://accessdev.nci.org.au/trac/attachment/access/wml548sms20120926/xcdp0.JPG)
-- [xcdp1.JPG](https://accessdev.nci.org.au/trac/attachment/access/wml548sms20120926/xcdp1.JPG)
-- [xcdp2.JPG](https://accessdev.nci.org.au/trac/attachment/access/wml548sms20120926/xcdp2.JPG)
-- [xcdp3.JPG](https://accessdev.nci.org.au/trac/attachment/access/wml548sms20120926/xcdp3.JPG)
-- [xcdp4.JPG](https://accessdev.nci.org.au/trac/attachment/access/wml548sms20120926/xcdp4.JPG)
-- [xcdp5.JPG](https://accessdev.nci.org.au/trac/attachment/access/wml548sms20120926/xcdp5.JPG)
+- [xcdp0.JPG](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/wml548sms20120926/xcdp0.JPG)
+- [xcdp1.JPG](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/wml548sms20120926/xcdp1.JPG)
+- [xcdp2.JPG](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/wml548sms20120926/xcdp2.JPG)
+- [xcdp3.JPG](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/wml548sms20120926/xcdp3.JPG)
+- [xcdp4.JPG](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/wml548sms20120926/xcdp4.JPG)
+- [xcdp5.JPG](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/wml548sms20120926/xcdp5.JPG)

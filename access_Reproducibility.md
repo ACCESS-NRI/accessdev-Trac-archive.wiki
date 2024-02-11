@@ -18,4 +18,4 @@ See also [APS1G_rmsdifferences](https://github.com/ACCESS-NRI/accessdev-Trac-arc
 
 # Attachments
 
-- [APS0_C_rms.png](https://accessdev.nci.org.au/trac/attachment/access/Reproducibility/APS0_C_rms.png)
+- [APS0_C_rms.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/Reproducibility/APS0_C_rms.png)

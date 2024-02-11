@@ -155,6 +155,6 @@ For further information, please contact Kamal Puri (k.puri@...) or Michael Naugh
 
  * [ACCESS wiki home page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)# Attachments
 
-- [marzin_programme_mar2015.v0.doc](https://accessdev.nci.org.au/trac/attachment/access/KeirBovisCharlineMarzinVisitMar2015/marzin_programme_mar2015.v0.doc)
-- [marzin_programme_mar2015.v1.doc](https://accessdev.nci.org.au/trac/attachment/access/KeirBovisCharlineMarzinVisitMar2015/marzin_programme_mar2015.v1.doc)
-- [marzin_programme_mar2015.v2.doc](https://accessdev.nci.org.au/trac/attachment/access/KeirBovisCharlineMarzinVisitMar2015/marzin_programme_mar2015.v2.doc)
+- [marzin_programme_mar2015.v0.doc](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/KeirBovisCharlineMarzinVisitMar2015/marzin_programme_mar2015.v0.doc)
+- [marzin_programme_mar2015.v1.doc](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/KeirBovisCharlineMarzinVisitMar2015/marzin_programme_mar2015.v1.doc)
+- [marzin_programme_mar2015.v2.doc](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/KeirBovisCharlineMarzinVisitMar2015/marzin_programme_mar2015.v2.doc)

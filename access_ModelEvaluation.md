@@ -12,4 +12,4 @@
 |18| 18 November 2015 |[Joint ARCCSS: Model Errors, Development and Evaluation Workshop and MEWS18 November 2015](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ModelEvaluation/MEWS18#) |
 # Attachments
 
-- [PROGRAMME.html](https://accessdev.nci.org.au/trac/attachment/access/ModelEvaluation/PROGRAMME.html)
+- [PROGRAMME.html](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/ModelEvaluation/PROGRAMME.html)

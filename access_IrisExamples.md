@@ -2,7 +2,7 @@
 
 ### Graph from SCM netCDF file
 
-![scm_temp.png, 70%](https://accessdev.nci.org.au/trac/attachment/SCM_testcases/scm_temp.png, 70%)
+![scm_temp.png, 70%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/SCM_testcases/scm_temp.png, 70%)
 
 ```
 #!python
@@ -36,7 +36,7 @@ plt.show()
 
 ### A 2D Plot from SCM netCDF file
 
-![scm_cloud.png, 70%](https://accessdev.nci.org.au/trac/attachment/SCM_testcases/scm_cloud.png, 70%)
+![scm_cloud.png, 70%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/SCM_testcases/scm_cloud.png, 70%)
 
 ```
 #!python
@@ -113,5 +113,5 @@ There's an issue with saving variable grid fields to netCDF in the standard 1.5.
     150.058, 150.0715, 150.085, 150.0985, 150.112, 
 ```# Attachments
 
-- [sydney_coast.png](https://accessdev.nci.org.au/trac/attachment/access/IrisExamples/sydney_coast.png)
-- [sydv.png](https://accessdev.nci.org.au/trac/attachment/access/IrisExamples/sydv.png)
+- [sydney_coast.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/IrisExamples/sydney_coast.png)
+- [sydv.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/IrisExamples/sydv.png)

@@ -111,5 +111,5 @@ Also it would be recommended to turn off Aerosol feedbacks for the Classic schem
 Menu: Model Configuration -> Aerosols -> AERO_FX
 MODE aerosol radiative feedbacks can be turned on from the UKCA settings -> COUPL (not available at this stage)# Attachments
 
-- [mode-config.png](https://accessdev.nci.org.au/trac/attachment/access/UKCA/SetUp/mode-config.png)
-- [upukca.png](https://accessdev.nci.org.au/trac/attachment/access/UKCA/SetUp/upukca.png)
+- [mode-config.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/UKCA/SetUp/mode-config.png)
+- [upukca.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/UKCA/SetUp/upukca.png)

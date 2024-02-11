@@ -93,7 +93,7 @@ A single-observation test is a useful way to understand the characteristics of 4
 
 * Try global 4DVAR at a higher resolution: UM at N768, coarse PFM at N144, finer PFM at N320. If my hypothesis about nonlinearity(=non-quadratic cost function?) is right then at higher PFM resolution we would see poor convergence. Run the same base date/time as ACCESS-TCX.# Attachments
 
-- [norm_grad_penalties.n108.png](https://accessdev.nci.org.au/trac/attachment/ticket/278/TicketSummary/norm_grad_penalties.n108.png)
-- [norm_grad_penalties.png](https://accessdev.nci.org.au/trac/attachment/ticket/278/TicketSummary/norm_grad_penalties.png)
-- [penalties.png](https://accessdev.nci.org.au/trac/attachment/ticket/278/TicketSummary/penalties.png)
-- [penalty.n108.png](https://accessdev.nci.org.au/trac/attachment/ticket/278/TicketSummary/penalty.n108.png)
+- [norm_grad_penalties.n108.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ticket/278/TicketSummary/norm_grad_penalties.n108.png)
+- [norm_grad_penalties.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ticket/278/TicketSummary/norm_grad_penalties.png)
+- [penalties.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ticket/278/TicketSummary/penalties.png)
+- [penalty.n108.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ticket/278/TicketSummary/penalty.n108.png)

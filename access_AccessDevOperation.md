@@ -38,5 +38,5 @@
 
 https://accessdev.nci.org.au/trac/wiki# Attachments
 
-- [Puppet_project_developmentv21.pdf](https://accessdev.nci.org.au/trac/attachment/access/AccessDevOperation/Puppet_project_developmentv21.pdf)
-- [accessdev_operationv21.doc](https://accessdev.nci.org.au/trac/attachment/access/AccessDevOperation/accessdev_operationv21.doc)
+- [Puppet_project_developmentv21.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessDevOperation/Puppet_project_developmentv21.pdf)
+- [accessdev_operationv21.doc](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessDevOperation/accessdev_operationv21.doc)

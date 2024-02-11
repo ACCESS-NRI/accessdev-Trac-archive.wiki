@@ -97,4 +97,4 @@
  * Back to [ACCESS Technical Infrastructure Working Group main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessTechnicalInfrastructureWorking#)
   # Attachments
 
-- [HilaryOliver-TripReport-BoM-Oct2014-Final.docx](https://accessdev.nci.org.au/trac/attachment/access/ATIWG_010/HilaryOliver-TripReport-BoM-Oct2014-Final.docx)
+- [HilaryOliver-TripReport-BoM-Oct2014-Final.docx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/ATIWG_010/HilaryOliver-TripReport-BoM-Oct2014-Final.docx)

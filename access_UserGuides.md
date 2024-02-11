@@ -6,7 +6,7 @@ The following links go into more detail about the various components of access a
 ### Rose & Cylc
 [[TitleIndex(Rose/,hideprefix,format=hierarchy)]]
 
-[ACCESS-CM2 with rose/cylc](https://accessdev.nci.org.au/trac/attachment/wiki/access/ACCESS_coupled/Getting_started_with_ACCESS_rev031017c.pdf)
+[ACCESS-CM2 with rose/cylc](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/wiki/access/ACCESS_coupled/Getting_started_with_ACCESS_rev031017c.pdf)
 
 [Rose repository browser](https://accessdev.nci.org.au/rosie/au/search?s=*)
 
@@ -28,4 +28,4 @@ The following links go into more detail about the various components of access a
 [attachment:NCI_rose_cylc.ppt NCI rose/cylc configuration]
 Martin Dix and Scott Wales presentation to BOM August 2016# Attachments
 
-- [NCI_rose_cylc.ppt](https://accessdev.nci.org.au/trac/attachment/access/UserGuides/NCI_rose_cylc.ppt)
+- [NCI_rose_cylc.ppt](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/UserGuides/NCI_rose_cylc.ppt)

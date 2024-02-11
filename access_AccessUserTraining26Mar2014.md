@@ -45,7 +45,7 @@ The workshop will involve presentations and demonstrations, not hands-on.  Parti
  * [ACCESS CWSL -- main page for CWSL WP1 ACCESS project](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessNectarCwsl#)
  * [ACCESS Model Experiment Library wiki page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessModelExperimentLibrary#)# Attachments
 
-- [ACCESS%20Couple%20Model%202.pptx](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTraining26Mar2014/ACCESS%20Couple%20Model%202.pptx)
-- [Building%20the%20UM%20within%20Rose.pptx](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTraining26Mar2014/Building%20the%20UM%20within%20Rose.pptx)
-- [Sharing%20UM%20Jobs.pdf](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTraining26Mar2014/Sharing%20UM%20Jobs.pdf)
-- [access_env_intro.pdf](https://accessdev.nci.org.au/trac/attachment/access/AccessUserTraining26Mar2014/access_env_intro.pdf)
+- [ACCESS%20Couple%20Model%202.pptx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTraining26Mar2014/ACCESS%20Couple%20Model%202.pptx)
+- [Building%20the%20UM%20within%20Rose.pptx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTraining26Mar2014/Building%20the%20UM%20within%20Rose.pptx)
+- [Sharing%20UM%20Jobs.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTraining26Mar2014/Sharing%20UM%20Jobs.pdf)
+- [access_env_intro.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTraining26Mar2014/access_env_intro.pdf)

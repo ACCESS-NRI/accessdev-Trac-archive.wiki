@@ -53,9 +53,9 @@ After making this change you can use the difference feature of the UMUI to compa
 The ozone concentration is nor normally saved as a model diagnostic but it is saved in the model restart files so it's possible to plot the difference in ozone fields from these.
 # Attachments
 
-- [ozone_ancillary_panel.2.png](https://accessdev.nci.org.au/trac/attachment/access/ACCESS_AMIP_experimental/ozone_ancillary_panel.2.png)
-- [ozone_ancillary_panel.png](https://accessdev.nci.org.au/trac/attachment/access/ACCESS_AMIP_experimental/ozone_ancillary_panel.png)
-- [ozone_series.png](https://accessdev.nci.org.au/trac/attachment/access/ACCESS_AMIP_experimental/ozone_series.png)
-- [umui_ozone_diff.2.jpg](https://accessdev.nci.org.au/trac/attachment/access/ACCESS_AMIP_experimental/umui_ozone_diff.2.jpg)
-- [umui_ozone_diff.jpg](https://accessdev.nci.org.au/trac/attachment/access/ACCESS_AMIP_experimental/umui_ozone_diff.jpg)
-- [umui_stash_packages.jpg](https://accessdev.nci.org.au/trac/attachment/access/ACCESS_AMIP_experimental/umui_stash_packages.jpg)
+- [ozone_ancillary_panel.2.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/ACCESS_AMIP_experimental/ozone_ancillary_panel.2.png)
+- [ozone_ancillary_panel.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/ACCESS_AMIP_experimental/ozone_ancillary_panel.png)
+- [ozone_series.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/ACCESS_AMIP_experimental/ozone_series.png)
+- [umui_ozone_diff.2.jpg](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/ACCESS_AMIP_experimental/umui_ozone_diff.2.jpg)
+- [umui_ozone_diff.jpg](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/ACCESS_AMIP_experimental/umui_ozone_diff.jpg)
+- [umui_stash_packages.jpg](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/ACCESS_AMIP_experimental/umui_stash_packages.jpg)

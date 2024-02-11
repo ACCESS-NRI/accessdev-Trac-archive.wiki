@@ -231,7 +231,7 @@ This directory holds sub-directories:
 For further support on this suite, please contact g.roff@bom.gov.au
 # Attachments
 
-- [2015 paper CAWCR_Res_Let_NUM_Roff_TAMIP_GA6.pdf](https://accessdev.nci.org.au/trac/attachment/access/T-AMIP_GA6/2015 paper CAWCR_Res_Let_NUM_Roff_TAMIP_GA6.pdf)
-- [OLRtoad5.25.png](https://accessdev.nci.org.au/trac/attachment/access/T-AMIP_GA6/OLRtoad5.25.png)
-- [OSWtoad5.25.png](https://accessdev.nci.org.au/trac/attachment/access/T-AMIP_GA6/OSWtoad5.25.png)
-- [paper2_SAT.png](https://accessdev.nci.org.au/trac/attachment/access/T-AMIP_GA6/paper2_SAT.png)
+- [2015 paper CAWCR_Res_Let_NUM_Roff_TAMIP_GA6.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/T-AMIP_GA6/2015 paper CAWCR_Res_Let_NUM_Roff_TAMIP_GA6.pdf)
+- [OLRtoad5.25.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/T-AMIP_GA6/OLRtoad5.25.png)
+- [OSWtoad5.25.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/T-AMIP_GA6/OSWtoad5.25.png)
+- [paper2_SAT.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/T-AMIP_GA6/paper2_SAT.png)

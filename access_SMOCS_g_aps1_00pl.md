@@ -60,5 +60,5 @@ snow_amt_lnd_2d has constant value: 0.0 for domain: Sea
 
 # Attachments
 
-- [g_p1_00pl.xls](https://accessdev.nci.org.au/trac/attachment/access/SMOCS/g-aps1-00pl/g_p1_00pl.xls)
-- [smocs_g_p1_00pl_2d.xlsx](https://accessdev.nci.org.au/trac/attachment/access/SMOCS/g-aps1-00pl/smocs_g_p1_00pl_2d.xlsx)
+- [g_p1_00pl.xls](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/SMOCS/g-aps1-00pl/g_p1_00pl.xls)
+- [smocs_g_p1_00pl_2d.xlsx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/SMOCS/g-aps1-00pl/smocs_g_p1_00pl_2d.xlsx)

@@ -77,5 +77,5 @@ Goals
  # PCMDI Metrics
  * [PCMDI Metrics](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/PCMDIMetrics#)# Attachments
 
-- [WP1_Plan_v1.0.pdf](https://accessdev.nci.org.au/trac/attachment/access/AccessNectarCwsl/WP1_Plan_v1.0.pdf)
-- [WP1_UseCases.pdf](https://accessdev.nci.org.au/trac/attachment/access/AccessNectarCwsl/WP1_UseCases.pdf)
+- [WP1_Plan_v1.0.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessNectarCwsl/WP1_Plan_v1.0.pdf)
+- [WP1_UseCases.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessNectarCwsl/WP1_UseCases.pdf)

@@ -213,7 +213,7 @@ This directory holds sub-directories:
 For further support on this suite, please contact g.roff@bom.gov.au
 # Attachments
 
-- [2014 paper CAWCR_Res_Let_NUM_Roff_TAMIP_ACCESS1.3.pdf](https://accessdev.nci.org.au/trac/attachment/access/T-AMIP_ACCESS_1.3/2014 paper CAWCR_Res_Let_NUM_Roff_TAMIP_ACCESS1.3.pdf)
-- [a_q2ma.png](https://accessdev.nci.org.au/trac/attachment/access/T-AMIP_ACCESS_1.3/a_q2ma.png)
-- [a_u10a.png](https://accessdev.nci.org.au/trac/attachment/access/T-AMIP_ACCESS_1.3/a_u10a.png)
-- [paper1_na1.3_gfigure03.png](https://accessdev.nci.org.au/trac/attachment/access/T-AMIP_ACCESS_1.3/paper1_na1.3_gfigure03.png)
+- [2014 paper CAWCR_Res_Let_NUM_Roff_TAMIP_ACCESS1.3.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/T-AMIP_ACCESS_1.3/2014 paper CAWCR_Res_Let_NUM_Roff_TAMIP_ACCESS1.3.pdf)
+- [a_q2ma.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/T-AMIP_ACCESS_1.3/a_q2ma.png)
+- [a_u10a.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/T-AMIP_ACCESS_1.3/a_u10a.png)
+- [paper1_na1.3_gfigure03.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/T-AMIP_ACCESS_1.3/paper1_na1.3_gfigure03.png)

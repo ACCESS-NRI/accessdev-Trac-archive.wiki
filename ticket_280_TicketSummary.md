@@ -140,5 +140,5 @@ sample display and its explanation at Wiki:
  http://ngamai04:8011/APS1/wiki/SWGNotes_20160603
 Some examples of our APS3 run: i.e:, ad269 (hybrid var) and ad040 for (Sat) Obs impacts on VAR and OPS [ ​https://accessdev.nci.org.au/~xds548/varstatplots_ad040_wrt_ad269.html ] [ ​https://accessdev.nci.org.au/~xds548/opsstatplots_ad040_wrt_ad269.html ]# Attachments
 
-- [VARSTATS.tgz](https://accessdev.nci.org.au/trac/attachment/ticket/280/TicketSummary/VARSTATS.tgz)
-- [VARstats.pdf](https://accessdev.nci.org.au/trac/attachment/ticket/280/TicketSummary/VARstats.pdf)
+- [VARSTATS.tgz](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ticket/280/TicketSummary/VARSTATS.tgz)
+- [VARstats.pdf](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ticket/280/TicketSummary/VARstats.pdf)

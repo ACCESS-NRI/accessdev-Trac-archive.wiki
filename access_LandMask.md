@@ -76,10 +76,10 @@ The soil field that's most different between the schemes and so best used for ch
 
 The UM format ancillary files are in raijin:~/access/data/ancil/access_v2 and cherax:~dix043/access_mask_v2.# Attachments
 
-- [aus_orog.png](https://accessdev.nci.org.au/trac/attachment/access/LandMask/aus_orog.png)
-- [aus_orog_diff.png](https://accessdev.nci.org.au/trac/attachment/access/LandMask/aus_orog_diff.png)
-- [delta_land_frac.png](https://accessdev.nci.org.au/trac/attachment/access/LandMask/delta_land_frac.png)
-- [delta_land_mask.png](https://accessdev.nci.org.au/trac/attachment/access/LandMask/delta_land_mask.png)
-- [land_frac_access_v2.png](https://accessdev.nci.org.au/trac/attachment/access/LandMask/land_frac_access_v2.png)
-- [soil_ch.png](https://accessdev.nci.org.au/trac/attachment/access/LandMask/soil_ch.png)
-- [soil_vg.png](https://accessdev.nci.org.au/trac/attachment/access/LandMask/soil_vg.png)
+- [aus_orog.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/LandMask/aus_orog.png)
+- [aus_orog_diff.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/LandMask/aus_orog_diff.png)
+- [delta_land_frac.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/LandMask/delta_land_frac.png)
+- [delta_land_mask.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/LandMask/delta_land_mask.png)
+- [land_frac_access_v2.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/LandMask/land_frac_access_v2.png)
+- [soil_ch.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/LandMask/soil_ch.png)
+- [soil_vg.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/LandMask/soil_vg.png)

@@ -76,9 +76,9 @@ Note: The aspect ratio is not in line with the actual one.
 | --- | --- |
 # Attachments
 
-- [AD1.5.png](https://accessdev.nci.org.au/trac/attachment/access/access_c_vn7.8_1.5km_background/AD1.5.png)
-- [BN1.5.png](https://accessdev.nci.org.au/trac/attachment/access/access_c_vn7.8_1.5km_background/BN1.5.png)
-- [DN1.5.png](https://accessdev.nci.org.au/trac/attachment/access/access_c_vn7.8_1.5km_background/DN1.5.png)
-- [PH1.5.png](https://accessdev.nci.org.au/trac/attachment/access/access_c_vn7.8_1.5km_background/PH1.5.png)
-- [SY1.5.png](https://accessdev.nci.org.au/trac/attachment/access/access_c_vn7.8_1.5km_background/SY1.5.png)
-- [VT1.5.png](https://accessdev.nci.org.au/trac/attachment/access/access_c_vn7.8_1.5km_background/VT1.5.png)
+- [AD1.5.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/access_c_vn7.8_1.5km_background/AD1.5.png)
+- [BN1.5.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/access_c_vn7.8_1.5km_background/BN1.5.png)
+- [DN1.5.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/access_c_vn7.8_1.5km_background/DN1.5.png)
+- [PH1.5.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/access_c_vn7.8_1.5km_background/PH1.5.png)
+- [SY1.5.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/access_c_vn7.8_1.5km_background/SY1.5.png)
+- [VT1.5.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/access_c_vn7.8_1.5km_background/VT1.5.png)

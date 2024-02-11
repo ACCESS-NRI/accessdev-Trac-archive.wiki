@@ -60,5 +60,5 @@ standard experiment is named as `access_g_vn8.2_25km`.
 
 # Attachments
 
-- [N512_silh_orog_roughness.png](https://accessdev.nci.org.au/trac/attachment/access/access_g_vn8.2_25km_background/N512_silh_orog_roughness.png)
-- [accessglobaltemperature.png](https://accessdev.nci.org.au/trac/attachment/access/access_g_vn8.2_25km_background/accessglobaltemperature.png)
+- [N512_silh_orog_roughness.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/access_g_vn8.2_25km_background/N512_silh_orog_roughness.png)
+- [accessglobaltemperature.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/access_g_vn8.2_25km_background/accessglobaltemperature.png)

@@ -260,7 +260,7 @@ panel or in the case of 1b) the working copy location should be specified under 
   * Improved version to be done later.
 * [azs, 1st March 2016] Above link to document no longer current.
    * Updated link to Building APS1 ACCESS-C Executable.docx   
-     * https://accessdev.nci.org.au/trac/attachment/wiki/access/APS1_Build_Documentation/Building%20APS1%20ACCESS-C%20Executable.docx
+     * https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/wiki/access/APS1_Build_Documentation/Building%20APS1%20ACCESS-C%20Executable.docx
 
  * Following is recent discussion on ACCESS-C1 build:
 ```
@@ -394,4 +394,4 @@ With thanks to Xiao on some advices during my work on the task.
 
 # Attachments
 
-- [Building APS1 ACCESS-C Executable.docx](https://accessdev.nci.org.au/trac/attachment/access/APS1_Build_Documentation/Building APS1 ACCESS-C Executable.docx)
+- [Building APS1 ACCESS-C Executable.docx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/APS1_Build_Documentation/Building APS1 ACCESS-C Executable.docx)

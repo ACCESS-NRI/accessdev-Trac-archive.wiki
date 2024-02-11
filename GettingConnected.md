@@ -160,4 +160,4 @@ Model output will be placed on Raijin, output for each time period appears under
 For information on how to use Rose with the UM see the **[UM Training Website](https://code.metoffice.gov.uk/doc/um/)**
 # Attachments
 
-- [rose-site.png](https://accessdev.nci.org.au/trac/attachment/GettingConnected/rose-site.png)
+- [rose-site.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/GettingConnected/rose-site.png)

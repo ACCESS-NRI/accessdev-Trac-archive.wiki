@@ -9,4 +9,4 @@
 
  * ACCESS-C Training Slides; Please download the file at https://trac.nci.org.au/trac/access/attachment/wiki/Training_access_c/rose_cylc_access_training.pptx# Attachments
 
-- [rose_cylc_access_training.pptx](https://accessdev.nci.org.au/trac/attachment/access/Training_access_c/rose_cylc_access_training.pptx)
+- [rose_cylc_access_training.pptx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/Training_access_c/rose_cylc_access_training.pptx)

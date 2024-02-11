@@ -49,4 +49,4 @@ Number of points changed 4
 
 # Attachments
 
-- [mask_edit.png](https://accessdev.nci.org.au/trac/attachment/access/AncillaryFileModification/mask_edit.png)
+- [mask_edit.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AncillaryFileModification/mask_edit.png)

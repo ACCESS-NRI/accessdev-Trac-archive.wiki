@@ -375,5 +375,5 @@ Further documentation on ACCESS T-AMIP experiments can be found in */projects/ac
 For further support on this suite, please contact g.roff@bom.gov.au
 # Attachments
 
-- [tamip_ga6n96cable_bld.png](https://accessdev.nci.org.au/trac/attachment/access/T-AMIP_GA6N96cable/tamip_ga6n96cable_bld.png)
-- [tamip_ga6n96cable_t1p5m.png](https://accessdev.nci.org.au/trac/attachment/access/T-AMIP_GA6N96cable/tamip_ga6n96cable_t1p5m.png)
+- [tamip_ga6n96cable_bld.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/T-AMIP_GA6N96cable/tamip_ga6n96cable_bld.png)
+- [tamip_ga6n96cable_t1p5m.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/T-AMIP_GA6N96cable/tamip_ga6n96cable_t1p5m.png)

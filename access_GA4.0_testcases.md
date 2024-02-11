@@ -44,4 +44,4 @@ The job should be runnable by anyone with no changes.
 
 # Attachments
 
-- [umui_GA4.0_ancil.png](https://accessdev.nci.org.au/trac/attachment/access/GA4.0_testcases/umui_GA4.0_ancil.png)
+- [umui_GA4.0_ancil.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/GA4.0_testcases/umui_GA4.0_ancil.png)

@@ -105,4 +105,4 @@ Documentation moved to [AGREPS-GE1_Build_Documentation](https://github.com/ACCES
 
 # Attachments
 
-- [Building%20APS1%20ACCESS-C%20Executable.docx](https://accessdev.nci.org.au/trac/attachment/access/Access_NWP_Build_Procedures/Building%20APS1%20ACCESS-C%20Executable.docx)
+- [Building%20APS1%20ACCESS-C%20Executable.docx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/Access_NWP_Build_Procedures/Building%20APS1%20ACCESS-C%20Executable.docx)

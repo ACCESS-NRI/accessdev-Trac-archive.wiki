@@ -170,4 +170,4 @@ c.	NWP runs using Chris’ run environment for ACCESS-G & ACCESS-R
 -----
 -----# Attachments
 
-- [ngamai_porting_ilia.ppt](https://accessdev.nci.org.au/trac/attachment/access/NewSun_000/ngamai_porting_ilia.ppt)
+- [ngamai_porting_ilia.ppt](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/NewSun_000/ngamai_porting_ilia.ppt)

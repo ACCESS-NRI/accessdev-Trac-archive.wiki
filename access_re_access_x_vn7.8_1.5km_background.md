@@ -37,4 +37,4 @@ One of the ACCESS-R relative humidity plot is displayed below to illustrate the 
 
 # Attachments
 
-- [ACCESS-R.gif](https://accessdev.nci.org.au/trac/attachment/access/re_access_x_vn7.8_1.5km_background/ACCESS-R.gif)
+- [ACCESS-R.gif](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/re_access_x_vn7.8_1.5km_background/ACCESS-R.gif)

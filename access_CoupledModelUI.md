@@ -35,5 +35,5 @@ Current work is being done on Rosebud, which is an intermediate tool released by
 
 Also, work is being done on incorporating APP (ACCESS Post-Processor) into rose suites. This will automate the process of converting output of the ACCESS model into data files that comply with CMIP5 standards.# Attachments
 
-- [RosemetadataScreen.png](https://accessdev.nci.org.au/trac/attachment/access/CoupledModelUI/RosemetadataScreen.png)
-- [SystemOverview.png](https://accessdev.nci.org.au/trac/attachment/access/CoupledModelUI/SystemOverview.png)
+- [RosemetadataScreen.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/CoupledModelUI/RosemetadataScreen.png)
+- [SystemOverview.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/CoupledModelUI/SystemOverview.png)
