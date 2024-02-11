@@ -48,6 +48,7 @@ Why is this a NFS mount?
 ```
 none on /proc/sys/fs/binfmt_misc type binfmt_misc (rw)
 sunrpc on /var/lib/nfs/rpc_pipefs type rpc_pipefs (rw)
-```# Attachments
+```
+# Attachments
 
 - [storage.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/Admin Guides/Accessdev Mountpoints/storage.png)
