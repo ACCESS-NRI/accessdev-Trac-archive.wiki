@@ -70,7 +70,7 @@ This will open the Rose GUI for editing the suite. Options include environmental
 
 Clicking on jinja2 in the left panel will show top level configuration items that can be edited. These includes the start and end times of the experiment. It is important that you enter a project that you are connected to in the PROJECT field or your job will fail. Users with multiple projects can change to another project by changing this variable in this panel or by editing $HOME/roses/au-aa025/rose-suite.conf on accessdev.
 
-![accessedit3.png,700](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/ACCESS1.0_rose/accessedit3.png,700)
+![accessedit3.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/ACCESS1.0_rose/accessedit3.png,700)
 
 
 ### Editing the Namelists
