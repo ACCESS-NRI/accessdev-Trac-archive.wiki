@@ -216,7 +216,8 @@ Look in particular at the ranges and patterns.
 
 ## Help
 
-[and Cylc FAQ" Frequently Asked Questions about Rose and Cylc](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/"Rose/Rose#)
+[Frequently Asked Questions about Rose and Cylc](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Rose_Rose-and-Cylc-FAQ)
+
 # Attachments
 
 - [accesscylc.2.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/ACCESS1.0_rose/accesscylc.2.png)
