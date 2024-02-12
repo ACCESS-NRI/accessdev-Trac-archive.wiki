@@ -30,7 +30,7 @@ Bureau of Meteorology, 700 Collins St, Melbourne
 | 11:15 | Ian Campbell    | [Rose version of ACCESS 1.0 Coupled Climate Model suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESS1.0_rose#)       |
 | 12:30 | Lunch           |                                                              |
 |  1:30 | Wenming Lu      | [ACCESS-City and ACCESS Domain-on-Demand High Resolution NWP forecast suites](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Training_access_c#)  |
-|  2:15 | Scott Wales     | [attachment:"Sharing UM Jobs.pdf"]                               |
+|  2:15 | Scott Wales     | [attachment:"Sharing~UM~Jobs.pdf"]                               |
 |  2:45 | Afternoon Tea   |                                                              |
 |  3:15 | Ian Campbell    | [Building and managing UM executables](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUmBuild#)      |
 |  3:45 | Finish          |                                                              |

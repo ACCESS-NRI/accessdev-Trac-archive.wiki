@@ -35,19 +35,19 @@ Central Station but the new light rail system is making this hard.
 
 ### Program
 
-[attachment:"ACCESS Science Day 2 - Friday 24th May 2019.pdf" Program for download/printing]
+[attachment:"ACCESS~Science~Day~2~-~Friday~24th~May~2019.pdf" Program for download/printing]
 
 | **Time** | **Name** | **Title** |
 | --- | --- | --- |
 |9:30|Simon Marsland |	**Welcome and commencing exactly on time** |
-|9:35|Gilbert Brunet|[attachment:"02 Brunet ACCESS_BoM_2019_Final.pptx" BoM ACCESS priorities/directions.]|
+|9:35|Gilbert Brunet|[attachment:"02~Brunet~ACCESS_BoM_2019_Final.pptx" BoM ACCESS priorities/directions.]|
 |9:45|Helen Cleugh|World Climate Research Programme update  |
-|9:55|Ben Evans	|[attachment:"Evans ACCESS Day.pptx" Update on NCI peak system, ESGF and other data infrastructure.]|
+|9:55|Ben Evans	|[attachment:"Evans~ACCESS~Day.pptx" Update on NCI peak system, ESGF and other data infrastructure.]|
 |10:05	|Martin Dix|[attachment:Dix_ACCESS_science_day.pptx Current state of ACCESS-CM2 CMIP6 simulations.]|
 |10:15	|Arnold Sullivan|[attachment:ASullivan-2019.pptx ACCESS-CM2 model results.]|
 |10:25	|Harun Rashid|[attachment:Rashid_ACCESS_ScienceDay_24May19.pptx ACCESS-CM2 climate variability and ENSO.]|
 |10:35	|Roger Bodman |[attachment:Bodman_ESM1p5_ScienceDay_v230519.pdf​ ACCESS-CM2 AMIP simulations.]|
-|10:45	|Simon Marsland	|[attachment:"09 Marsland_CMIP_IPCC_update.pptx" CMIP6/IPCC-AR6 update]|
+|10:45	|Simon Marsland	|[attachment:"09~Marsland_CMIP_IPCC_update.pptx" CMIP6/IPCC-AR6 update]|
 |10:55	|	|**Discussion**|
 |11:05	|	|**Morning Tea**|
 |11:30     |Andrew Kiss|[attachment:Kiss_ACCESS_science_day_May_2019.pdf ACCESS-OM2: A Global Ocean-Sea Ice Model at Three Resolutions.] |
@@ -65,7 +65,7 @@ Central Station but the new light rail system is making this hard.
 |14:20     |Charmaine Franklin|[attachment:charmaine_accessscienceday_may2019.pptx Evaluation of the latest high resolution model configuration: Regional Atmosphere 2.] |
 |14:30     |Hongyan Zhu|[attachment:Science-Day-24052019-HongyanZhu.pptx Convection scheme improvement and development in the latest ACCESS models.] |
 |14:40     |Chun-Hsu Su|[attachment:CHUNHSUSU_ACCESSScienceDay2_24May2019.pptx BARRA: A new high resolution weather data for Australia.] |
-|14:50     |Harvey Ye|[attachment:"Ye_ACCESS_2019 - novideo.pptx" Coupling ACCESS to an empirical fire model.] |
+|14:50     |Harvey Ye|[attachment:"Ye_ACCESS_2019~-~novideo.pptx" Coupling ACCESS to an empirical fire model.] |
 |15:00     |Ashok Luhar|[attachment:Luhar_ACCESS19.pptx Improving tropospheric ozone in ACCESS-UKCA.] |
 |15:10	|	|**Break**|
 |15:20     |Tilo Ziehn|[attachment:Ziehn_ACCESS-ESM_and_CMIP6.pdf ACCESS-ESM: Australia's Earth System Model and CMIP6.]|

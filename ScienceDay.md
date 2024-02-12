@@ -39,10 +39,10 @@ Central Station but the new light rail system is making this hard.
 |9:30| Rachel Law |	Welcome |
 |9:40|Tony Hirst|ACCESS NWP – plans and options for APS4  |
 |9:50|Simon Marsland	|
-[[attachment:Marsland - Preparing ACCESS for CMIP6.pdf|Preparing ACCESS for CMIP6 ]]
+[[attachment:Marsland~-~Preparing~ACCESS~for~CMIP6.pdf|Preparing ACCESS for CMIP6 ]]
 |10:00	|Ying-Ping Wang	|
 | --- | --- |
-[[attachment:CABLE as a key component in ACCESS-CABLE science -YPWANG.pptx|CABLE as a key component of ACCESS: its current status and future]]
+[[attachment:CABLE~as~a~key~component~in~ACCESS-CABLE~science~-YPWANG.pptx|CABLE as a key component of ACCESS: its current status and future]]
 |10:10	|Tilo Ziehn|	[attachment:ziehn_access_esm1.pdf Australia's Earth System Model: ACCESS-ESM] |
 | --- | --- | --- |
 |10:20	|Matt Woodhouse	|Preparing an ACCESS chemistry-climate model; potential science applications |
@@ -70,7 +70,7 @@ Central Station but the new light rail system is making this hard.
 [arccssive - A database of CMIP5 outputs replicated at NCI](https://docs.google.com/presentation/d/1lK6AXT0UebWJYoohkWnuUELybh9ldWfS5HmZ4-e_Qrw/edit?usp=sharing) ([[attachment:wales_arccssive.pptx|pptx]])
 |2:40	|David Karoly	|
 | --- | --- |
-[[attachment:C20C+ ACCESS.pptx|An update on C20C simulations with ACCESS AM1.3]]
+[[attachment:C20C+~ACCESS.pptx|An update on C20C simulations with ACCESS AM1.3]]
 |2:50	|Ashok Luhar	|Improved estimates of dry deposition of ozone using ozone reanalysis and ACCESS |
 | --- | --- | --- |
 |3:00|		|Discussion  / short break |

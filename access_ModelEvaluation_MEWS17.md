@@ -34,7 +34,7 @@
 | 15.35 – 15.50 |   ***Rob Smalley & Tim Bedin*** | “AWAP (AGCD): netcdf conversion, Metadata, versioning and future work” | [attachment:16-AGCD-DataMgmt_v4.pdf PDF ] |
 | 15.50 – 16.00 |**''Jingbo Wang**| "NCI Data Access and Services" | [attachment:17-BoM_access_data.pdf PDF ] |
 ||| [[span(style=color: #0000FF,  **ACCESS and Climate Infrastructure** )]] |  |
-| 16.00 – 16.15 |   ***Scott Wales*** | “Contributing UM changes to the Met Office Shared Repository” | [attachment:"18-Shared Repository.pdf" PDF ] |
+| 16.00 – 16.15 |   ***Scott Wales*** | “Contributing UM changes to the Met Office Shared Repository” | [attachment:"18-Shared~Repository.pdf" PDF ] |
 | 16.15 – 16.30 |   ***Mark Collier*** | "Running the PCMDI Metrics package on RAIJIN" | [attachment:19-17ModEvalWshp.pdf PDF ] |
 
 
