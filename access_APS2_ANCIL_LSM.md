@@ -35,8 +35,8 @@ All the sample output and relevant scripts etc. are archived ar raijin:/g/data/d
 
 == Relevant Docs
 Relevant the docs in communications will be attached in this section.
- * Gary Dietachmayer: [attachment:APS2_ACCESS_C_LSM_20161118.docx APS2_ACCESS_C_LSM]
- * Chun-hsu Su: [attachment:land_sea_mask_sydney_tasmania.docx Land-Sea-Mask of Sydney and Tansmania]
+ * Gary Dietachmayer: [APS2_ACCESS_C_LSM](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/APS2_ANCIL_LSM/APS2_ACCESS_C_LSM_20161118.docx)
+ * Chun-hsu Su: [Land-Sea-Mask of Sydney and Tansmania](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/APS2_ANCIL_LSM/land_sea_mask_sydney_tasmania.docx)
 
 
 

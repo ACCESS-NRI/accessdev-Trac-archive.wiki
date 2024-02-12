@@ -28,20 +28,20 @@ Tuesday 14 October 2014
 
 |  *9:00* | *Room open for pre-workshop setup* |                                        |
 | --- | --- | --- |
-|  9:30 | Michael Naughton  | [attachment:Naughton_Welcome_and_Introduction.pptx Welcome and Introduction] |
-|  9:35 | Hilary Oliver     | [attachment:HilaryOliver_BoM-Oct-2014.tar.gz Introduction to Rose and Cylc infrastructures for specification and running of complex suites & NIWA use of Rose & Cylc for operational UM NWP suites] |
+|  9:30 | Michael Naughton  | [Welcome and Introduction](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTraining14Oct2014/Naughton_Welcome_and_Introduction.pptx) |
+|  9:35 | Hilary Oliver     | [Introduction to Rose and Cylc infrastructures for specification and running of complex suites & NIWA use of Rose & Cylc for operational UM NWP suites](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTraining14Oct2014/HilaryOliver_BoM-Oct-2014.tar.gz) |
 | *10:45* | *Morning Tea* |                                                             |
-| 11:10 | Jim Fraser        | [attachment:BNOC_operational_scheduling.pptx  Bureau use of SMS for operational scheduling, and plans for evaluation of job scheduling options for future Bureau operational needs] |
-| 11:40 | Yi Xiao           | [attachment:ACCESS_NWP_System_Design_XM.pptx ACCESS NWP suites design for research and operations]          |
-| 12:00 | Wenming Lu        | [attachment:Cylc_SMS_Interoperable_Suite.pptx ACCESS-C prototype Rose-Cylc and Rose-SMS interoperable suite design] |
-| 12:15 | Asri Sulaiman     | [attachment:sulaiman_rose_cylc_infra_14Oct_V11.ppt  ACCESS Rose-Cylc technical infrastructure at NCI and BoM ] |
+| 11:10 | Jim Fraser        | [ Bureau use of SMS for operational scheduling, and plans for evaluation of job scheduling options for future Bureau operational needs](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTraining14Oct2014/BNOC_operational_scheduling.pptx) |
+| 11:40 | Yi Xiao           | [ACCESS NWP suites design for research and operations](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTraining14Oct2014/ACCESS_NWP_System_Design_XM.pptx)          |
+| 12:00 | Wenming Lu        | [ACCESS-C prototype Rose-Cylc and Rose-SMS interoperable suite design](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTraining14Oct2014/Cylc_SMS_Interoperable_Suite.pptx) |
+| 12:15 | Asri Sulaiman     | [ ACCESS Rose-Cylc technical infrastructure at NCI and BoM ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTraining14Oct2014/sulaiman_rose_cylc_infra_14Oct_V11.ppt) |
 | *12:30* | *Lunch*     |                                                               |
 |  1:45 | Scott Wales       | [Plans for ACCESS UMUI legacy usage support](https://docs.google.com/presentation/d/1ldJOikv9sE2xn51pZDDqcTD2DrhyFVx4jg0R53fr1HI/edit?usp=sharing)                    |
 |  2:00 | Martin Dix        | Use of Rose-Cylc for ACCESS Coupled Model                     |
-|  2:20 | Craig MacLachlan | [attachment:MacLachlan_Rose_workshop.ppt Migration of Met Office coupled model to Rose] |
+|  2:20 | Craig MacLachlan | [Migration of Met Office coupled model to Rose](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTraining14Oct2014/MacLachlan_Rose_workshop.ppt) |
 |  2:40 | Martin Dix        | Open discussion canvassing user input on ACCESS training events and online materials |
 |  *2:50* | *Afternoon Tea* |                                                           |
-|  3:15 | Hilary Oliver     | [attachment:HilaryOliver_BoM-Oct-2014.tar.gz Advanced Cylc scheduler topics tutorial (*)]                  |  |
+|  3:15 | Hilary Oliver     | [Advanced Cylc scheduler topics tutorial (*)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTraining14Oct2014/HilaryOliver_BoM-Oct-2014.tar.gz)                  |  |
 |  *5:00* | *Finish*    |                                                               |
 
 Note: All the talks from Hilary's visit are packed together in the one compressed tar file; both references in the table above link to the same file. Please download and uncompress the files in a folder. Go to the folder and open the index.html with Firefox; you can choose from a list of his talks during the workshop and visit. Using navigation keys to go forward or backward. 
@@ -76,7 +76,7 @@ Presenters are requested to attach their presentations etc before the workshop, 
 
 ## Trip Report on Hilary Oliver's visit
 
-Hilary Oliver has written trip report summarising his visit, especially the various discussions on job scheduler aspects.  The report is provided in the attached file [attachment:HilaryOliver-TripReport-BoM-Oct2014-Final-2.docx].
+Hilary Oliver has written trip report summarising his visit, especially the various discussions on job scheduler aspects.  The report is provided in the attached file [attachment:https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTraining14Oct2014/HilaryOliver-TripReport-BoM-Oct2014-Final-2.docx].
 
 ## Links
 

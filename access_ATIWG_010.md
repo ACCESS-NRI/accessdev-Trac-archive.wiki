@@ -70,7 +70,7 @@
 ## 4. Training and Documentation
 
 ### Hilary Oliver BoM visit
- * Hilary has produced [attachment:HilaryOliver-TripReport-BoM-Oct2014-Final.docx report] on his BoM visit (Mike).
+ * Hilary has produced [report](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/ATIWG_010/HilaryOliver-TripReport-BoM-Oct2014-Final.docx) on his BoM visit (Mike).
 
 ### Next Rose/Cylc Training Workshop
  * Next Rose/Cylc Training Workshop is planned to be in Mar 2015, aligned with next ACCESS Model Evaluation Workshop (Mike).  

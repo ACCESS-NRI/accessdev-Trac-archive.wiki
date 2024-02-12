@@ -25,7 +25,7 @@ The following links go into more detail about the various components of access a
 
   
 ### Presentations
-[attachment:NCI_rose_cylc.ppt NCI rose/cylc configuration]
+[NCI rose/cylc configuration](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/UserGuides/NCI_rose_cylc.ppt)
 Martin Dix and Scott Wales presentation to BOM August 2016# Attachments
 
 - [NCI_rose_cylc.ppt](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/UserGuides/NCI_rose_cylc.ppt)

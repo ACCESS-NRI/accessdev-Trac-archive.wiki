@@ -6,7 +6,7 @@
 ```
 ----
 
- * [attachment:"raijin_srep_3.doc" Running SREP NWP Suite at NCI] (.doc file)
+ * [Running SREP NWP Suite at NCI](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/srep_nci/"raijin_srep_3.doc") (.doc file)
 
 ### External Links
 

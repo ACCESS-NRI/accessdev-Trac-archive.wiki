@@ -27,53 +27,53 @@ ANU: Hales Room, Building Jaeger 7 at RSES. Mills Road. The room is on the first
 Parking at ANU is horrendous and best avoided unless arriving before 9am. For the CSIRO people, the best option might be to park at CSIRO Black Mountain and walk. 
 Public transport: 1 bus line comes into ANU: No.53. There are also lots of bus lines stopping at ANU outskirts, it’s about 15min walk to the building from these bus stops. 
 
-UNSW: Level 4, Mathews Building ([attachment:KensingtonCampusMap.pdf F23 on map])in the Climate Change Research Centre board room. Access via gate 11, but
-parking has to be paid for (top level of multi-storey, [attachment:KensingtonCampusMap.pdf H25 on map]). Public transport: there are express buses from
+UNSW: Level 4, Mathews Building ([F23 on map](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/KensingtonCampusMap.pdf))in the Climate Change Research Centre board room. Access via gate 11, but
+parking has to be paid for (top level of multi-storey, [H25 on map](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/KensingtonCampusMap.pdf)). Public transport: there are express buses from
 Central Station but the new light rail system is making this hard. 
 
 
 
 ### Program
 
-[attachment:"ACCESS~Science~Day~2~-~Friday~24th~May~2019.pdf" Program for download/printing]
+[Program for download/printing](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/"ACCESS~Science~Day~2~-~Friday~24th~May~2019.pdf")
 
 | **Time** | **Name** | **Title** |
 | --- | --- | --- |
 |9:30|Simon Marsland |	**Welcome and commencing exactly on time** |
-|9:35|Gilbert Brunet|[attachment:"02~Brunet~ACCESS_BoM_2019_Final.pptx" BoM ACCESS priorities/directions.]|
+|9:35|Gilbert Brunet|[BoM ACCESS priorities/directions.](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/"02~Brunet~ACCESS_BoM_2019_Final.pptx")|
 |9:45|Helen Cleugh|World Climate Research Programme update  |
-|9:55|Ben Evans	|[attachment:"Evans~ACCESS~Day.pptx" Update on NCI peak system, ESGF and other data infrastructure.]|
-|10:05	|Martin Dix|[attachment:Dix_ACCESS_science_day.pptx Current state of ACCESS-CM2 CMIP6 simulations.]|
-|10:15	|Arnold Sullivan|[attachment:ASullivan-2019.pptx ACCESS-CM2 model results.]|
-|10:25	|Harun Rashid|[attachment:Rashid_ACCESS_ScienceDay_24May19.pptx ACCESS-CM2 climate variability and ENSO.]|
-|10:35	|Roger Bodman |[attachment:Bodman_ESM1p5_ScienceDay_v230519.pdf​ ACCESS-CM2 AMIP simulations.]|
-|10:45	|Simon Marsland	|[attachment:"09~Marsland_CMIP_IPCC_update.pptx" CMIP6/IPCC-AR6 update]|
+|9:55|Ben Evans	|[Update on NCI peak system, ESGF and other data infrastructure.](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/"Evans~ACCESS~Day.pptx")|
+|10:05	|Martin Dix|[Current state of ACCESS-CM2 CMIP6 simulations.](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/Dix_ACCESS_science_day.pptx)|
+|10:15	|Arnold Sullivan|[ACCESS-CM2 model results.](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/ASullivan-2019.pptx)|
+|10:25	|Harun Rashid|[ACCESS-CM2 climate variability and ENSO.](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/Rashid_ACCESS_ScienceDay_24May19.pptx)|
+|10:35	|Roger Bodman |[ACCESS-CM2 AMIP simulations.](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/Bodman_ESM1p5_ScienceDay_v230519.pdf​)|
+|10:45	|Simon Marsland	|[CMIP6/IPCC-AR6 update](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/"09~Marsland_CMIP_IPCC_update.pptx")|
 |10:55	|	|**Discussion**|
 |11:05	|	|**Morning Tea**|
-|11:30     |Andrew Kiss|[attachment:Kiss_ACCESS_science_day_May_2019.pdf ACCESS-OM2: A Global Ocean-Sea Ice Model at Three Resolutions.] |
-|11:40     |Kial Stewart|[attachment:access_science_stewart.pdf Southern Ocean heat and momentum uptake are sensitive to the vertical resolution at the surface.] |
-|11:50     |Fabio Dias|[attachment:Fabio_ACCESS_day_2019.2.pdf​ On the superposition of mean advective and eddy-induced transports in global ocean heat and salt budgets] |
-|12:00     |Ian Harman|[attachment:Harman_ACCESS_day.pptx​ CABLE in ACCESS: Status and plans for JaC.]|
-|12:10     |Pandora Hope, Abhik Santra and Guomin Wang|[attachment:Pandora_ACCESS-S_pre-event_attribution-CSIRO-May2019.pptx Using ACCESS-S for 'pre-event’ attribution.] |
-|12:20     |Matt Chamberlain|[attachment:chamberlain.dcfp_model_development.pdf Decadal Climate Project model development.] |
-|12:30     |Vassili Kitsios|[attachment:20190524_Kitsios_ACCESS_science_day.pdf Data driven stochastic parameterisation of the subgrid interactions between eddies, climate and topography in a baroclinic quasi-geostrophic atmospheric model.]|
-|12:40     |Rachel Law|[attachment:Law_ACCESS_240519.pptx ACCESS Community: Collaboration and Governance.]|
+|11:30     |Andrew Kiss|[ACCESS-OM2: A Global Ocean-Sea Ice Model at Three Resolutions.](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/Kiss_ACCESS_science_day_May_2019.pdf) |
+|11:40     |Kial Stewart|[Southern Ocean heat and momentum uptake are sensitive to the vertical resolution at the surface.](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/access_science_stewart.pdf) |
+|11:50     |Fabio Dias|[On the superposition of mean advective and eddy-induced transports in global ocean heat and salt budgets](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/Fabio_ACCESS_day_2019.2.pdf​) |
+|12:00     |Ian Harman|[CABLE in ACCESS: Status and plans for JaC.](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/Harman_ACCESS_day.pptx​)|
+|12:10     |Pandora Hope, Abhik Santra and Guomin Wang|[Using ACCESS-S for 'pre-event’ attribution.](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/Pandora_ACCESS-S_pre-event_attribution-CSIRO-May2019.pptx) |
+|12:20     |Matt Chamberlain|[Decadal Climate Project model development.](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/chamberlain.dcfp_model_development.pdf) |
+|12:30     |Vassili Kitsios|[Data driven stochastic parameterisation of the subgrid interactions between eddies, climate and topography in a baroclinic quasi-geostrophic atmospheric model.](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/20190524_Kitsios_ACCESS_science_day.pdf)|
+|12:40     |Rachel Law|[ACCESS Community: Collaboration and Governance.](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/Law_ACCESS_240519.pptx)|
 |12:50	|	|**Discussion**|
 |13:00	|	|**Lunch**|
-|14:00     |Huqiang Zhang|[attachment:Acess_ScienceDay_HuqiangZhang.pptx Tropic-extratropical teleconnection in UM/ACCESS: model evaluation and implication for regional projections.] |
-|14:10     |Christine Chung|[attachment:cchung_access.pptx The role of the South Pacific in modulating Tropical Pacific variability.] |
-|14:20     |Charmaine Franklin|[attachment:charmaine_accessscienceday_may2019.pptx Evaluation of the latest high resolution model configuration: Regional Atmosphere 2.] |
-|14:30     |Hongyan Zhu|[attachment:Science-Day-24052019-HongyanZhu.pptx Convection scheme improvement and development in the latest ACCESS models.] |
-|14:40     |Chun-Hsu Su|[attachment:CHUNHSUSU_ACCESSScienceDay2_24May2019.pptx BARRA: A new high resolution weather data for Australia.] |
-|14:50     |Harvey Ye|[attachment:"Ye_ACCESS_2019~-~novideo.pptx" Coupling ACCESS to an empirical fire model.] |
-|15:00     |Ashok Luhar|[attachment:Luhar_ACCESS19.pptx Improving tropospheric ozone in ACCESS-UKCA.] |
+|14:00     |Huqiang Zhang|[Tropic-extratropical teleconnection in UM/ACCESS: model evaluation and implication for regional projections.](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/Acess_ScienceDay_HuqiangZhang.pptx) |
+|14:10     |Christine Chung|[The role of the South Pacific in modulating Tropical Pacific variability.](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/cchung_access.pptx) |
+|14:20     |Charmaine Franklin|[Evaluation of the latest high resolution model configuration: Regional Atmosphere 2.](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/charmaine_accessscienceday_may2019.pptx) |
+|14:30     |Hongyan Zhu|[Convection scheme improvement and development in the latest ACCESS models.](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/Science-Day-24052019-HongyanZhu.pptx) |
+|14:40     |Chun-Hsu Su|[BARRA: A new high resolution weather data for Australia.](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/CHUNHSUSU_ACCESSScienceDay2_24May2019.pptx) |
+|14:50     |Harvey Ye|[Coupling ACCESS to an empirical fire model.](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/"Ye_ACCESS_2019~-~novideo.pptx") |
+|15:00     |Ashok Luhar|[Improving tropospheric ozone in ACCESS-UKCA.](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/Luhar_ACCESS19.pptx) |
 |15:10	|	|**Break**|
-|15:20     |Tilo Ziehn|[attachment:Ziehn_ACCESS-ESM_and_CMIP6.pdf ACCESS-ESM: Australia's Earth System Model and CMIP6.]|
-|15:30     |Matt Chamberlain|[attachment:chamberlain.esm15_control.pdf​ ACCESS-ESM1.5: Pre-industrial control run.] |
-|15:40     |Roger Bodman|[attachment:Bodman_ESM1p5_ScienceDay_v230519.pdf​ ACCESS-ESM1.5: Historical simulations.] |
-|15:50     |Tilo Ziehn|[attachment:Ziehn_ACCESS-ESM1p5_C4MIP_CDRMIP.pdf ACCESS-ESM1.5: C4MIP and CDRMIP.] |
-|16:00     |Laurie Menviel|[attachment:Menviel_Yeung_ACCESSDAY.pptx Current (LIG) and planned simulations with ACCESS.] |
-|16:05     |Andrew Lenton|[attachment:ACCESS_Day.pptx "ACCESS-ESM Vision and needs for Australia."] |
+|15:20     |Tilo Ziehn|[ACCESS-ESM: Australia's Earth System Model and CMIP6.](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/Ziehn_ACCESS-ESM_and_CMIP6.pdf)|
+|15:30     |Matt Chamberlain|[ACCESS-ESM1.5: Pre-industrial control run.](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/chamberlain.esm15_control.pdf​) |
+|15:40     |Roger Bodman|[ACCESS-ESM1.5: Historical simulations.](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/Bodman_ESM1p5_ScienceDay_v230519.pdf​) |
+|15:50     |Tilo Ziehn|[ACCESS-ESM1.5: C4MIP and CDRMIP.](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/Ziehn_ACCESS-ESM1p5_C4MIP_CDRMIP.pdf) |
+|16:00     |Laurie Menviel|[Current (LIG) and planned simulations with ACCESS.](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/Menviel_Yeung_ACCESSDAY.pptx) |
+|16:05     |Andrew Lenton|["ACCESS-ESM Vision and needs for Australia."](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/ScienceDay2/ACCESS_Day.pptx) |
 |16:15	|	|**Discussion**|
 |16:30	|	|**Drinks - Aspendale**|
 

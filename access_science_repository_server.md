@@ -6,7 +6,7 @@ The Met Office have set up a new "shared repository" facility for collaboration 
 
 This shared repository facility will become the primary repository for ACCESS code-related developments in the future, taking over from the [access-svn](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access-svn#) code repositories.  The access-svn.nf.nci.org.au repositories will remain available for work on previous versions, new developments will be in code.metoffice.gov.uk svn repositories and associated trac documentation system. 
 
-A more detailed description of the shared repository service is available in the attached Met Office launch presentation: [attachment:20141204_Shared_Repository.pptx].
+A more detailed description of the shared repository service is available in the attached Met Office launch presentation: [attachment:https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/science_repository_server/20141204_Shared_Repository.pptx].
 
 ## Quick links to particular shared repository pages
 

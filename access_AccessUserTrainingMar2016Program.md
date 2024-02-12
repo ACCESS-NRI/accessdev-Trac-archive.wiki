@@ -27,30 +27,30 @@ Links here currently just point to sections in the course [OUTLINE](https://gith
 |  *9:00* | | *Arrival and pre-course setup* |
 | --- | --- | --- |
 |  9:15 | Peter May         | Welcome |
-|  9:20 | Michael Naughton  | [attachment:Naughton_ACUT_Mar2016_Introduction.pptx Introduction] | FINAL |
-|  9:35 | Martin Dix        | [attachment:Dix_ACCESS_User_Facilities.ppt Introduction to ACCESS User Facilities] | FINAL |
-| 10:00 | Wenming Lu / Joao Teixeira     | [attachment:01-IntroRose.pptx#Intro Rose & Cylc] | FINAL |
+|  9:20 | Michael Naughton  | [Introduction](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/Naughton_ACUT_Mar2016_Introduction.pptx) | FINAL |
+|  9:35 | Martin Dix        | [Introduction to ACCESS User Facilities](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/Dix_ACCESS_User_Facilities.ppt) | FINAL |
+| 10:00 | Wenming Lu / Joao Teixeira     | [Rose & Cylc](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/01-IntroRose.pptx#Intro) | FINAL |
 | **10:50** | **Morning Tea**  |
-| 11:10 | Joao Teixeira     | [attachment:IntroUM.pptx#TheUMRosesuite Introduction to UM (1)] | FINAL |
+| 11:10 | Joao Teixeira     | [Introduction to UM (1)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/IntroUM.pptx#TheUMRosesuite) | FINAL |
 | **12:30** | **Lunch (provided)**  |
-| 13:30 | Joao Teixeira     | [attachment:IntroGA.pptx#TheGA7Rosesuite UM Science Configurations - GA suite] | FINAL |
-| 13:50 | Joao Teixeira     | [attachment:UMPracticals.pptx#TheGA7Rosesuite Practical exercise with UM suite] | FINAL |
+| 13:30 | Joao Teixeira     | [UM Science Configurations - GA suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/IntroGA.pptx#TheGA7Rosesuite) | FINAL |
+| 13:50 | Joao Teixeira     | [Practical exercise with UM suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/UMPracticals.pptx#TheGA7Rosesuite) | FINAL |
 |  **14:50** | **Afternoon Tea** |
-| 15:10 | Joao Teixeira     | [attachment:UMPracticals.pptx#TheGA7Rosesuite Practical exercise with UM suite] | FINAL |
+| 15:10 | Joao Teixeira     | [Practical exercise with UM suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/UMPracticals.pptx#TheGA7Rosesuite) | FINAL |
 |  **16:30** | **Finish**    |
 
 === Tuesday 22 March -- Seasonal Forecasting and Climate Modelling
 
 |  **9:00** | | **Prac and tutorial time** |
 | --- | --- | --- |
-| 09:30 | Martin Dix / Tony Hirst | [attachment:Hirst_ACCESS_User_Training_final.pptx  ACCESS Climate Modelling] | FINAL |
-| 09:50 | Joao Teixeira     | [attachment:GC3Intro.pptx#AccessUserTrainingMar2016Outline HadGEM-GC3 Rose Suite] | FINAL |
+| 09:30 | Martin Dix / Tony Hirst | [ ACCESS Climate Modelling](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/Hirst_ACCESS_User_Training_final.pptx) | FINAL |
+| 09:50 | Joao Teixeira     | [HadGEM-GC3 Rose Suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/GC3Intro.pptx#AccessUserTrainingMar2016Outline) | FINAL |
 | **10:50** | **Morning Tea**  |
-| 11:10 | Duncan Ackerley | [attachment:ACKERLEY_ARCCSS_final.pdf The ARCCSS: Overview and modelling activities] | FINAL |
+| 11:10 | Duncan Ackerley | [The ARCCSS: Overview and modelling activities](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/ACKERLEY_ARCCSS_final.pdf) | FINAL |
 | 11:30 | Joao Teixeira     | [Global Model Science Configurations -- GA and GC documentation in the GMED portal](https://code.metoffice.gov.uk/trac/gmed) | LINK |
 | **12:30** | **Lunch break**  |
-| 13:30 | Debbie Hudson | [attachment:Hudson_ACCESS_Training_Workshop.pptx  Bureau ACCESS-S Seasonal Forecasting] | FINAL |
-| 13:50 | Joao Teixeira     | [attachment:IntroIris.pptx#AccessUserTrainingMar2016Outline Using Iris for UM data visualisation] | FINAL |
+| 13:30 | Debbie Hudson | [ Bureau ACCESS-S Seasonal Forecasting](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/Hudson_ACCESS_Training_Workshop.pptx) | FINAL |
+| 13:50 | Joao Teixeira     | [Using Iris for UM data visualisation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/IntroIris.pptx#AccessUserTrainingMar2016Outline) | FINAL |
 | **14:50** | **Afternoon Tea** |
 | 15:10 | Joao Teixeira     | [Practical exercise with Iris data visualisation](https://github.com/SciTools/courses/blob/master/course_content/notebooks/iris_intro.ipynb#Pythondatavisualization) | LINK |
 |  **16:30** | **Finish**    |  |
@@ -59,28 +59,28 @@ Links here currently just point to sections in the course [OUTLINE](https://gith
 
 |  **9:00** | | **Prac and tutorial time** |
 | --- | --- | --- |
-| 09:30 | Chris Tingwell | [attachment:Tingwell_Intro_ACCESS_NWP.pptx Introduction to ACCESS NWP] | FINAL |
-| 09:50 | Joao Teixeira     | [attachment:NestingSuite.pptx#UMRoseNestedSuite Rose nesting suite] | FINAL |
+| 09:30 | Chris Tingwell | [Introduction to ACCESS NWP](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/Tingwell_Intro_ACCESS_NWP.pptx) | FINAL |
+| 09:50 | Joao Teixeira     | [Rose nesting suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/NestingSuite.pptx#UMRoseNestedSuite) | FINAL |
 | **10:50** | **Morning Tea**  |
-| 11:10 | Joao Teixeira     | [attachment:NestingSuite.pptx#UMRoseNestedSuite Practical exercise with Rose nesting suite] | FINAL |
+| 11:10 | Joao Teixeira     | [Practical exercise with Rose nesting suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/NestingSuite.pptx#UMRoseNestedSuite) | FINAL |
 | **12:30** | **Lunch break** |
-| 13:30 | Peter Steinle     | [attachment:Steinle_ConvScaleWorkshop_ACCESStraining.pptx Report on Singapore Convective Scale Modelling Workshop] | FINAL |
+| 13:30 | Peter Steinle     | [Report on Singapore Convective Scale Modelling Workshop](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/Steinle_ConvScaleWorkshop_ACCESStraining.pptx) | FINAL |
 |       |                   | [Web Page for Singapore Convective Scale Modelling Workshop](http://collab.metoffice.gov.uk/twiki/bin/view/Support/ConvectiveScaleWorkshop2016) | Workshop Web site |
-| 13:50 | Jeff Kepert       | [attachment:ECL_access_user_training_workshop.pptx High-resolution ensemble prediction of an East Coast Low] | FINAL |
-| 14:10 | Robin Bowen | [attachment:Bowen_ACUT_Mar2016_RDS_Introduction.pptx RDS data repositories at NCI -- Bureau provided datasets] | FINAL |
+| 13:50 | Jeff Kepert       | [High-resolution ensemble prediction of an East Coast Low](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/ECL_access_user_training_workshop.pptx) | FINAL |
+| 14:10 | Robin Bowen | [RDS data repositories at NCI -- Bureau provided datasets](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/Bowen_ACUT_Mar2016_RDS_Introduction.pptx) | FINAL |
 | **14:50** | **Afternoon Tea** |
-| 15:10 | Lawrie Rikus      | [attachment:ljr_sat.pptx Synthetic satellite imagery from ACCESS NWP model forecasts] | FINAL  |
-| 15:25 | Lawrie Rikus      | [attachment:SMOCS.pptx Useful utilities -- SMOCS and STASH utilities] | FINAL |
-| 15:35 | Tan Le | [attachment:Le_ACUT_Mar2016_NWP_data+tools.pptx ACCESS NWP datasets in RDS and tools for file format conversion] | FINAL |
+| 15:10 | Lawrie Rikus      | [Synthetic satellite imagery from ACCESS NWP model forecasts](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/ljr_sat.pptx) | FINAL  |
+| 15:25 | Lawrie Rikus      | [Useful utilities -- SMOCS and STASH utilities](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/SMOCS.pptx) | FINAL |
+| 15:35 | Tan Le | [ACCESS NWP datasets in RDS and tools for file format conversion](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/Le_ACUT_Mar2016_NWP_data+tools.pptx) | FINAL |
 |  **16:30** | **Finish**    |
 
 === Thursday 24 March -- Development tools and work practices
 
 |  *9:00* | | *Prac and tutorial time* |
 | --- | --- | --- |
-| 09:30 | Joao Teixeira     | [attachment:Rose.2.pptx#RosesuitedesignforanygivensimplepieceofcodePureRoseCylcnoUM Rose suite design for any application] | FINAL  |
+| 09:30 | Joao Teixeira     | [Rose suite design for any application](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/Rose.2.pptx#RosesuitedesignforanygivensimplepieceofcodePureRoseCylcnoUM) | FINAL  |
 | **10:50** | **Morning Tea**  |
-| 11:10 | Joao Teixeira     | [attachment:Rose.pptx#RosesuitedesignforanygivensimplepieceofcodePureRoseCylcnoUM Practical exercise with simple Rose suite design]  | FINAL |
+| 11:10 | Joao Teixeira     | [Practical exercise with simple Rose suite design](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/Rose.pptx#RosesuitedesignforanygivensimplepieceofcodePureRoseCylcnoUM)  | FINAL |
 | **12:30** | **Lunch break** |
 | 13:30 | Scott Wales      | [Code development working practices, rose stem, local testing, suite portability ](https://docs.google.com/presentation/d/17UVsW-Q5-AYaFH8oLaXbKSYyvxMpxKvekgcTbfeIQTc/edit?usp=sharing) | FINAL |
 | 14:50 | All | Clean-up -- Thanks to all for helping. |
