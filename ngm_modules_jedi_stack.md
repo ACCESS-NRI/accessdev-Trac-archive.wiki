@@ -6,7 +6,7 @@
 
 [Install Scripts](https://git.nci.org.au/bom/ngm/install-jedi-stack)
 
-![https://accessdev.nci.org.au/jenkins/buildStatus/icon?job=BOM%2Fngm%2Finstall-jedi-stack, link=https://accessdev.nci.org.au/jenkins/job/BOM/job/ngm/job/install-jedi-stack](https://accessdev.nci.org.au/jenkins/buildStatus/icon?job=BOM%2Fngm%2Finstall-jedi-stack, link=https://accessdev.nci.org.au/jenkins/job/BOM/job/ngm/job/install-jedi-stack)
+![https://accessdev.nci.org.au/jenkins/buildStatus/icon?job=BOM%2Fngm%2Finstall-jedi-stack, link=https://accessdev.nci.org.au/jenkins/job/BOM/job/ngm/job/install-jedi-stack](https://accessdev.nci.org.au/jenkins/buildStatus/icon?job=BOM%2Fngm%2Finstall-jedi-stack)
 
 === Usage notes
 

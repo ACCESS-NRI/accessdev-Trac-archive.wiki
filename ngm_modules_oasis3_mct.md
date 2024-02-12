@@ -8,7 +8,7 @@
 
 [Install Scripts](https://git.nci.org.au/bom/ngm/install-oasis3-mct)
 
-![https://accessdev.nci.org.au/jenkins/buildStatus/icon?job=BOM%2Fngm%2Finstall-oasis3-mct%2Fmaster, link=https://accessdev.nci.org.au/jenkins/job/BOM/job/ngm/job/install-oasis3-mct](https://accessdev.nci.org.au/jenkins/buildStatus/icon?job=BOM%2Fngm%2Finstall-oasis3-mct%2Fmaster, link=https://accessdev.nci.org.au/jenkins/job/BOM/job/ngm/job/install-oasis3-mct)
+![https://accessdev.nci.org.au/jenkins/buildStatus/icon?job=BOM%2Fngm%2Finstall-oasis3-mct%2Fmaster, link=https://accessdev.nci.org.au/jenkins/job/BOM/job/ngm/job/install-oasis3-mct](https://accessdev.nci.org.au/jenkins/buildStatus/icon?job=BOM%2Fngm%2Finstall-oasis3-mct%2Fmaster)
 
 === Usage notes
 

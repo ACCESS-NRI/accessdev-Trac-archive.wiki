@@ -6,7 +6,7 @@ Lua-based environment modules
 
 [Install Scripts](https://https://git.nci.org.au/bom/ngm/install-lmod)
 
-![https://accessdev.nci.org.au/jenkins/buildStatus/icon?job=BOM%2Fngm%2Finstall-lmod, link=https://accessdev.nci.org.au/jenkins/job/BOM/job/ngm/job/install-lmod](https://accessdev.nci.org.au/jenkins/buildStatus/icon?job=BOM%2Fngm%2Finstall-lmod, link=https://accessdev.nci.org.au/jenkins/job/BOM/job/ngm/job/install-lmod)
+![https://accessdev.nci.org.au/jenkins/buildStatus/icon?job=BOM%2Fngm%2Finstall-lmod, link=https://accessdev.nci.org.au/jenkins/job/BOM/job/ngm/job/install-lmod](https://accessdev.nci.org.au/jenkins/buildStatus/icon?job=BOM%2Fngm%2Finstall-lmod)
 
 === Usage notes
 

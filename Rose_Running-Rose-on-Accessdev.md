@@ -123,7 +123,7 @@ This can also be set in the suite.rc file for individual suites, e.g.
 Rose Bush displays the logs of your running or completed suites and the logs of their task jobs via a web interface. This service can be found at https://accessdev.nci.org.au/rose-bush/. Users can enter their NCI username to view all suites or can enter the name of the suite to view log files from that particular suite.
 
 
-![rosebush.png,800](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/Rose/Running Rose~on~Accessdev/rosebush.png,800)
+![rosebush.png,800](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/Rose/Running Rose~on~Accessdev/rosebush.png)
 
 ## Monitoring suites by other users
 
@@ -153,7 +153,7 @@ rose suite-run -C ~/roses/test-aa000
 
 Running the suite will cause the cylc scheduler to start up. A window should appear which shows the various tasks in the suite and their respective states.
 
-![cylcwindow.png, 600](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/Rose/Running Rose~on~Accessdev/cylcwindow.png, 600)
+![cylcwindow.png, 600](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/Rose/Running Rose~on~Accessdev/cylcwindow.png)
 
 
 

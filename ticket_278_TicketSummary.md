@@ -35,12 +35,12 @@ As a preliminary to the main investigation the penalties and the norms of their 
 The first of the following 2 plots shows the values of 3 penalties (total, background and observation) as a function of inner loop iteration count for N216. The second, norms of the gradients of corresponding penalty functions:
 
 
-![penalties.png, 15%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/278/TicketSummary/penalties.png, 15%) ![norm_grad_penalties.png, 15%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/278/TicketSummary/norm_grad_penalties.png, 15%)
+![penalties.png, 15%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/278/TicketSummary/penalties.png) ![norm_grad_penalties.png, 15%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/278/TicketSummary/norm_grad_penalties.png)
 
 Following shows same quantities but for N108:
 
 
-![penalty.n108.png, 15%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/278/TicketSummary/penalty.n108.png, 15%) ![norm_grad_penalties.n108.png, 15%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/278/TicketSummary/norm_grad_penalties.n108.png, 15%)
+![penalty.n108.png, 15%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/278/TicketSummary/penalty.n108.png) ![norm_grad_penalties.n108.png, 15%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/278/TicketSummary/norm_grad_penalties.n108.png)
 
 Note that the convergence behaviour is not that different from that of UKMO suite.
 

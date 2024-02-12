@@ -147,7 +147,7 @@ This will bring up the Rose interface. You may see a few metadata errors, these 
 
 Set the site to 'NCI Raijin' in 'Suite Conf' => 'UM Hosts':
 
-![rose-site.png,center,width=80%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/GettingConnected/rose-site.png,center,width=80%)
+![rose-site.png,center,width=80%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/GettingConnected/rose-site.png)
 
 You should then save the site change, which will allow you to press the 'play' button in the tool bar (or Tools->Run Suite in the menu) to start the model run.
 

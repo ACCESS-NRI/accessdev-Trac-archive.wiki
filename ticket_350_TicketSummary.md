@@ -3,17 +3,17 @@ I've done a one year CABLE run starting from a Jan 1 initial state from the au-a
 My CABLE run is basically a copy of Jhan's u-ap748 with a couple of tweaks to the reconfiguration to enable it to work with the AMIP file.
 
 Time series of various global means
-![afterburner_timeseries.png,100%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/afterburner_timeseries.png,100%) 
+![afterburner_timeseries.png,100%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/afterburner_timeseries.png) 
 
 NetCDF files with the monthly data are /short/p66/mrd599/am567a.pm0001.nc (JULES) and ao854a.pm0001.nc (CABLE).
 
 In the annual mean the TOA net flux is 1.2 W/m^2^ with JULES and -2.3 with CABLE, consistent with the cooling.
 
-![cable_diffs.png,100%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/cable_diffs.png,100%)
+![cable_diffs.png,100%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/cable_diffs.png)
 
 Net heat flux in bare soil regions is about 5 W/m^2^ in CABLE, even though the depth averaged soil temperature doesn't change much over the year.
 
-![net.png,100%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/net.png,100%)
+![net.png,100%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/net.png)
 
 
 To further investigate the surface energy balance I set up JULES and CABLE versions of the single column model, suites u-ar806 and u-ar807 respectively.
@@ -110,9 +110,9 @@ The immediate effect of change is to increase the upward LW at the surface (and 
 
 u-as614 is a rerun of u-ao854 with the emissivity fixed. There's very little difference to the surface temperature. However the net surface energy flux averaged over the year is generally smaller.
 
-![apm_m01s00i024_global.png,70%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/apm_m01s00i024_global.png,70%)
+![apm_m01s00i024_global.png,70%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/apm_m01s00i024_global.png)
 
-![cable_netrad.png,45%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/cable_netrad.png,45%) ![cable_netrad_fix.png,45%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/cable_netrad_fix.png,45%)
+![cable_netrad.png,45%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/cable_netrad.png) ![cable_netrad_fix.png,45%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/cable_netrad_fix.png)
 
 ## Comparison with vn8.5
 There was a suggestion that the coupled model with CABLE in vn8.5 (GA6 rather than GA7.1 atmospheric configuration) didn't show the same global cooling so I set up SCM tests with vn8.5 as well. UMUI build jobs are vaams (JULES) and vadvs (CABLE).
@@ -123,31 +123,31 @@ The CABLE surface temperature and latent heat flux show several jumps, probably 
 
 ![scm_ts.png](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_ts.png)
 
-![scm_ts_mean.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_ts_mean.png,size=50%) ![scm_hfls_mean.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_hfls_mean.png,size=50%)
+![scm_ts_mean.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_ts_mean.png) ![scm_hfls_mean.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_hfls_mean.png)
 
 Following figures show the mean diurnal cycle over the last 20 days when things are reasonably smooth.
 
-![scm_ts_cycle.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_ts_cycle.png,size=50%) ![scm_net_cycle.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_net_cycle.png,size=50%)
+![scm_ts_cycle.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_ts_cycle.png) ![scm_net_cycle.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_net_cycle.png)
 
-![scm_rss_cycle.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_rss_cycle.png,size=50%) ![scm_rls_cycle.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_rls_cycle.png,size=50%)
+![scm_rss_cycle.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_rss_cycle.png) ![scm_rls_cycle.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_rls_cycle.png)
 
-![scm_hfss_cycle.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_hfss_cycle.png,size=50%) ![scm_hfls_cycle.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_hfls_cycle.png,size=50%)
+![scm_hfss_cycle.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_hfss_cycle.png) ![scm_hfls_cycle.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_hfls_cycle.png)
 
 Layer soil moisture changes
 
-![scm_soilm_jules.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_soilm_jules.png,size=50%) ![scm_soilm_cable.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_soilm_cable.png,size=50%)
+![scm_soilm_jules.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_soilm_jules.png) ![scm_soilm_cable.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_soilm_cable.png)
 
 Soil wetness daily means
 
-![scm_wetfac_jules.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_wetfac_jules.png,size=50%) ![scm_wetfac_cable.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_wetfac_cable.png,size=50%)
+![scm_wetfac_jules.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_wetfac_jules.png) ![scm_wetfac_cable.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_wetfac_cable.png)
 
 ### Haverd2013 soil moisture scheme
 
 Vanessa suggested trying the Haverd2013 soil moisture scheme. Note that this requires the parameter veg%gamma which is not set in the current code. Used suggested value of 0.01. This gives a much smoother evolution of the latent heat flux and soil moisture than the standard scheme.
 
-![hfls_haverd2013_gammafix.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/hfls_haverd2013_gammafix.png,size=50%)
+![hfls_haverd2013_gammafix.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/hfls_haverd2013_gammafix.png)
 
-![scm_soilm_haverd.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_soilm_haverd.png,size=50%) ![wetfac_haverd2013_gammafix.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/wetfac_haverd2013_gammafix.png,size=50%)
+![scm_soilm_haverd.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/scm_soilm_haverd.png) ![wetfac_haverd2013_gammafix.png,size=50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/350/TicketSummary/wetfac_haverd2013_gammafix.png)
 
 
 

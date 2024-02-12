@@ -43,15 +43,15 @@ Note: The aspect ratio is not in line with the actual one.
 
 
 
-| ![BN.png, 80%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/aps1_access_c_background/BN.png, 80%) | ![SY.png, 80%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/aps1_access_c_background/SY.png, 80%)   |
+| ![BN.png, 80%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/aps1_access_c_background/BN.png) | ![SY.png, 80%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/aps1_access_c_background/SY.png)   |
 | --- | --- |
 
 
-| ![VT.png, 80%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/aps1_access_c_background/VT.png, 80%) | ![AD.png, 80%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/aps1_access_c_background/AD.png, 80%)  |
+| ![VT.png, 80%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/aps1_access_c_background/VT.png) | ![AD.png, 80%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/aps1_access_c_background/AD.png)  |
 | --- | --- |
 
  
-| ![PH.png, 80%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/aps1_access_c_background/PH.png, 80%) | ![DN.png, 80%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/aps1_access_c_background/DN.png, 80%)   |
+| ![PH.png, 80%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/aps1_access_c_background/PH.png) | ![DN.png, 80%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/aps1_access_c_background/DN.png)   |
 | --- | --- |
 
 

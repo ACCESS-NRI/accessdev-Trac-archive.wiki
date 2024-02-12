@@ -40,11 +40,11 @@ Collections of variables for the various CMIP5 tables are set up as packages wit
 
 The model normally uses an ancillary file CMIP5 `/projects/access/data/ancil/SPARCO3_1850-2009_L38.anc`. This ozone data is a combination of observations and modelling. It represents the Antarctic ozone hole, though not the interannual fluctuations. This graph shows the October ozone at the South Pole at the model level of maximum decrease (level 30).
 
-![ozone_series.png, 50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/ACCESS_AMIP_experimental/ozone_series.png, 50%)
+![ozone_series.png, 50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/ACCESS_AMIP_experimental/ozone_series.png)
 
 A possible experiment is to run the model with fixed 1960 ozone. For this the ancillary file should be replaced by `/projects/access/data/ancil/SPARCO3_1960_L38.anc`. The screenshot of the UMUI shows where to find this option
 
-![ozone_ancillary_panel.png, 80%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/ACCESS_AMIP_experimental/ozone_ancillary_panel.png, 80%)
+![ozone_ancillary_panel.png, 80%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/ACCESS_AMIP_experimental/ozone_ancillary_panel.png)
 
 After making this change you can use the difference feature of the UMUI to compare the new job and the standard job. This should show the difference in the ozone file names.
 

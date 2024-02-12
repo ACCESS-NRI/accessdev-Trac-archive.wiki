@@ -132,7 +132,7 @@ two types of N512 suites share most aspects, there are some differences:
 Dependencies among tasks are illustrated as below, where nodes **ODB** and **OPS** are *family* nodes, they represent tasks within the family detailed as above. 
 
 
-                                                       ![n512.png, 50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/n512_nci/n512.png, 50%) 
+                                                       ![n512.png, 50%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/n512_nci/n512.png) 
 
 The suite dependency graph also shows the data flow within the suite, which is useful for a user to understand the suite, especial when a manual action (outside the scheduler) is required, such as *trigger* a task, *reset a task state* in a **cylc** suite.
 

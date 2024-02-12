@@ -11,7 +11,7 @@ Registered with MOSRS Friday 18th March 2016.
 
 Photo: Grace Hsu
 
-![IMG_3868.jpg,90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016PhotosAll/IMG_3868.jpg,90%)
+![IMG_3868.jpg,90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016PhotosAll/IMG_3868.jpg)
 
 ## Links
 

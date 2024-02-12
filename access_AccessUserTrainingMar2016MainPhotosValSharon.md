@@ -8,13 +8,13 @@ Photos: Grace Hsu
 
 === All smiles in the kitchen, Monday lunch all set to go
 
-![IMG_3801.jpg,90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016PhotosAll/IMG_3801.jpg,90%)
+![IMG_3801.jpg,90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016PhotosAll/IMG_3801.jpg)
 
 === Happy course members enjoying morning tea in the 6th floor wintergarden
 
-![IMG_3866.jpg,90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016PhotosAll/IMG_3866.jpg,90%)
+![IMG_3866.jpg,90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016PhotosAll/IMG_3866.jpg)
 
-![IMG_3891.jpg,90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016PhotosAll/IMG_3891.jpg,90%)
+![IMG_3891.jpg,90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016PhotosAll/IMG_3891.jpg)
 
 ## Links
 
