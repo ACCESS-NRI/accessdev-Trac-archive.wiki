@@ -1,7 +1,7 @@
 UPDATE - 18 Oct 2013
 
 Use of MARS1 and MARS2 will be the same for Ngamai as for Solar.  The MARS7 development has been postponed until 2014.
-=  =
+#  =
 
 
 Here is the MARS status and use on Ngamai for the rest of 2013 and into 2014.

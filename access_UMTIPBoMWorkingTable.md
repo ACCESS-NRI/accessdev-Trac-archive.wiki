@@ -1,12 +1,12 @@
 [[PageOutline]]
 
-= UM Partnership Technical Infrastructure Collaboration Project -- BoM Contribution Working Table
+# UM Partnership Technical Infrastructure Collaboration Project -- BoM Contribution Working Table
 
-== Revision status
+## Revision status
 
  * [Michael Naughton 11/05/2020] **Work in progress:** This page is being updated with draft version of BoM 2020-21 plans.  2019-20 and other previous years plans are at link below.  
  
-== 2020-21 BoM Contribution Working Table
+## 2020-21 BoM Contribution Working Table
 
 Bureau contributions for each work package, and division into Collaboration Development (CD) and Local Implementation (LI) components.  Notes below will record material differences between these plans and figures in UMTIP Project plan docs maintained by Met Office UMTIP Project Manager.
 
@@ -37,7 +37,7 @@ Bureau contributions for each work package, and division into Collaboration Deve
 |      |                                     |      |          |      |                                                |
 | **Total** |                              | **13.7** | **5.3** | **8.4** |                                    |
 
-== Previous versions of this page
+## Previous versions of this page
 
  * [BoM 2019-20 Contributions Work Table](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPBoMWorkingTable?version=25#) (Feb 2019)
  * [BoM 2018-19 Contributions Work Table](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPBoMWorkingTable?version=22#) (Feb 2018)

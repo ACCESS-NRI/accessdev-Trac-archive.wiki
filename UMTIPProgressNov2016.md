@@ -1,19 +1,19 @@
 [[PageOutline]]
 
-= ACCESS UMTIP Sep-Nov 2016 Highlight Reports
+# ACCESS UMTIP Sep-Nov 2016 Highlight Reports
 
 Highlight reports for UM Partners activities were requested to be provided.  Here are ACCESS responses for BoM, CSIRO, ARCCSS contributions, and additional ACCESS-related comments collated from the individual highlight report pages in https://code.metoffice.gov.uk/trac/TI/wiki/TIAG/TAG/highlightReports/1116 
 
 Please advise me if there's any items that were missed here.
 
-== TIAG: Advisory Group
+## TIAG: Advisory Group
 
  * Peter May represented ACCESS in UM Partner Board meetings and discussions.
  * Michael Naughton, Martin Dix and Scott Wales participated in TAG meetings and discussions.
  * Jon Petch visited ARCCSS, BoM and CSIRO in November for collaboration discussions.
  * Keir Bovis will visit BoM from 28 November to 9 December for the Reanalysis and DA Workshops and UMTIP discussions. 
 
-== TISD: Suite Design
+## TISD: Suite Design
 
  * Met Office
    * [TISD videoconference took place in October and was well attended.](https://code.metoffice.gov.uk/trac/TI/wiki/TISD/checkPoints/1016)
@@ -21,23 +21,23 @@ Please advise me if there's any items that were missed here.
    * Availability of key Met Office resource to help coordinate these activities is being reviewed.
    * Met Office model owners continue to provide advice and support over a range of model suite configurations. 
  
-== TICD: Collaboration facilities
+## TICD: Collaboration facilities
 
  * BoM
    * Jin Lee, Martin Dix and Michael Naughton attended November TICD video-conference.
    * Intermittent connectivity problems from Australia and New Zealand were discussed.
    * Use of IP address range white-listing to be expanded at partner sites to allow Trac page viewing without requiring authenticated sign-in is under discussion for BoM. 
 
-== TICT: UM versions and configuration testing
+## TICT: UM versions and configuration testing
  
-== TIAN: Ancillary files software
+## TIAN: Ancillary files software
 
  * CSIRO
    * Development towards reading NetCDF Ancillary Files in the UM. Prototype code tested on wider range of input files and further integrated into replanca-rcf_replanca. 
 
-== TIAV: Data processing and visulalisation
+## TIAV: Data processing and visulalisation
 
-== TIHP: HPC benchmarking and optimisation
+## TIHP: HPC benchmarking and optimisation
 
  * BoM
   * Ilia has continued to work on extending OMP coverage in UM
@@ -46,7 +46,7 @@ Please advise me if there's any items that were missed here.
   * Ben Evans has completed ACCESS-Opt project Apr-Sep 2016 progress report (to be added)
   * Ben Evans and Rui Yang (?) attended ECMWF HPC Workshop
 
-== TIDA: Data assimilation
+## TIDA: Data assimilation
 
  * Met Office
    * TIDA videoconference took place in November.
@@ -59,7 +59,7 @@ Please advise me if there's any items that were missed here.
  * BoM
    * BoM progress to-date can be found [found here](https://code.metoffice.gov.uk/trac/TI/ticket/68)
 
-== TILS: Land surface modelling
+## TILS: Land surface modelling
 
   * CSIRO
    * The interoperability between CABLE and JULES Land-Surface Schemes (LSSs) was introduced in the [JULES(35)](https://code.metoffice.gov.uk/trac/jules/ticket/35#ticket) and the [UM(264)](https://code.metoffice.gov.uk/trac/um/ticket/264) ticketing, management systems . A staged approach has been adopted to implement the use of CABLE, via coupling to JULES, as an alternative Land-Surface Scheme. The above tickets have been updated to reflect this staged approach. [JULES(393)](https://code.metoffice.gov.uk/trac/jules/ticket/393#ticket) and [UM(2433)](https://code.metoffice.gov.uk/trac/um/ticket/2433#ticket) tickets have been submitted to specifically address the implementation of stage 1. 
@@ -69,11 +69,11 @@ Please advise me if there's any items that were missed here.
    * Collaborative meetings were held via video conference in [August](https://code.metoffice.gov.uk/trac/TI/wiki/TILS/checkpoints/0816) and [September](https://code.metoffice.gov.uk/trac/TI/wiki/TILS/checkpoints/0916) to update on current status and discuss future direction of project. Agenda, participants, actionable items resulting from these meetings are described in the links.
    * Ian Harman (CSIRO) visiting the Met Office for 1 week during November 2016
 
-== TIVE: Verification
+## TIVE: Verification
 
-== TISU: Small utilities for model diagnosis, monitoring, optimisation 
+## TISU: Small utilities for model diagnosis, monitoring, optimisation 
 
-== Links
+## Links
 
  * [UM Consortium Technical Infrastructure Trac wiki main page](https://code.metoffice.gov.uk/trac/TI)
  * Back to [ACCESS UMTIP main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UmPartnersTechnicalInfrastructureProject#)

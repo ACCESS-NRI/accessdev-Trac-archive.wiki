@@ -1,3 +1,3 @@
-== NGM Modules Index
+## NGM Modules Index
 
 [[TitleIndex(./, hideprefix)]]

@@ -15,7 +15,7 @@ and the spatial resolution is kept same at 1.5km.
 
 
 
-== Checkout The suite
+## Checkout The suite
 On `accessdev`, please 
 ```
 rosie checkout u-as385
@@ -25,7 +25,7 @@ The suite should be checked out at the default location at `accessdev:$HOME/rose
 
 
 
-== Update the settings
+## Update the settings
 On `accessdev`, please 
 ```
 cd  $HOME/roses/u-as385
@@ -91,7 +91,7 @@ Note that certain decomposition may not be legally permitted by PBS on `raijin`.
 
 
 
-== Run the suite
+## Run the suite
 On `accessdev`, please 
 ```
 #The following two lines set the Rose/Cylc env; if the default env is different, please export the env for the suite
@@ -105,7 +105,7 @@ The suite will run and start to generate boundary and initial conditions and the
 
 
 
-== Check the forecast output
+## Check the forecast output
 * Check the built execs
 
   if you choose in `rose-suite.conf`,

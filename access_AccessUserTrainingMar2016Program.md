@@ -1,5 +1,5 @@
 [[PageOutline]]
-= ACCESS User Training Course Program 21-24 March 2016
+# ACCESS User Training Course Program 21-24 March 2016
 
 This page contains the program for the training course.  Further information is available from the main course page, at the link below.
 
@@ -22,7 +22,7 @@ This page contains the program for the training course.  Further information is 
 
 Links here currently just point to sections in the course [OUTLINE](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#).  These will be updated to presentations and practical exercises materials before the course, labelled as DRAFT or FINAL, as indicated by the authors.
 
-=== Monday 21 March -- ACCESS, Rose-Cylc and UM
+### Monday 21 March -- ACCESS, Rose-Cylc and UM
 
 |  *9:00* | | *Arrival and pre-course setup* |
 | --- | --- | --- |
@@ -39,7 +39,7 @@ Links here currently just point to sections in the course [OUTLINE](https://gith
 | 15:10 | Joao Teixeira     | [Practical exercise with UM suite](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/UMPracticals.pptx#TheGA7Rosesuite) | FINAL |
 |  **16:30** | **Finish**    |
 
-=== Tuesday 22 March -- Seasonal Forecasting and Climate Modelling
+### Tuesday 22 March -- Seasonal Forecasting and Climate Modelling
 
 |  **9:00** | | **Prac and tutorial time** |
 | --- | --- | --- |
@@ -55,7 +55,7 @@ Links here currently just point to sections in the course [OUTLINE](https://gith
 | 15:10 | Joao Teixeira     | [Practical exercise with Iris data visualisation](https://github.com/SciTools/courses/blob/master/course_content/notebooks/iris_intro.ipynb#Pythondatavisualization) | LINK |
 |  **16:30** | **Finish**    |  |
 
-=== Wednesday 23 March -- Numerical Weather Prediction and High Resolution Modelling
+### Wednesday 23 March -- Numerical Weather Prediction and High Resolution Modelling
 
 |  **9:00** | | **Prac and tutorial time** |
 | --- | --- | --- |
@@ -74,7 +74,7 @@ Links here currently just point to sections in the course [OUTLINE](https://gith
 | 15:35 | Tan Le | [ACCESS NWP datasets in RDS and tools for file format conversion](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016Program/Le_ACUT_Mar2016_NWP_data+tools.pptx) | FINAL |
 |  **16:30** | **Finish**    |
 
-=== Thursday 24 March -- Development tools and work practices
+### Thursday 24 March -- Development tools and work practices
 
 |  *9:00* | | *Prac and tutorial time* |
 | --- | --- | --- |

@@ -1,10 +1,10 @@
-= CamelCase
+# CamelCase
 
 New wiki links are automatically created when concatenating capitalized words, such that for example the word 'Camel' and the word 'Case' concatenated form a link to this [CamelCase](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/CamelCase) page. 
 
 CamelCase is the original wiki convention for creating hyperlinks, with the additional requirement that the capitals are followed by a lower-case letter; hence "AlabamA" and "ABc" will not be links.
 
-== Customizing the Wiki behavior
+## Customizing the Wiki behavior
 
 While Trac remains faithful to the original Wiki style, it provides a number of ways to accommodate users with different preferences:
  * To prevent the creation of a new link of a camel-cased word, prefix with an exclamation mark (`!`): `CamelCase`.
@@ -15,7 +15,7 @@ While Trac remains faithful to the original Wiki style, it provides a number of 
 
 See [TracIni](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TracIni) for more information on the available options.
 
-== More information on CamelCase
+## More information on CamelCase
 
  * http://c2.com/cgi/wiki?WikiCase
  * http://en.wikipedia.org/wiki/CamelCase

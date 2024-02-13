@@ -49,14 +49,14 @@ Total = 65 TB
 
 3 years is then 100TB
 
-=== Alternate (non-GetObs) obs archive
+### Alternate (non-GetObs) obs archive
 - /g/data/dp9/da/access-c/obs/radar ~130GB per month
 * /g/data/dp9/da/access-c/obs/rainfall ~ 250MB per month
 - /g/data/dp9/da/access-c/surf/ascat ~ 250MB per month
 
 The radar data archived here is now static, since the C3 getobs (above) now includes radar data. It should be excluded from ongoing estimates and left where it is. The ascat data might need to be added to the estimates if we start to do soil moisture analysis for high-res systems (likely). Say 9G for 3 years.
 
-=== Static data
+### Static data
 - Ancillaries (/g/data/access/ANCIL/APS3 or APS4) 12TB
 - Local control files 
  - (/g/data/access/OPS/[control|Data]) 2.5GB

@@ -1,12 +1,12 @@
-= Support for [InterWiki](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/InterWiki) links
+# Support for [InterWiki](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/InterWiki) links
 
-== Definition
+## Definition
 
 An [InterWiki](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/InterWiki) link can be used for referring to a Wiki page located in another Wiki system, and by extension, to any object located in any other Web application, provided a simple URL mapping can be done.
 
 [InterWiki](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/InterWiki) prefixes can even be used to simply introduce links to new protocols, such as `tsvn:` used by [trac:TortoiseSvn TortoiseSvn].
 
-== Link Syntax
+## Link Syntax
 
 ```
 <target_wiki>(:<identifier>)+
@@ -21,7 +21,7 @@ In addition to traditional [InterWiki](https://github.com/ACCESS-NRI/accessdev-T
 identifiers `$1`, `$2`, ... in the URL will be replaced by corresponding arguments.
 The argument list is formed by splitting the page identifier using the ":" separator.
 
-=== [interwiki]
+### [interwiki]
 
 Every option in the `[interwiki]` section in [TracIni](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TracIni) defines one [InterWiki](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/InterWiki) prefix. The option name defines the prefix. The option value defines the URL, optionally followed by a description separated from the URL by whitespace. Parametric URLs are supported as well.
 
@@ -34,7 +34,7 @@ tsvn = tsvn: Interact with TortoiseSvn
 
 ```
 
-== Examples
+## Examples
 
 If the following is an excerpt of the [InterMapTxt](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/InterMapTxt) page:
 

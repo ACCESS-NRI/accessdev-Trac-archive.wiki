@@ -1,6 +1,6 @@
 [[PageOutline]]
 
-= ACCESS Research Leaders Group Terms of Reference
+# ACCESS Research Leaders Group Terms of Reference
 
 The ACCESS Research Leaders Group (RLG) will consist of a selection of team leaders from each of CSIRO, the Bureau of Meteorology and the ARC Centre of Excellence in Climate Systems Science who are actively involved in research on aspects of the ACCESS system. The RLG will be led by a group of three senior researchers, one from each member institution, who will also sit on the ACCESS Advisory Group (AAG). 
 

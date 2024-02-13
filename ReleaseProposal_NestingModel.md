@@ -3,9 +3,9 @@
 
 [[PageOutline]]
 
-= Nesting Suite
+# Nesting Suite
 
-== Configuration Information
+## Configuration Information
 
 [[TicketQuery(id=272, format=table)]]
 
@@ -22,7 +22,7 @@
  Support::
     Email `access_help@nci.org.au` if experiencing technical difficulties running the suite.
 
-== Description
+## Description
 
     *Describe the configuration, who created it and who would find it useful*
 
@@ -38,7 +38,7 @@ More information:
  * https://code.metoffice.gov.uk/trac/roses-u/ticket/52
 
 
-== Run Instructions
+## Run Instructions
 
     *Describe how to run the model at NCI*
 
@@ -65,7 +65,7 @@ The configuration settings used for testing can be found in the file `opt/rose-s
  Reviews::
   * [./ReleaseReview](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./ReleaseReview#)
 
-== Model versions and resolutions
+## Model versions and resolutions
 
  *Describe the component model versions used and their configurations*
 
@@ -92,7 +92,7 @@ N/A
 N/A
     ```
 
-== Input Data
+## Input Data
 
   *Where are the input files used by the model, and are they accessible to all ACCESS users?*
 
@@ -101,7 +101,7 @@ N/A
 
 For testing purposes the model runs from an initial conditions file in TIDS, however users of the suite need to replace this with their own initial conditions in production runs with the correct start date and resolution.
 
-== Output Data
+## Output Data
 
   *Where does the model put its output, and how much does it generate?*
 
@@ -110,7 +110,7 @@ Model output is placed in `/short/$PROJECT/$USER/cylc-run/$RUNID`:
  * Ancillary files for each domain are in `share/data/ancils`
  * Forecast output and boundary conditions for each domain are under `share/cycle/$TIMESTAMP`
 
-== Instructions for Testing
+## Instructions for Testing
 
   *How should this model be modified for testing? Tests should require minimal resources but still show the model's full behaviour - e.g. how do you reduce the run length to 2 cycles*
 
@@ -119,13 +119,13 @@ A trivial test of a 50x50 grid inside a N216 global model can be run with
     rose suite-run -O nci-test
     ```
 
-== Performance
+## Performance
 
   *How does the model perform on the NCI systems? Units should be modified as appropriate, e.g. per model hour for NWP runs*
 
 Performance of the model will vary depending on the selected domains and their resolutions, and should be tested when developing a new configuration
 
-== How to Cite
+## How to Cite
 
   *How should users of the configuration cite this work?*
 

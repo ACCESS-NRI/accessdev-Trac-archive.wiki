@@ -1,3 +1,3 @@
-== NGM Suites Index
+## NGM Suites Index
 
 [[TitleIndex(./, hideprefix)]]

@@ -123,7 +123,7 @@ Note that to change the experiment name, the directory and the 3 files must have
 
 The experiment setup will have to be modified further to go past 2005.
 
-=== Pre-Industrial Control #piControl
+### Pre-Industrial Control #piControl
 
 The pre-industrial control experiment works much the same as the Historical version
 ```

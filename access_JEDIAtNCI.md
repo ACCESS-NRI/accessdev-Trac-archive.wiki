@@ -1,4 +1,4 @@
-= JEDI at NCI
+# JEDI at NCI
 
 In early 2020 UKMO formally commenced and committed substantial resources to the Next-Generation OPS (NG-OPS) and Next-Generation DA (NG-DA) projects. Both projects rely heavily on JEDI with UKMO concentrating development on components that it requires to implement its specific data assimilation schemes and observation processing. Their aim is to have JEDI-based DA system which is comparable to the current operational system ready by mid-2023 (the Bureau has not had access to the final project plans as of May 2020).
 
@@ -6,7 +6,7 @@ At the time of this writing (May 2020) the Bureau's position is uncertain as to 
 
 In this wiki page and the links in it we attempt to record various JEDI-related work undertaken by DA Team members.
 
-== Building and installing software stack for running JEDI applications
+## Building and installing software stack for running JEDI applications
 
 This section is for scientific computing support who will be maintaining the software stack used in running JEDI. **Developers and users of JEDI subsystems and applications can skip this section**.
 
@@ -44,7 +44,7 @@ Jin LEE and Wenming LU completed the initial build and installation of jedi-stac
     * For individual developers a Linux desktop would be an ideal environment but this is not feasible for people in the Bureau
     * Once a container is built an update to the container should be relatively straightforward (?)
 
-== Running JEDI subsystems and applications under jedi-stack
+## Running JEDI subsystems and applications under jedi-stack
 
 Currently the software stack for running JEDI applications is installed only on Gadi. **JEDI software stack becomes out-of-date quickly as the JEDI code evolves so we recommend the developers and users to use JEDI Singularity container. See the next section on JEDI Singularity container**
 
@@ -136,7 +136,7 @@ module load jedi/gcc-system_openmpi-3.1.4
 
      **N.B.** There are bugs in SABER, IODA and UFO which prevents the local test file functionality working fully. These bugs have been reported and fixed in bugfix branches. Pull requests are pending.
 
-== Running JEDI subsystems and applications inside a JEDI Singularity container
+## Running JEDI subsystems and applications inside a JEDI Singularity container
 
 Maintaining jedi-stack up-to-date requires considerable IT resources. An alternative is to run JEDI applications inside a container. The container used is JEDI Singularity container.
 
@@ -159,7 +159,7 @@ gadi:/home/548/jtl548/scripts/jedi/bash_profile_jedi
 
 Once you're inside a container you can build and run JEDI applications as shown above.
 
-== 2020 JEDI Academy tutorial
+## 2020 JEDI Academy tutorial
 
 Now, you are ready to get your hands dirty! Try the tutorial exercises from the JEDI Academy held in Monterey in 2020.
 
@@ -167,7 +167,7 @@ Now, you are ready to get your hands dirty! Try the tutorial exercises from the 
 
 [Dive into the Mini JEDI Academy - June 2020](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/JEDIAtNCI/MiniAcademyJune2020#)
 
-== Documentation
+## Documentation
 
 There are various tools used in JEDI and many of them are third-party software. For most JEDI subsystems documentation can be built by supplying suitable variables to ecbuild and targets to make. Provisionally we will store those documents under the following directory on accessdev,
 

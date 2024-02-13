@@ -1,6 +1,6 @@
-= Statistical Model Output Collection System
+# Statistical Model Output Collection System
 
-= Philosophy and Objectives=
+# Philosophy and Objectives=
 
   * Automatically collect as many statistics as possible with no preconceptions on what is or isn't useful. (The avoid surprises principle)
       * ALL output fields
@@ -14,7 +14,7 @@
           - for model upgrades
           - assess physics and resolution effects between g, r, c etc over extended periods
 
-= Documentation 
+# Documentation 
  * [The layout of the SVN repository](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/smocsSVNStructure#)
  * [Running SMOCS on raijin](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/runSMOCSnci#)
  * [Running SMOCS on terra](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/runSMOCSbom#)

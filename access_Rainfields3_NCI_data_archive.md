@@ -18,5 +18,5 @@ Data retention policy:
   - Location: `slc548/Rainfields3_Data` on MDSS.​
   - Older data removed from the dp9 data disk.
 
-= Scripts to process the Rainfields3 data
+# Scripts to process the Rainfields3 data
 [Copy](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/gsd_RF3_Scripts#) of Gary's wiki from Logan describing his scripts to process the rainfields data.

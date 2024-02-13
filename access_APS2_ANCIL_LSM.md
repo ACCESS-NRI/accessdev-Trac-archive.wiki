@@ -1,24 +1,24 @@
 
-= HOW TO FIX APS2 CITY LAND-SEA_MASK AND PRODUCE ALL ANCILLARIES
+# HOW TO FIX APS2 CITY LAND-SEA_MASK AND PRODUCE ALL ANCILLARIES
 
 Please note readers can skip to **Guide to Fix Land-Sea-Mask and Produce All Ancillaries** for technical details on producing ancillaries. Readers can go straight to **Guide to Fix Land-Sea-Mask and Produce All Ancillaries -> View Land-Sea-Mask** for just reviewing and checking the product of Land-Sea-Mask.
 
 
 
-== Suite
+## Suite
 There are two suites in MO share repository, 
  * u-ae663: Martin developed this suite for producing ancillaries using CAP vn9.1. 
  * u-ai370: Chun-hsu has been experimenting u-ae663 for producing ancillaries for the reanalysis project. Chun-hsu has made some changes and Wenming commit his changes to make this suite.
 
 
 
-== Wiki, Ticket and Tool
+## Wiki, Ticket and Tool
  * Martin has a ticket [https://accessdev.nci.org.au/trac/ticket/258](https://accessdev.nci.org.au/trac/ticket/258) which details the background of the issues and history of efforts to fix it.
  * The guide for the manual edit tool at [https://accessdev.nci.org.au/trac/wiki/access/AncillaryFileModification](https://accessdev.nci.org.au/trac/wiki/access/AncillaryFileModification)
 
 
 
-== Sample Output
+## Sample Output
 All the sample output and relevant scripts etc. are archived ar raijin:/g/data/dp9/access_c2_ancil/.
  * README: direct users to this wiki
  * ancil: all the sample ancillaries
@@ -33,7 +33,7 @@ All the sample output and relevant scripts etc. are archived ar raijin:/g/data/d
 
 
 
-== Relevant Docs
+## Relevant Docs
 Relevant the docs in communications will be attached in this section.
  * Gary Dietachmayer: [APS2_ACCESS_C_LSM](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/APS2_ANCIL_LSM/APS2_ACCESS_C_LSM_20161118.docx)
  * Chun-hsu Su: [Land-Sea-Mask of Sydney and Tansmania](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/APS2_ANCIL_LSM/land_sea_mask_sydney_tasmania.docx)
@@ -69,7 +69,7 @@ Relevant the docs in communications will be attached in this section.
    * You may go to `/g/data/dp9/access_c2_ancil/ancil/SY/SY.cap91.lakes` to check the ancillaries with lakes switched on and `/g/data/dp9/access_c2_ancil/ancil/SY/SY.cap91.nolake` for ancillaries with lake switched off.
 
 
-=== View Land-Sea-Mask
+### View Land-Sea-Mask
 Normally, you may use `xconv` to view the Land-Sea-Mask. However, this does not give a clear view on the coastlines. To be able to check out the coast closely, follow the steps,
 ```
   module use ~access/modules
@@ -86,7 +86,7 @@ you can zoom in to certain locations for details as shown in the next figure,
 ![manual_edit2.PNG, 35%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/access/APS2_ANCIL_LSM/manual_edit2.PNG)
 
 
-=== Manual Eidt Land-Sea-Mask
+### Manual Eidt Land-Sea-Mask
 Martin has developed a python app to rectify land points manually. The detailed instruction is at https://accessdev.nci.org.au/trac/wiki/access/AncillaryFileModification.
 
 The instruction is simplified in here,
@@ -147,7 +147,7 @@ Actually, CAP will ignore the duplicated points so using sy_duplication.nl or sy
 ```
 
 
-=== Auto Edit Land-Sea-Mask
+### Auto Edit Land-Sea-Mask
 Martin has also developed a tool which will auto edit the Land-Sea-Mask. The method is summarised,
 ```
  module load pythonlib/masktools
@@ -186,7 +186,7 @@ In the same folder,
 ```
 
 
-=== Edit Land-Sea-Mask with Both Auto and Manual Edit
+### Edit Land-Sea-Mask with Both Auto and Manual Edit
 We have explained that how the manual and auto edit are done in previous sections. As mentioned earlier, auto edit will rectify the majority of the points but manual edit is still needed to rectify some points after the auto rectification. Please go to
 ```
  raijin:/g/data/dp9/access_c2_ancil/ancil/SY/SY.cap91.final

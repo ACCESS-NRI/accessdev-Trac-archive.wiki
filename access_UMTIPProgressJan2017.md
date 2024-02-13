@@ -1,8 +1,8 @@
 [[PageOutline]]
 
-= ACCESS UMTIP Dec-Jan 2017 Highlight Reports
+# ACCESS UMTIP Dec-Jan 2017 Highlight Reports
 
-== Revision status
+## Revision status
 
 [Michael Naughton 09/02/2017] **Work in progress:** This page is currently being updated.  Information below is subject to change.  
 
@@ -10,7 +10,7 @@ Highlight reports for UM Partners activities were requested to be provided.  Her
 
 Please advise me if there's any items missed here.
 
-== TIAG: Advisory Group
+## TIAG: Advisory Group
 
  * ''[Michael Naughton: updated 10/02/2017]
  * Peter May represented ACCESS in UM Partner Board meetings and discussions.
@@ -20,19 +20,19 @@ Please advise me if there's any items missed here.
  * Peter May visited Met Office in January for collaboration discussions.
  * Tony Hirst, Oscar Alves and Harry Hendon will attend Wellington GMED meeting in February.
  
-== TIAN: Ancillary files software
+## TIAN: Ancillary files software
 
  * ''f5689c5fa3e8f040c24ab6cdbf9a3a86f2212ad1
  * [MOSRS TIAN highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAN/highlightReports/0217)
  * CSIRO
    * Development towards reading NetCDF Ancillary Files in the UM. Prototype code tested on wider range of input files and further integrated into replanca-rcf_replanca. 
 
-== TIAV: Data processing and visulalisation
+## TIAV: Data processing and visulalisation
 
  * ''f5689c5fa3e8f040c24ab6cdbf9a3a86f2212ad1
  * [MOSRS TIAV highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAV/highlightReports/0217)
 
-== TICD: Collaboration facilities
+## TICD: Collaboration facilities
 
  * ''f5689c5fa3e8f040c24ab6cdbf9a3a86f2212ad1
  * [MOSRS TICD highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TICD/highlightReports/0217)
@@ -41,12 +41,12 @@ Please advise me if there's any items missed here.
    * Intermittent connectivity problems from Australia and New Zealand were discussed.
    * Use of IP address range white-listing to be expanded at partner sites to allow Trac page viewing without requiring authenticated sign-in is under discussion for BoM. 
 
-== TICT: UM versions and configuration testing
+## TICT: UM versions and configuration testing
 
  * ''f5689c5fa3e8f040c24ab6cdbf9a3a86f2212ad1
  * [MOSRS TICT highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TICT/highlightReports/0217)
 
-== TIDA: Data assimilation
+## TIDA: Data assimilation
 
  * ''f5689c5fa3e8f040c24ab6cdbf9a3a86f2212ad1
  * [MOSRS TIDA highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA/highlightReports/0217)
@@ -62,7 +62,7 @@ Please advise me if there's any items missed here.
    * BoM progress to-date can be found [found here](https://code.metoffice.gov.uk/trac/TI/ticket/68)
    * Also endeavouring to arrange secondment to provide extra assistance and come up with a more complete solution
 
-== TIHP: HPC benchmarking and optimisation
+## TIHP: HPC benchmarking and optimisation
 
  * ''[Michael Naughton: BoM section updated 10/02/2017]
  * [MOSRS TIHP highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TIHP/highlightReports/0217)
@@ -76,7 +76,7 @@ Please advise me if there's any items missed here.
   * Ben Evans has completed ACCESS-Opt project Apr-Sep 2016 progress report (to be added)
   * Ben Evans and Rui Yang (?) attended ECMWF HPC Workshop
 
-== TILS: Land surface modelling
+## TILS: Land surface modelling
 
  * ''f5689c5fa3e8f040c24ab6cdbf9a3a86f2212ad1
  * [MOSRS TILS highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TILS/highlightReports/0217)
@@ -88,7 +88,7 @@ Please advise me if there's any items missed here.
    * Collaborative meetings were held via video conference in [August](https://code.metoffice.gov.uk/trac/TI/wiki/TILS/checkpoints/0816) and [September](https://code.metoffice.gov.uk/trac/TI/wiki/TILS/checkpoints/0916) to update on current status and discuss future direction of project. Agenda, participants, actionable items resulting from these meetings are described in the links.
    * Ian Harman (CSIRO) visiting the Met Office for 1 week during November 2016
 
-== TISD: Suite Design
+## TISD: Suite Design
 
  * ''[Yi Xiao, 11/02/2017]
  * [MOSRS TISD highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TISD/highlightReports/0217)
@@ -113,17 +113,17 @@ Please advise me if there's any items missed here.
 
 
 
-== TISU: Small utilities for model diagnosis, monitoring, optimisation 
+## TISU: Small utilities for model diagnosis, monitoring, optimisation 
 
  * ''f5689c5fa3e8f040c24ab6cdbf9a3a86f2212ad1
  * [MOSRS TISU highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TISU/highlightReports/0217)
 
-== TIVE: Verification
+## TIVE: Verification
 
  * ''f5689c5fa3e8f040c24ab6cdbf9a3a86f2212ad1
  * [MOSRS TIVE highlights link](https://code.metoffice.gov.uk/trac/TI/wiki/TIVE/highlightReports/0217)
 
-== Links
+## Links
 
  * [UM Consortium Technical Infrastructure Trac wiki main page](https://code.metoffice.gov.uk/trac/TI)
  * Back to [ACCESS UMTIP main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UmPartnersTechnicalInfrastructureProject#)

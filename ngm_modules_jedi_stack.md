@@ -1,4 +1,4 @@
-== jedi-stack
+## jedi-stack
 
 [Source Code](https://github.com/JCSDA/jedi-stack)
 
@@ -8,7 +8,7 @@
 
 ![https://accessdev.nci.org.au/jenkins/buildStatus/icon?job=BOM%2Fngm%2Finstall-jedi-stack, link=https://accessdev.nci.org.au/jenkins/job/BOM/job/ngm/job/install-jedi-stack](https://accessdev.nci.org.au/jenkins/buildStatus/icon?job=BOM%2Fngm%2Finstall-jedi-stack)
 
-=== Usage notes
+### Usage notes
 
 Jedi stack is a special module environment specifically for installing JEDI applications. It has its own versions of libraries like netcdf, lapack and atlas.
 

@@ -1,4 +1,4 @@
-== oasis3-mct
+## oasis3-mct
 
 [Home Page](https://oasis.cerfacs.fr/en/)
 
@@ -10,6 +10,6 @@
 
 ![https://accessdev.nci.org.au/jenkins/buildStatus/icon?job=BOM%2Fngm%2Finstall-oasis3-mct%2Fmaster, link=https://accessdev.nci.org.au/jenkins/job/BOM/job/ngm/job/install-oasis3-mct](https://accessdev.nci.org.au/jenkins/buildStatus/icon?job=BOM%2Fngm%2Finstall-oasis3-mct%2Fmaster)
 
-=== Usage notes
+### Usage notes
 
 Helper scripts are available under $OASIS3_MCT_ROOT/bin for converting between ESMF, XIOS and Oasis regridding formats and visualizing message timings

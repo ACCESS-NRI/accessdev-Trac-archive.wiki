@@ -1,25 +1,25 @@
-= ACCESS Oversight Committee - Notes from the 10th December 2020
+# ACCESS Oversight Committee - Notes from the 10th December 2020
 
-== 1. ACCESS-NRI
+## 1. ACCESS-NRI
 
 Andy H has followed up with the ANU DVCR.  Waiting on Departmental direction.  Nothing further at this stage. 
 
-== 2. Round-table - update on activities and issues relating to ACCESS
+## 2. Round-table - update on activities and issues relating to ACCESS
 
-=== BoM
+### BoM
 
  * High-resolution ensemble city model ("ACCESS-CE3") at 2.2 km resolution now operational for three domains (for Brisbane, Sydney, and Vic-Tas).  Four additional domains (Adelaide, Perth, Darwin and N.Qld) are now under testing and are planned to become operational progressively over the next 6 months. 
  * Licensing for use of Bureau data, in particular for APS3 NWP and BARRA reanalysis output, is being finalised (see under NCI below) 
  * Joerg Henrichs is planning on giving a training session on introduction to PSyclone and LFRic.  Significant interest from CLEX and CSIRO in attendance.
 
 
-=== Universities 
+### Universities 
 
  * Much work underway using ACCESS-CM2 and ESM1.5 models (e.g., Paleo runs) and analysis of output.
  * Analysis example – CMIP6 study looking at simulation of compound extreme events, in this case extreme rain and wind.  Several CMIP6 models represent these events quite well, and CM2 and ESM1.5 are among the best performers.  However, many CMIP6 models are quite weak over N Australia.  Overall, there is no correlation between model resolution and skill in representing these composite events, which was an unexpected result. A GRL paper is coming out soon.
 
 
-=== CSIRO
+### CSIRO
 
  * ACCESS workshop to be held at AMOS Conference in Feb.  RL requests input on what needs to be covered.
  * Some CMIP6 scenario runs being extended out to 2300
@@ -29,7 +29,7 @@ Andy H has followed up with the ANU DVCR.  Waiting on Departmental direction.  N
   * Committee discussion about data storage / publishing and need to consider data solutions as part of next NCRIS road mapping process (starting soon).  
 
 
-=== NCI
+### NCI
  * Greg Ayers now chair of NCI Board
  * ERA5 from 1979-present is available at NCI. Has all data links etc https://opus.nci.org.au/display/ERA5/ERA5+Community+Home
  * Long awaited and latest Australian Gridded Climate Data (AGCD) set almost ready with Bureau. Lots of careful work here, but expect to release before the end of the year. This will replace out-of-date predecessor datasets (early AGCD and older AWAP)
@@ -41,23 +41,23 @@ Andy H has followed up with the ANU DVCR.  Waiting on Departmental direction.  N
  * There will be a training session on data at NCI at the AMOS workshop in February, and more will follow. 
  * Many of our services have been transitioning from an older NCI cloud version to newer. Old cloud due to be switched off at the end of 2020. One remaining service is ACCESS-dev. Due to complexity, the final transition may delay to coincide with NCI downtime on Jan 5. ACCESS-dev needs a technology and architecture refresh, but will address after the immediate transition off the current cloud. 
 
-=== COSIMA
+### COSIMA
  * The renewal COSIMA linkage proposal is funded in full! This will cover ongoing work over 4 years FY21/22 through 24/25. There are 11 partners.  There will be a COSIMA meeting in approx 6 months.
  * The output from OMIP runs with the 1⁰ model is going to the ESGF
  * The OMIP runs with the 0.25⁰ model are proceeding and going well
  * An OMIP-style run with the 0.1⁰ model is well progressed, having done three 60-year cycles.  This version includes tracers for study of Antarctic Bottom Water formation.  There is interest in including the BGC in this version, in work with RM. 
 
 
-=== NESP
+### NESP
  * NESP2 has been approved, with the climate hub having a 5% cut (from the proposed $40m to $38m), in line with cuts to other hubs.  There will be a planning process over the next 6 months, with significant stakeholder engagement.  There will be an emphasis on applied science. 
 
 
 
-=== UM Partnership activities
+### UM Partnership activities
  * UM Users Workshop (9-12 Nov) and GC4 Assessment Workshop (2-3 Dec) noted.  These workshops were well attended by staff from Bureau and CSIRO.  The Southern Ocean warm bias is further improved over previous GC versions, however tropical precipitation biases are not greatly improved, including precipitation biases over Australia. 
 
 
-== 3.	Any other business
+## 3.	Any other business
 
  * WGCM
   * Meeting later this month to discuss CMIP7 occurrence and format.

@@ -6,12 +6,12 @@
  ####  NOTE: GE2 RDS ARCHIVE DATA OLDER THAN 12 MONTHS WILL BE AGGRESSIVELY TRIMMED (Target date: 12 February 2018)
 ```
 
-== ACCESS-GE2 archive data location at NCI
+## ACCESS-GE2 archive data location at NCI
 
  * The top directory for access_ge RDS archive at NCI/raijin is: **/g/data3/na3/dev_aps2/access-ge/** (GE_RDS)
    * Note: Users need to apply to be in group "na3" to have read access
 
-== Original full archive locations
+## Original full archive locations
 
   * **(1)** Australis Staging Trial period (GE2G2)
    * GE2 with input from ACCESS-G2 system
@@ -38,7 +38,7 @@
 
 ACCESS-GE runs twice daily, 00Z & 12Z.  Both times are archived on raijin, where available; for some of the earlier periods only 12Z forecasts were run.  The reduced archive will only contain 12Z.
 
-== New reduced archive files
+## New reduced archive files
 
  * Original **pd.nc** single NetCDF file per ensemble member is replaced by 7 files per member
    * 5 pressure level files containing one field each
@@ -62,7 +62,7 @@ ACCESS-GE runs twice daily, 00Z & 12Z.  Both times are archived on raijin, where
 
  * All files have been converted to netCDF4 and relevant global attributes updated to include metadata identifying which version of GE2 system was run, corresponding to (1), (2), (3) above.
 
-== New global attributes for reduced data files
+## New global attributes for reduced data files
 
  * Sample global attributes:
   * :Conventions = "CF-1.5,ACDD v1.3" ;
@@ -79,7 +79,7 @@ ACCESS-GE runs twice daily, 00Z & 12Z.  Both times are archived on raijin, where
   * :base_time = "12" ;
   * :ensemble_member = "001" ;
 
-== Full data fields (NetCDF header summary)
+## Full data fields (NetCDF header summary)
 
  * Single level fields: ( 81x325x432 ):
   * float topog(time, lat, lon) ;
@@ -112,7 +112,7 @@ ACCESS-GE runs twice daily, 00Z & 12Z.  Both times are archived on raijin, where
   * float air_temp(time, lvl, lat, lon) ;
   * float relhum(time, lvl, lat, lon) ;
 
-== Missing data
+## Missing data
 
 There are a number of archive dates which are missing or incomplete.  These affected the first periods of the archive from Dec 2013 to Sep 2015, run on Ngamai; the later Australis period does not have any missing data.  In creating the reduced archive, only complete dates have been kept.  There are 27 missing dates out of 649 days for the Dec 2013 to Sep 2015 period in the reduced archive:
 
@@ -144,18 +144,18 @@ There are a number of archive dates which are missing or incomplete.  These affe
  * 20160403
  * 20160508
 
-== NCI JIRA tickets
+## NCI JIRA tickets
 
    * [HELP-4441:Need advise on plan to strip non-essential fields from old netcdf files in RDSI /g/data3/na3/dev_aps2/access-ge  ](https://track.nci.org.au/servicedesk/customer/portal/5/HELP-4441) 
    * [HELP-6937: access_ge2 RDSI Archive Reduction notification](https://track.nci.org.au/servicedesk/customer/portal/5/HELP-6937)
 
-= Links
+# Links
 
  * [ACCESS NWP Working Group main page](http://logan:8011/nwp-wg/wiki/WikiStart) (BoM Internal)
  * [APS2 ACCESS-GE Portal](http://logan:8011/nwp-wg/wiki/APS2_Agreps_G) (BoM Internal)
  * [RDS home page](https://www.rds.edu.au/)
 
-= Contacts
+# Contacts
 
  * Michael Naughton (michael.naughton at bom.gov.au)
  * Asri Sulaiman (asri.sulaiman at bom.gov.au)

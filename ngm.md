@@ -1,8 +1,8 @@
 [[PageOutline]]
 
-== Next Generation Modelling Infrastructure
+## Next Generation Modelling Infrastructure
 
-=== NGM Modules
+### NGM Modules
 
 Software environment maintained by BoM NGM team
 
@@ -14,7 +14,7 @@ module use /g/data/access/ngm/modules
 
 The NGM modules will load an appropriate version based on the currently loaded compiler and mpi modules
 
-==== Installed Modules
+#### Installed Modules
 
  * [lmod](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/lmod#): A lua-based version of environment modules
  * [jedi-stack](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/jedi-stack#): Build environment for JEDI Data Assimilation bundles
@@ -27,7 +27,7 @@ The NGM modules will load an appropriate version based on the currently loaded c
  * [nemo-utils](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/modules/nemo-utils#) NEMO Utilities
 
 
-=== Meta-Modules
+### Meta-Modules
 
 Meta-modules load the full environment needed to build a model. Load the module version matching the version of the model you're trying to build, e.g. for UM 12.2
 ```
@@ -36,16 +36,16 @@ module purge
 module load build-um/12.2
 ```
 
-==== Installed Modules
+#### Installed Modules
 
  * build-nemo
  * build-um
 
-=== NGM Suites
+### NGM Suites
 
 Met Office Rose suites made available at NCI by the BoM NGM team.
 
-==== Experiment Types
+#### Experiment Types
 
  * [GC - Global Coupled](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/suites/GC#) 
  * [GA - Global Atmosphere](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm/suites/GA#) 

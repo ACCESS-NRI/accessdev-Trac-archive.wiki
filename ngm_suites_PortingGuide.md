@@ -1,6 +1,6 @@
 [[PageOutline]]
 
-== Suite Porting Guide
+## Suite Porting Guide
 
 These tips are for porting existing suites to run on NCI. You should also check the [Rose & Cylc Workflow Design Guidelines](https://cylc.github.io/cylc-doc/latest/html/workflow-design-guide/index.html)
 
@@ -11,7 +11,7 @@ In general:
  - Prefer simplicity as much as possible over Jinja use
  - The NCI site has the standard name 'nci-gadi'
 
-=== Standard Variables
+### Standard Variables
 
 To be consistent across jobs try to re-use these variable names when possible:
 
@@ -20,7 +20,7 @@ To be consistent across jobs try to re-use these variable names when possible:
  - **NCI_MEM_GB_PER_CPU**: Memory request per CPU, should normally be 4 when running on the normal queue
  - **NCI_STORAGE**: Extra storage flags the user wants to add, the suite should be able to run without this
 
-=== HPC Resources
+### HPC Resources
 
 Tasks requiring HPC resources should look like:
 ```
@@ -52,7 +52,7 @@ Tasks requiring HPC resources should look like:
    - **-W umask**: This makes files created by the pbs job group readable, by default log files for instance are only readable by the person who ran the job
 
 
-=== Modules
+### Modules
 
 Environment modules should be set in the task's `init-script`. For model builds consider using the [meta-modules](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm#meta-modules) in `/g/data/access/ngm/modules`, these will load all the required modules to build that specific model and version.
 
@@ -68,7 +68,7 @@ It's good practice to do a `module purge` before loading any modules, to disable
             """
 ```
 
-=== opt Files
+### opt Files
 
 If values in a rose-app.conf file need to be changed to run at NCI and will not normally need to be altered by users they can be overridden in an 'opt' file.
 

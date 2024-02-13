@@ -1,34 +1,34 @@
 [[PageOutline]]
-= ACCESS User Training Course Outline
+# ACCESS User Training Course Outline
 
 This wiki page outlines material to be covered in the upcoming 21-24 March 2016 ACCESS User Training course.  A full programme will be available closer to the time; this is just an outline of what will be included, and is subject to change.  
 
 The main course wiki page [AccessUserTrainingMar2016](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016#) contains full course announcement and registration information.
 
-== Presenters
+## Presenters
 
 Joao Teixeira, UK Met Office, External Collaboration Team; plus staff from the ACCESS partner organisations
 
-== Objectives 
+## Objectives 
 
 •	Introduction to Rose/Cylc 
 •	Configuring and running the UM with Rose
 •	Data visualization
 
-== Target Audience
+## Target Audience
 
 •	New UM users with little to no knowledge of the model
 •	Users who used the model using UMUI
 
-== Training Proposal
+## Training Proposal
 
 Given the wide range of possible contents and audience that it may cover, this training can be divided in two parts in which the required knowledge of the UM and Rose/Cylc systems progress.
 •	Introduction: Introduction to the UM atmosphere only configuration, based on Rose/Cylc, configuring and running a simple UM rose suite –practical using a simple UM atmosphere only suite. Appling changes to the UM code, UM science configuration and output diagnostics.
 •	Extra suggestions: Other topics that can be covered depending on the users need – suggestions follow
  
-== Introduction to the UM
+## Introduction to the UM
 
-=== Introduction to Rose/Cylc
+### Introduction to Rose/Cylc
 
  * Exploring a UM GA Rose suite – Brief introduction to the GUI
   - example of a Rose GUI (empty Rose suite)
@@ -50,7 +50,7 @@ Given the wide range of possible contents and audience that it may cover, this t
    *	Creating/populating a suite
     - The suite structure – apps/meta/src
 
-=== The UM Rose suite
+### The UM Rose suite
 
  * Meant to be fully practical ands on an UM Rose suite – Running the model
  * Application of Rose management
@@ -62,13 +62,13 @@ Given the wide range of possible contents and audience that it may cover, this t
   - Changing science options
   - two model run exploring differences 
 
-=== Rose Metadata and options checking
+### Rose Metadata and options checking
 
  * Options and STASH checking
  
-== Extra suggestions
+## Extra suggestions
 
-=== Rose suite design for any given (simple) piece of code – Pure Rose/Cylc no UM
+### Rose suite design for any given (simple) piece of code – Pure Rose/Cylc no UM
 
  * Practical with random walk FORTRAN script
  * Adding Metadata
@@ -89,19 +89,19 @@ Given the wide range of possible contents and audience that it may cover, this t
   - Structuring within one suite by sections
   - Graph visualization 
 
-=== HadGEM-GC3 Rose Suite
+### HadGEM-GC3 Rose Suite
 
  * HadGEM-GC3 components and Configuration
  * Walk through GC3 Rose suite
  * Dependencies and porting – Ancillary files and porting, where to find the files and documentation
  * Running a GC3 Suite – Practical
 
-=== UM Rose Nested Suite
+### UM Rose Nested Suite
 
  * Components and dependencies
  * Creating a nested domain
 
-=== Python data visualization
+### Python data visualization
 
  * Using IRIS python module
   - Reading pp files

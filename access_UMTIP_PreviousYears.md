@@ -1,6 +1,6 @@
-= UM Consortium Technical Infrastructure Collaboration Project
+# UM Consortium Technical Infrastructure Collaboration Project
 
-== Previous years versions of this page 
+## Previous years versions of this page 
 
  * [2019-20](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject?version=106#) Sep 2019 version of this page, including Sep-2019 progress update.
  * [2019-20](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UmPartnersTechnicalInfrastructureProject?version=100#) Jun 2019 version of this page

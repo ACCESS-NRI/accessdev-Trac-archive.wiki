@@ -1,4 +1,4 @@
-= ACCESS Science Day 2  - Friday 24th May, 2019= 
+# ACCESS Science Day 2  - Friday 24th May, 2019= 
 
 An ACCESS science day is being planned for Friday 24th May, 2019 (9.30am-4.45pm), open to anyone who works with or is interested in the Australian Community Climate and Earth System Simulator (ACCESS). The aim is to share current work with ACCESS and both science and technical presentations are welcome. To allow for maximum participation, presentations will be short (10 minutes, maximum 5 slides).
  

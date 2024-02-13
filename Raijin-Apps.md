@@ -1,4 +1,4 @@
-= ACCESS apps
+# ACCESS apps
 [[PageOutline]]
 
 ACCESS supports a number of climate-science related programs and libraries on Raijin that we make available to the community.
@@ -11,7 +11,7 @@ If you make regular use of the modules you can also add this to your `~/.bashrc`
 
 For help with using these libraries at NCI, or to request a library be added, email access_help@nf.nci.org.au
 
-== Anaconda
+## Anaconda
 
 Anaconda is available on Raijin, Accessdev and the Virtual Desktops using
 
@@ -24,7 +24,7 @@ The `analysis3` and `analysis27` environments have a wide selection of climate-s
 
 [[User Guides/conda|ACCESS Conda User Guide]]
 
-== Pythonlib Modules
+## Pythonlib Modules
 
 The base Python module at NCI comes with Numpy and Scipy. We also have the following libraries available, which can be loaded using
 ```
@@ -35,7 +35,7 @@ module load pythonlib/<packagename>
 
 Loading multiple libraries at once using modules can cause dependency issues, we recommend using the Anaconda environments.
 
-=== Plotting
+### Plotting
 
 * [basemap](https://pypi.python.org/pypi/basemap) -- Plot data on map projections with matplotlib
 * [cartopy](http://scitools.org.uk/cartopy/index.html) -- A library providing cartographic tools for python
@@ -45,7 +45,7 @@ Loading multiple libraries at once using modules can cause dependency issues, we
 * [Shapely](https://pypi.python.org/pypi/Shapely) -- Geometric objects, predicates, and operations
 * [pyshp](https://pypi.python.org/pypi/pyshp) -- Pure Python read/write support for ESRI Shapefile format
 
-=== Scientific coding
+### Scientific coding
 
 * [Biggus](https://pypi.python.org/pypi/Biggus) -- Virtual large arrays and lazy evaluation
 * [ScientificPython](https://pypi.python.org/pypi/ScientificPython) -- Various Python modules for scientific computing
@@ -63,7 +63,7 @@ Generic BUFR file reader written in python. File support is similar to the ECMWF
 * [h5py](https://pypi.python.org/pypi/h5py) -- Read and write HDF5 files from Python
 * [pygrib](https://github.com/jswhit/pygrib) -- Read and write GRIB files (edition 1 and 2)
 
-=== Other coding
+### Other coding
 
 * [Cython](https://pypi.python.org/pypi/Cython)
 * [ipython](https://pypi.python.org/pypi/ipython)
@@ -81,7 +81,7 @@ Generic BUFR file reader written in python. File support is similar to the ECMWF
 * [sh](https://pypi.python.org/pypi/sh)
 * [rpy2](https://pypi.python.org/pypi/rpy2)
 
-== Other Packages
+## Other Packages
 
 ```
 module use ~access/modules

@@ -1,10 +1,10 @@
-= ACCESS home (~access) migration
+# ACCESS home (~access) migration
 
 The ACCESS home directory ~access was migrated from Gadi's non-persistent /scratch filesystem to the persistent /g/data filesystem on 2020-12-14.
 
 The new location of ~access is /g/data/access/projects/access. Any references to ~access will work normally, references to the old location /projects/access will need to be updated.
 
-== Generic fixes
+## Generic fixes
 
 You can check what needs to be changed in a configuration directory with the command
 ```
@@ -17,7 +17,7 @@ sed -e 's:\(^\|\W\)/projects/access:\1~access:' FILE
 ```
 This will match either the start of a line or a non-word character (\W, e.g. a quote mark or a space) followed by /projects/access, and then replace that with the starting character followed by '~access'. Note you should use the full path /g/data/access/projects/access for source code, since Fortran/C/Python won't understand '~' by default.
 
-=== Error reading STASETS_DIR
+### Error reading STASETS_DIR
 
 Error Message
 ```
@@ -32,7 +32,7 @@ ln -sn ~access accesshome
 export UMDIR=accesshome/umdir
 ```
 
-=== Missing libgrib_api
+### Missing libgrib_api
 
 Error message
 ```
@@ -41,15 +41,15 @@ error while loading shared libraries: libgrib_api_f90.so.0: cannot open shared o
 
 Make sure your model run loads the modules 'grib-api' and 'openjpeg'
 
-== Changes to specific models
+## Changes to specific models
 
 See below for changes needed to specific models
 
-=== Rose/Cylc UM 10+
+### Rose/Cylc UM 10+
 
 In the storage directive in your suite replace scratch/access with gdata/access, otherwise the job won't be able to find cylc on gadi.
 
-=== Rose/Cylc ACCESS-CM 2
+### Rose/Cylc ACCESS-CM 2
 For an example of changes required for a suite, see [180955] of historical suite u-bx616, https://code.metoffice.gov.uk/trac/roses-u/changeset/180955/b/x/6/1/6/trunk
 
 Restarting an existing suite is a little more complicated because some files with the old paths were created at start-up. The install_ancil task creates `cylc-run/SUITE/share/data/etc/um_ancils_gl`. This has a line
@@ -64,11 +64,11 @@ rm qrparm.orog
 ln -s ~access/data/ancil/access_cm2_n96e/O1/qrparm.orog .
 ```
 
-=== Payu ACCESS-ESM 1.5
+### Payu ACCESS-ESM 1.5
 
 No changes required
 
-=== Shell Script ACCESS-CM 1.x
+### Shell Script ACCESS-CM 1.x
 
 Replace occurrences of /projects/access with ~access in the $RUNID and $RUNID.init scripts
 
@@ -86,14 +86,14 @@ for file in $atmrundir/tmp*/*; do
 done
 ```
 
-=== UMUI UM 7.3
+### UMUI UM 7.3
 
 Add the hand edit '~access/gadi/handedits/accesshomemigration' to the bottom of the hand edit list in the UMUI (under Input/Output Control and Resources -> User hand edit files)
 
  
 
 
-== Modules in ~access/apps
+## Modules in ~access/apps
 |# Module| Version | OWNER | Status |
 | --- | --- | --- | --- |
 | ants | 0.10.0 | Wenming | |

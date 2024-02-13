@@ -1,10 +1,10 @@
-= ACCESS RLG Meeting
+# ACCESS RLG Meeting
 
 Time: 10 July 2015, 10:00 am – 4:30 pm
 
 Location: L9E Seminar Room, Bureau, 700 Collins St.
 
-== Agenda:
+## Agenda:
 1. Welcome – Chair
 2. Actions from previous meeting (10 min)
 3. First main meeting topic – plans from the individual Teams.  Informal - zero to two slides.  (~10 min each)
@@ -37,7 +37,7 @@ Location: L9E Seminar Room, Bureau, 700 Collins St.
 
 Meeting Chair:  Kamal Puri
 
-== Actions# Attachments
+## Actions# Attachments
 
 - [Hirst_coupled_model_web.pptx](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/AccessResearchLeadersGroup/2015-07/Hirst_coupled_model_web.pptx)
 - [RLG Agenda - 10 July 2015 - draft.doc](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/AccessResearchLeadersGroup/2015-07/RLG~Agenda~-~10~July~2015~-~draft.doc)

@@ -1,8 +1,8 @@
-= ACCESS User Training Course 21-24 March 2016
+# ACCESS User Training Course 21-24 March 2016
 
 [[PageOutline]]
 
-== Organising Committee Photo
+## Organising Committee Photo
 
 Wenming Lu (BoM), Yi Xiao (BoM), Martin Dix (CSIRO), Holger Wolff (ARCCSS), Val Jemmeson
 

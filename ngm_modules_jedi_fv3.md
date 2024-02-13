@@ -1,4 +1,4 @@
-== jedi-fv3
+## jedi-fv3
 
 JEDI DA tools for fv3-based models
 
@@ -12,7 +12,7 @@ JEDI DA tools for fv3-based models
 
 ![https://accessdev.nci.org.au/jenkins/buildStatus/icon?job=BOM%2Fngm%2Finstall-jedi-fv3%2Fmaster, link=https://accessdev.nci.org.au/jenkins/job/BOM/job/ngm/job/install-jedi-fv3](https://accessdev.nci.org.au/jenkins/buildStatus/icon?job=BOM%2Fngm%2Finstall-jedi-fv3%2Fmaster)
 
-=== Usage notes
+### Usage notes
 
 To compile your own version of jedi-fv3 load prerequisites using the [jedi-stack](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/jedi-stack#) module then follow the instructions in the documentation from ['Step 2: Build fv3-bundle'](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/learning/tutorials/level2/dev-container.html#step-2-build-fv3-bundle) (make sure that you set up 'git lfs').
 

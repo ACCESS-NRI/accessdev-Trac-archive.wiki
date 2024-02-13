@@ -1,5 +1,5 @@
 [[PageOutline]]
-= ACCESS Research Leaders Group
+# ACCESS Research Leaders Group
 
 This is the main page for the ACCESS Research Leaders Group.
 
@@ -9,15 +9,15 @@ This is initially a placeholder until further information is available.
 
 [[TitleIndex(AccessResearchLeadersGroup/,hideprefix,format=hierarchy,depth=0)]]
 
-== Membership
+## Membership
 
 Co-chairs are Tony Hirst, Christian Jakob and Kamal Puri.
 
-== Terms of Reference
+## Terms of Reference
  
 Link to draft terms of reference. ([ARLG_ToR wiki](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ARLG_ToR#) | [word](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/AccessResearchLeadersGroup/'Hirst~RLG~ToR.DOCX'))
 
-== Governance
+## Governance
 
 # Links
 

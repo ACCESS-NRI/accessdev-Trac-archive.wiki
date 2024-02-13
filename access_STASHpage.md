@@ -1,9 +1,9 @@
-= STASH and NWP
+# STASH and NWP
 
-== Implementation and STASH Working Group
+## Implementation and STASH Working Group
   * [BoM Pages](http://logan.bom.gov.au:8011/nwp-wg/wiki/STASHWorkingGroup)
 
-== Philosophy
+## Philosophy
  * STASH needs to be modular to allow sets of requests (packages) to be inserted and removed.
    - **This means that the package label becomes paramount**; if a request belongs to an important suite function (e.g. etkf, background errors etc) it MUST BE LABELLED as such. I don't really care much whether different functional aspects of user STASH are labelled as different packages (although it would aid extraction/manipulation of user stash if they had 'user' in the package name. 
    - The hash ID needs to be de-emphasised; the user should not need to know them or have to deliberately change them (it should be a background task done by the modifying script when saving changes).
@@ -19,7 +19,7 @@
 
  * It would also be useful if essential non-user STASH used a Model Output Stream file name which did not use any of the conventional streams pp0-pp9. Different centres could have specific streams that they use for user STASH and it would be easier if they didn't have to adjust the stream names between suites (e.g. some essential reanalysis fields are written to pp0 and pp4 which overlap with some of my user STASH streams - they could be written to base names using 'errmod' or 'snowsfc' instead).
 
-== My Current Strategy for Moving Forward
+## My Current Strategy for Moving Forward
 
 Some of this will need some modification when I move to UM 10.4 but the gist of it and the implications for suite design should still be valid.
 
@@ -30,7 +30,7 @@ Some of this will need some modification when I move to UM 10.4 but the gist of 
  A. STASH settings for other options in opt need to be labelled in a similar fashion if they contain interactions with the site specific user STASH (e.g. opt/rose-app-[key_name][STASH_ID].conf) with appropriate modifications to the options statements in the suite task configuration files.
  A. An effort is required to keep STASH hash based names in sync across the opt files and the basic rose-app.conf file and with the site specific split suggested above that might be easier deal with.
 
-== The original plan to move from the UMUI style files to the rose/cylc era.
+## The original plan to move from the UMUI style files to the rose/cylc era.
 
 The pre-rose operational models use stash settings generated to reproduce (as much as possible) the output from the legacy models to minimise disruptions to downstream processes etc. The same philosophy is the basis for the original plan to translate the information in the STASHC file into a rose-app.conf style file. Hence the process was suppoed to be:
 
@@ -42,7 +42,7 @@ The pre-rose operational models use stash settings generated to reproduce (as mu
 
 In the process I discovered all sorts of interesting quirks which required extra processing to solve and the conversion/translation script now does a few extra changes to improve the layout of the output for our current plans (e.g. removal of the 4v fields, changes to frequency of output, additional fields, removal of some fields etc)
 
-== Thoughts on the process
+## Thoughts on the process
 
 The rose/cylc version of stash has some improvements over the old umui version but also adds some frustrating complications. Some of these undoubtedly stem from the conflict between my philosophy  and that at the UKMO about how the output should be laid out but need to be solved if the process is to be portable between institutions.
 

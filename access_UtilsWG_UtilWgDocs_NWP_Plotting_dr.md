@@ -1,4 +1,4 @@
-= NWP_PLOT Development Reference
+# NWP_PLOT Development Reference
 
 svn at Met Office: https://code.metoffice.gov.uk/svn/utils/access/trunk/nwp_plot/
  * vn 1.0.0 rev 697

@@ -1,14 +1,14 @@
 [[PageOutline]]
 
-== u-by395 Nesting Suite
+## u-by395 Nesting Suite
 
 https://code.metoffice.gov.uk/trac/rmed/wiki/suites/nesting
 
-=== Local Usage Notes
+### Local Usage Notes
 
 Set `SITE = 'nci-gadi'` in suite conf -> Nesting Suite -> General run options
 
-=== Driving from ERA5
+### Driving from ERA5
 
  1. Create driving ancillaries (e.g. using regional ancillary suite). These should cover an area a bit larger than the largest model domain - add a border of at least 10 grid points on each side. Use the largest model domain's grid spacing to avoid multiple interpolations.
 
@@ -25,11 +25,11 @@ If running near the pole or prime meridian, set POLAR to true in nci_era5grib ->
 
 The driving ancillaries cannot use a rotated pole, and should include the 'extra SST and SMC ancillaries' option
 
-== u-bu503 Regional Ancillary Suite
+## u-bu503 Regional Ancillary Suite
 
 https://code.metoffice.gov.uk/trac/rmed/wiki/suites/RAS
 
-=== Local Usage Notes
+### Local Usage Notes
 
 Set `SITE = 'nci-gadi'` in suite conf -> Nesting Suite -> General run options
 

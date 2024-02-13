@@ -1,10 +1,10 @@
 [[PageOutline]]
 
-= CreateODB_update
+# CreateODB_update
 
 Problem Summary 
 
-== OPS bufr decode throw away the rest obs in the bufr file if a bad obs is found.
+## OPS bufr decode throw away the rest obs in the bufr file if a bad obs is found.
 
 |ObsType | Bufr   | ODB |
 | --- | --- | --- |
@@ -22,10 +22,10 @@ Notes:
  * Aircraft (ASDAR) appears to have higher rejection rate, maybe something is wrong with ODB.  
  * AMV is still to be checked.
 
-== Details:
+## Details:
 
 
-=== 1. Aircraft
+### 1. Aircraft
 
  * I do not think the difference in obs number is due to createodb. 
  * Need to look at bufr source.
@@ -106,7 +106,7 @@ ASDAR         221935 observations
  --------------------------------------------------------------------
 ```
 
-=== 2. Sonde
+### 2. Sonde
 
 ```        
 APS2: 
@@ -180,7 +180,7 @@ Total Varobs Sonde obs           =     1171
 --------------------------------------------------------------------
 ```
 
-=== 3. AIRS  
+### 3. AIRS  
 
  * Need to know why there is such a big difference in obs number? Again, maybe due to how bufr is constructed.
 
@@ -222,7 +222,7 @@ AIRS            8750 observations
  --------------------------------------------------------------------
 ```
 
-=== 4. GPSRO
+### 4. GPSRO
 
 ```
 APS2: Total ODB GPSRO obs              =      586
@@ -255,7 +255,7 @@ GPSRO            217 observations
  --------------------------------------------------------------------
 ```
 
-=== 5. scat wind
+### 5. scat wind
 
 ```
 APS2: Total number of ASCAT            =   241920
@@ -295,7 +295,7 @@ SCAT          241920 observations
  --------------------------------------------------------------------
 ```
 
-=== 6. CrIS
+### 6. CrIS
 
 ```
 APS2:  Total ODB CrIS obs               =    78810
@@ -320,7 +320,7 @@ APS2:  Total ODB CrIS obs               =    78810
 APS3: disabled in create ODB
 ```
 
-=== 7. ATMS
+### 7. ATMS
 
 ```
 APS2: Total ODB ATMS obs               =    85440
@@ -360,7 +360,7 @@ ATMS           71392 observations
  --------------------------------------------------------------------
 ```
 
-=== 8. MtSatClear
+### 8. MtSatClear
 
 ```
 APS2: Total ODB MTSATClear obs         =    21204
@@ -385,7 +385,7 @@ APS2: Total ODB MTSATClear obs         =    21204
 APS3: Disabled in OPS32  (20678 obs in bufr)
 ```
 
-=== 9. IASI
+### 9. IASI
 
  * Same problem as for AIRS? 
 
@@ -428,7 +428,7 @@ Total Varobs IASI obs            =     1570
 --------------------------------------------------------------------
 ```
 
-=== 11. ATOVS
+### 11. ATOVS
 
 ]}
 APS2: Total ODB ATOVS obs              =   766278  (Include MtOp2)
@@ -470,7 +470,7 @@ ATOVS          57232 observations
  --------------------------------------------------------------------
 ]}
 
-=== 12. SatWind
+### 12. SatWind
 
 ```
 APS2: 
@@ -500,7 +500,7 @@ Total number of MODIS            =        0
 But obs in ODB are incorrect.
 ```
 
-=== 13. Surface: SHIP has problem in CreateODB
+### 13. Surface: SHIP has problem in CreateODB
 
 ```
 APS2:
@@ -709,4 +709,4 @@ PLAT/RIGG        650 observations
 --------------------------------------------------------------------
 ```
 
-== Links
+## Links

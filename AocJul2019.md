@@ -1,4 +1,4 @@
-= July 2019: 1st communication from the AOC
+# July 2019: 1st communication from the AOC
 
 This e-mail is to advise the community that an ACCESS Oversight Committee has been formed. We have terms of reference agreed by the group 
 ([see AOC purpose](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AocPurpose#)).

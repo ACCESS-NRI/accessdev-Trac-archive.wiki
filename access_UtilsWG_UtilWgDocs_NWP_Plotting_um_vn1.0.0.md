@@ -1,5 +1,5 @@
 
-= NWP Plotting User Manual
+# NWP Plotting User Manual
 
 **Wenming LU**
 
@@ -9,12 +9,12 @@
 
 [[PageOutline(2-8,Contents,inline,unnumbered)]]
 
-== Introduction
+## Introduction
 NWP_PLOT 1.0.0 is a python/matplotlib/iris app in which nwp_plot.py plots UM data in pp, grib2 and netCDF format. NWP_PLOT produces ten standard plots: mslp_Precip, mslp_Thik, screen_Dewpoint, Screen_Temperature, Screen_Relative_Humidity, 10m_Wind, 200/500/700/850hPa Temperature, Relative_Humidity and HtWind, and 200/500/700/850/900hPa wind. Sample plots can be viewed at https://accessdev.nci.org.au/~wml548/charts/aps2/nwp/.
 
 NWP_PLOT anyplot.py plots any field in a pp, grib2 or netCDF file and also is able to plot the difference of a field between two files for the same region (The two forecasts share the same spatial resolution).
 
-== NWP_PLOT Module
+## NWP_PLOT Module
 This application NWP_PLOT 1.0.0 or 1.1.0 is provided as a module at `raijin:/projects/access/modules`. To load the module,
 
 ```
@@ -22,7 +22,7 @@ module use /projects/access/modules
 module load nwp_plot/1.0.0  #or module load nwp_plot/1.1.0 for APS3 plotting
 ```
 
-== NWP_PLOT Arguments in Details
+## NWP_PLOT Arguments in Details
 After load the module, run nwppot.py
 ```
 wml548@raijin4 ~]$nwpplot.py --help
@@ -212,7 +212,7 @@ The following table explains all switches in details (those repeated in the firs
 | --raingap             | Precipitation Interval             | default=24 (for standard plots, we are only interested in probability of rainfall in 24 hours) |
 | -v VERBOSE, --verbose | Print Out Data & Chart Details     |  |
 
-== NWP_PLOT Howto
+## NWP_PLOT Howto
 At `raijin:/short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/fcst`, there are some sample data for plotting,
 ```
 qwxbjva_pa033_2016082318_utc_fc.um  #ACCESS_G sfc data
@@ -228,7 +228,7 @@ access_ce3    #APS3 ACCESS-CE data for one run
 
 We will show how to do the plots using `nwpplot.py`, `anyplot.py` and `esmplot.py`.
 
-=== `nwpplot.py`
+### `nwpplot.py`
 ```
 plot ACCESS_G sfc temp
 
@@ -340,7 +340,7 @@ Other pres. level plots can be produced by just chnaging --plot to `temp`, `wind
  **NOTE: nwpplot.py has no functional differences in vn 1.0.0 and vn1.1.0. However, nwpplot.py in vn1.0.0 works for APS2 data using BOM STASH and nwpplot.py in vn1.1.0 works for APS3 data using BOM APS3 STASH.**
 
 
-=== `anyplot.py`
+### `anyplot.py`
 ```
 plot air_temperature from qwxbjva_pa033_2016082318_utc_fc.um
 
@@ -403,7 +403,7 @@ anyplot.py \
 OUTPUT: /short/dp9/aps_test_data/util_accessdev/nwp_plot/1.0.0/plot/anyplot_diff_temp.png
 ```
 
-=== `esmplot.py`
+### `esmplot.py`
 
 `esmplot.py` as `EnSeMble` plot does the probabilty plotting for ensemble forecasts. One example,
 
@@ -439,7 +439,7 @@ myprcp.png mytemp.png mypwind.png mywind.png
 Please refer to esmplot_raijin_test.ksh on how to plot all probability charts, pop, pot, pow at sfc and 250hPa.
 ```
 
-== Plot Suite
+## Plot Suite
 There is a Rose/cylc suite that plots all pp files and produce the plots to a designated location. The suite ID is `u-al095`.
 
 The suite is tested on ACCESS_C SY. Since there is no common structure in which the pp files are organised, the `rose-suite.conf` needs to be modified for ACCESS_G and other NWP suites.

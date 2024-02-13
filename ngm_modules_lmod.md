@@ -1,4 +1,4 @@
-== lmod
+## lmod
 
 Lua-based environment modules
 
@@ -8,7 +8,7 @@ Lua-based environment modules
 
 ![https://accessdev.nci.org.au/jenkins/buildStatus/icon?job=BOM%2Fngm%2Finstall-lmod, link=https://accessdev.nci.org.au/jenkins/job/BOM/job/ngm/job/install-lmod](https://accessdev.nci.org.au/jenkins/buildStatus/icon?job=BOM%2Fngm%2Finstall-lmod)
 
-=== Usage notes
+### Usage notes
 
 Lmod is an alternative version of the TCL-based environment module system used at NCI. While Lmod is generally compatible with NCI's TCL modules, some of the more complex NCI modules won't load with Lmod (especially compiler modules)
 

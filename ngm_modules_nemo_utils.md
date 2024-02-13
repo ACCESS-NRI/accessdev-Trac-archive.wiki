@@ -1,4 +1,4 @@
-== nemo-utils
+## nemo-utils
 
 Small utilities for Nemo GO runs
 
@@ -10,7 +10,7 @@ module use /g/data/access/ngm/modules
 module load nemo-utils
 ```
 
-=== Links
+### Links
 
 - https://git.nci.org.au/bom/ngm/install-nemo-utils
 - https://accessdev.nci.org.au/jenkins/job/BOM/job/ngm/job/install-nemo-utils/job/master/

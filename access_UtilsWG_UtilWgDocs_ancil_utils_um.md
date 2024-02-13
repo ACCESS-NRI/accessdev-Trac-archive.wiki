@@ -1,4 +1,4 @@
-== User Guide ancil-utils
+## User Guide ancil-utils
 
 Module `ancil-utils` contains ancil-related utilities. 
 

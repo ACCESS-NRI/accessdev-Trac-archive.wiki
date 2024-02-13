@@ -18,11 +18,11 @@ mosrs-auth
 https://code.metoffice.gov.uk/svn/ops/main/branches/dev/Share/ops-2016.03.0_nci_rls_bld@3192
 ```
 
-=== ops-2106.09.0
+### ops-2106.09.0
 Superceded - do not use.
 
 
-=== ops-2016.11.0
+### ops-2016.11.0
 ```
 https://code.metoffice.gov.uk/svn/ops/main/branches/dev/susanrennie/ops-2016.11.0_rls_rttov_bld@3889
 ```
@@ -72,7 +72,7 @@ $SUITE is as same as the name you specify your checkout copy on accessdev.
 
 Any questions, please email nathan.eizenberg@bom.gov.au
 
-== Upgrade to ROSE and CYLC versions
+## Upgrade to ROSE and CYLC versions
 OPS trunk has recently (end Jan 2017) been upgraded to use rose 2016.11.1 and cylc 6.11.2. If these are not the default versions, then the following changes are necessary to build OPS off the head of the trunk:
 - in src/scripts/Ops_Build_Specific/nci-x86_64-ifort add fcm to list of modules to delete
 - to build run `ROSE_VERSION=2016.11.1 CYLC_VERSION=6.11.2 rose stem --task=fcm_make`

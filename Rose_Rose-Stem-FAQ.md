@@ -50,7 +50,7 @@ To avoid running rose-ana tasks, you can use the following
 rose stem --task=... -S DEP_TASKS_COMPARE_EXTERNAL=false
 ```
 
-=== Q: How do I run stem tests to test code changes for a component like OPS?
+### Q: How do I run stem tests to test code changes for a component like OPS?
 **A:** Stem testing is intended to make sure you haven't broken anything when you modify the source code. You should always run all the relevant stem tests after any code changes, and check that the outputs haven't changed (unless they are supposed to). The outputs are tested against KGOs using rose-ana tasks, which exist along side the stem tests.
 
 For UM testing, see [The UM rose-stem Suite for External Users](https://code.metoffice.gov.uk/doc/um/vn10.1/papers/umdp_X09.pdf)
@@ -64,7 +64,7 @@ For **SURF** and **VAR** you can run the full set of stem tests using  ` rose st
 
 N.B. the KGOs are not always updated in sync with the trunk, so it's a good idea to check if the tests fail before making any code changes.
 
-=== Q: How do I make a new stem test to go with my source code changes?
+### Q: How do I make a new stem test to go with my source code changes?
 **A:** When you add to the source code, sometimes you need to create a stem test to exercise that new part of the code. In that case, there should be a stem test to go with your code changes, when you submit them for review. Here's how to create a stem test.
 
 1. You should already have a ticket for your change, and a branch with the change.
@@ -82,14 +82,14 @@ N.B. the KGOs are not always updated in sync with the trunk, so it's a good idea
 10. Update your ticket with the test info and inputs location, changesets
 11. Submit your branch to review, assigning your ticket to a code owner
 
-=== Q: What if my code changes cause stem tests to fail rose-ana?
+### Q: What if my code changes cause stem tests to fail rose-ana?
 **A:** Sometimes code changes will cause changes to the output. This may cause rose-ana to fail. If this happens, make sure your results are correct (i.e. the differences are intended.) Once you understand why the outputs have changed, update your ticket with this information.
 
 You may need to update the controls for the stem tests, along with your code changes. In this case, get your new KGOs (normally the log and work dirs of your stem test) and copy them to the KGO location, into a new directory named appropriately (e.g. after your ticket number). Update the suite-controls.rc file to point to your new control.
 
 When your code is reviewed and approved, the other partner(s) will also update their controls for that test.
 
-=== Q: The stem test controls are failing at the head of the trunk
+### Q: The stem test controls are failing at the head of the trunk
 **A:** Often, code changes are made without information us that they will alter the KGOs for some stem tests. If it is known that they are tests run by specific partners, ideally the person making the changes will notify the partners, and a new control can be organized to be added at the same time as the changes are committed to the trunk. However for OPS the stem tests were only recently introduced and VAR and SURF are not set up, so this hasn't been happening. The end result is that our KGOs become out of date, and need to be updated. This is a description of how to update the controls once they start to fail.
 
 1. Create a ticket and cc at least one code owner, plus appropriate ITO (if you aren't one).

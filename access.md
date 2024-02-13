@@ -18,7 +18,7 @@ This is the main landing page for all general users and developers of the Austra
 # User Guides
  * [User Guides index](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UserGuides#)
 
-= Events
+# Events
 
  * [ACCESS Discussion Day, August 27, 2021](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/DiscussionDay2021#) 
  * [ACCESS Science Days, June 10-11 2021](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ScienceDay2021#)
@@ -26,11 +26,11 @@ This is the main landing page for all general users and developers of the Austra
 
   * [Previous events](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/PreviousEvents#)
 
-= Training
+# Training
 
  * [ACCESS Training](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESSTraining#)
   
-= Accessdev and Met Office Shared Repository
+# Accessdev and Met Office Shared Repository
 
  * [Documentation on *accessdev* control platform and repository](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/accessdev#).  Including SSH, Rose, Cylc, UMUI information  
  * [Documentation on MOSRS Met Office Shared Repository](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/science_repository_server#) - um, jules, gcom, rosie, GMED(GA/GC/..), RMED(RA), ..
@@ -39,36 +39,36 @@ This is the main landing page for all general users and developers of the Austra
 
 ----
 
-= BoM
+# BoM
 
  * [BoM ACCESS documentation page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/BomAccessDocumentation#)
 
-= ACCESS Oversight Committee
+# ACCESS Oversight Committee
 
  * [AOC Purpose and membership](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AocPurpose#)
  * [AOC Meeting notes](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AocMeetingNotes#)
 
  
-= ACCESS Research Leaders Group
+# ACCESS Research Leaders Group
 
  * [ACCESS Research Leaders Group main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessResearchLeadersGroup#) (April 2015 onwards)
 
-= UM Partners Technical and Scientific Collaborations 
+# UM Partners Technical and Scientific Collaborations 
 
  * [ACCESS UM Technical Infrastructure Programme main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UmPartnersTechnicalInfrastructureProject#) (2013 onwards)
  * [MOSRS bomnwpscience main page](https://code.metoffice.gov.uk/trac/nwpscience/wiki/bomnwpscience) (2016 onwards)
  * [ACCESS RMED front page](https://code.metoffice.gov.uk/trac/rmed/wiki/RMED_BoM_Front) (from Aug-2016) 
 
-= Model Evaluation Workshop and Projects
+# Model Evaluation Workshop and Projects
 
  * [Model Evaluation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/ModelEvaluation#) (Lawrie Rikus et al.)
 
-= NeCTAR Climate and Weather Science Laboratory
+# NeCTAR Climate and Weather Science Laboratory
 
  * [NeCTAR-CWSLab - ACCESS Simulation and Modelling Work Package](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessNectarCwsl#)
    * Includes [ACCESS Model Experiment Library](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessModelExperimentLibrary#)
 
-= ACCESS Technical Infrastructure Projects
+# ACCESS Technical Infrastructure Projects
 
  * [ACCESS UM Building page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUmBuild#)
    * Including [ACCESS UM versions page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/UMVersion_Status#) (Martin Dix et al.)
@@ -78,7 +78,7 @@ This is the main landing page for all general users and developers of the Austra
  * [IRIS graphics package](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/iris#) (Links to IRIS documentation)
  * [Automated Rose-Stem Tests using Jenkins](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./Jenkins#) (Scott Wales)
 
-= Joint Effort for Data Assimilation Integration (JEDI)
+# Joint Effort for Data Assimilation Integration (JEDI)
 
  * JCSDA GitHub repositories,
    * [JCSDA GitHub repositories - public](https://github.com/JCSDA)
@@ -87,7 +87,7 @@ This is the main landing page for all general users and developers of the Austra
  * [The main JEDI user documentation](https://jointcenterforsatellitedataassimilation-jedi-docs.readthedocs-hosted.com/en/latest/index.html)
  * [JEDI at NCI](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/JEDIAtNCI#)
 
-= Old pages 
+# Old pages 
 
 For reference only
 

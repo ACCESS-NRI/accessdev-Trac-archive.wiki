@@ -1,8 +1,8 @@
-= ACCESS User Training Course 21-24 March 2016 Course Feedback Page 
+# ACCESS User Training Course 21-24 March 2016 Course Feedback Page 
 
 [[PageOutline]]
 
-== Email: Request for reviews and comments
+## Email: Request for reviews and comments
 
 From: Michael Naughton
 
@@ -35,9 +35,9 @@ for the Organising Committee
 (Michael Naughton, Joao Teixeira, Martin Dix, Scott Wales, Robin Bowen, Val Jemmeson, Wenming Lu, Yi Xiao, Oscar Alves, Ben Evans)
 
 
-== Responses
+## Responses
 
-=== Response 1 -- 1 April
+### Response 1 -- 1 April
 
 1. Course rating 3 - neutral - I learned things but felt there was room for improvement.
 2. Prior experience close to nil - I am familiar with ACCESS output through CMIP but have never looked at the modelling input side before.
@@ -49,13 +49,13 @@ for the Organising Committee
 
 Thanks for organising this course!
 
-=== Response 2 -- 1 April
+### Response 2 -- 1 April
 
 1. Rating: 5. The course was extremely informative and helpful.
 2. Minimal experience, had read some of the rose and cylc documentation.
 3. The ability to attend remotely was very useful. Personally, I think having the presentations available online (in real time) for the attendees was exceptionally helpful. Attendees were able to download and view their own copy of the presentations allowing them  to review previous slides if having trouble with the practical exercises.
 
-=== Response 3 -- 1 April
+### Response 3 -- 1 April
 
 Thanks for a fantastic workshop.
 
@@ -69,7 +69,7 @@ Louise Wilson
 
 CSIRO Marine and Atmospheric Research
 
-=== Response 4 -- 1 April
+### Response 4 -- 1 April
 
 1. Rating: 5
 2. Prior experience 
@@ -78,7 +78,7 @@ CSIRO Marine and Atmospheric Research
 3.  Comments
  *                 I find the workshop very useful , well organised and well executed.
 
-=== Response 5 -- 4 April
+### Response 5 -- 4 April
 
 1. Rating: 4 
 2. No prior experience
@@ -88,13 +88,13 @@ CSIRO Marine and Atmospheric Research
  * Access is an incredibly complex model, an amalgamation of several modules and would be impossible to cover the physics of each in one week's time.  Perhaps a summary slide (which probably was presented, so when I review the slides, I may find it) would be useful.
  * Tutorials with examples of changing certain parameters in previously set-up model spec files were excellent in getting familiar with the cylc interface. Similarly, including the import of input data for example from climatology would also be useful.
 
-=== Response 6 -- 4 April
+### Response 6 -- 4 April
 
 1. Rating: 4.5*
 2. None, totally new.
 3. More specific practical examples (instead of playing with the suite settings). A little more details on the various output that we can obtain would have been great. Also some indications as to what command to use in the bash shell would have been handy (even in the form of a cheat sheet). Otherwise the course was well organised and most of the lectures were interesting and helpful.
 
-=== Response 7 -- 4 April
+### Response 7 -- 4 April
 
 1. Rating: 4 
 2. No prior experience
@@ -102,7 +102,7 @@ CSIRO Marine and Atmospheric Research
  * Thank you so much for organising such a useful training course & helping me to get an account for code wiki pages. 
  * For me who is a very beginner of the ACCESS-S system, it was a great opportunity to learn the overview of the model structure, what are rose & cylc, and where to get necessary information (i.e. various wiki pages).  It'll definitely help me to work better in my team, understanding my colleagues' lingos!
 
-=== Response 8 -- 8 April
+### Response 8 -- 8 April
 
 1. Rating: The course was useful to me overall - 3/5.
  * I walked away with an understanding of how to run and (to a lesser extent) schedule the model.
@@ -112,7 +112,7 @@ CSIRO Marine and Atmospheric Research
  * A second mechanism that led to me disconnecting from most exercises some ways in was the discovery of necessary pre-requisite settings and accounts. This could be solved by succinct and adequately emphasised individual user setup testing instructions - a simple tick list of tests that ensures that the user will not encounter setting-related show stoppers during the course.
  * Thanks for putting in the big effort, and thanks to Val for the good food and background work in the foyer.
 
-=== Response 9 -- 8 April
+### Response 9 -- 8 April
 
 
 1. Rating: 3.9/5
@@ -123,7 +123,7 @@ CSIRO Marine and Atmospheric Research
  * Key commands summary would have been handy
  * Perhaps it would be better to do the UMPracticals after the lectures & exercises from Thursday
  
-=== Response 10 -- 8 April
+### Response 10 -- 8 April
 
 
 1. Rating: 5 
@@ -134,7 +134,7 @@ CSIRO Marine and Atmospheric Research
  c. Maybe the Organisors consider a "Beginners" course.
  d. A follow-up workshop be organised six to twelve months time.
 
-=== Response 11 -- 8 April
+### Response 11 -- 8 April
 
 
 1. Rating 
@@ -147,7 +147,7 @@ CSIRO Marine and Atmospheric Research
  * It would be interesting to know more about the relationship between ACCCESS-S and UM. For example, what UM versions have been tested, etc. 
  * Also, I did not try the exercises on my laptop. From what I saw during exercises, the programming environment for the exercises lacked some controls, and the instructions for setup were not very clearly conveyed or quickly followed up. This resulted in some people having difficulties in following along. Of course, all this is second hand, since I did not try the exercises myself.
 
-=== Response 12 -- 8 April
+### Response 12 -- 8 April
 
 
 1. Rating: 4.5
@@ -161,7 +161,7 @@ CSIRO Marine and Atmospheric Research
    i) diagnoses/verification/evaluation packages MO use such as VER/AutoAssess/Trui etc so our APS evaluation/verification can be easily shared with MO.
  * Thanks and congratulations for the coordination.
 
-=== Response 13 -- 8 April
+### Response 13 -- 8 April
 
 
 1. Rating: 4-5  Joao's presentation in particular were fantastic
@@ -169,7 +169,7 @@ CSIRO Marine and Atmospheric Research
  * Vicarious – had looked over people's shoulders for ages, and discussed aspects at length. This was great for filling in the gaps
 3. Comments
 
-=== Response 14 -- 8 April
+### Response 14 -- 8 April
 
 Thank you for organising the course, please find my feedback below.
 
@@ -180,13 +180,13 @@ Thank you for organising the course, please find my feedback below.
  * The practical exercises were well done and provided a good way to learn the GUI and basic aspects of the model. However the first day’s practical was a bit frustrating due to it not working properly. 
  * Joao was very helpful and the presentations and course materials were clear and easy to follow.
 
-=== Response 15 -- 8 April
+### Response 15 -- 8 April
 
 1. Rating: 5
 2. Prior experience: none
 3.  This workshop was very informative and practical. It helped me gain all the necessary information for the model and rose and cylc, which is very useful for my future work.
 
-=== Response 16 -- 8 April
+### Response 16 -- 8 April
 
 1. Rating: 4
 2. Prior experience
@@ -199,7 +199,7 @@ Thank you for organising the course, please find my feedback below.
  * An overview or similar contextualization of where BOM would find most value with linking to other research organizations would engage/motivate and inspire people to learn how to use ACCESS, Rose and Cylc. 
  * ... Food was excellent.
 
-=== Response 17 -- 8 April
+### Response 17 -- 8 April
 
 1. Rating: 5
 2. Prior experience
@@ -218,12 +218,12 @@ Peter Dobrohotoff
 
 CSIRO Marine and Atmospheric Research
 
-== Ratings summary
+## Ratings summary
 
  * Mean 4.2
  * 1x2, 2x3, 1x3.9, 4x4, 3x4.5, 6x5
 
-== Links
+## Links
 
  * [ACCESS wiki home page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
  * [ACCESS User Training Mar 2016 main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016#)

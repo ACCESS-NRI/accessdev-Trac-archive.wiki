@@ -1,12 +1,12 @@
-= [InterTrac](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/InterTrac) Links
+# [InterTrac](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/InterTrac) Links
 
 Trac supports a convenient way to refer to resources of other Trac servers, from within the Wiki markup. An InterTrac link can be seen as a scoped [TracLinks](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TracLinks). It is used for referring to a Trac resource located in another Trac environment. A resource can be a wiki page, changeset, ticket or milestone. 
 
-== List of Active [InterTrac](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/InterTrac) Prefixes
+## List of Active [InterTrac](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/InterTrac) Prefixes
 
 [[InterTrac]]
 
-== Link Syntax
+## Link Syntax
 
 Simply use the name of the other Trac environment as a prefix, followed by a colon, ending with the resource located in the other environment:
 
@@ -24,7 +24,7 @@ If the [InterTrac](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Int
 
 For convenience, there is also an alternative short-hand form, where an alias can be used as an immediate prefix for the identifier of a ticket, changeset or report, eg `#T234`, `[T1508]`, `[trac 1508]`.
 
-== Examples
+## Examples
 
 It is necessary to set up a configuration for the [InterTrac](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/InterTrac) facility.
 This configuration has to be done in the [TracIni](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TracIni) file, `[intertrac]` section, for example:

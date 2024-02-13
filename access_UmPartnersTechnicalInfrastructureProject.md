@@ -1,8 +1,8 @@
 [[PageOutline]]
 
-= UM Partnership Technical Infrastructure Programme
+# UM Partnership Technical Infrastructure Programme
 
-== Revision status
+## Revision status
 
  * [Michael Naughton 18/05/2020] This page contains the BoM 2020-21 project plan submission. It has been provided to the UMTIP Project Manager.  Key BoM managers and staff have been consulted.   
 
@@ -24,7 +24,7 @@ For 2020-21, a number of high priority work packages are the main focus of plann
 
 Nominal contributions are rounded up to 0.1, since we are not trying to track contributions to finer than this scale.
 
-=== TIAG: TAG Advisory Group and other management contributions
+### TIAG: TAG Advisory Group and other management contributions
 
  * [MOSRS TIAG link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG)
  * WP leads: Douglas Boyd, Glenn Greed, Hilary Oliver
@@ -36,9 +36,9 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
  * CSIRO contacts and contributors: Martin Dix, Rachel Law
  * CLEX contacts and contributors: Scott Wales
 
-=== High priority work packages
+### High priority work packages
 
-=== TIDA: Data Assimilation and observations capability, including NG-OPS 
+### TIDA: Data Assimilation and observations capability, including NG-OPS 
 
  * [MOSRS TIDA link](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA)
  * WP leads: Peter Steinle, Adam Maycock
@@ -50,7 +50,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * CD: Contributions as per list (0.9)
    * LI: Local tailoring of above system (0.2)
 
-=== TISD: Suite Development and Design 
+### TISD: Suite Development and Design 
 
  * [MOSRS TISD link](https://code.metoffice.gov.uk/trac/TI/wiki/TISD)
  * WP leads: Fiona Smith, Douglas Boyd
@@ -63,7 +63,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * CD: Contributions as per list. (0.2)
    * LI: Keep in step with latest versions of Met Office NWP suites. (0.2)
 
-=== TIRS: Rose & Cylc Development
+### TIRS: Rose & Cylc Development
 
  * WP leads: Hilary Oliver, David Matthews
  * BoM points of contact and contributors: Jacinta Richardson, Milton Woods
@@ -83,7 +83,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * Bureau to plan full transition from Cylc 7 to Cylc 8 for all operational and research activities
  * BoM FTE's: 1.0 (CD: 0.5, LI: 0.5)
 
-=== TING: Next-Generation Modelling System
+### TING: Next-Generation Modelling System
 
  * [MOSRS TING link](https://code.metoffice.gov.uk/trac/TI/wiki/TING) 
  * WP lead: Keir Bovis, Douglas Boyd
@@ -92,7 +92,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * Freeman (0.2), Henrichs (0.2), New person (0.5); subject to gaining funding.
    * Ref. Separate NGMS/TING planning documents
 
-=== TIAN: Development of ANTS ancillary generation system
+### TIAN: Development of ANTS ancillary generation system
 
  * [MOSRS TIAN link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAN)
  * WP leads: Andy Clark
@@ -101,7 +101,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * CD: Wenming ANTS collaboration with Met Office to be resumed in 2021. (0.0)
    * LI: Implement and test ANTS software for Bureau applications. (0.2)
  
-=== TICT: UM model development and HPC performance
+### TICT: UM model development and HPC performance
 
  * [MOSRS TICT link](https://code.metoffice.gov.uk/trac/TI/wiki/TICT)
  * WP leads: Richard Glover
@@ -116,9 +116,9 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * LI: Keep up with cycle of UM releases. (0.1)
  * NCI contact: Ben Evans
 
-=== Other work packages
+### Other work packages
 
-=== TIPP: IMPROVER -- NWP probabilistic post-processing
+### TIPP: IMPROVER -- NWP probabilistic post-processing
 
  * [MOSRS TIPP link](https://code.metoffice.gov.uk/trac/TI/wiki/TIPP)
  * MOSRS TIPP link
@@ -147,7 +147,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
      * Different calibration methods
      * Situation-dependent downscaling, adjustment of grid forecasts to site data (which both organisations plan) and possibly other 'ML'-like work
 
-=== TIVE: Verification 
+### TIVE: Verification 
 
  * [MOSRS TIVE link](https://code.metoffice.gov.uk/trac/TI/wiki/TIVE)
  * WP leads: Marion Mittermeier
@@ -159,7 +159,7 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * Chris Bridge to be primary Bureau contact point and participate in METplus development work.
    * Vinod Kumar, Andy Smith and Jin Lee to continue RES and GES work.
 
-=== TILI: Land surface data assimilation
+### TILI: Land surface data assimilation
 
  * WP lead: 
  * ACCESS contacts and contributors: Imtiaz Dharssi
@@ -167,12 +167,12 @@ Nominal contributions are rounded up to 0.1, since we are not trying to track co
    * Technical activities in support of use of NASA Land Information System (LIS: https://lis.gsfc.nasa.gov/ ).
    * Placeholder -- identified to become a UMTIP project, but not yet active.
 
-== Working tables and other associated pages
+## Working tables and other associated pages
 
  * [BoM Contributions Work Table](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPBoMWorkingTable#) 
  * [BoM TAG Planning pages](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIPBoMTagPlanning#)
 
-== Previous years 
+## Previous years 
 
  * [UMTIP_PreviousYears](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/UMTIP_PreviousYears#) Previous years versions of this page.
 

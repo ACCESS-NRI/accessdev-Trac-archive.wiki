@@ -38,7 +38,7 @@ ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 
 
 
-== ACCESS-GE2 ensemble data
+## ACCESS-GE2 ensemble data
 
  * The top directory for access_ge RDS data at NCI/raijin is: **GE_RDS == /g/data3/dev_aps2/access-ge/**
    * **Marked for reduction**
@@ -61,7 +61,7 @@ ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 
 
 
-=== New data files (after trimming)
+### New data files (after trimming)
 
    * Original **pd.nc** single NetCDF file per ensemble member is divided into 5 files
      * 4 pressure level files containing 5 fields
@@ -85,7 +85,7 @@ ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 
 
 
-=== Summary of reduced data
+### Summary of reduced data
 
 * single level 
  * mslp
@@ -105,7 +105,7 @@ ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
 
 
 
-=== New global attributes for reduced data files
+### New global attributes for reduced data files
 
  * NOTE: Global attributes of "reduced data" will vary to reflect ge2 version changes.
 
@@ -128,7 +128,7 @@ ooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooo
                 :ensemble_member = "001" ;
 ```
 
-=== Full data (NetCDF header summary)
+### Full data (NetCDF header summary)
 
 ```
 Single level fields: ( 81x325x432 ):
@@ -150,7 +150,7 @@ Multi level fields ( 81x37x325x432)
         float air_temp(time, lvl, lat, lon) ;        float relhum(time, lvl, lat, lon) ;
 ```
 
-=== Full ncdump (header) of untrimmed netCDF file
+### Full ncdump (header) of untrimmed netCDF file
 
 ```
 > ncdump -h  ge2_eg.nc
@@ -491,13 +491,13 @@ variables:
 }
 ```
 
-= Links
+# Links
 
  * [ACCESS NWP Working Group main page](http://logan:8011/nwp-wg/wiki/WikiStart) (BoM Internal)
  * [APS2 ACCESS-GE Portal](http://logan:8011/nwp-wg/wiki/APS2_Agreps_G) (BoM Internal)
  * [RDS home page](https://www.rds.edu.au/)
 
-= Contacts
+# Contacts
 
  * Michael Naughton (michael.naughton at bom.gov.au)
  * Asri Sulaiman (asri.sulaiman at bom.gov.au)

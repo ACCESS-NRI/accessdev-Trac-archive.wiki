@@ -1,4 +1,4 @@
-== First trial period 20180224T06-20180501T12 (control=bl688, denial=bm460)
+## First trial period 20180224T06-20180501T12 (control=bl688, denial=bm460)
 
 | TC | First cycle of trial | last cycle of trial | lon/lat 
 when first declared | Category | Comments |
@@ -14,7 +14,7 @@ when first declared | Category | Comments |
 | FLAMBOYAN | 2018041706 | 2018050112 | -8.6, 90.5| mincp=983 | SouthIndianOcean |
 | | | | | | |
 
-=== Comparative error plots
+### Comparative error plots
 | ![terr_comparison.tcvitals.alldates.bl688_bm460.all.png,400px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/terr_comparison.tcvitals.alldates.bl688_bm460.all.png)  |  ![terr.tcvitals.alldates.bl688_bm460.all.png,600px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/terr.tcvitals.alldates.bl688_bm460.all.png)  |
 | --- | --- |
 | ![cpabs_comparison.tcvitals.alldates.bl688_bm460.all.png,400px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/cpabs_comparison.tcvitals.alldates.bl688_bm460.all.png)  |  ![abscp.tcvitals.alldates.bl688_bm460.all.png,600px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/abscp.tcvitals.alldates.bl688_bm460.all.png)  |
@@ -28,7 +28,7 @@ NOTE: Longer outlook period averages are dominated by forecasts for the long-liv
 | ![IRIS.veritrk.tcvitals.alldates.glm_bl688_control.IRIS.multi_track.png,600px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/IRIS.veritrk.tcvitals.alldates.glm_bl688_control.IRIS.multi_track.png) | 
 ![IRIS.veritrk.tcvitals.alldates.glm_bm460_denial.IRIS.multi_track.png,600px](https://github.com/ACCESS-NRI/accessdev-Trac-archive/blob/main/attachments/wiki/ticket/370/G2Tracks/IRIS.veritrk.tcvitals.alldates.glm_bm460_denial.IRIS.multi_track.png) |
 
-== Second trial period 20190809T06-20190909T12 (control=bm976, denial=bn066)
+## Second trial period 20190809T06-20190909T12 (control=bm976, denial=bn066)
 
 | TC | First cycle of trial | last cycle of trial | lon/lat 
 when first declared | Category | Comments |

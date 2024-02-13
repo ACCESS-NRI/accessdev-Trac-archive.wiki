@@ -6,7 +6,7 @@ This is set in puppet/hieradata/project.yaml: pam::access::allowed_array
 
 The following groups also have access: access.dev (tenant_group), ju7, access.admin
 
-= Old method of adding users=
+# Old method of adding users=
 ```
 #!sh
 # On cloudlogin.nci.org.au or other system with access to git repos

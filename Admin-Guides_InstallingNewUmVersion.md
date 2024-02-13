@@ -78,5 +78,5 @@ find . -type d -name vn10.7 -exec rm -rf {} \;
 find . -type d -name vn10.8_t* -exec rm -rf {} \;
 ```
 
-== Create version directory in `~access/umdir`
+## Create version directory in `~access/umdir`
 Run `rose stem --group=nci_install` and then copy the `share/vnX.Y` directory to `~access/umdir`.

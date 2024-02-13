@@ -1,9 +1,9 @@
 
 
 
-= ACCESS Oversight Committee - Notes from the 16 March 2020
+# ACCESS Oversight Committee - Notes from the 16 March 2020
 
-== 1. ACCESS updates
+## 1. ACCESS updates
 CSIRO is continuing CMIP6 runs for RFMIP (AMIP). An EOI prepared for ALCG computing resources (NCI). 
 
 CLEX has noted an intent to retire ACCESS version 1.0 for support from CLEX for new projects. Questions around capability to nudge ACCESS were raised and there seems to be capability linked with chemistry simulations in CSIRO. COSIMA – 1/10th degree model is going ok on gadi with simulations running at 2.5 years per day. Plans to try to do OMIP runs. 
@@ -17,7 +17,7 @@ NCI’s ALCG Grants scheme is a new and separate merit allocation scheme that wi
 
 The NESP ESSC Hub is in on-going discussions with NCI and CSIRO around visualisation of ACCESS CMIP6 runs.
 
-== 2. Summary of UM Partner Board Quarterly Videocon Meeting (11 March 2020)
+## 2. Summary of UM Partner Board Quarterly Videocon Meeting (11 March 2020)
 
 This meeting replaced the annual in-person Board Meeting that was to be held in Delhi but was cancelled due to anticipated travel risk.
 
@@ -35,7 +35,7 @@ The UM Users Workshop planned for June 2020 at this stage remains planned to go 
 
 A GC workshop is provisionally planned to be held in February 2021. More details in due course.
 
-== 3. Update on Grand Challenge Simulation and STRESS2020 NCI initiative
+## 3. Update on Grand Challenge Simulation and STRESS2020 NCI initiative
 There are issues with the 400 m resolution Australia run over steep orography and efforts to resolve this are on going. [Update: the issues were resolved and the run is now underway]
 
 In the meantime, an ensemble of 2.2 km simulations for the case originally chosen for the 400 m simulation will be run.

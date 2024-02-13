@@ -99,7 +99,7 @@
 #!html
 <h2  style="text-align: center; color: blue"> Changes since the initial set-up to meet emerging needs:</h2>
 ```
-==  ==
+##  ==
 
  * Need to differentiate between ngamai and raijin gcom build:
   * Additional sub-directory (raijin/ngamai) have been inserted into the path.

@@ -1,9 +1,9 @@
 
-= ACCESS User Training Workshop -- 21-24 March 2016 -- Registered participants
+# ACCESS User Training Workshop -- 21-24 March 2016 -- Registered participants
 
 [[PageOutline]]
 
-== Summary
+## Summary
 
 As at 10th March
  * 131 participants (117 on-site, 14 remote)
@@ -21,7 +21,7 @@ As at 10th March
   * 2 NIWA
   * 1 other
 
-== Registered participants
+## Registered participants
 
  | Ackerley | Duncan | Monash | Duncan.Ackerley@Monash.edu.au |
 | --- | --- | --- | --- |
@@ -156,7 +156,7 @@ As at 10th March
  | Zieger | Stefan | BoM | s.zieger@bom.gov.au |
  | Ziehn | Tilo | CSIRO | tilo.ziehn@csiro.au |
 
-== Links
+## Links
 
  * [ACCESS wiki home page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
  * [March 2016 ACCESS User Training Course home page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016#)

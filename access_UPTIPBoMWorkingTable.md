@@ -1,10 +1,10 @@
 [[PageOutline]]
 
-= UM Consortium Technical Infrastructure Collaboration Project
+# UM Consortium Technical Infrastructure Collaboration Project
 
 **(20 May 2016) THIS PAGE SUMMARISES 2016-17 BUREAU PLANNED CONTRIBUTIONS**
 
-== BoM Contribution Working Table
+## BoM Contribution Working Table
 
 Bureau contributions for each work package, and division into Consortium Development and Local Implementation components.
 

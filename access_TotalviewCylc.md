@@ -7,7 +7,7 @@ Instead use reverse connections.
 -------------------
 # Using Totalview on gadi (using reverse connections)
 
-== Job configuration
+## Job configuration
 
 In your suite, or job, you could avoid using rose mpi-run, and instead use an explicit launcher. Most calling scripts (in UM, OPS, VAR, SURF) have a variable called e.g. RECON_LAUNCHER, or OPS_LAUNCHER, which is the alternative to using rose mpi-launch.
 
@@ -22,7 +22,7 @@ For openmpi, `--tv` or `--debug` is not needed (they are synonyms in openmpi), a
 
 Ensure the totalview module is loaded in your PBS job also. And give your job a longer walltime.
 
-== Running Totalview
+## Running Totalview
 On gadi, load the totalview module, and launch totalview. Check under the file menu that it is looking for reverse connections.
 
 Once your job begins on gadi, totalview should give you a prompt to connect to the job. Once you have done so, hit "go" (green play button). It should then ask you what you want to do about starting a parallel job. Say Yes, and it will stop, (or No for it to continue running). Then you can search for source files and put in break points, then hit play again. Or just let it run until it fails.

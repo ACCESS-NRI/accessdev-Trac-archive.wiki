@@ -1,4 +1,4 @@
-= MDSS migration
+# MDSS migration
 
 * "man mdss" for command usage
 

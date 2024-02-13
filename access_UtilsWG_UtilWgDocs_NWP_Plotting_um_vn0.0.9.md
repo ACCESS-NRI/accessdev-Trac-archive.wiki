@@ -1,6 +1,6 @@
 
 
-= NWP Plotting User Manual
+# NWP Plotting User Manual
 
 **Wenming LU**
 
@@ -12,7 +12,7 @@
 
 [[PageOutline(2-8,Contents,inline,unnumbered)]]
 
-== Introduction
+## Introduction
 
 NWP_PLOT is a python/matplotlib app that plots UM data in netCDF format. NWP_PLOT produces ten standard plots: mslp_Precip, mslp_Thik, screen_Dewpoint, Screen_Temperature, Screen_Relative_Humidity, 10m_Wind, 200/500/700/850hPa Temperature, Relative_Humidity and HtWind, and 200/500/700/850/900hPa wind.  
 
@@ -20,7 +20,7 @@ NWP_PLOT also plots any field in a netCDF file and also is able to plot the diff
 
 This application was initiated by Gary Dietachmayer, Lawrie Rikus, Peter Steinle. Ilia Bermous was the developer to deliver the first working application, and then Wenming Lu took over the development. Ivor Blockley and Michael Naughton have also contributed to the application. Wenming Lu is the current owner of this application.
 
-== NWP_PLOT Module
+## NWP_PLOT Module
 
 This application NWP_PLOT is provided as a module at `raijin:/projects/access/modules`. To load the module,
 
@@ -29,7 +29,7 @@ module use ~access/modules
 module load nwp_plot/0.0.9
 ```
 
-== NWP_PLOT Using Existing Data
+## NWP_PLOT Using Existing Data
 
 The APS2 sample data is TEMPORARILY located at `raijin:/short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/fcst/`.  In this folder, there are sample data for ACCESS Global, Regional and City forecasts.
 
@@ -40,9 +40,9 @@ export DATADIR=/short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/fcst/
 export MYPLOTDIR=/short/dp9/aps_test_data/util_accessdev/nwp_plot/APS2/plot/
 ```
 
-=== Plot ACCESS-G Global Forecast Data
+### Plot ACCESS-G Global Forecast Data
 
-==== 1. Plot mslpPrecip 
+#### 1. Plot mslpPrecip 
 
 The command is very complicated; it is 
 
@@ -81,7 +81,7 @@ mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 mslp-precip~sfc~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
 
-==== 2. Plot mslpPrecip Using a conf File
+#### 2. Plot mslpPrecip Using a conf File
 
 As seen previously, the command of plotting is quite complicated. There is an alternative way, we can define most/all those variables in a conf file and feed the conf file to the `nwp_plot`. It is possible to specify variables again as arguments for `nwp_plot` and those defined in conf file are overwritten. Here is a sample conf file for APS2 G (This file `conf.aps2g` is located at `$MYPLOTDIR/G/`),
 
@@ -122,7 +122,7 @@ nwp_plot -conf ./conf.aps2g \
 
 Please note that in the `conf.aps2g`, it is defined `INPUT="NULL"`; however, we specify a new value which overrides this in the argument list for `INPUT` as `$DATADIR/G/od_access-g_3002_sfc_2016022800_mslpprecip.nc`.  This command produces exactly same three plots as in the previous section.
 
-==== 3. Plot Australian Region
+#### 3. Plot Australian Region
 
 In the `conf.aps2g`, please modify
 
@@ -157,7 +157,7 @@ mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T180000~Australia.png
 mslp-precip~sfc~ACCESS_G~20150601T000000~20150602T000000~Australia.png
 ```
 
-==== 4. Plot South Hemisphere Polar Projection
+#### 4. Plot South Hemisphere Polar Projection
 
 In the `conf.aps2g`, please modify
 
@@ -204,11 +204,11 @@ mslp-precip~sfc~ACCESS_G~20150601T000000~20150601T180000~South_Hemisphere.png
 mslp-precip~sfc~ACCESS_G~20150601T000000~20150602T000000~South_Hemisphere.png
 ```
 
-==== 5. Plot Other Surface Fields Standard Plots
+#### 5. Plot Other Surface Fields Standard Plots
 
 This `NWP_PLOT` app provides 10 standard plotting methods, of which 5 standard plotting methods are based on sfc fields. In addition to mslpPrecip, they are Screen Dewpoint, Screen Temperature, Screen Relative Humidity and 10m Wind.  Note: `conf.aps2g` is the same as in Section 2.
 
-===== Screen level dewpoint
+##### Screen level dewpoint
 
 To plot Screen Dewpoint, please run the following command,
 
@@ -226,7 +226,7 @@ TdScreen~sfc~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 TdScreen~sfc~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
 
-===== Screen level temperature
+##### Screen level temperature
 
 To plot Screen Temperature, please run the following command,
 ```
@@ -243,7 +243,7 @@ TScreen~sfc~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 TScreen~sfc~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
 
-===== Screen level relative humidity
+##### Screen level relative humidity
  
 To plot Screen Relative Humidity, please run the following command,
 ```
@@ -260,7 +260,7 @@ RHScreen~sfc~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 RHScreen~sfc~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
 
-===== 10m wind
+##### 10m wind
 
 To plot 10m Wind, please run the following command,
 
@@ -278,11 +278,11 @@ windbarb~10m~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 windbarb~10m~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
 
-==== 6. Plot Pressure Level Standard Plots
+#### 6. Plot Pressure Level Standard Plots
 
 There are 5 pressure level plots: mslpThik, 200/500/700/850hPa Temperature, Relative_Humidity and HtWind, and 200/500/700/850/900hPa wind. We will introduce how to do the plotting one by one.
 
-===== mslpThik
+##### mslpThik
 
 To plot mslpThik, please run the following command,
 
@@ -294,7 +294,7 @@ nwp_plot -conf ./conf.aps2g \
          -input $DATADIR/G/od_access-g_3002_pl_2016022800_mslpthik.nc
 ```
 
-===== 
+##### 
 OUTPUT:
 
 ```
@@ -303,7 +303,7 @@ mslp-thick~sfc~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 mslp-thick~sfc~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
 
-===== 200/500/700/850hPa Temperature
+##### 200/500/700/850hPa Temperature
 
 To plot 200/500/700/850hPa Temperature, please run the following command,
 
@@ -332,7 +332,7 @@ T~850hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 T~850hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
 
-===== 200/500/700/850hPa Relative_Humidity
+##### 200/500/700/850hPa Relative_Humidity
 
 To plot 200/500/700/850hPa Relative_Humidity, please run the following command,
 
@@ -361,7 +361,7 @@ RH~850hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 RH~850hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
 
-===== 200/500/700/850hPa HtWind
+##### 200/500/700/850hPa HtWind
 
 To plot 200/500/700/850hPa HtWind, please run the following command,
 
@@ -390,7 +390,7 @@ HtWind~850hPa~ACCESS_G~20150601T000000~20150601T180000~Full_Domain.png
 HtWind~850hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 ```
 
-===== 200/500/700/850/900hPa Wind
+##### 200/500/700/850/900hPa Wind
 
 To plot 200/500/700/850/900hPa Wind, please run the following command,
 
@@ -424,7 +424,7 @@ windbarb~900hPa~ACCESS_G~20150601T000000~20150602T000000~Full_Domain.png
 
 For all those sfc and pressure level plot methods, you may modify the domain and perspective described in Sections 3&4 to plot only the Region of Australia or the Southern hemisphere polar projection. You may also define your own domain of interest and produce the plots accordingly.
 
-=== Plot ACCESS-R Regional Forecast Data
+### Plot ACCESS-R Regional Forecast Data
 
 All APS2 ACCESS-R sample data is located at $DATADIR/R/. The conf file `conf.aps2r` and the sample plots are in `$MYPLOTDIR/R`.  Plotting ACCESS-R data is the same as plotting ACCESS-G data. For example, to plot mslpPrecip,
 
@@ -452,7 +452,7 @@ mslp-precip~sfc~ACCESS_R~20160101T000000~20160104T000000~Full_Domain.png
 
 You can refer to the previous chapter on plotting Global data to produce other standard plots.
 
-=== Plot ACCESS-G City Forecast Data
+### Plot ACCESS-G City Forecast Data
 
 All APS2 ACCESS-C sample data is located at $DATADIR/C/. The conf file `conf.aps2c` and the sample plots are in `$MYPLOTDIR/C`.  There are 6 domains in ACCESS-C: SY, VT, BN, AD, PH and DN. The conf file `conf.aps2c` is currently set up for the Sydney domain.  To plot ACCESS-SY mslpPrecip, simply run
 

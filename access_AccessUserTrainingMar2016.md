@@ -1,4 +1,4 @@
-= ACCESS User Training Course 21-24 March 2016
+# ACCESS User Training Course 21-24 March 2016
 
 [[PageOutline]]
 
@@ -6,7 +6,7 @@
 
 This is the wiki page for the March 2016 ACCESS User Training Workshop, held at the Bureau of Meteorology.  
 
-== Course plan
+## Course plan
 
 The course is aimed at current, new and prospective ACCESS users, to equip people for working with the new Rose-Cylc based ACCESS weather and climate systems.  
 
@@ -31,22 +31,22 @@ Those participants planning to do the practical exercises on-site will need to b
 
 Attendance will be limited to 120 participants on site for the presentations, with table space in the Conference Rooms for 65 for the practical sessions.  Since Head Office Bureau staff have access to their office machines, preference will be given for 60 places for non-Bureau participants for the practical sessions.
 
-== Course program and links to presentation materials and videos
+## Course program and links to presentation materials and videos
  
  * [Program](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Program#) 
  * [Course outline](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Outline#)
 
-== Photos
+## Photos
  
 [Group Photo](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotosMain#) | [Joao](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotosJoao#) |  [Val & Sharon](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotosValSharon#) | [1000th MOSRS User](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotos1000#) | 
 [Kamal Puri Public Service Medal Award](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotosKamalPSM#) | [Organising Committee](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotosOrganisingCommittee#) | 
 [Footy Outing](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016MainPhotosFooty#) | [All](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016PhotosAll#)
 
-== Feedback
+## Feedback
 
   * [Reviews and comments](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Feedback#) **WORK-IN_PROGRESS -- NOT FINAL** 
 
-== Video-conferencing 
+## Video-conferencing 
 
 Video-conferencing details were supplied in the Registration Confirmation and Instructions to Participants email (see below). Here's a direct link to the V-C info.
 
@@ -54,7 +54,7 @@ Video-conferencing details were supplied in the Registration Confirmation and In
 
 For Bureau staff, you should just need the 4-digit number 1102 and PIN 7919 to connect from your desk phone or desktop Jabber program.
 
-== Registration
+## Registration
 
 Registration is required for attending the course.  Registrations closed on **Wednesday 24 February.**  To request late registration, please email v.jemmeson at bom.gov.au.   
 
@@ -65,13 +65,13 @@ In your email, please include the following:
 3.  Will you be attending in person, or remotely?
 4.  For Bureau staff:  Will you require a Bureau laptop for the practical sessions? (if there is enough table room to accommodate Bureau staff in the Conference Room)
 
-== Registered Participants
+## Registered Participants
 
 [Registration Confirmation and Instructions](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016RegistrationConfirmationEmail#) were sent out to all registered participants by email on 7th March, including important course instructions.  If you have registered, but have not received a confirmation email, please contact v.jemmeson at bom.gov.au.
 
  * [AccessUserTrainingMar2016Participants](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUserTrainingMar2016Participants#)
 
-== Organising Committee
+## Organising Committee
 
 Michael Naughton, Martin Dix, Scott Wales, Joao Teixeira, Robin Bowen, Val Jemmeson, Yi Xiao, Wenming Lu, Oscar Alves, Ben Evans
 

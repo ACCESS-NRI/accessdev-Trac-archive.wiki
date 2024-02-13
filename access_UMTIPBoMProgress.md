@@ -1,8 +1,8 @@
 [[PageOutline]]
 
-= Summary of BoM contributions to the UM Partnership Technical Infrastructure Collaboration Project
+# Summary of BoM contributions to the UM Partnership Technical Infrastructure Collaboration Project
 
-== Revision status
+## Revision status
 
  * [Michael Naughton 24/09/2019] Initial page for Jun-Sep 2019 BoM UMTIP contributions for Sep-2019 TAG and UMPB meetings.
 
@@ -10,7 +10,7 @@ This is a summary page of BoM UMTIP progress for the 2019-20 year.
  
 ## BoM 2019-2020 contributions
 
-=== TIAG: TAG Advisory Group (and other management contributions)
+### TIAG: TAG Advisory Group (and other management contributions)
 
  * [MOSRS TIAG link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAG)
   * Michael Naughton, Peter May
@@ -18,9 +18,9 @@ This is a summary page of BoM UMTIP progress for the 2019-20 year.
       * [Trip reports](https://bom365.sharepoint.com/sites/rc/Travel/TravelInternational/SubmittedReports/Forms/Overseas%20Visit%20Program.aspx) available internally in the Bureau:  [PM report](https://bom365.sharepoint.com/:b:/r/sites/rc/Travel/TravelInternational/SubmittedReports/OVP%20366%20GM%20STS%20UM%20Partnership%20Board%20Exeter_June%202019.pdf?csf=1), [MN report](https://bom365.sharepoint.com/:w:/r/sites/rc/Travel/TravelInternational/SubmittedReports/OVP408_Naughton_UK_Jun2019_trip_report.docx?d=w3012b4adc16a402daaed311327a33cdf&csf=1)
  
  
-=== Primary work packages
+### Primary work packages
 
-=== TIAN: Stabilising and re-engineering ancillary file system
+### TIAN: Stabilising and re-engineering ancillary file system
 
  * [MOSRS TIAN link](https://code.metoffice.gov.uk/trac/TI/wiki/TIAN)
  * [Sep-2019 highlight report](https://code.metoffice.gov.uk/trac/TI/wiki/TIAN/highlightReports/0919)
@@ -30,7 +30,7 @@ This is a summary page of BoM UMTIP progress for the 2019-20 year.
    * Evaluation of KMA's IAE
    * Installation of ants/0.10.0 on raijin 
  
-=== TICT: UM Configuration Testing and system refresh 
+### TICT: UM Configuration Testing and system refresh 
 
  * [MOSRS TICT link](https://code.metoffice.gov.uk/trac/TI/wiki/TICT)
  * [Sep-2019 highlight report](https://code.metoffice.gov.uk/trac/TI/wiki/TICT/highlightReports/0819)
@@ -45,7 +45,7 @@ This is a summary page of BoM UMTIP progress for the 2019-20 year.
     * Reviewed KMA and NCWRWF TICT work proposals. 
     * Other BoM TICT work on fcm build scripts and rose-stem not yet commenced; still planned for next couple of months (Milton Woods, Ilia Bermous).     
  
-=== TIDA: Data Assimilation and observations capability 
+### TIDA: Data Assimilation and observations capability 
 
  * [MOSRS TIDA link](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA)
  * [Sep-2019 highlight report](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA/highlightReports/0819)
@@ -63,7 +63,7 @@ This is a summary page of BoM UMTIP progress for the 2019-20 year.
    * A monitoring rota has been set up in the DA team to check obsmon outputs for operational global model data on a daily basis. The system has proven to be a valuable resource and also in regional model testing.
  * [Sep-2019 checkpoint meeting](https://code.metoffice.gov.uk/trac/TI/wiki/TIDA/obsCapability/checkPoints/0919)
 
-=== TISD: Suite Development and Design 
+### TISD: Suite Development and Design 
 
  * [MOSRS TISD link](https://code.metoffice.gov.uk/trac/TI/wiki/TISD)
  * [Sep-2019 highlight report](https://code.metoffice.gov.uk/trac/TI/wiki/TISD/highlightReports/0819)
@@ -83,14 +83,14 @@ This is a summary page of BoM UMTIP progress for the 2019-20 year.
      * FS has been working with Amy Doherty on testing the new JASMIN group workspace for sharing evaluation suite results. Planning to test upload of some results from BoM this week.
  * [Sep-2019 checkpoint meeting](https://code.metoffice.gov.uk/trac/TI/wiki/TISD/checkPoints/0919)
 
-=== TIRS: Rose & Cylc Development
+### TIRS: Rose & Cylc Development
 
  * [Github cylc-admin (TIRS) link](https://cylc.github.io/cylc-admin)
   * BoM report
    * Martin Ryan has been working with Cylc-8 development team on Cylc-8 Graph View.  
    * Robust is involved with Cylc-8 developers, has provided "user stories" examples of security cases to be considered in Cylc-8 design.
 
-=== TING: Next-Generation Modelling Systems
+### TING: Next-Generation Modelling Systems
 
  * [MOSRS TING link](https://code.metoffice.gov.uk/trac/TI/wiki/TING)
  * [Sep-2019 highlight report](https://code.metoffice.gov.uk/trac/TI/wiki/TING/highlightReports/0819)
@@ -103,9 +103,9 @@ This is a summary page of BoM UMTIP progress for the 2019-20 year.
    * [Jun-2019 checkpoint meeting](https://code.metoffice.gov.uk/trac/TI/wiki/TING/checkpoints/0619)
    * [Oct-2019 checkpoint meeting](https://code.metoffice.gov.uk/trac/TI/wiki/TING/checkpoints/0619) 
 
-=== Additional work packages
+### Additional work packages
 
-=== TIPP: IMPROVER -- NWP probabilistic post-processing and supporting verification
+### TIPP: IMPROVER -- NWP probabilistic post-processing and supporting verification
 
  * [MOSRS TIPP link](https://code.metoffice.gov.uk/trac/TI/wiki/TIPP)
    * Tom Gale

@@ -10,7 +10,7 @@ This instruction guides users on how to use  the module of ***nci_admin*** to ch
 
 
 
-==== Load Module nci_admin
+#### Load Module nci_admin
 You must load the correct module to be able to run any of the following commands to get corresponding information on *Gadi*,
 ```
 module purge
@@ -22,7 +22,7 @@ Note: The version jumps to 3.0.0 from 1.0.0  to specify that this version of ***
 
 
 
-==== Check Individual User
+#### Check Individual User
 This is to check the detailed information about a core user,
 ```
 nci_admin.py -p dp9 -u $USER
@@ -61,7 +61,7 @@ Note:
 
 
 
-==== General Project Information
+#### General Project Information
 To check the general information of a project,
 ```
 nci_admin.py -p dp9 -r 1  
@@ -84,7 +84,7 @@ However, please be noted that the report may not be available for the date and a
 
 
 
-==== List Top Users
+#### List Top Users
 To check top 10 users on ***mdss*** tape drive of *dp9*,
 ```
 nci_admin.py -p dp9 -r 2a 
@@ -147,7 +147,7 @@ nci_admin.py -p dp9 -r 2e -d 20200401 -c guest
 
 
 
-==== Check Current Project Setting
+#### Check Current Project Setting
 This is to check the current settings for the project,
 ```
 nci_admin.py -p dp9 -r 3   
@@ -177,7 +177,7 @@ You may go to [Policy: dp9 Resource Management](https://github.com/ACCESS-NRI/ac
 
 
 
-==== Produce Usage Overview
+#### Produce Usage Overview
 To get an overview of usage on ***/g/data/*** and ***mdss***, 
 ```
 nci_admin.py -p dp9 -r 4
@@ -222,7 +222,7 @@ nci_admin.py -p dp9 -r 4 -c guest -d 20200401
 
 
 
-==== Produce SU Quarterly History 
+#### Produce SU Quarterly History 
 To get the history of ***SU*** usage from the beginning of the quarter to the current date,
 ```
 nci_admin.py -p dp9 -r 5
@@ -244,4 +244,4 @@ The last four columns denote the total ***SU*** used, average daily usage, ***SU
 
 
 
-===== END OF THE GUIDE
+##### END OF THE GUIDE

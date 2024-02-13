@@ -1,9 +1,9 @@
-== Policy: dp9 Resource Management 
+## Policy: dp9 Resource Management 
 
 
 
 
-==== General
+#### General
   * There is no individual soft quota for core users of *dp9*.
   * Maximum share of a core user on ***/scratch/dp9*** disk space is 20% of total *dp9* quota; users with higher usage will be notified daily by email to reduce their usage to under 30%.
   * Maximum share of a core user on ***/g/data/dp9*** disk space is 15% of total *dp9* quota; users with higher usage will be notified daily by email to reduce their usage to under 15%.
@@ -13,7 +13,7 @@
 
 
  
-==== Emergency
+#### Emergency
   * An emergency is a situation with any combinations of the following scenarios
     * Total ***/g/data/dp9*** disk space usage exceeds 85%.
     * Total ***/g/data/dp9*** inode usage exceeeds 85%.
@@ -26,7 +26,7 @@
  
 
 
-==== Disaster
+#### Disaster
   * A disaster is a situation with any or any combinations of the following scenarios
     * Total ***/g/data/dp9*** disk space exceeds 100%.
     * Total ***/g/data/dp9*** inode usage exceeds 100%.
@@ -55,7 +55,7 @@
 
 
 
-==== Guest users
+#### Guest users
   * Maximum disk space of 500G on ***/g/data/dp9*** can be used by a guest user for collaboration work with *dp9* core users for up to 6 months.
   * Maximum disk space of 5000G on ***/scratch/dp9*** can be used by a guest user for collaboration work with *dp9* core users.
   * Guest users may use up to 10T of *dp9* group resources on ***mdss*** tape drive for up to 1 year.
@@ -64,7 +64,7 @@
  
 
 
-==== Aged file management
+#### Aged file management
   * Aged files are those which have not been accessed within a year. The aged file management takes place at most once in year on ***/g/data/dp9***; there is currently no aged file management on ***/scratch/dp9*** and ***mdss*** of *dp9*.
   * A profile of aged files on ***/g/data/dp9*** is requested from NCI administrators in October each year. 
   * If the total size of aged files is less than 20T, the aged file management on ***/g/data/dp9*** will be skipped for that year.

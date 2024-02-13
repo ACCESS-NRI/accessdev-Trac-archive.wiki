@@ -5,7 +5,7 @@
 
 The methodology/principles behind the processing of Rainfields3 data is described [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ISAgsd_Rainfields3#). This page deals with the associated scripts and their running only.
 
-=== Regridding the precip file
+### Regridding the precip file
 You can either use a file template to define the grid, or use an xml template (for regular grids only). Mark isn't sure if the regridder will work with a file template with a variable grid. Try and see.
 
 This can only be completed on Embery,

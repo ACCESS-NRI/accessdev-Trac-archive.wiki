@@ -128,7 +128,7 @@ For the code change make the same change you made to one of the yaml files in St
 
 \\\\
 
-= [[span(style=color:#FF0000, **To allow us to sign in to the jedi-ac06 github account from multiple, new devices JCSDA needs to approve it. I'm waiting on their approval. Until then you won't be able to do the following 2 steps!!!!)]]
+# [[span(style=color:#FF0000, **To allow us to sign in to the jedi-ac06 github account from multiple, new devices JCSDA needs to approve it. I'm waiting on their approval. Until then you won't be able to do the following 2 steps!!!!)]]
 
 ### Steps 7
 

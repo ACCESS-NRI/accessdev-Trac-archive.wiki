@@ -3,9 +3,9 @@
 
 [[PageOutline]]
 
-= [ CONFIG NAME]
+# [ CONFIG NAME]
 
-== Configuration Information
+## Configuration Information
 
 [[TicketQuery(id=XXX, format=table)]]
 
@@ -38,7 +38,7 @@
  Reviews::
   * [./ReleaseReview](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./ReleaseReview#)
 
-== Model versions and resolutions
+## Model versions and resolutions
 
  *Describe the component model versions used and their configurations*
 
@@ -62,21 +62,21 @@
 
     ```
 
-== Input Data
+## Input Data
 
   *Where are the input files used by the model, and are they accessible to all ACCESS users?*
     ```
 
     ```
 
-== Output Data
+## Output Data
 
   *Where does the model put its output, and how much does it generate?*
     ```
 
     ```
 
-== Instructions for Testing
+## Instructions for Testing
 
   *How should this model be modified for testing? Tests should require minimal resources but still show the model's full behaviour - e.g. how do you reduce the run length to 2 cycles*
 
@@ -84,7 +84,7 @@
 
     ```
 
-== Performance
+## Performance
 
   *How does the model perform on the NCI systems? Units should be modified as appropriate, e.g. per model hour for NWP runs*
 
@@ -93,7 +93,7 @@
     ```
 
 
-== How to Cite
+## How to Cite
 
   *How should users of the configuration cite this work?*
 

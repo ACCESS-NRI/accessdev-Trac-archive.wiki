@@ -4,19 +4,19 @@
 
 [[PageOutline]]
 
-= ACCESS Model Release Workflow
+# ACCESS Model Release Workflow
 
 ** PROPOSAL, Not Current Practice **
 
-== Release Types
+## Release Types
 
 **Technical Releases** are less strictly defined releases, and may reflect a work in progress shared among a small audience.
 
 **Final Releases** are fully tested configurations released to a wide audience, with an accompanying submitted paper (such as the ACCESS CMIP releases).
 
-== Release Workflow
+## Release Workflow
 
-=== 1. Create a Proposal ticket
+### 1. Create a Proposal ticket
 
 Create a new ticket on the Accessdev Trac system for your proposal, with the following settings:
 
@@ -41,7 +41,7 @@ When you create the ticket you should CC your institution's ACCESS Research Lead
 
     Technical: Martin Dix `mrd599`
 
-=== 2. Document the Proposal
+### 2. Document the Proposal
 
 Once you have in-principal approval from your RLG representatives to create a release you will need to write some documentation to describe your proposed release. Create a wiki page for the release documentation by adding a comment to the ticket like:
 
@@ -52,13 +52,13 @@ replacing `<<name>>` with your release name. This can be a hierarchy if there ar
 
 With the comment created you should be able to click on the link to go to the wiki page. Create the page, using the `ReleaseProposal` template. This will give you a questionnaire asking you to describe the model, which other users of the release will be able to go to to get more information.
 
-=== 3. Review
+### 3. Review
 
 The release review process is a means to check that your release proposal is sufficiently documented, all the branches are tagged in the relevant source repositories and that it's usable by researchers in other projects. The review is conducted by someone separate to the release developers in order to get a second opinion.
 
 Once your documentation is complete ask your RLG representatives to assign the ticket to a reviewer. The reviewer will fill in the 'ReleaseReview' questionnaire linked on the documentation page, and ask you to fix any outstanding issues.
 
-=== 4. Release & Communication
+### 4. Release & Communication
 
 Once the review has been successfully completed you can ask the RLG to approve your release. Once they do your RLG representative will:
 

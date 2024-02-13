@@ -1,8 +1,8 @@
-= ACCESS Oversight Committee, 17 February 2020
+# ACCESS Oversight Committee, 17 February 2020
 
 First, we have had a change in personnel with Peter May’s retirement from the Bureau and Helen Cleugh’s stepping down as director of the CSIRO Climate Science Centre. We acknowledge and thank Helen and Peter for their very considerable efforts around ACCESS. Jaci Brown has replaced Helen. Peter May will be replaced in due course.
 
-== Other things to report:
+## Other things to report:
  1. Release of ACCESS-CM2 CMIP6 version on Gadi – 200 years pre-industrial control have now been run on Gadi. There are some differences from earlier runs but these are basically within expectations. A release of CM2 on Gadi is imminent with Scott Wales undertaking some testing and Martin Dix tidying up the workflow and documentation to help future users.
  2. There is no news (good or bad) on the ACCESS NRI. It is unlikely anything will be known prior to the May Federal budget.
  3. A “grand challenge” simulation is being undertaken led by Christian Jakob with collaboration from the Bureau of Meteorology. This will be a very high resolution simulation with the UK. NCI have allocated resources to enable this. Further details to come.
@@ -11,7 +11,7 @@ First, we have had a change in personnel with Peter May’s retirement from the 
 
 Our next meeting will be held in March on a date yet to be confirmed.
 
-== Recent COSIMA publications
+## Recent COSIMA publications
 Kiss, A. E., Hogg, A. McC., Hannah, N., Boeira Dias, F., Brassington, G. B., Chamberlain, M. A., Chapman, C.,
 Dobrohotoff, P., Domingues, C. M., Duran, E. R., England, M. H., Fiedler, R., Griffies, S. M., Heerdegen, A., Heil,
 P., Holmes, R. M., Klocker, A., Marsland, S. J., Morrison, A. K., Munroe, J., Nikurashin, M., Oke, P. R., Pilo, G. S.,

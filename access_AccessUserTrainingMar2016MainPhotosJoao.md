@@ -1,32 +1,32 @@
-= ACCESS User Training Course 21-24 March 2016
+# ACCESS User Training Course 21-24 March 2016
 
 [[PageOutline]]
 
-== Joao Teixeira Photos
+## Joao Teixeira Photos
 
 Photos: Grace Hsu
 
-=== Joao teaching
+### Joao teaching
 
 ![IMG_3963.jpg,90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016PhotosAll/IMG_3963.jpg)
 
-=== Hands up who thinks Joao's a good teacher
+### Hands up who thinks Joao's a good teacher
 
 ![IMG_3935.jpg,90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016PhotosAll/IMG_3935.jpg)
 
-=== Joao the tutor -- standing
+### Joao the tutor -- standing
 
 ![IMG_3927.jpg,90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016PhotosAll/IMG_3927.jpg)
 
-=== Joao the tutor -- getting down to students' level
+### Joao the tutor -- getting down to students' level
 
 ![IMG_3933.jpg,90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016PhotosAll/IMG_3933.jpg)
 
-=== Joao teaching with Wenming and Mike
+### Joao teaching with Wenming and Mike
 
 ![IMG_3917.jpg,90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016PhotosAll/IMG_3917.jpg)
 
-=== Joao teaching
+### Joao teaching
 
 ![IMG_3922.jpg,90%](https://github.com/ACCESS-NRI/accessdev-Trac-archive/tree/main/attachments/wiki/access/AccessUserTrainingMar2016PhotosAll/IMG_3922.jpg)
 

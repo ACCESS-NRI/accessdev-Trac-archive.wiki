@@ -79,7 +79,7 @@ Branch https://code.metoffice.gov.uk/trac/um/browser/main/branches/dev/martindix
  * nci_scm_hadgem
  * nci_scm_togacoare_ga6 
 
-== PS34 -- Global N768L70 EndGame
+## PS34 -- Global N768L70 EndGame
  
 [AsriSulaiman 9/2/2015]
 
@@ -107,7 +107,7 @@ Branch scottwales/r1279_rose-stem-rebase adds some changes to the configuration 
 
 Branch martindix/vn10.0_rose_stem_nci adds the nci_n96_amip_eg test.
 
-== vn9.1
+## vn9.1
 
 [MartinDix 11/7/14]
 
@@ -122,7 +122,7 @@ Branch https://access-svn.nci.org.au/svn/um/browser/branches/dev/vn9.1/local_cha
 rose stem --group=nci_install -S CENTRAL_INSTALL=true
 ```
 
-=== rose stem tests
+### rose stem tests
 
 N48 build and run works in the vn9.1/local_changes/ branch
 ```
@@ -143,20 +143,20 @@ This uses the upgrade scripts from /g/data/access.dev/rose-meta. The um upgrade 
 
 ## vn9.0
 
-=== vn9.0 example job
+### vn9.0 example job
 
 [MartinDix 11/6/14]
 
 vn9.0 external release comes with a sample N48 EG suite. au-aa120 (revision 397) is a version modified to build and run at NCI. Build extracts on accessdev and compiles on raijin.
 
-=== Testing vn9.0 advance N512 EndGame run through rose-stem
+### Testing vn9.0 advance N512 EndGame run through rose-stem
 
 [AsriSulaiman, 14/04/2014]
  
 Test run of UM vn9.0 N512 EndGame completed successfully using sample initial condition and increment files from UKMO. 
 More details [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/RoseStem_VN9.0_N512_EndGame#).
 
-=== vn9.0 advance
+### vn9.0 advance
 
 [MartinDix, 24/03/2014] 
 
@@ -193,7 +193,7 @@ Added install and model tasks and build configurations for NCI to the UM branch.
 
  *  [ACCESS BoM UM VN8.4 Work Notes](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessBom_UM_VN8.4_PS33_WorkNotes#) 
 
-== Links 
+## Links 
 
  * [ACCESS Wiki main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)
  * [AccessUmBuild](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/AccessUmBuild#) Building and Managing UM Executables page

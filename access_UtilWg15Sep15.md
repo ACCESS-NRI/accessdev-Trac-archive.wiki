@@ -18,8 +18,8 @@ Not much new discussed, as no-one from BNOC or ISS present. Reviewed some of the
 
 Tickets with keyword 'UtilsWG'
 
-=== Active last month
+### Active last month
 [[TicketQuery(format=table,keywords=~UtilsWG, modified=2015-08-05..2015-09-18,order=priority)]]
 
-=== Open
+### Open
 [[TicketQuery(format=table,keywords=~UtilsWG, modified=..2015-09-18, status!=closed,order=priority)]]

@@ -1,11 +1,11 @@
 
 [[PageOutline]]
 
-= Events
+# Events
 
-== Current events
+## Current events
 
-== Previous events
+## Previous events
 
  * [ACCESS Science Day, 24 May 2019](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ScienceDay2#)
  * [ACCESS CMIP6 meeting, 1st June 2018](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/CMIP6workshop#)
@@ -16,10 +16,10 @@
 
  * [LFRic Workshop, 4-6 July 2017, Delhi](http://collab.metoffice.gov.uk/twiki/bin/view/Support/LFRicWorkshop2017)
 
-== Training
+## Training
 
  * [ACCESS Training main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/AccessUserTraining#)
 
-== Links
+## Links
 
  * [ACCESS Wiki main page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access#)

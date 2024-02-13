@@ -1,6 +1,6 @@
-== Installing Env nwp_pytools27 on raijin
+## Installing Env nwp_pytools27 on raijin
 
-=== Installing packages from the environment file
+### Installing packages from the environment file
 Load the conda module and and go to the folder of the environment file
 ```
 wml548@raijin5 ~]module use /projects/access/modules
@@ -17,7 +17,7 @@ conda env create --prefix /projects/access/apps/conda/nwp_pytools27 -f nwp_pytoo
 
 
 
-=== Installing mule and um-utils
+### Installing mule and um-utils
 `mule` and `um-utils` need to installed separately. Download the `mule-2017.8.1` and `um_utils-2017.8.1` from the following location
 ```
 wml548@raijin1 tmp]$wget https://github.com/SciTools/mule/releases/download/2017.08.1/mule-2017.08.1.tar.gz
@@ -46,7 +46,7 @@ Processing dependencies for um-utils==2017.8.1
 Finished processing dependencies for um-utils==2017.8.1
 ```
 
-=== Fixing cartopy pre-loaded path
+### Fixing cartopy pre-loaded path
 ```
 cd /projects/access/apps/conda/nwp_pytools27/lib/python2.7/site-packages/cartopy
 ```
@@ -67,7 +67,7 @@ config = {'pre_existing_data_dir': '/projects/access/apps/conda/shared_data/cart
           }
 ```
 
-=== Fixing basemap POOJ_LIB path
+### Fixing basemap POOJ_LIB path
 Details see the https://github.com/matplotlib/basemap/issues/419.
 ```
 cd  /projects/access/apps/conda/nwp_pytools27/lib64/python2.7/site-packages/mpl_toolkits/basemap/ 
@@ -81,7 +81,7 @@ pyproj_datadir = os.environ['PROJ_LIB']
 
 
 
-== Check the list in the environment
+## Check the list in the environment
 ```
 wml548@raijin5 ~]module use /projects/access/modules
 wml548@raijin5 ~]module load miniconda3/4.4.9
@@ -92,7 +92,7 @@ Please check the [./nwp_pytools27_1.0.0_list list].
 
 
 
-== Set up the module
+## Set up the module
 ```
 cd /projects/access/modules/conda
 touch nwp_pytools27
@@ -119,14 +119,14 @@ source /projects/access/modules/common
 
 
 
-== Test
+## Test
 ```
 TO BE ADVISED BY Vinod
 ```
 
 
 
-== Possible issues
+## Possible issues
 1. conda may not be able to keep the consistency all the time; for example
 ```
 conda env create --prefix /projects/access/apps/conda/nwp_pytools27 -f nwp_pytools27_1.0.0.yml

@@ -1,5 +1,5 @@
 
-= ACCESS Oversight Committee - Notes from the 27th May 2021
+# ACCESS Oversight Committee - Notes from the 27th May 2021
 
 * Chair: Charmaine Franklin
 * Rapporteur: Simon Marsland
@@ -8,11 +8,11 @@
 * Present: Andy Pitman, Ben Evans, Andy Hogg, Rachel Law, Andrew Lenton, Bertrand Timbal
 * Absent: Richard Matear
 
-== 1. Welcome
+## 1. Welcome
 a. Acknowledgement of Country
 b. Confirmation of agenda
 
-== 2. ACCESS-NRI 
+## 2. ACCESS-NRI 
 a. Update (Dale Holland) 
 
 * Dale Holland introduced Richard Coleman as proposed Interim Director ACCESS-NRI. RC has been introduced to ANU DVC, which went well. RC will be in Canberra in following weeks for further discussions. On-going identification of space at ANU, preferably at Research School of Earth Sciences. 
@@ -25,22 +25,22 @@ Planning meeting focussed on ACCESS-NRI to be scheduled by DH (subsequently set 
 
 15:25 DH and RC left meeting
 
-== 3. Update on ACCESS Science Day (Rachel Law)
+## 3. Update on ACCESS Science Day (Rachel Law)
 
 * Rachel Law reported a good response to Science Day planning, with 45 talks, and 80+ registrations; Melbourne to be moved to online (COVID), possibly with gather.town.
 
 AH – plan to go ahead in person at Canberra; ditto AP for UNSW; 
 
-== 4. BARRA Dataset update
+## 4. BARRA Dataset update
 
 * BT – non-commercial license to research community
 * BE – first release BARRA dataset online (approx. 250TB) to be made more generally releasable; Additional BOM data is approx. 1.6PB, which would need a strong case and to find more specific details of what data is there and what is the community interest, survey to be done into research community to see what if any could be brought online. 
 
-== 5. NCRIS Road-mapping (revisited)
+## 5. NCRIS Road-mapping (revisited)
 
 * AP – New road-mapping phase commencing. Will need AOC and our community to champion IMOS, TERN, NCI and ACCESS-NRI in communications with Government Departments.
 
-== 6. Round-table update on activities and issues relating to ACCESS (All)
+## 6. Round-table update on activities and issues relating to ACCESS (All)
 a. BoM
 
 * CF – BARPA has produced 12km national climate projections for RCP4.5 and 8.5, 1980-2060
@@ -85,11 +85,11 @@ g. UM partnership activities
 * RL – possibly Martin Dix to join existing CSIRO rep Harun Rashid
 * CF – BoM reps on GCCG are Oscar Alves and Debbie Hudson
 
-== 7. AOB (All)
+## 7. AOB (All)
 * CF – invite NRI Interim Director to speak at ACCESS Science Day
 * AH – to mention to RC
 
-== 8. Close 16:06
+## 8. Close 16:06
 * Next Meeting – 24th June; Chair – Rachel Law; Rapporteur – Bertrand Timbal
 * AH – apology next meeting
 

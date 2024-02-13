@@ -56,7 +56,7 @@ Here're some guidelines on how we will use MS Teams,
 
 * [Interactive activity 2B](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/MiniAcademyJune2020/Activity2B#)
 
-= [[span(style=color:#FF0000, **Under Construction From Here on!!!!)]]
+# [[span(style=color:#FF0000, **Under Construction From Here on!!!!)]]
 
 * [Interactive activity 3A](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/MiniAcademyJune2020/Activity3A#)
 

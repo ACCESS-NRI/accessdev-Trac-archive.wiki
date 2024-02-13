@@ -1,11 +1,11 @@
-= NWPTOOLS_PY2
+# NWPTOOLS_PY2
 
 
 
-== Installing Env nwptools_py2 on Gadi
+## Installing Env nwptools_py2 on Gadi
 Note this env used to be named as `nwp_pytools27` on Raijin.
 
-=== Installing packages from the environment file
+### Installing packages from the environment file
 Load the conda module
 ```
 $>module use /projects/access/modules
@@ -23,7 +23,7 @@ The env will be produced by default in the location of `/projects/access/apps/mi
 
 
 
-=== Installing mule and um-utils
+### Installing mule and um-utils
 `mule` and `um-utils` need to installed separately. Download the `mule-2017.8.1` and `um_utils-2017.8.1` from the following location
 ```
 $>wget https://github.com/SciTools/mule/releases/download/2017.08.1/mule-2017.08.1.tar.gz
@@ -59,7 +59,7 @@ Processing dependencies for um-utils==2017.8.1
 Finished processing dependencies for um-utils==2017.8.1
 ```
 
-=== Fixing cartopy pre-loaded path
+### Fixing cartopy pre-loaded path
 ```
 $>cd /projects/access/apps/miniconda/4.6/envs/nwptools_py2.201911/lib/python2.7/site-packages/cartopy
 ```
@@ -80,7 +80,7 @@ config = {'pre_existing_data_dir': '/projects/access/bom/shared_data/cartopy/dat
           }
 ```
 
-=== Fixing basemap PROJ_LIB path
+### Fixing basemap PROJ_LIB path
 Details see the https://github.com/matplotlib/basemap/issues/419.
 ```
 $>cd  /projects/access/apps/miniconda/4.6/envs/nwptools_py2.201911/lib/python2.7/site-packages/mpl_toolkits/basemap/ 
@@ -97,7 +97,7 @@ pyproj_datadir = os.environ['PROJ_LIB']
 
 
 
-== Check the list in the environment
+## Check the list in the environment
 ```
 $>module use /projects/access/modules
 $>module load miniconda/4.6
@@ -107,7 +107,7 @@ $>conda activate nwptools_py2.201911
 
 
 
-== Set up the module
+## Set up the module
 ```
 $>cd /projects/access/modules
 $>mkdir -p nwptools_py2
@@ -140,7 +140,7 @@ Note that an external `ESMF` is linked to make the module work within `nwptools_
 
 
 
-== Test
+## Test
 ```
 $>module use /projects/access/modules
 $>module load nwptools_py2/201911
@@ -168,7 +168,7 @@ More complicated tests will be done by Vinod.
 
 
 
-== Issues
+## Issues
 ```
 import gdal fails
 ```

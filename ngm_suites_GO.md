@@ -4,13 +4,13 @@ Useful links:
  - [GO Documentation](https://code.metoffice.gov.uk/trac/GO/wiki/GODocumentation)
  - [GO8 Releases](https://code.metoffice.gov.uk/trac/GO/wiki/GODocumentation/GO8.0/GO8Releases)
 
-== GOSI9p8.0
+## GOSI9p8.0
 
 Local Port In development
 
-== General Notes
+## General Notes
 
-=== FCM Build configurations
+### FCM Build configurations
 
 Nemo build configurations are available in MOCI as of version 4450. To use these settings in a GO job add to app/fcm_make_ocean/rose-app.conf
 

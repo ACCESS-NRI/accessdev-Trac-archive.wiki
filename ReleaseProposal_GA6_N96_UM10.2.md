@@ -3,9 +3,9 @@
 
 [[PageOutline]]
 
-= GA6 N96 UM10.2
+# GA6 N96 UM10.2
 
-== Configuration Information
+## Configuration Information
 
 [[TicketQuery(id=252, format=table)]]
 
@@ -48,7 +48,7 @@
  Reviews::
   * [./ReleaseReview](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./ReleaseReview#)
 
-== Model versions and resolutions
+## Model versions and resolutions
 
  *Describe the component model versions used and their configurations*
 
@@ -79,13 +79,13 @@
     N/A
     ```
 
-== Input Data
+## Input Data
 
   *Where are the input files used by the model, and are they accessible to all ACCESS users?*
 
 Ancillary and initial condition data are sourced from TIDS, no local files are used
 
-== Output Data
+## Output Data
 
   *Where does the model put its output, and how much does it generate?*
 
@@ -107,13 +107,13 @@ Data is in raijin:~/cylc-run/u-aa809/share/data/History_Data
   * PM 800 MB
  * Seasonal: 2 GB per model month
 
-== Instructions for Testing
+## Instructions for Testing
 
   *How should this model be modified for testing? Tests should require minimal resources but still show the model's full behaviour - e.g. how do you reduce the run length to 2 cycles*
 
 Set the value of `RUN_LENGTH` in file `rose_suite.conf` to `P2M` to run for two Cylc cycles (in the GUI go to 'suite conf' => 'Initialisation and Cycling' : 'Total Run Length')
 
-== Performance
+## Performance
 
   *How does the model perform on the NCI systems? Units should be modified as appropriate, e.g. per model hour for NWP runs*
 
@@ -123,7 +123,7 @@ Set the value of `RUN_LENGTH` in file `rose_suite.conf` to `P2M` to run for two 
 | 128     | 8     | 16    | 1:00:00                    | 128                  | 10 GB    | atmos_pe test job |
 
 
-== How to Cite
+## How to Cite
 
   *How should users of the configuration cite this work?*
 

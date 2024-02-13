@@ -1,13 +1,13 @@
-= TicketQuery Wiki Macro
+# TicketQuery Wiki Macro
 
 The TicketQuery macro lets you display information on tickets within wiki pages.
 The query language used by the `[[TicketQuery]]` macro is described in [TracQuery#UsingtheTicketQueryMacro [TracQuery](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TracQuery)] page.
 
-== Usage
+## Usage
 
 [[MacroList(TicketQuery)]]
 
-== Example
+## Example
 
 |# **Example**|# **Result**|# **Macro**|
 | --- | --- | --- |
@@ -94,7 +94,7 @@ Details of ticket #1:
 ```
 |-----------------------------------------------------------
 
-== Using the `[[TicketQuery]]` Macro
+## Using the `[[TicketQuery]]` Macro
 
 The [trac:TicketQuery [TicketQuery](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketQuery)] macro lets you display lists of tickets matching certain criteria anywhere you can use [WikiFormatting](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/WikiFormatting).
 
