@@ -16,15 +16,15 @@ The NGM modules will load an appropriate version based on the currently loaded c
 
 #### Installed Modules
 
- * [lmod](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_modules_lmod.md): A lua-based version of environment modules
- * [jedi-stack](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_modules_jedi-stack.md): Build environment for JEDI Data Assimilation bundles
- * [jedi-fv3](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_modules_jedi-fv3.md): JEDI DA tools for fv3-based models
- * [fcm](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_modules_fcm.md): UM Build tool
- * [oasis3-mct](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_modules_oasis3-mct.md) Coupling library
- * [cylc](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_modules_cylc.md) Workflow Scheduler
- * [xios](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_modules_xios.md) IO Server
- * [ants](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_modules_ants.md) Unified Model Ancillary Tools
- * [nemo-utils](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_modules_nemo-utils.md) NEMO Utilities
+ * [lmod](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_modules_lmod#): A lua-based version of environment modules
+ * [jedi-stack](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_modules_jedi-stack#): Build environment for JEDI Data Assimilation bundles
+ * [jedi-fv3](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_modules_jedi-fv3#): JEDI DA tools for fv3-based models
+ * [fcm](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_modules_fcm#): UM Build tool
+ * [oasis3-mct](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_modules_oasis3-mct#) Coupling library
+ * [cylc](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_modules_cylc#) Workflow Scheduler
+ * [xios](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_modules_xios#) IO Server
+ * [ants](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_modules_ants#) Unified Model Ancillary Tools
+ * [nemo-utils](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_modules_nemo-utils#) NEMO Utilities
 
 
 ### Meta-Modules
@@ -47,12 +47,12 @@ Met Office Rose suites made available at NCI by the BoM NGM team.
 
 #### Experiment Types
 
- * [GC - Global Coupled](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_suites_GC.md)
- * [GA - Global Atmosphere](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_suites_GA.md)
- * [GO - Global Ocean](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_suites_GO.md)
- * [RMED - Regional Models](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_suites_RMED.md)
- * [NWP - Numerical Weather Prediction](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_suites_NWP.md)
- * [Evaluation Suites](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_suites_Evaluation.md)
+ * [GC - Global Coupled](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_suites_GC#)
+ * [GA - Global Atmosphere](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_suites_GA#)
+ * [GO - Global Ocean](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_suites_GO#)
+ * [RMED - Regional Models](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_suites_RMED#)
+ * [NWP - Numerical Weather Prediction](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_suites_NWP#)
+ * [Evaluation Suites](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_suites_Evaluation#)
 
 
-[Suite Porting Guide](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_suites_PortingGuide.md)
+[Suite Porting Guide](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ngm_suites_PortingGuide#)

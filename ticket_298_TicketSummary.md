@@ -82,7 +82,7 @@ WestBound=108.15
 
 Next I modified channel selection file to allow only a single channel observation to be written out to varobs????
 
-For comparison I did a single-observation test using IASI (see [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket_298_TicketSummary_IASISingleObsTest.md))
+For comparison I did a single-observation test using IASI (see [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket_298_TicketSummary_IASISingleObsTest#))
 
 ### Longer trial
 
@@ -124,7 +124,7 @@ It appears the impact on analysis is neutral as well [**ToDo.** revisit the plot
 | Cycle time | Failed task | Reason for failure | Action taken |
 | --- | --- | --- | --- |
 | | | | |
-| 20160523T0000Z | glm_var_anal_n216 | [stdout](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket_298_TicketSummary_Diary_u-aj730/20160523T0000Z_glm_var_anal_n216_stdout.md) and [stderr](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket_298_TicketSummary_Diary_u-aj730/20160523T0000Z_glm_var_anal_n216_stderr.md) | |
+| 20160523T0000Z | glm_var_anal_n216 | [stdout](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket_298_TicketSummary_Diary_u-aj730/20160523T0000Z_glm_var_anal_n216_stdout#) and [stderr](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket_298_TicketSummary_Diary_u-aj730/20160523T0000Z_glm_var_anal_n216_stderr#) | |
 | 20160524T1200Z | glm_um_recon_em_n108, glm_um_recon_em_n216 | My disk quota exceeded and the suite was in a strange state; when I reran the tasks ensemble forecast files from previous cycle were cleaned out and these tasks failed. Looking at the archive it looks as though all the cycles up to 20160524T18 ran and the current cycle is 20160525T00 | Reset succeeded all cycles up to 20160524T18 and continued with 20160525T00 |
 | 20160526T06 | engl_ens_addssts_031 | stdout has a message, 
 
@@ -154,7 +154,7 @@ It appears the impact on analysis is neutral as well [**ToDo.** revisit the plot
  ERROR: task messaging failure. unsupported operand type(s) for +: 'NoneType' and 'str' Received signal ERR ERROR: task messaging failure. unsupported operand type(s) for +: 'NoneType' and 'str' 
 
  It turned out that I'm using CYLC_VERSION=7.1.0 and ROSE_VERSION=2017.05.0 (latest installed versions on Accessdev is 7.4.0 and 2017.05.0). Thinking that this mixing of versions is the cause of the problem I decided to start the suite using latest Cylc and Rose versions. | | Allowed all tasks of cycletime=20160608T12 to finish. Then warm-started the suite afresh from 20160608T18 |
-| 20160614T1800Z | engl_ens_smcperts | [stderr](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket_298_TicketSummary_FailEnsSmcPerts_stderr.md) has:
+| 20160614T1800Z | engl_ens_smcperts | [stderr](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket_298_TicketSummary_FailEnsSmcPerts_stderr#) has:
 
  `Job 9630791.r-man2 has exceeded memory allocation on node [38]` 
 
@@ -200,7 +200,7 @@ It appears the impact on analysis is neutral as well [**ToDo.** revisit the plot
  VerScr_VerifVsObs: VerProg_VerifVsObs.exe failed with rc 267 | It turns out that the default size of available stack is small on Raijin's compute nodes. So occasionally when obstore files are slightly bigger than usual VerProg_VerifVsObs.exe runs out of stack. The workaround is that in `VerScr_VerifVsObs` of VER source I added 'ulimit -s unlimited'. See [https://code.metoffice.gov.uk/trac/ver/ticket/25](https://code.metoffice.gov.uk/trac/ver/ticket/25) |
 | 20160612T1200Z - 20160614T1200Z | All OPS tasks to do with ahiclear failed to run. Even more strange, they do not appear on gcylc (!) May need to start from 20160612T06 to generate warm-runing files for the analysis at 20160612T12. 
 
-**N.B.** it looks like during testing of FASTRUN I have inadvertently overwritten atmanl files from 20160612T00 and 20160612T06 | | FASTRUN using `atmanl` file is more involved than I thought. ~~Here's more [details](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket_298_TicketSummary_FastRunWithAtmAnl.md) about how to modify `glu_um_fcst` task to do FASTRUN using `atmanl`.~~ As FASTRUN using `atmanl` file requires changes to time profile of output STASH I decided not to rerun from earlier cycle. Instead I started from the cycle when enough warm-running files are available: 20160614T12 seems to have enough warm-running background files for 20160614T18 so I warm-started the suite from 20160614T18. [[span(style=color:#FF0000, So AHI CSR is not used for cycles 20160612T1200Z - 20160614T1200Z)]] |
+**N.B.** it looks like during testing of FASTRUN I have inadvertently overwritten atmanl files from 20160612T00 and 20160612T06 | | FASTRUN using `atmanl` file is more involved than I thought. ~~Here's more [details](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket_298_TicketSummary_FastRunWithAtmAnl#) about how to modify `glu_um_fcst` task to do FASTRUN using `atmanl`.~~ As FASTRUN using `atmanl` file requires changes to time profile of output STASH I decided not to rerun from earlier cycle. Instead I started from the cycle when enough warm-running files are available: 20160614T12 seems to have enough warm-running background files for 20160614T18 so I warm-started the suite from 20160614T18. [[span(style=color:#FF0000, So AHI CSR is not used for cycles 20160612T1200Z - 20160614T1200Z)]] |
 | 20160617T12 | gl[mu]_ops_process_background_satwind | stderr has following message: 
 
  `*** glibc detected *** /home/548/jtl548/cylc-run/u-am137/share/fcm_make_ops/build/bin/OpsProg_CreateODB.exe: double free or corruption (out): 0x00002ab50c2dd010 ***` | It looks like there's a problem with the AMV Bufr files (see diary for u-aj730). Reset gl[mu]_ops_process_background_satwind tasks to succeeded and let the suite continue |

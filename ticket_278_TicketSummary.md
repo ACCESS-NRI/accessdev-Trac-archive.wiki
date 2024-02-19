@@ -68,7 +68,7 @@ Talking to Peter the stdev's in R for satellite observations may be larger than 
 * cycle time: 20150615T12
 * resolution of PFM: N108
 
-Gordon Inverarity and Marek Wlasak commented on the plots (see [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket_278_TicketSummary_CommentFromGordonAndMarek.md)).
+Gordon Inverarity and Marek Wlasak commented on the plots (see [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket_278_TicketSummary_CommentFromGordonAndMarek#)).
 
 ### Single observation test
 
@@ -76,7 +76,7 @@ Gordon Inverarity and Marek Wlasak commented on the plots (see [here](https://gi
 
 A single-observation test is a useful way to understand the characteristics of 4DVAR.
 
-* [An instruction from Sun on how to set up a single-ob test](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket_278_TicketSummary_SingleObTest_InstructionFromSun.md)
+* [An instruction from Sun on how to set up a single-ob test](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket_278_TicketSummary_SingleObTest_InstructionFromSun#)
 * VTDP 27 - Single Ob Tests with the VAR & AC Schemes
 
 #### My set-up
@@ -85,7 +85,7 @@ A single-observation test is a useful way to understand the characteristics of 4
 
 ### Relevant VAR code and settings
 
-[This link](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket_278_TicketSummary_VarCodeAndSettingsForVarConvergence.md) describes what I think are the relevant parts of VAR code and some of VAR settings.
+[This link](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket_278_TicketSummary_VarCodeAndSettingsForVarConvergence#) describes what I think are the relevant parts of VAR code and some of VAR settings.
 
 ### ToDo
 
