@@ -83,11 +83,11 @@ ODB API needs to be built afresh if a new build of ODB is done. See #215.
 
 #### CMake
 
-For a brief introduction to CMake and its use in building ODB see [ticket/215/TicketSummary](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket/215/TicketSummary#)
+For a brief introduction to CMake and its use in building ODB see [ticket/215/TicketSummary](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket_215_TicketSummary.md)
 
 #### Additional sample Cmake configuration files
 
-For some additional CMake configuration files see [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketSummary/AdditionalCMakeConfigFiles#). Note that these are not version controlled as these did not come with ODB API tarball.
+For some additional CMake configuration files see [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket_216_TicketSummary_AdditionalCMakeConfigFiles.md). Note that these are not version controlled as these did not come with ODB API tarball.
 
 ### ToDo
 

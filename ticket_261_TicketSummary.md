@@ -317,7 +317,7 @@ Bufr files copied: 20150718 00Z till 20151031 18Z
 | 2015080206 | Analysis108 | failure at early step (?) | rerun task |
 | 2015080412 | FC and FC_short | failure during IAU step: last UM routine called is mpl_allreduce.f90 | rerun task |
 | 2015080500 | Analysis216 | Last VAR routine called before failure is Var_InitMatchCovKE.f90 | rerun task |
-| 2015081400 | ReconSST | [FailureOfReconSST](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TicketSummary/FailureOfReconSST#) | rerun task |
+| 2015081400 | ReconSST | [FailureOfReconSST](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ticket_261_TicketSummary_FailureOfReconSST.md) | rerun task |
 | 2015081818 | Ops_surface | Problem reading ODB? | Decided not to assimilate surface observations for this cycle (same as what happened with au-aa427). Reset to succeeded |
 | 2015090312 |  Ops_mtsatcsr | Size of Bufr file zero | reset to succeeded |
 | 2015090400 |  Ops_mtsatcsr | Size of Bufr file zero | reset to succeeded |
