@@ -30,4 +30,4 @@ After UM10 the model is configured through Rose
 
 ### Testing
 
- * [Rose Stem](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Rose/Rose Stem UM#)
+ * [Rose Stem](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Rose_Rose-Stem-UM#)
