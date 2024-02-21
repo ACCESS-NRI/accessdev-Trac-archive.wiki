@@ -1,10 +1,6 @@
-```
-#!html
 <h1 style="text-align: center; color: blue">ACCESS-SVN AND MOSRS MIRROR REPOSITORIES</h1>
 <h1 style="text-align: center; color: green">   ----------- ON NGAMAI AND RAIJIN -----------</h1>
 <font face="verdana" color="green">
-```
-[[PageOutline]]
 
 
 

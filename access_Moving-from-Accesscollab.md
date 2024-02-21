@@ -1,8 +1,3 @@
-```
-#!html
-<div style="max-width: 800px; margin: 0 auto;">
-```
-[[PageOutline]]
 # Moving from Accesscollab to Accessdev
 
 We are trying to make the transition to Accessdev as smooth as possible for researchers. In most cases moving to Accessdev will just be a matter of syncing your home directory, once you've moved to Accessdev you'll be able to use its larger disk allocation as well as be able to try out the Met Office's new Rose configuration system.
