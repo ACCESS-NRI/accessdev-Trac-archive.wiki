@@ -1,7 +1,6 @@
 ## First trial period 20180224T06-20180501T12 (control=bl688, denial=bm460)
 
-| TC | First cycle of trial | last cycle of trial | lon/lat 
-when first declared | Category | Comments |
+| TC | First cycle of trial | last cycle of trial | lon/lat when first declared | Category | Comments |
 | --- | --- | --- | --- | --- | --- |
 | HOLA | 2018022406 | 2018031112 | -15.8, 169.0| mincp=952 Cat 4 | SouthPacific named on 20180306 and at its naming Cat 1 |
 | LINDA | 2018030306 | 2018032512 | -20.3, 159.0| mincp=994 | SouthPacific |
@@ -30,8 +29,7 @@ NOTE: Longer outlook period averages are dominated by forecasts for the long-liv
 
 ## Second trial period 20190809T06-20190909T12 (control=bm976, denial=bn066)
 
-| TC | First cycle of trial | last cycle of trial | lon/lat 
-when first declared | Category | Comments |
+| TC | First cycle of trial | last cycle of trial | lon/lat when first declared | Category | Comments |
 | --- | --- | --- | --- | --- | --- |
 |LEKIMA      |  2019080412 | 2019081212 |  17.5, 130.8| cpmin=920 |NorthWestPacific  |
 |KROSA         |  2019080612 | 2019081600 | 18.9, 142.4| cpmin=950 |NorthWestPacific  |

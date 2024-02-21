@@ -19,11 +19,8 @@
 
 | **No.** | **ITEM**   | **STATUS/COMMENTS** |Contact Person|
 | --- | --- | --- | --- |
-
-| **3** | Setup and rebuild of /apps | Ongoing work.  sms and python almost done. perl which is required for fcm2.3 to be done. fcm1.5 works with std perl.
- **ACTION:** Monitor Status. | /apps, rab|
+| **3** | Setup and rebuild of /apps | Ongoing work.  sms and python almost done. perl which is required for fcm2.3 to be done. fcm1.5 works with std perl.  **ACTION:** Monitor Status. | /apps, rab|
 | --- | --- | --- | --- |
-
 | **6** | Intel compiler 11.0.83 | * Details moved to [NewSun_IntelCompiler_11.0.83](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_IntelCompiler_11.0.83#)
  * Re-download & rebuild of v11 will be attempted by Tim Pugh and Justin Freeman. If successful, will be compatible with openMPI, will not need MPI/Sun.
  * ''Questions: Will single executable built with identical compiler options, using non-machine specific setting, identical compiler version, openMPI library instead of MPI/Sun, give bit identical result on raijin-ngamai-solar.
@@ -32,31 +29,23 @@
  * Importance of this as a fall-back if there are problems with v12 execs was again emphasised.'''
  **ACTION:** Continue investigations. | /apps, rab |
 | --- | --- | --- | --- |
-
 | **7** | Source Code for UM | No action required. Original repository already in access-svn. |azs|
 | --- | --- | --- | --- |
-
 | **8/9/10** | Source Code for VAR,OPS,SURF | In general, migrate all SVN repositories from solar early October 2013. Use accessdev if it is ready. Otherwise migrate to ngamai first (without access from nci). Ask for increase in diskspace for access-svn.
 **ACTION:** Prepare for migration. Monitor reliability of access-svn server.  |azs|
 | --- | --- | --- | --- |
-
-
 | **11** | ~access directory | Goal of having interoperability with raijin is not straightforward, particularly with executable and libraries. Need to handle case by case. $HOST or $MACH subdirectory required in some instances. Also see Scott's [tildeAccess](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/tildeAccess#) notes.
  **ACTION:** Address case by case as ~access is being setup. Investigate transfer speed solar-ngamai. |access.admin |
 | --- | --- | --- | --- |
-
 | **12** | GCOM Libraries | Updated path/name: example: ~access/apps/gcom/GCOM3.5/ngamai/bld_12.1.8.273_1.6.5_new_optns-03.
  **ACTION:** Information on building gcom to be documented on the wiki. |azs,martin,ScottWales,ilia|
 | --- | --- | --- | --- |
-
 | **13** | Migrate Trac databases | Cutover from solar to ngamai 1st weekend of Oct.
  **ACTION:** Prepare migration plan. |azs|
 | --- | --- | --- | --- |
-
 | **14** | UM Small execs | Do for vn7.3, 7.5, 7.6, 8.2 and 8.4.  May be able to use copy from raijin.
  **ACTION:** No report. | martin |
 | --- | --- | --- | --- |
-
 | **15** | Migrate UMUI, VARUI, OPSUI and SCSUI | Initially to operate UMUI from solar.  Big Font issue encountered on ngamai. umuix which uses ghui3.0 does not have the problem, but it is desired that both ghui2.0 and ghui3.0 to work before migrating.
  **ACTION:** Workaround exists, but the earlier the migration the better. | azs, zhihong, ilia, xiao, say  |
 | --- | --- | --- | --- |
@@ -133,49 +122,39 @@
 | **24** | UM Ancillaries input data.  | Since UM ancillaries, in particular for N512 can be quite large, propose that it go into /access/ancils instead of into UMDIR (or into /access/data/ancils).
  **ACTION:** No update. | access.admin,azs|
 | --- | --- | --- | --- |
-
 | **26** | APS1 suites | * **Xiao has working ngamai AG1 NWP suite based on NMOC SCS components; using v12 UM/VAR/OPS executables from **17'''.  Has successfully run 2 cycles from 21 July.  Results are different from solar, based on residuals in first VAR step; don't have convenient diagnostic for OPS step.  Concerned that VAR residual differences are bit larger than expected.
  * Planning to start one-month test .'''
  **ACTION:** **!Chris/Xiao/Zhihong to look at OPS/VAR component assessments.** | xiao,joan |
 | --- | --- | --- | --- |
-
 | **27** | APS2 suite | APS2 porting is of secondary importance since it is not operational yet.
  **ACTION:** None for now. | ciwt,xiao,sergei,joan |
 | --- | --- | --- | --- |
-
 | **34** | Higher management's Porting plan. | * Robert Jukic appointed as Project Manager by Steering Commitee.
  * **Single-page timeline has been produced identifying major steps for CAWCR and NMOC.**
  * **More detail on these steps and resource reporting will be developed further.**  
  **ACTION:** **Robin will draw up draft, discuss with individuals responsible for each of the work items.**  | rab,mjn  |
 | --- | --- | --- | --- |
-
 | **35** | SMS | * To be installed as a "module", as part of /apps.
  * New NMOC included files from Milton Woods.
  * CAWCR research may stay with their own set of include files, e.g. to put "SMSOUT" into different directory.
  **ACTION:** **Update documentation on wiki page**  | /apps,wenming|
 | --- | --- | --- | --- |
-
 | **36** | Verify | * **NWP verification software to be ported to ngamai and raijin.**
  * **Chris Bridge to handle this, NMOC to manage.**
  * **ngamai version will be included in /apps; raijin version to follow.**
  **ACTION:** NMOC to report progress on this item. | ChrisBridge |
 | --- | --- | --- | --- |
-
 | **37** | Python-matplotlib plotting Systems | **Wenming to port to ngamai, raijin.  Requires python-matplotlib.** | wenming, /apps |
 | --- | --- | --- | --- |
-
 | **38** | Configuration Management of systems/suites that go into operation | **Discussion on this subject moved to [APS_ConfigurationManagement](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/APS_ConfigurationManagement#).** | Porting Group |
 | --- | --- | --- | --- |
-
 | **39** | Turboboost | '''* Turboboost is set on raijin.
  * Not critical to operational porting activity.
  * Will be investigated on ngamai after porting has been completed.''' | ilia,rab  |
 | --- | --- | --- | --- |
-
 | **40** | Hyperthreading| '''* Not critical to operational porting activity.
  * Will be investigated on ngamai after porting has been completed.''' | ilia,rab  |
 | --- | --- | --- | --- |
-
 | **41** | Level of thread support for OpenMPI library | '''* Not critical to operational porting activity.
  * Will be investigated on ngamai after porting has been completed.''' | ilia,rab  |
 | --- | --- | --- | --- |
