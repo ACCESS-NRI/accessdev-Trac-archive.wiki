@@ -19,15 +19,16 @@
 
 | **No.** | **ITEM**   | **STATUS/COMMENTS** |Contact Person|
 | --- | --- | --- | --- |
-| **3** | Setup and rebuild of /apps | Ongoing work.  sms and python almost done. perl which is required for fcm2.3 to be done. fcm1.5 works with std perl.  **ACTION:** Monitor Status. | /apps, rab|
+| **3** | Setup and rebuild of /apps | Ongoing work.  sms and python almost done. perl which is required for fcm2.3 to be done. fcm1.5 works with std perl.| |
+| | | **ACTION:** Monitor Status. | /apps, rab|
 | --- | --- | --- | --- |
-| **6** | Intel compiler 11.0.83 | * Details moved to [NewSun_IntelCompiler_11.0.83](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_IntelCompiler_11.0.83#)
- * Re-download & rebuild of v11 will be attempted by Tim Pugh and Justin Freeman. If successful, will be compatible with openMPI, will not need MPI/Sun.
- * ''Questions: Will single executable built with identical compiler options, using non-machine specific setting, identical compiler version, openMPI library instead of MPI/Sun, give bit identical result on raijin-ngamai-solar.
- * OpenMPI1.6.3/5 at NCI is built using GNU compiler. At BoM, Intel Compiler was used - what is the impact?''
- * '''Robin update: info from Tim Pugh; Justin to try doing this, but he's currently on leave for 2 weeks.
- * Importance of this as a fall-back if there are problems with v12 execs was again emphasised.'''
- **ACTION:** Continue investigations. | /apps, rab |
+| **6** | Intel compiler 11.0.83 | * Details moved to [NewSun_IntelCompiler_11.0.83](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/NewSun_IntelCompiler_11.0.83#)| |
+| | | * Re-download & rebuild of v11 will be attempted by Tim Pugh and Justin Freeman. If successful, will be compatible with openMPI, will not need MPI/Sun.| |
+| | | * ''Questions: Will single executable built with identical compiler options, using non-machine specific setting, identical compiler version, openMPI library instead of MPI/Sun, give bit identical result on raijin-ngamai-solar.| |
+| | | * OpenMPI1.6.3/5 at NCI is built using GNU compiler. At BoM, Intel Compiler was used - what is the impact?''| |
+| | | * '''Robin update: info from Tim Pugh; Justin to try doing this, but he's currently on leave for 2 weeks.| |
+| | | * Importance of this as a fall-back if there are problems with v12 execs was again emphasised.'''| |
+| | | **ACTION:** Continue investigations. | /apps, rab |
 | --- | --- | --- | --- |
 | **7** | Source Code for UM | No action required. Original repository already in access-svn. |azs|
 | --- | --- | --- | --- |
