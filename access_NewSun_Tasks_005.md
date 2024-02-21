@@ -97,11 +97,11 @@
 | | | **ACTION:** NMOC to report progress on this item. | ChrisBridge |
 | **37** | Python-matplotlib plotting Systems | **Wenming to port to ngamai, raijin.  Requires python-matplotlib.** | wenming, /apps |
 | **38** | Configuration Management of systems/suites that go into operation | **Discussion on this subject moved to [APS_ConfigurationManagement](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access_APS_ConfigurationManagement#).** | Porting Group |
-| **39** | Turboboost | _* Turboboost is set on raijin.
+| **39** | Turboboost | * _Turboboost is set on raijin.
 | | | * Not critical to operational porting activity.
 | | | * Will be investigated on ngamai after porting has been completed._ | ilia,rab  |
-| **40** | Hyperthreading| _* Not critical to operational porting activity.
+| **40** | Hyperthreading| * _Not critical to operational porting activity.
 | | | * Will be investigated on ngamai after porting has been completed._ | ilia,rab  |
-| **41** | Level of thread support for OpenMPI library | _* Not critical to operational porting activity.
+| **41** | Level of thread support for OpenMPI library | * _Not critical to operational porting activity.
 | | | * Will be investigated on ngamai after porting has been completed._ | ilia,rab  |
 
