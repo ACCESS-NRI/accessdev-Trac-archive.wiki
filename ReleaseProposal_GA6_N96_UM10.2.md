@@ -46,7 +46,7 @@
     Model will run for 20.5 model years, resubmitting every 1 model month
 
  Reviews::
-  * [./ReleaseReview](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./ReleaseReview#)
+  * [./ReleaseReview](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ReleaseProposal_GA6_N96_UM10.2_ReleaseReview#)
 
 ## Model versions and resolutions
 

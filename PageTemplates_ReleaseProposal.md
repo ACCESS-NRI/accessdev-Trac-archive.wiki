@@ -36,7 +36,7 @@
     ```
 
  Reviews::
-  * [./ReleaseReview](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./ReleaseReview#)
+  * [./ReleaseReview](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/PageTemplates_ReleaseProposal_ReleaseReview#)
 
 ## Model versions and resolutions
 

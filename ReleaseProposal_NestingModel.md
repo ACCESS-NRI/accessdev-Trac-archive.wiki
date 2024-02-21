@@ -63,7 +63,7 @@ The suite uses its own date handling, so both `CYCLE_POINT` values should be the
 The configuration settings used for testing can be found in the file `opt/rose-suite-nci-test.conf`.
 
  Reviews::
-  * [./ReleaseReview](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./ReleaseReview#)
+  * [./ReleaseReview](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ReleaseProposal_NestingModel_ReleaseReview#)
 
 ## Model versions and resolutions
 

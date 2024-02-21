@@ -76,7 +76,7 @@ This is the main landing page for all general users and developers of the Austra
  * [ Technical Infrastructure Small Utilities Work Package](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/TISU#) (Lawrie Rikus et al.)
    * Including [SMOCS Statistical Model Output Collection System](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/SMOCS#) (Lawrie Rikus)
  * [IRIS graphics package](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access/iris#) (Links to IRIS documentation)
- * [Automated Rose-Stem Tests using Jenkins](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./Jenkins#) (Scott Wales)
+ * [Automated Rose-Stem Tests using Jenkins](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access_Jenkins#) (Scott Wales)
 
 # Joint Effort for Data Assimilation Integration (JEDI)
 

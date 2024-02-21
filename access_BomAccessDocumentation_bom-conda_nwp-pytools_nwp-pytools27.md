@@ -1,8 +1,8 @@
 ### Development, testing and installation
 
-* Development and testing and testing notes can be found [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./development#)
+* Development and testing and testing notes can be found [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access_BomAccessDocumentation_bom-conda_nwp-pytools_nwp-pytools27_development#)
 
-* Installation of shared environment can be found [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./installation#)
+* Installation of shared environment can be found [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access_BomAccessDocumentation_bom-conda_nwp-pytools_nwp-pytools27_installation#)
 
 
 

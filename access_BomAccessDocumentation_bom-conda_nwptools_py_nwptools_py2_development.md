@@ -19,4 +19,4 @@ The packages which are different are given in the table below:
 | windspharm | windspharm=1.7.0=py27_1000 | windspharm=1.7.0=py27_1001 |
 
 
-The list of packages in the environment is given as a yml file [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/./nwptools_py2.2019.11_dev.yml#)
+The list of packages in the environment is given as a yml file [here](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access_BomAccessDocumentation_bom-conda_nwptools_py_nwptools_py2_development_nwptools_py2.2019.11_dev.yml#)
