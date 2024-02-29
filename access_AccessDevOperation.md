@@ -30,7 +30,7 @@
   * Previous bulletins are indexed at AccessUserBulletins.
 
 ### Rose on accessdev
-  * [IanCampbell 29/05/2013] [Rose on Accessdev" Running ACCESS/UM under Rose (Only applies once Accessdev becomes operational)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/"Rose/Running#)
+  * [IanCampbell 29/05/2013] [Running ACCESS/UM under Rose (Only applies once Accessdev becomes operational)](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Rose_Running-Rose-on-Accessdev#)
   * [IanCampbell 31/05/2013] [Rose Tutorial based on the MET's Tutorial: A Brief Tour](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/RoseBriefTour#)
   * [IanCampbell 29/05/2013] [Link to Official Rose documentation from MET office](http://metomi.github.com/rose/doc/rose.html)
 

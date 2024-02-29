@@ -10,20 +10,20 @@ It allows researchers to:
 
 Since you can see this page you've already got an account at NCI. To log onto the *accessdev* server (accessdev.nci.org.au) you'll also need to register as an ACCESS user, which you can do by emailing [mailto:access_help@nf.nci.org.au access_help@nf.nci.org.au]. Registering allows you to log on to *accessdev*, as well as access the pre-2015 model code repository at [https://access-svn.nci.org.au/trac](https://access-svn.nci.org.au/trac); note that trac ticket services are now available on [accessdev_trac](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Home#) or the [MOSRS shared repository](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/#).  
 
-Once you've registered, you'll want to log on to *accessdev* and set up [SSH agent access](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/sshUserGuide#) so that you don't have to enter your password each time you log on. There are two ways to run the model - the [UMUI system](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/umuiUserGuide#) and the new [Rose on Accessdev" Rose interface](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/"Rose/Running#). The one to use depends on the model version you're using - running ACCESS 1.x uses the UMUI while Rose is used for new development.
+Once you've registered, you'll want to log on to *accessdev* and set up [SSH agent access](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/sshUserGuide#) so that you don't have to enter your password each time you log on. There are two ways to run the model - the [UMUI system](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/umuiUserGuide#) and the new [Rose interface](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Rose_Running-Rose-on-Accessdev#). The one to use depends on the model version you're using - running ACCESS 1.x uses the UMUI while Rose is used for new development.
 
 You may also want to look at setting up [VNC access](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/vncUserGuide#) if you're not on a high-bandwidth connection, this can greatly improve the performance of the user interfaces (the UMUI in particular  suffers over a slow X11 connection).
 
-[from Accesscollab' Existing users of the UMUI on the accesscollab server](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/'Moving#) can easily move to *accessdev*, then *accessdev* allows them to see and run jobs on both servers.
+[Existing users of the UMUI on the accesscollab server](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Moving-from-Accesscollab#) can easily move to *accessdev*, then *accessdev* allows them to see and run jobs on both servers.
 
 ## More Information
 
 The following links go into more detail about the various components of *accessdev*:
 
  - Rose & Cylc
-  - [Rose on Accessdev" Getting Started with Rose](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/"Rose/Running#)
+  - [Getting Started with Rose](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Rose_Running-Rose-on-Accessdev#)
   - [Cylc](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/cylcUserGuide#)
-  - [and Cylc FAQ" Rose/Cylc FAQ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/"Rose/Rose#)
+  - [Rose/Cylc FAQ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Rose_Rose-and-Cylc-FAQ#)
   - [roses svn repository trac browser (au)](https://accessdev.nci.org.au/trac/browser/roses)
   - [Additional Rose and Cylc documentation](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/rose#)
  - UMUI

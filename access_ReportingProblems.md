@@ -15,7 +15,7 @@ Note that many of the people on the help list won't be in the same project as yo
 
 Unless you're sure that the file is readable by the access group, please create a directory in /short/public and copy it there (and chmod -R a+rx on this directory). Doing this will save time and expand the group of people who may be able to help you.
 
-For Rose/Cylc related problems/issues, please check the [and Cylc FAQ" Rose and Cylc FAQ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/"Rose/Rose#) to see whether the problem has been reported previously. 
+For Rose/Cylc related problems/issues, please check the [Rose and Cylc FAQ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Rose_Rose-and-Cylc-FAQ#) to see whether the problem has been reported previously. 
 
 ## Useful help emails for Bureau staff
 

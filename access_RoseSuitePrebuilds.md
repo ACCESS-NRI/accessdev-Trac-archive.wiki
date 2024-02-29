@@ -15,7 +15,7 @@ Prebuilds are in `/g/data/access/cylc-run/vnX.Y_prebuilds` so that they're acces
  * fcm_make_nci_um_rigorous_noomp
  * **fcm_make_nci_um_safe_omp**
 
-In practice it's likely that NWP configurations will use `fcm_make_nci_um_high_omp_single_precis`  and climate configurations will use `fcm_make_nci_um_safe_omp`. The others are used by [Stem UM" rose stem](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/"Rose/Rose#).
+In practice it's likely that NWP configurations will use `fcm_make_nci_um_high_omp_single_precis`  and climate configurations will use `fcm_make_nci_um_safe_omp`. The others are used by [rose stem](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Rose/Rose-Stem-UM#).
 
 To use a prebuild, simply specify the appropriate directory for `prebuild` in `app/fcm_make/rose-app,conf`. E.g.
 ```

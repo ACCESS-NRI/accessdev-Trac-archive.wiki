@@ -19,7 +19,7 @@ If you want to create a wiki page that doesn't follow [CamelCase](https://github
 
 This will be rendered as:
  * [Wiki_page](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Wiki_page#), [ISO9000](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ISO9000#)
- * [Matters"](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/"Space#) that page name embeds space characters
+ * [Space Matters](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/Space-Matters#) that page name embeds space characters
  * or simply ["WikiPageName"] (MoinMoin's internal free links style)
 
 See also [TracLinks](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/TracLinks)#QuotingspaceinTracLinks.
