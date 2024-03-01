@@ -1,7 +1,7 @@
 
 Please refer the wiki page
 
-https://trac.nci.org.au/trac/access/wiki/aps1_access_c_run
+[[aps1_access_c_run]]
 
 on how to set the environment, do the installation (replace `apc1_access_c` with
 
