@@ -1,5 +1,3 @@
-#!div style="max-width: 800px; margin: 0 auto;"
-[[PageOutline]]
 # *accessdev:* The ACCESS model control server 
 ***accessdev*** is the NCI server that provides configuration and run control for the Australian Community Climate and Earth-System Simulator (the ACCESS model)
 
