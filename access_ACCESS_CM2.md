@@ -47,12 +47,12 @@ u-bn157 is AMIP run
 ## Older links
 
 * [CM2 prototype version](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access_ACCESS_CM2_prototype#)
-* [Development tickets](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESS-CM2/DevelopmentIssues#)
-* [Test simulations with the JULES version](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESS-CM2/RecentExp#)
-* [Changing restart year](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESS-CM2/RestartFromDifferentYear#)
-* [Salinity restoring experiments](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESS-CM2/SSSrestoring#)
-* [SST restoring experiments](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESS-CM2/SSTrestoring#)
-* [Setting up SST ancillary](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESS-CM2/SSTAncillary#)
+* [Development tickets](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access_ACCESS_CM2_DevelopmentIssues#)
+* [Test simulations with the JULES version](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access_ACCESS_CM2_RecentExp#)
+* [Changing restart year](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access_ACCESS_CM2_RestartFromDifferentYear#)
+* [Salinity restoring experiments](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access_ACCESS_CM2_SSSrestoring#)
+* [SST restoring experiments](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access_ACCESS_CM2_SSTrestoring#)
+* [Setting up SST ancillary](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/access_ACCESS_CM2_SSTAncillary#)
 
 <!--
 Old automatically generated list
