@@ -1,6 +1,3 @@
-```
-#!div style="max-width: 1000px; margin: 0 auto;"
-[[PageOutline]]
 # Getting Connected to Accessdev
 
 ## NCI Account
@@ -46,7 +43,7 @@ You can find information about the MOM ocean model, the ocean component of ACCES
 While Rose has a command-line interface available the best way to use it is via its graphical interface. To use this your computer will need X11 support. Linux computers come with this by default, for Windows and Mac computers you may need extra software.
 
 You can check if X11 is working by running:
-[{
+```
 ssh -X abc123@gadi.nci.org.au xclock
 ```
 replacing `abc123` with your NCI username. If X11 is working you will get a window with a little clock in it, if it isn't you'll get `Error: Can't open display`.
