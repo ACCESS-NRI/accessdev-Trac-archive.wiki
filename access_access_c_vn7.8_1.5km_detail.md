@@ -4,7 +4,7 @@ access_c_vn7.8_1.5km shares the same structure of the system and suite with aps1
 
 Please refer the wiki link
 
-https://trac.nci.org.au/trac/access/wiki/aps1_access_c_detail
+[[access_aps1_access_c_detail]]
 
 for detailed explanation of the system, suite and other design issues.
 
