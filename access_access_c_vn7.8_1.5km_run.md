@@ -1,7 +1,7 @@
 
 Please refer the wiki page
 
-[[aps1_access_c_run]]
+[[access_aps1_access_c_run]]
 
 on how to set the environment, do the installation (replace `apc1_access_c` with
 
