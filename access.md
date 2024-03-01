@@ -1,12 +1,5 @@
-```
-#!div style="max-width: 1000px; margin: 0 auto;"
-----
-[{
-#!html
 <h1 style="text-align: center; color: blue"> ACCESS Project Documentation Wiki Pages </h1>
-```
 ----
-[[PageOutline]]
 
 This is the main landing page for all general users and developers of the Australian Community Climate and Earth System Simulator (ACCESS) on the NCI and BoM facilities.
 
