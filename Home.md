@@ -50,7 +50,7 @@ There is also a Met Office collaboration mailing list for external users of the 
 
 <center>
 <a href="http://cawcr.gov.au"><img src="https://www.cawcr.gov.au/wp-content/uploads/2015/08/CAWCR-logos-e1440147415279.png" alt="CAWCR Logo" height=50></a><br/>
-<a href="http://www.climatescience.org.au"><img src="https://twitter.com/ClimateSystem/photo" alt="ARCCSS Logo" height=50></a>
+<a href="http://www.climatescience.org.au"><img src="http://climate-cms.wikis.unsw.edu.au/images/logos/climate-cms.png" alt="ARCCSS Logo" height=50></a>
 <a href="http://nci.org.au"><img src="https://nci.org.au/themes/custom/nci/logo.svg" alt="NCI Logo" height=50></a>
 </center>
 </div>
