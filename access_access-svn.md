@@ -1,12 +1,4 @@
-
-----
-```
-#!html
 <h1 style="text-align: center; color: blue"> access-svn documentation page </h1>
-```
-----
-
-
 
 # Introduction
 
