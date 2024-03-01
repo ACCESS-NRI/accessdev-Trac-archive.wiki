@@ -12,7 +12,7 @@ It allows researchers to:
 
 To use Accessdev and the ACCESS model you first need to [create an account](https://my.nci.org.au/mancini/signup/) at NCI and [register for the ACCESS project](https://my.nci.org.au/mancini/project/access/join).
 
-For information about how to get started running ACCESS jobs see our **[[GettingConnected Getting Connected]]** guide
+For information about how to get started running ACCESS jobs see our **[[GettingConnected]]** guide
 
 ## Gadi Transition Information
 
