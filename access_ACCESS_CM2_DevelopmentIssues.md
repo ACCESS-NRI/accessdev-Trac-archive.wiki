@@ -11,7 +11,7 @@ To create a new ticket:
 
 
 ### Open development tickets
-[[TicketQuery(format=table,component=ACCESS-CM2, status!=closed,order=priority)]]
+[issues?q=is%3Aissue%20access-cm2%20state%3Aopen](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues?q=is%3Aissue%20access-cm2%20state%3Aopen)
 
 ### Closed tickets
-[[TicketQuery(format=table,component=ACCESS-CM2, status=closed)]]
+[issues?q=is%3Aissue%20access-cm2%20state%3Aclosed](https://github.com/ACCESS-NRI/accessdev-Trac-archive/issues?q=is%3Aissue%20access-cm2%20state%3Aclosed)
