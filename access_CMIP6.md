@@ -6,8 +6,8 @@ Data is available via the Earth System Grid and also directly on the /g/data fil
 
 For details of model releases, configurations and simulations see
 
-* [ ACCESS-CM2](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESS-CM2#)
-* [ACCESS-ESM1.5 ](https://github.com/ACCESS-NRI/accessdev-Trac-archive/wiki/ACCESS-ESM1.5#)
+* [ACCESS-CM2](access_ACCESS_CM2)
+* [ACCESS-ESM1.5](access_ACCESS_ESM1.5)
 
 ## Other Links
 https://research.csiro.au/access/
