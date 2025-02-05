@@ -14,7 +14,7 @@ Ozone adjustment
 All suites are in the roses repository. Most simulations were run on raijin. Some extra ensemble members have been run on gadi and are shown in italics. The historical, 4xCO2 and 1pctO2 runs all started at the beginning of year 950 of the control. The extra historical ensemble runs started at year 1000 and 1050 respectively.
 
 ### DECK
-* PIcontrol  u-bi889
+* PIcontrol [u-bi889](https://code.metoffice.gov.uk/trac/TI/wiki/SIDAtNCI/Suites/u-bi889)
 * Abrupt4xCO2 u-bj595
 * 1pctCO2 u-bk243
 * Historical u-bj594 u-bl655 *u-bm652*
